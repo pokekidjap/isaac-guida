@@ -52,6 +52,15 @@ SPRITE = BASE.parent / "icone" / "sprite"
 SPRITE_MANCANTI = []
 
 
+def con_versione(voce, o):
+    """Segna le voci che su Repentance (senza "+") sono diverse; per gli oggetti anche la qualità."""
+    if o.get("diversa_in_repentance"):
+        voce["rp"] = 1
+    if "qualita_repentance" in o:
+        voce["qr"] = o["qualita_repentance"]
+    return voce
+
+
 def con_immagine(voce, codice):
     """Aggiunge il percorso dell'icona (tools/scarica_sprite.py) se il file esiste."""
     nome = "pillola" if codice.startswith("p") else codice
@@ -326,7 +335,7 @@ def costruisci_personaggi(trad, indice, usate, nomi_it, scadute, numeri_sospetti
                 numeri_sospetti.append(f"{codice} {o['nome_en']}: {', '.join(sorted(extra))}")
             if t.get("nome_it"):
                 nomi_it.setdefault(t["nome_it"].lower(), []).append(codice)
-        uscita.append(con_immagine(voce, codice))
+        uscita.append(con_versione(con_immagine(voce, codice), o))
     scrivi(DATA / "personaggi.json", uscita, compatto=True)
     for a in avvisi:
         print("  ", a)
@@ -424,7 +433,7 @@ def costruisci_sfide(trad, indice, usate, nomi_it, scadute, numeri_sospetti, fir
                 numeri_sospetti.append(f"{codice} {o['nome_en']}: {', '.join(sorted(extra))}")
             if t.get("nome_it") and t["nome_it"] != o["nome_en"]:
                 nomi_it.setdefault(t["nome_it"].lower(), []).append(codice)
-        uscita.append(voce)
+        uscita.append(con_versione(voce, o))
     scrivi(DATA / "sfide.json", uscita, compatto=True)
     for a in avvisi:
         print("  ", a)
@@ -497,6 +506,7 @@ def costruisci_obiettivi(trad, usate):
             "req": testi[0][1] if testi else re.sub(r"\s+", " ", a["requirements"]),
             "tr": bool(testi), "voci": list(dict.fromkeys(voci.get(i, []))), "premio": premi.get(i),
             "segno": segni.get(i), "sfida": sfida_fatta.get(i),
+            **({"solo_plus": 1} if int(a["dlc"]) == 16 else {}),  # esiste solo in Repentance+
         })
     scrivi(DATA / "obiettivi.json", uscita, compatto=True)
     if senza:
@@ -561,7 +571,7 @@ def main():
                     numeri_sospetti.append(f"{codice} {o['nome_en']}: {', '.join(sorted(extra))}")
                 if t.get("nome_it"):
                     nomi_it.setdefault(t["nome_it"].lower(), []).append(codice)
-            uscita.append(con_immagine(costruisci_voce(o, cat, pref, t), codice))
+            uscita.append(con_versione(con_immagine(costruisci_voce(o, cat, pref, t), codice), o))
             indice.setdefault(o["nome_en"], codice)
         scrivi(DATA / f"{nome_file}.json", uscita, compatto=True)
         conteggi[nome_file] = {"tradotti": sum(v["tr"] for v in uscita), "totale_wiki": len(uscita)}

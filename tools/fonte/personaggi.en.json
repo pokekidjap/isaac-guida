@@ -1195,7 +1195,8 @@
     "requisito_en": "Use Red Key (etc.) to open the hidden closet in Home as Eve"
    }
   ],
-  "hash": "e747115d64"
+  "hash": "e747115d64",
+  "diversa_in_repentance": true
  },
  {
   "id": 7,
@@ -2252,7 +2253,8 @@
     "requisito_en": "Use Red Key (etc.) to open the hidden closet in Home as The Lost"
    }
   ],
-  "hash": "771509b889"
+  "hash": "771509b889",
+  "diversa_in_repentance": true
  },
  {
   "id": 12,
@@ -2507,7 +2509,8 @@
     "requisito_en": "Use Red Key (etc.) to open the hidden closet in Home as Lilith"
    }
   ],
-  "hash": "282ddbba74"
+  "hash": "282ddbba74",
+  "diversa_in_repentance": true
  },
  {
   "id": 13,
@@ -2807,7 +2810,8 @@
     "requisito_en": "Use Red Key (etc.) to open the hidden closet in Home as Keeper"
    }
   ],
-  "hash": "d32d4265a1"
+  "hash": "d32d4265a1",
+  "diversa_in_repentance": true
  },
  {
   "id": 14,
@@ -3808,7 +3812,8 @@
     "requisito_en": "Use Red Key (etc.) to open the hidden closet in Home as Jacob and Esau"
    }
   ],
-  "hash": "77765e936c"
+  "hash": "77765e936c",
+  "diversa_in_repentance": true
  },
  {
   "id": 18,
@@ -4081,7 +4086,8 @@
     "requisito_en": "Defeat Hush and Boss Rush as Tainted Magdalene"
    }
   ],
-  "hash": "c85d159390"
+  "hash": "c85d159390",
+  "diversa_in_repentance": true
  },
  {
   "id": 20,
@@ -4282,7 +4288,8 @@
     "requisito_en": "Defeat Hush and Boss Rush as Tainted Cain"
    }
   ],
-  "hash": "d9bb813156"
+  "hash": "d9bb813156",
+  "diversa_in_repentance": true
  },
  {
   "id": 21,
@@ -4400,7 +4407,8 @@
     "requisito_en": "Defeat Hush and Boss Rush as Tainted Judas"
    }
   ],
-  "hash": "468f7938f9"
+  "hash": "468f7938f9",
+  "diversa_in_repentance": true
  },
  {
   "id": 22,
@@ -4565,7 +4573,8 @@
     "requisito_en": "Defeat Hush and Boss Rush as Tainted ???"
    }
   ],
-  "hash": "a103c7a530"
+  "hash": "a103c7a530",
+  "diversa_in_repentance": true
  },
  {
   "id": 23,
@@ -4783,7 +4792,8 @@
     "requisito_en": "Defeat Hush and Boss Rush as Tainted Samson"
    }
   ],
-  "hash": "fa2c10f893"
+  "hash": "fa2c10f893",
+  "diversa_in_repentance": true
  },
  {
   "id": 25,
@@ -5168,7 +5178,8 @@
     "requisito_en": "Defeat Hush and Boss Rush as Tainted Lazarus"
    }
   ],
-  "hash": "5b6080066a"
+  "hash": "5b6080066a",
+  "diversa_in_repentance": true
  },
  {
   "id": 27,
@@ -5334,7 +5345,8 @@
     "requisito_en": "Defeat Hush and Boss Rush as Tainted Eden"
    }
   ],
-  "hash": "3dea5e068e"
+  "hash": "3dea5e068e",
+  "diversa_in_repentance": true
  },
  {
   "id": 28,
@@ -5462,7 +5474,8 @@
     "requisito_en": "Defeat Hush and Boss Rush as Tainted Lost"
    }
   ],
-  "hash": "28dfc620f3"
+  "hash": "28dfc620f3",
+  "diversa_in_repentance": true
  },
  {
   "id": 29,
@@ -5561,7 +5574,8 @@
     "requisito_en": "Defeat Hush and Boss Rush as Tainted Lilith"
    }
   ],
-  "hash": "dac02f2b7f"
+  "hash": "dac02f2b7f",
+  "diversa_in_repentance": true
  },
  {
   "id": 30,
@@ -5667,7 +5681,8 @@
     "requisito_en": "Defeat Hush and Boss Rush as Tainted Keeper"
    }
   ],
-  "hash": "f7dce62264"
+  "hash": "f7dce62264",
+  "diversa_in_repentance": true
  },
  {
   "id": 31,
@@ -6099,7 +6114,8 @@
     "requisito_en": "Defeat Hush and Boss Rush as Tainted Bethany"
    }
   ],
-  "hash": "a949782086"
+  "hash": "a949782086",
+  "diversa_in_repentance": true
  },
  {
   "id": 34,
@@ -6201,6 +6217,7 @@
     "requisito_en": "Defeat Hush and Boss Rush as Tainted Jacob"
    }
   ],
-  "hash": "bc71956eca"
+  "hash": "bc71956eca",
+  "diversa_in_repentance": true
  }
 ]

@@ -20,6 +20,16 @@ FONTE = BASE / "fonte"
 # Bit DLC usati dalla wiki (verificati sulla tabella "version")
 DLC_BIT = [(1, "rebirth"), (2, "afterbirth"), (4, "afterbirth+"), (8, "repentance"), (16, "repentance+")]
 ATTUALE = 16  # Repentance+
+REPENTANCE = 8  # versione senza "+" (per esempio quella per PS5 prima dell'aggiornamento)
+# segni della wiki per le righe che valgono solo per Repentance+ ({{dlc|r+}}), solo per le versioni
+# precedenti ({{dlc|nr+}}) o per un valore diverso in Repentance+ ({{dlcalt|2|r+=3}})
+SEGNI_RPLUS = re.compile(r"\{\{dlc\+?\|(?:r\+|nr\+|rnr\+)\}\}|\|\s*r\+\s*=")
+
+
+def differisce_in_repentance(wikitext):
+    """True se la pagina segnala differenze tra Repentance e Repentance+ (curiosità e immagini escluse)."""
+    testo = re.split(r"==\s*(?:Trivia|Gallery|Bugs)", wikitext or "")[0]
+    return bool(SEGNI_RPLUS.search(testo))
 
 
 def carica(nome):
@@ -235,6 +245,7 @@ def estrai_oggetti():
             righe[i] = r
 
     qualita = {r["collectible"]: int(r["quality"]) for r in qual if int(r["dlc"]) & ATTUALE}
+    qualita_r = {r["collectible"]: int(r["quality"]) for r in qual if int(r["dlc"]) & REPENTANCE}
     pools = {}
     for r in pc:
         if int(r["dlc"]) & ATTUALE:
@@ -258,7 +269,11 @@ def estrai_oggetti():
             "descrizione_en": pulisci(r["description"]),
             "sblocco": None,
         }
-        out.append(completa(voce, r.get("unlocked_by"), ach, pagine))
+        voce = completa(voce, r.get("unlocked_by"), ach, pagine)
+        if alias in qualita_r and qualita_r[alias] != voce["qualita"]:
+            voce["qualita_repentance"] = qualita_r[alias]
+            voce["diversa_in_repentance"] = True
+        out.append(voce)
     return out
 
 
@@ -371,6 +386,7 @@ def estrai_pillole():
             "descrizione_en": pulisci(eff), "pillola_cavallo_en": pulisci(cav), "sblocco": None,
         }
         voce = completa(voce, sblocco.group(1).strip() if sblocco else None, ach, {})
+        voce["diversa_in_repentance"] = bool(SEGNI_RPLUS.search(" ".join(celle)))
         voce["hash"] = hash_testo({k: voce.get(k) for k in ("descrizione_en", "pillola_cavallo_en", "sblocco")})
         out.append(voce)
     return out
@@ -742,6 +758,10 @@ def main():
         if scelte and nome not in scelte:
             continue
         voci = funz()
+        pagine = _comuni()[1]
+        for v in voci:  # le pillole sono già segnate riga per riga
+            if v.get("pagina") != "Pills" and differisce_in_repentance((pagine.get(v.get("pagina")) or {}).get("wikitext")):
+                v["diversa_in_repentance"] = True
         (FONTE / f"{nome}.en.json").write_text(json.dumps(voci, ensure_ascii=False, indent=1), encoding="utf-8")
         print(f"{nome}: {len(voci)} (con testo pagina: {sum('effetti_en' in o for o in voci)})")
     # uso: python tools/estrai.py personaggi   (solo le categorie indicate)

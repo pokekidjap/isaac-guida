@@ -1108,7 +1108,8 @@
    "link": "Burnt Penny",
    "descrizione_en": "Unlocked a new item."
   },
-  "hash": "e0c5653610"
+  "hash": "e0c5653610",
+  "diversa_in_repentance": true
  },
  {
   "id": 14,
@@ -1476,7 +1477,8 @@
    "link": "Tech.5",
    "descrizione_en": "Unlocked a new item."
   },
-  "hash": "f112562c5b"
+  "hash": "f112562c5b",
+  "diversa_in_repentance": true
  },
  {
   "id": 19,
@@ -1945,7 +1947,8 @@
    "link": "Percs!",
    "descrizione_en": "Unlocked a new item."
   },
-  "hash": "fd8f0133a6"
+  "hash": "fd8f0133a6",
+  "diversa_in_repentance": true
  },
  {
   "id": 25,
@@ -3024,7 +3027,8 @@
    "link": "Dirty Mind",
    "descrizione_en": "Complete Challenge 36."
   },
-  "hash": "190cdd2257"
+  "hash": "190cdd2257",
+  "diversa_in_repentance": true
  },
  {
   "id": 37,
@@ -3474,7 +3478,8 @@
    "link": "Ice Cube",
    "descrizione_en": "Complete Challenge 41."
   },
-  "hash": "b1badd8b20"
+  "hash": "b1badd8b20",
+  "diversa_in_repentance": true
  },
  {
   "id": 42,
@@ -3552,7 +3557,8 @@
    "link": "VII - The Chariot?",
    "descrizione_en": "Complete Challenge 42."
   },
-  "hash": "9085e736d6"
+  "hash": "9085e736d6",
+  "diversa_in_repentance": true
  },
  {
   "id": 43,
@@ -3699,7 +3705,8 @@
    "link": "IX - The Hermit?",
    "descrizione_en": "Complete Challenge 44."
   },
-  "hash": "3e2f2481ac"
+  "hash": "3e2f2481ac",
+  "diversa_in_repentance": true
  },
  {
   "id": 45,
@@ -3768,6 +3775,7 @@
    "link": "XIV - Temperance?",
    "descrizione_en": "???"
   },
-  "hash": "8614727a04"
+  "hash": "8614727a04",
+  "diversa_in_repentance": true
  }
 ]

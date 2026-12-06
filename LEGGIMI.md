@@ -60,6 +60,13 @@ l'iPhone capisce che c'è una versione nuova e la scarica (alla prima apertura c
 internet compare l'avviso "Guida aggiornata"). Se `sw.js` non cambia, il telefono
 continua a usare la copia vecchia salvata.
 
+## Repentance e Repentance+
+
+I testi descrivono Repentance+. `tools/estrai.py` segna anche le voci che su Repentance (senza "+",
+per esempio la versione PS5 senza aggiornamento) sono diverse e, per gli oggetti, la loro qualità in
+Repentance. Nell'app (pagina Info o Progressi) si sceglie la propria versione: con Repentance si
+usano quelle qualità, compare un avviso sulle voci diverse e non contano i 4 achievement solo-plus.
+
 ## Funzionamento offline
 
 Alla prima apertura con internet l'app salva tutti i suoi file sul dispositivo

@@ -17,6 +17,39 @@
   const FILTRI = ["tipo", "dlc", "qualita", "pool", "sblocco"];
   const stato = { q: "", tipo: "", dlc: "", qualita: "", pool: "", sblocco: "", scroll: 0, mostrati: BLOCCO };
   try { stato.vista = localStorage.getItem("isaac-guida-vista") || "elenco"; } catch (err) { stato.vista = "elenco"; }
+  try { stato.ordine = localStorage.getItem("isaac-guida-ordine") || ""; } catch (err) { stato.ordine = ""; }
+
+  // versione del gioco: "rep" = Repentance senza "+" (es. PS5 senza aggiornamento), "plus" = Repentance+.
+  // I testi della guida descrivono Repentance+; con "rep" si usano la qualità di Repentance, si nascondono
+  // i 4 achievement solo-plus e le voci diverse mostrano un avviso.
+  const CHIAVE_VERSIONE = "isaac-guida-versione";
+  let versione = "";
+  try { versione = localStorage.getItem(CHIAVE_VERSIONE) || ""; } catch (err) { /* niente */ }
+  const suRep = () => versione === "rep";
+  const qual = (v) => (suRep() && v.qr != null ? v.qr : v.qualita);
+  function scegliVersione(val) {
+    versione = val;
+    try { localStorage.setItem(CHIAVE_VERSIONE, val); } catch (err) { /* niente */ }
+    document.querySelectorAll(".barra-versione").forEach((d) => d.remove());
+    vai();
+  }
+  function sceltaVersione() {
+    return `<label class="scelta-versione">La mia versione del gioco
+      <select data-versione>
+        ${opzioni([["", "Non scelta (testi di Repentance+)"], ["rep", "Repentance (senza +)"], ["plus", "Repentance+"]], versione)}
+      </select></label>`;
+  }
+  document.addEventListener("change", (e) => {
+    if (e.target.matches && e.target.matches("[data-versione]")) scegliVersione(e.target.value);
+  });
+  function avvisoVersione(v) {
+    if (!suRep() || !v.rp) return "";
+    const q = v.cat === "oggetto" && v.qr != null
+      ? ` La qualità indicata qui è quella di Repentance (${v.qr}); su Repentance+ è ${v.qualita ?? 0}.` : "";
+    return `<p class="avviso piccolo versione">Su <strong>Repentance (senza +)</strong> questa voce è un po' diversa:
+      alcuni numeri o dettagli possono non corrispondere.${q}
+      <a href="${esc(v.fonte)}" target="_blank" rel="noopener">La pagina della wiki</a> indica entrambe le versioni.</p>`;
+  }
   const statoPers = { q: "", gruppo: "", scroll: 0 };
   const statoSfide = { q: "", filtro: "", scroll: 0 };
   let risultati = [];
@@ -50,7 +83,7 @@
   // riquadro colorato (lettera + colore): si usa per le sfide e quando un'icona non è disponibile
   function segno(v) {
     if (v.cat === "personaggio") return { t: iniziale(v), c: v.tainted ? "c-tainted" : "c-pers" };
-    if (v.cat === "oggetto") return { t: v.tipo === "attivo" ? "A" : "P", c: "q" + (v.qualita ?? 0) };
+    if (v.cat === "oggetto") return { t: v.tipo === "attivo" ? "A" : "P", c: "q" + (qual(v) ?? 0) };
     if (v.cat === "trinket") return { t: "T", c: "c-trinket" };
     if (v.cat === "pillola") return { t: "●", c: "c-pill-" + (v.polarita || "neutra") };
     if (v.tipo === "runa") return { t: "R", c: "c-runa" };
@@ -60,7 +93,7 @@
   }
 
   function etichettaBreve(v) {
-    if (v.cat === "oggetto") return "Q" + (v.qualita ?? "?");
+    if (v.cat === "oggetto") return "Q" + (qual(v) ?? "?");
     if (v.cat === "pillola") return v.polarita === "positiva" ? "+" : v.polarita === "negativa" ? "−" : "±";
     return nomeTipo(v.tipo).split(" (")[0];
   }
@@ -79,6 +112,14 @@
     box.classList.add(box.dataset.c);
     box.textContent = box.dataset.t;
   }, true);
+
+  const posCat = { oggetto: 0, trinket: 1, carta: 2, pillola: 3 };
+  const perGioco = (a, b) => posCat[a.cat] - posCat[b.cat] || a.id - b.id;
+  const cacheQualita = {};
+  function ordinePerQualita() {  // dipende dalla versione scelta
+    const qv = (v) => (v.cat === "oggetto" ? qual(v) ?? 0 : -1);
+    return cacheQualita[versione] || (cacheQualita[versione] = [...D.voci].sort((a, b) => qv(b) - qv(a) || perGioco(a, b)));
+  }
 
   async function carica(file) {
     const r = await fetch(file, { cache: "no-cache" });
@@ -177,10 +218,11 @@
     const parole = norm(stato.q).split(/\s+/).filter(Boolean);
     const gruppo = GRUPPI_TIPO.find((g) => g[0] === stato.tipo);
     const [poolTipo, poolNome] = stato.pool ? [stato.pool.slice(0, 1), stato.pool.slice(2)] : [];
-    return D.voci.filter((v) => {
+    const lista = stato.ordine === "qualita" ? ordinePerQualita() : (D.ordini[stato.ordine] || D.voci);
+    return lista.filter((v) => {
       if (gruppo && !gruppo[2](v)) return false;
       if (stato.dlc && v.dlc !== stato.dlc) return false;
-      if (stato.qualita !== "" && (v.cat !== "oggetto" || String(v.qualita) !== stato.qualita)) return false;
+      if (stato.qualita !== "" && (v.cat !== "oggetto" || String(qual(v)) !== stato.qualita)) return false;
       if (stato.pool) {
         if (v.cat !== "oggetto") return false;
         if (!v.pool[poolTipo === "g" ? "greed" : "normale"].includes(poolNome)) return false;
@@ -218,6 +260,9 @@
           value="${esc(stato.q)}" autocomplete="off" autocorrect="off" spellcheck="false" enterkeyhint="search">
       </div>
       <div class="filtri">
+        <select data-o="ordine" aria-label="Ordine">
+          ${opzioni([["", "Ordine del gioco"], ["nome", "Nome A–Z"], ["qualita", "Qualità (dalla 4)"]], stato.ordine)}
+        </select>
         <select data-f="tipo" aria-label="Tipo">
           ${opzioni([["", "Tutti i tipi"], ...GRUPPI_TIPO.map((g) => [g[0], g[1]])], stato.tipo)}
         </select>
@@ -248,8 +293,14 @@
 
     const q = document.getElementById("q");
     q.addEventListener("input", () => { stato.q = q.value; stato.mostrati = BLOCCO; disegnaElenco(); });
-    vista.querySelectorAll(".filtri select").forEach((s) => {
+    vista.querySelectorAll(".filtri select[data-f]").forEach((s) => {
       s.addEventListener("change", () => { stato[s.dataset.f] = s.value; stato.mostrati = BLOCCO; disegnaElenco(); });
+    });
+    // l'ordine non è un filtro: non lo azzera "Azzera filtri" e resta ricordato sul dispositivo
+    vista.querySelector("[data-o]").addEventListener("change", (e) => {
+      stato.ordine = e.target.value;
+      try { localStorage.setItem("isaac-guida-ordine", stato.ordine); } catch (err) { /* memoria piena o bloccata */ }
+      stato.mostrati = BLOCCO; disegnaElenco();
     });
     document.getElementById("azzera").addEventListener("click", () => {
       Object.assign(stato, { q: "", tipo: "", dlc: "", qualita: "", pool: "", sblocco: "", mostrati: BLOCCO, scroll: 0 });
@@ -298,7 +349,7 @@
   function disegnaElenco() {
     risultati = filtra();
     const attivi = FILTRI.some((k) => stato[k] !== "") || stato.q;
-    vista.querySelectorAll(".filtri select").forEach((s) => s.classList.toggle("attivo", s.value !== ""));
+    vista.querySelectorAll(".filtri select[data-f]").forEach((s) => s.classList.toggle("attivo", s.value !== ""));
     document.getElementById("azzera").hidden = !attivi;
     document.getElementById("conta").textContent = `${risultati.length} ${risultati.length === 1 ? "voce" : "voci"}`;
     const ul = document.getElementById("elenco");
@@ -344,7 +395,7 @@
     if (v.cat === "sfida") return schedaSfida(v);
     const sfidaPremio = v.sblocco && D.sfide.find((x) => x.premio.achievement_id === v.sblocco.achievement_id);
     titolo.textContent = nomeVisibile(v);
-    const q = v.qualita ?? 0;
+    const q = qual(v) ?? 0;
     const pool = (lista) => lista.length ? lista.map((p) => esc(nomePool(p))).join(", ") : "—";
 
     const etichette = [`<span class="etichetta ${v.tipo === "attivo" ? "attivo" : ""}">${esc(v.cat === "oggetto" ? nomeTipo(v.tipo) : nomeTipo(v.tipo).split(" (")[0])}</span>`];
@@ -370,6 +421,7 @@
         <div class="etichette">${etichette.join("")}</div>
 
         ${v.tr ? "" : `<p class="avviso piccolo">Traduzione in arrivo: per ora il testo è quello originale della wiki, in inglese.</p>`}
+        ${avvisoVersione(v)}
 
         <section class="riquadro">
           <h3>Effetto</h3>
@@ -580,6 +632,7 @@
         </div>
 
         ${v.tr ? "" : `<p class="avviso piccolo">Traduzione in arrivo: per ora il testo è quello originale della wiki, in inglese.</p>`}
+        ${avvisoVersione(v)}
 
         <section class="riquadro">
           <h3>In breve</h3>
@@ -738,6 +791,7 @@
         </div>
 
         ${v.tr ? "" : `<p class="avviso piccolo">Traduzione in arrivo: per ora il testo è quello originale della wiki, in inglese.</p>`}
+        ${avvisoVersione(v)}
 
         <section class="riquadro">
           <h3>Regole</h3>
@@ -801,7 +855,7 @@
   function valoreVoce(v) {
     if (v.cat === "personaggio") return 100;
     if (v.cat === "sfida") return 40;
-    if (v.cat === "oggetto") return [5, 10, 20, 35, 50][v.qualita ?? 0];
+    if (v.cat === "oggetto") return [5, 10, 20, 35, 50][qual(v) ?? 0];
     return 10;
   }
 
@@ -838,7 +892,7 @@
       voci.forEach((v) => {
         if (v.cat === "personaggio") perche.push(`nuovo personaggio, con ${new Set(v.sblocchi.filter((x) => x.segno).map((x) => x.segno)).size} segni di completamento da fare`);
         else if (v.cat === "sfida") perche.push("apre una nuova sfida");
-        else if (v.cat === "oggetto" && v.qualita >= 3) perche.push(`oggetto di qualità ${v.qualita}`);
+        else if (v.cat === "oggetto" && qual(v) >= 3) perche.push(`oggetto di qualità ${qual(v)}`);
       });
       if (a.segno) perche.push(`segno di completamento di ${nomeVisibile(D.perCodice.get(a.segno.k))}`);
       if (a.sfida) perche.push("sfida già disponibile");
@@ -920,6 +974,8 @@
     vista.innerHTML = `
       <div class="testo">
         ${salvataggioOk ? "" : `<p class="avviso">Attenzione: questo browser non permette di salvare i progressi (forse sei in navigazione privata).</p>`}
+        ${sceltaVersione()}
+        ${suRep() ? `<p class="piccolo">Con Repentance (senza +) non contano i 4 achievement che esistono solo in Repentance+ (gioco online e descrizioni degli oggetti).</p>` : ""}
         <p class="avviso piccolo">I progressi restano <strong>solo su questo dispositivo</strong>. Su iPhone l'app
           aggiunta alla schermata Home e Safari hanno memorie separate: installa prima l'app e segna i progressi lì.
           Ogni tanto fai un backup (in fondo alla pagina).</p>
@@ -1064,6 +1120,13 @@
           non ha alcun legame con Edmund McMillen, Nicalis o gli altri autori di <em>The Binding of Isaac</em>.
           I nomi del gioco appartengono ai rispettivi proprietari.</p>
 
+        <h2 id="versione">Versione del gioco</h2>
+        <p>I testi descrivono <strong>Repentance+</strong>, l'ultima versione. Se giochi a Repentance senza "+"
+          (per esempio su PS5 senza l'aggiornamento), sceglilo qui: la guida usa la qualità degli oggetti di
+          Repentance, non conta i 4 achievement che esistono solo in Repentance+ e segnala con un avviso le voci
+          che nella tua versione sono un po' diverse. Oggetti, personaggi e sfide sono gli stessi nelle due versioni.</p>
+        ${sceltaVersione()}
+
         <h2 id="iphone">Installarla su iPhone</h2>
         <ol>
           <li>Apri l'indirizzo della guida con <strong>Safari</strong>.</li>
@@ -1150,6 +1213,14 @@
   }
 
   // ------------------------------------------------------------ avvio
+  function chiediVersione() {
+    if (versione) return;
+    const d = avviso(`Quale versione del gioco hai? <span class="bottoni-versione">
+      <button data-scegli="rep">Repentance (senza +)</button><button data-scegli="plus">Repentance+</button></span>`);
+    d.classList.add("barra-versione");
+    d.querySelectorAll("[data-scegli]").forEach((b) => b.addEventListener("click", () => scegliVersione(b.dataset.scegli)));
+  }
+
   async function avvio() {
     try {
       const [glossario, meta, personaggi, sfide, obiettivi, ...gruppi] = await Promise.all([
@@ -1164,7 +1235,13 @@
         D.perCodice.set(v.k, v);
         if (!D.perNomeEn.has(v.nome_en)) D.perNomeEn.set(v.nome_en, v);
       });
-      D.voci = gruppi.flat().sort((a, b) => nomeVisibile(a).localeCompare(nomeVisibile(b), "it"));
+      // tre ordinamenti pronti: come la collezione del gioco (tipo e numero), per nome, per qualità
+      const chiaveNome = (v) => norm(nomeVisibile(v)).replace(/^[^a-z0-9]+/, "");
+      D.voci = gruppi.flat().sort(perGioco);
+      D.ordini = {
+        "": D.voci,
+        nome: [...D.voci].sort((a, b) => chiaveNome(a).localeCompare(chiaveNome(b), "it") || perGioco(a, b)),
+      };
       // i personaggi dopo gli oggetti: sui nomi uguali vince la voce già presente
       D.personaggi = personaggi;
       // poi le sfide ("Suicide King" resta la carta, "Glass Cannon" l'oggetto)
@@ -1173,7 +1250,8 @@
         D.perCodice.set(v.k, v);
         if (!D.perNomeEn.has(v.nome_en)) D.perNomeEn.set(v.nome_en, v);
       });
-      D.obiettivi = obiettivi;
+      Object.defineProperty(D, "obiettivi", {  // con Repentance (senza +) spariscono i 4 achievement solo-plus
+        get: () => (suRep() ? obiettivi.filter((a) => !a.solo_plus) : obiettivi), configurable: true });
       obiettivi.forEach((a) => {
         D.perAch.set(a.id, a);
         if (a.segno) {
@@ -1184,6 +1262,7 @@
       });
       window.addEventListener("hashchange", vai);
       vai();
+      chiediVersione();
     } catch (err) {
       vista.innerHTML = `<p class="vuoto">Impossibile caricare i dati.<br><small>${esc(err.message)}</small></p>`;
     }

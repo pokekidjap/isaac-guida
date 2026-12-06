@@ -10,7 +10,8 @@
   "descrizione_en": "Isaac farts, dealing 5 damage and poisoning enemies around him.",
   "pillola_cavallo_en": "The poison affects all enemies in the room.",
   "sblocco": null,
-  "hash": "7188813cc6"
+  "hash": "7188813cc6",
+  "diversa_in_repentance": false
  },
  {
   "id": 1,
@@ -23,7 +24,8 @@
   "descrizione_en": "Deals a full heart of damage to Isaac. Using a Bad Trip pill while Isaac only has a single heart left or less turns it into a Full Health pill. This doesn't count as damage for the purposes of Devil Room/Angel Room generation odds or score reduction.",
   "pillola_cavallo_en": "Deals two hearts of damage. If Isaac would not survive, the pill becomes Full Health.",
   "sblocco": null,
-  "hash": "8090a1e514"
+  "hash": "8090a1e514",
+  "diversa_in_repentance": false
  },
  {
   "id": 2,
@@ -36,7 +38,8 @@
   "descrizione_en": "Grants Isaac two soul hearts.",
   "pillola_cavallo_en": "Grants four soul hearts.",
   "sblocco": null,
-  "hash": "eb1457df8d"
+  "hash": "eb1457df8d",
+  "diversa_in_repentance": false
  },
  {
   "id": 3,
@@ -49,7 +52,8 @@
   "descrizione_en": "Swaps the values of Isaac's Bombs and Keys. The effects of Golden Bombs and Golden Keys are also swapped.",
   "pillola_cavallo_en": "The number of bombs and keys is increased by 50% while swapping.",
   "sblocco": null,
-  "hash": "43d8fcda94"
+  "hash": "43d8fcda94",
+  "diversa_in_repentance": false
  },
  {
   "id": 4,
@@ -62,7 +66,8 @@
   "descrizione_en": "Spawns a lit bomb behind Isaac every second for five seconds.",
   "pillola_cavallo_en": "Spawns more bombs with the effects of Mr. Mega and Bobby-Bomb.",
   "sblocco": null,
-  "hash": "0339229306"
+  "hash": "0339229306",
+  "diversa_in_repentance": false
  },
  {
   "id": 5,
@@ -75,7 +80,8 @@
   "descrizione_en": "Refills every empty red heart container.",
   "pillola_cavallo_en": "Fully heals and grants 3 soul hearts.",
   "sblocco": null,
-  "hash": "fce9cec935"
+  "hash": "fce9cec935",
+  "diversa_in_repentance": false
  },
  {
   "id": 6,
@@ -88,7 +94,8 @@
   "descrizione_en": "Removes one red heart container. Acts as a Health Up pill if Isaac has one or fewer red heart containers. Characters who cannot have red heart containers will lose one heart.",
   "pillola_cavallo_en": "Removes two heart containers. If Isaac has 0 or 1 heart containers, the pill becomes Health Up, and if he has 2 with no other types of health, they are removed and he is given half a soul heart.",
   "sblocco": null,
-  "hash": "24471cc841"
+  "hash": "24471cc841",
+  "diversa_in_repentance": false
  },
  {
   "id": 7,
@@ -101,7 +108,8 @@
   "descrizione_en": "Adds one empty red heart container.",
   "pillola_cavallo_en": "Adds two empty red heart containers.",
   "sblocco": null,
-  "hash": "aa18c3f7fe"
+  "hash": "aa18c3f7fe",
+  "diversa_in_repentance": false
  },
  {
   "id": 8,
@@ -114,7 +122,8 @@
   "descrizione_en": "Changes the appearance of Isaac's face. This pill is cosmetic only,",
   "pillola_cavallo_en": "Isaac's face gets a permanent, very exaggerated expression resembling a horse.",
   "sblocco": null,
-  "hash": "b1a68679a8"
+  "hash": "b1a68679a8",
+  "diversa_in_repentance": false
  },
  {
   "id": 9,
@@ -127,7 +136,8 @@
   "descrizione_en": "Causes Isaac to grow four hairs from the top of his head and zits on his face. This pill is cosmetic only and will stay for the rest of the run. Consuming three puberty pills will grant the Adult transformation, granting one red heart container and making Isaac's voice slightly deeper (one time effect).",
   "pillola_cavallo_en": "Isaac gains very fluffy hair covering his entire head and even face.",
   "sblocco": null,
-  "hash": "940ae404c8"
+  "hash": "940ae404c8",
+  "diversa_in_repentance": false
  },
  {
   "id": 10,
@@ -140,7 +150,8 @@
   "descrizione_en": "Grants a fly orbital, up to 3 maximum, that circles the player, blocking projectiles and damaging fly-type enemies on touch.",
   "pillola_cavallo_en": "Spawns a Big Fan. There is no upper limit. These Big Fans do not contribute towards the Beelzebub transformation.",
   "sblocco": null,
-  "hash": "800470af3d"
+  "hash": "800470af3d",
+  "diversa_in_repentance": false
  },
  {
   "id": 11,
@@ -153,7 +164,8 @@
   "descrizione_en": "-1.00 range.",
   "pillola_cavallo_en": "-2.00 range.",
   "sblocco": null,
-  "hash": "862fa89015"
+  "hash": "862fa89015",
+  "diversa_in_repentance": false
  },
  {
   "id": 12,
@@ -166,7 +178,8 @@
   "descrizione_en": "+1.25 range.",
   "pillola_cavallo_en": "+2.50 range.",
   "sblocco": null,
-  "hash": "522eaabbee"
+  "hash": "522eaabbee",
+  "diversa_in_repentance": false
  },
  {
   "id": 13,
@@ -179,7 +192,8 @@
   "descrizione_en": "-0.12 speed.",
   "pillola_cavallo_en": "-0.24 speed.",
   "sblocco": null,
-  "hash": "affb4a1ea6"
+  "hash": "affb4a1ea6",
+  "diversa_in_repentance": false
  },
  {
   "id": 14,
@@ -192,7 +206,8 @@
   "descrizione_en": "+0.15 speed.",
   "pillola_cavallo_en": "+0.30 speed.",
   "sblocco": null,
-  "hash": "27f94645c4"
+  "hash": "27f94645c4",
+  "diversa_in_repentance": false
  },
  {
   "id": 15,
@@ -205,7 +220,8 @@
   "descrizione_en": "-0.28 tears.",
   "pillola_cavallo_en": "-0.56 tears.",
   "sblocco": null,
-  "hash": "67c7d3fb25"
+  "hash": "67c7d3fb25",
+  "diversa_in_repentance": false
  },
  {
   "id": 16,
@@ -218,7 +234,8 @@
   "descrizione_en": "+0.35 tears.",
   "pillola_cavallo_en": "+0.70 tears.",
   "sblocco": null,
-  "hash": "ab258285be"
+  "hash": "ab258285be",
+  "diversa_in_repentance": false
  },
  {
   "id": 17,
@@ -231,7 +248,8 @@
   "descrizione_en": "-1 luck.",
   "pillola_cavallo_en": "-2 luck.",
   "sblocco": null,
-  "hash": "7a5e4fb15d"
+  "hash": "7a5e4fb15d",
+  "diversa_in_repentance": false
  },
  {
   "id": 18,
@@ -244,7 +262,8 @@
   "descrizione_en": "+1 luck.",
   "pillola_cavallo_en": "+2 luck.",
   "sblocco": null,
-  "hash": "bc89550c51"
+  "hash": "bc89550c51",
+  "diversa_in_repentance": false
  },
  {
   "id": 19,
@@ -257,7 +276,8 @@
   "descrizione_en": "Teleports Isaac to a random room. Has a small chance to teleport Isaac to the I AM ERROR room, and an extremely small chance to teleport him to the Black Market, like Undefined.\n Using a Telepills in the mirrored version of Downpour/Dross II has a chance to teleport Isaac to an Ultra Secret Room.",
   "pillola_cavallo_en": "Guarantees teleportation to a special room.",
   "sblocco": null,
-  "hash": "e3a09da099"
+  "hash": "e3a09da099",
+  "diversa_in_repentance": true
  },
  {
   "id": 20,
@@ -270,7 +290,8 @@
   "descrizione_en": "Drops one to two Lil' Battery and fully charges the spacebar item.",
   "pillola_cavallo_en": "Spawns 3-4 batteries.",
   "sblocco": null,
-  "hash": "969924142e"
+  "hash": "969924142e",
+  "diversa_in_repentance": false
  },
  {
   "id": 21,
@@ -283,7 +304,8 @@
   "descrizione_en": "Sets Isaac's red heart health to 1, then spawns 1-4 Red Hearts. This fills Isaac's first red heart container (even if Isaac's red health is less than 1) and empties the rest, including Bone Hearts. This effect does not count as damage. If used without any red heart containers, no health will be deducted, but red hearts will still spawn. If used in aSuper Secret Room containing aBlack Heart or Eternal Heart, it will spawn those types of hearts instead.\nIf used by Keeper, will spawn pennies instead.",
   "pillola_cavallo_en": "Spawns 4-7 hearts.",
   "sblocco": null,
-  "hash": "7e45807487"
+  "hash": "7e45807487",
+  "diversa_in_repentance": false
  },
  {
   "id": 22,
@@ -296,7 +318,8 @@
   "descrizione_en": "Prevents Isaac from moving and shooting for 2 seconds.",
   "pillola_cavallo_en": "The effect lasts 4 seconds.",
   "sblocco": null,
-  "hash": "f5844bc9c9"
+  "hash": "f5844bc9c9",
+  "diversa_in_repentance": false
  },
  {
   "id": 23,
@@ -309,7 +332,8 @@
   "descrizione_en": "Opens all entrances to the Secret Room and Super Secret Room for the current floor.",
   "pillola_cavallo_en": "In addition to the normal effect, fully reveals the map like The Mind.",
   "sblocco": null,
-  "hash": "cc8469f571"
+  "hash": "cc8469f571",
+  "diversa_in_repentance": false
  },
  {
   "id": 24,
@@ -322,7 +346,8 @@
   "descrizione_en": "Charms all enemies in the room for a short period of time.",
   "pillola_cavallo_en": "The charm is permanent, turning the enemies friendly.",
   "sblocco": null,
-  "hash": "224cc6de9a"
+  "hash": "224cc6de9a",
+  "diversa_in_repentance": false
  },
  {
   "id": 25,
@@ -335,7 +360,8 @@
   "descrizione_en": "Replaces the floor map with a ? for the rest of the floor, identical to the effect of Curse of the Lost. If no other curses are active for the floor, the Curse of the Lost will appear under the level name when the map key is held. This effect can be negated by picking up Black Candle, but will not prevent future uses of the Amnesia pill from giving the Curse of the Lost effect. Also the only pill to have its flavor text appear on a piece of paper as curses do.",
   "pillola_cavallo_en": "Unidentifies all previously identified pills.",
   "sblocco": null,
-  "hash": "6fd49192bb"
+  "hash": "6fd49192bb",
+  "diversa_in_repentance": true
  },
  {
   "id": 26,
@@ -348,7 +374,8 @@
   "descrizione_en": "Spawns a large yellow pool (similar to Lemon Mishap) around Isaac. Greatly damages any enemy that steps on it, for 22 damage per tick or 66 damage per second.",
   "pillola_cavallo_en": "The puddle is larger, covering nearly the entire room if used near the center.",
   "sblocco": null,
-  "hash": "5e7eaea28d"
+  "hash": "5e7eaea28d",
+  "diversa_in_repentance": false
  },
  {
   "id": 27,
@@ -361,7 +388,8 @@
   "descrizione_en": "Tears are shot diagonally outwards for 30 seconds, making it much harder to aim. This effect will persist between rooms until it wears off.",
   "pillola_cavallo_en": "The effect lasts for 60 seconds.",
   "sblocco": null,
-  "hash": "ce3b1c18fd"
+  "hash": "ce3b1c18fd",
+  "diversa_in_repentance": false
  },
  {
   "id": 28,
@@ -378,7 +406,8 @@
    "achievement": "2 new pills",
    "requisito_en": "Complete PAY TO PLAY (challenge #24)"
   },
-  "hash": "dae9dd49bf"
+  "hash": "dae9dd49bf",
+  "diversa_in_repentance": true
  },
  {
   "id": 29,
@@ -395,7 +424,8 @@
    "achievement": "2 new pills",
    "requisito_en": "Complete PAY TO PLAY (challenge #24)"
   },
-  "hash": "b6ff843905"
+  "hash": "b6ff843905",
+  "diversa_in_repentance": true
  },
  {
   "id": 30,
@@ -412,7 +442,8 @@
    "achievement": "2 new pills",
    "requisito_en": "Complete Have a Heart (challenge #25)"
   },
-  "hash": "865e2f2995"
+  "hash": "865e2f2995",
+  "diversa_in_repentance": false
  },
  {
   "id": 31,
@@ -429,7 +460,8 @@
    "achievement": "2 new pills",
    "requisito_en": "Complete Have a Heart (challenge #25)"
   },
-  "hash": "517e8d4dfe"
+  "hash": "517e8d4dfe",
+  "diversa_in_repentance": true
  },
  {
   "id": 32,
@@ -442,7 +474,8 @@
   "descrizione_en": "Increases Isaac's size and decreases the pitch of his voice. This effect does not increase the size of Isaac's hitbox, but increases the size of The Forgotten's bone club. These pills contribute to the Stompy transformation.",
   "pillola_cavallo_en": "Size increases by two steps.",
   "sblocco": null,
-  "hash": "c60d212fb0"
+  "hash": "c60d212fb0",
+  "diversa_in_repentance": false
  },
  {
   "id": 33,
@@ -455,7 +488,8 @@
   "descrizione_en": "Decreases Isaac's size and increases the pitch of his voice. This effect decreases the size of Isaac's hitbox; a small enough hitbox allows Isaac to walk \"under\" certain projectiles to avoid them.",
   "pillola_cavallo_en": "Size decreases by two steps.",
   "sblocco": null,
-  "hash": "1eef70ebf3"
+  "hash": "1eef70ebf3",
+  "diversa_in_repentance": false
  },
  {
   "id": 34,
@@ -468,7 +502,8 @@
   "descrizione_en": "Destroys all poop in the room and spawns a single blue spider under Isaac and on each destroyed poop.",
   "pillola_cavallo_en": "Double the number of spiders spawned.",
   "sblocco": null,
-  "hash": "a9bcdf27c3"
+  "hash": "a9bcdf27c3",
+  "diversa_in_repentance": false
  },
  {
   "id": 35,
@@ -481,7 +516,8 @@
   "descrizione_en": "Spawns blue spiders equal to the number of enemies in the room. If there are no enemies in the room, spawns 1-3 Blue Spiders.",
   "pillola_cavallo_en": "Double the number of spiders spawned.",
   "sblocco": null,
-  "hash": "4e1e473b67"
+  "hash": "4e1e473b67",
+  "diversa_in_repentance": false
  },
  {
   "id": 36,
@@ -494,7 +530,8 @@
   "descrizione_en": "Temporarily grants invulnerability, inflicts fear on enemies in the room, lets Isaac deal contact damage, and has a chance to replenish a Half Red Heart every time an enemy is killed, similar to The Gamekid.",
   "pillola_cavallo_en": "In addition to the normal effect, grants Huge Growth for +7 flat damage and +3 range. The Huge Growth bonus persists after the Gamekid wears off.",
   "sblocco": null,
-  "hash": "20ee7eb7f2"
+  "hash": "20ee7eb7f2",
+  "diversa_in_repentance": false
  },
  {
   "id": 37,
@@ -507,7 +544,8 @@
   "descrizione_en": "Pixelates the screen and degrades colors for 30 seconds.",
   "pillola_cavallo_en": "The effect lasts 90 seconds.",
   "sblocco": null,
-  "hash": "49a2d92b9b"
+  "hash": "49a2d92b9b",
+  "diversa_in_repentance": false
  },
  {
   "id": 38,
@@ -520,7 +558,8 @@
   "descrizione_en": "Spawns three blue flies.",
   "pillola_cavallo_en": "Spawns 12 blue flies.",
   "sblocco": null,
-  "hash": "f3d3e8d5e7"
+  "hash": "f3d3e8d5e7",
+  "diversa_in_repentance": false
  },
  {
   "id": 39,
@@ -533,7 +572,8 @@
   "descrizione_en": "Creates a pool of slippery brown creep underneath Isaac.",
   "pillola_cavallo_en": "The pool lasts much longer.",
   "sblocco": null,
-  "hash": "c71e476b1c"
+  "hash": "c71e476b1c",
+  "diversa_in_repentance": false
  },
  {
   "id": 40,
@@ -546,7 +586,8 @@
   "descrizione_en": "Creates a pool of black creep beneath Isaac that slows enemies.",
   "pillola_cavallo_en": "The pool lasts much longer.",
   "sblocco": null,
-  "hash": "d7e24811a9"
+  "hash": "d7e24811a9",
+  "diversa_in_repentance": false
  },
  {
   "id": 41,
@@ -559,7 +600,8 @@
   "descrizione_en": "Applies the Stop Watch effect, slowing all enemies, Isaac, and the background music as well as additionally applying the Slowness status effect on every enemy for the duration of the room.",
   "pillola_cavallo_en": "The effect applies for the whole floor.",
   "sblocco": null,
-  "hash": "75393a7851"
+  "hash": "75393a7851",
+  "diversa_in_repentance": true
  },
  {
   "id": 42,
@@ -572,7 +614,8 @@
   "descrizione_en": "Increases the speed of all enemies, Isaac, and the background music for the duration of the room. The effect triggers again three additional times.",
   "pillola_cavallo_en": "The effect applies for the whole floor.",
   "sblocco": null,
-  "hash": "4beea37325"
+  "hash": "4beea37325",
+  "diversa_in_repentance": true
  },
  {
   "id": 43,
@@ -589,7 +632,8 @@
    "achievement": "Once More with Feeling!",
    "requisito_en": "Complete a Victory Lap by defeating The Lamb"
   },
-  "hash": "d1c5512373"
+  "hash": "d1c5512373",
+  "diversa_in_repentance": true
  },
  {
   "id": 44,
@@ -606,7 +650,8 @@
    "achievement": "Dedication",
    "requisito_en": "Participate in 31 Daily Challenges"
   },
-  "hash": "393e6a330c"
+  "hash": "393e6a330c",
+  "diversa_in_repentance": false
  },
  {
   "id": 45,
@@ -623,7 +668,8 @@
    "achievement": "Sin collector",
    "requisito_en": "Collect every entry in the Bestiary"
   },
-  "hash": "5c017d47d0"
+  "hash": "5c017d47d0",
+  "diversa_in_repentance": false
  },
  {
   "id": 46,
@@ -640,7 +686,8 @@
    "achievement": "U Broke It!",
    "requisito_en": "Obtain 50 items in a run"
   },
-  "hash": "5a72c799aa"
+  "hash": "5a72c799aa",
+  "diversa_in_repentance": false
  },
  {
   "id": 47,
@@ -653,7 +700,8 @@
   "descrizione_en": "-0.15 shot speed.",
   "pillola_cavallo_en": "-0.30 shot speed.",
   "sblocco": null,
-  "hash": "a872553e9c"
+  "hash": "a872553e9c",
+  "diversa_in_repentance": false
  },
  {
   "id": 48,
@@ -666,7 +714,8 @@
   "descrizione_en": "+0.15 shot speed.",
   "pillola_cavallo_en": "+0.30 shot speed.",
   "sblocco": null,
-  "hash": "85a3c33179"
+  "hash": "85a3c33179",
+  "diversa_in_repentance": false
  },
  {
   "id": 49,
@@ -679,6 +728,7 @@
   "descrizione_en": "Increases one attribute and decreases another randomly, with the same power as normal attribute up/down pills. Will not reduce any attributes if taken with Lucky Foot, PHD or Virgo. Will not increase any attribute if taken with False PHD. If a pill-improving item is combined with False PHD, the pill gives an attribute increase, a decrease and a damage up.",
   "pillola_cavallo_en": "The two effects are doubled in power.",
   "sblocco": null,
-  "hash": "ede9dae09e"
+  "hash": "ede9dae09e",
+  "diversa_in_repentance": false
  }
 ]
