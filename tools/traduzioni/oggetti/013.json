@@ -1,0 +1,718 @@
+{
+ "o391": {
+  "nome_it": "Tradimento",
+  "effetto": "I nemici possono ferirsi a vicenda con i proiettili; un nemico colpito da un altro attacca quello invece di te.",
+  "dettagli": [
+   "Non si attiva se nella stanza ci sono meno di 2 nemici."
+  ],
+  "sblocco": "Sconfiggi Hush con Judas.",
+  "sinergie": [],
+  "hash": "a616766c61"
+ },
+ "o392": {
+  "nome_it": "Zodiaco",
+  "effetto": "Ti dà l'effetto di un oggetto dello zodiaco a caso, che cambia a ogni piano.",
+  "dettagli": [],
+  "sblocco": "Sconfiggi Ultra Greed con The Lost.",
+  "sinergie": [],
+  "hash": "98529d6d1f"
+ },
+ "o393": {
+  "nome_it": "Il Bacio del Serpente",
+  "effetto": "15% di probabilità di lacrime velenose. Avveleni i nemici che ti toccano, e questi hanno il 20% di probabilità di lasciare un cuore nero.",
+  "dettagli": [
+   "Il veleno delle lacrime colpisce 2 volte, quello da contatto 6 volte, con il tuo danno."
+  ],
+  "sblocco": "Sconfiggi Satan con Lilith.",
+  "sinergie": [
+   {
+    "con": [
+     "Gnawed Leaf"
+    ],
+    "testo": "Restando fermo uccidi senza rischi e puoi ottenere moltissimi cuori neri."
+   },
+   {
+    "con": [
+     "Mars"
+    ],
+    "testo": "Scattando contro i nemici spesso li uccidi e lasciano cuori neri."
+   },
+   {
+    "con": [
+     "Isaac's Heart"
+    ],
+    "testo": "Fai danno da contatto senza perdere salute: più cuori neri."
+   },
+   {
+    "con": [
+     "Dr. Fetus",
+     "Epic Fetus"
+    ],
+    "testo": "Niente cuori neri, ma le bombe lasciano una nube velenosa."
+   }
+  ],
+  "hash": "6139981815"
+ },
+ "o394": {
+  "nome_it": "Marchiato",
+  "effetto": "Spari da solo e di continuo verso un mirino rosso a terra, che sposti con i tasti di tiro. +0,7 lacrime e +3,0 gittata.",
+  "dettagli": [
+   "Il mirino compare solo quando inizi a sparare.",
+   "I famigli che sparano o si lanciano mirano anche loro al mirino."
+  ],
+  "sinergie": [
+   {
+    "con": [
+     "Brimstone",
+     "Monstro's Lung"
+    ],
+    "testo": "Caricano e sparano da soli verso il mirino."
+   },
+   {
+    "con": [
+     "Mom's Knife",
+     "Chocolate Milk"
+    ],
+    "testo": "Più il mirino è lontano più carichi; più è vicino più spari veloce."
+   },
+   {
+    "con": [
+     "Cursed Eye"
+    ],
+    "testo": "Cadenza molto più alta senza caricare, e niente teletrasporto."
+   },
+   {
+    "con": [
+     "Tractor Beam"
+    ],
+    "testo": "Il raggio punta al mirino: spostandolo ruoti tutto il raggio."
+   }
+  ],
+  "hash": "5c1b029c2c"
+ },
+ "o395": {
+  "nome_it": "Tech X",
+  "effetto": "Le lacrime diventano anelli laser che attraversano nemici e ostacoli. Puoi caricarli per renderli più grandi.",
+  "dettagli": [
+   "Solo il bordo dell'anello fa danno, 15 volte al secondo.",
+   "Il danno va da circa il 25% del tuo danno fino a quasi il 100% a carica piena.",
+   "Gittata infinita: gli anelli viaggiano fino al muro."
+  ],
+  "sinergie": [
+   {
+    "con": [
+     "Brimstone"
+    ],
+    "testo": "Spari un anello di Brimstone, più grande e con area più ampia."
+   },
+   {
+    "con": [
+     "20/20"
+    ],
+    "testo": "Spari due anelli, con danno ridotto."
+   },
+   {
+    "con": [
+     "Monstro's Lung"
+    ],
+    "testo": "3-5 anelli in più in un ventaglio di 30°."
+   },
+   {
+    "con": [
+     "Haemolacria"
+    ],
+    "testo": "Le lacrime esplodono in 3-5 anelli al 100% del danno."
+   },
+   {
+    "con": [
+     "Rubber Cement"
+    ],
+    "testo": "Gli anelli rimbalzano una volta sui muri."
+   }
+  ],
+  "hash": "51c3456b5a"
+ },
+ "o396": {
+  "nome_it": "Rasoio Ventricolare",
+  "effetto": "Attivo: crea un portale blu dove sei; al secondo uso un portale arancione. Camminando su un portale ti teletrasporti all'altro.",
+  "dettagli": [
+   "Un nuovo uso sostituisce il portale più vecchio.",
+   "Durante e subito dopo il teletrasporto sei invulnerabile, ma non puoi sparare.",
+   "I portali restano anche se lasci l'oggetto, e spariscono al piano successivo."
+  ],
+  "sinergie": [
+   {
+    "con": [
+     "Holy Mantle"
+    ],
+    "testo": "Puoi ricaricare lo scudo quando vuoi."
+   },
+   {
+    "con": [
+     "Charm of the Vampire",
+     "Leech"
+    ],
+    "testo": "Cure illimitate uscendo e rientrando con i portali."
+   },
+   {
+    "con": [
+     "Kamikaze!"
+    ],
+    "testo": "Lo puoi usare senza danni mentre passi tra i portali."
+   }
+  ],
+  "hash": "67e00ff812"
+ },
+ "o397": {
+  "nome_it": "Raggio Traente",
+  "effetto": "Dalla tua testa parte un raggio nella direzione in cui guardi, e le lacrime lo seguono anche se ti muovi. +1,0 cadenza, +2,5 gittata e +0,16 velocità del tiro.",
+  "dettagli": [],
+  "sinergie": [
+   {
+    "con": [
+     "20/20",
+     "The Inner Eye",
+     "Mutant Spider",
+     "The Wiz"
+    ],
+    "testo": "Le lacrime extra seguono il raggio invece di allargarsi: colpisci più facilmente."
+   },
+   {
+    "con": [
+     "Cricket's Body",
+     "The Parasite",
+     "Compound Fracture"
+    ],
+    "testo": "Anche le lacrime divise seguono il raggio."
+   },
+   {
+    "con": [
+     "Incubus",
+     "Cain's Other Eye"
+    ],
+    "testo": "Le loro lacrime partono da te e seguono il raggio."
+   },
+   {
+    "con": [
+     "Rubber Cement"
+    ],
+    "testo": "Dopo un rimbalzo le lacrime non seguono più il raggio."
+   }
+  ],
+  "hash": "436f5a1ed8"
+ },
+ "o398": {
+  "nome_it": "La Carne di Dio",
+  "effetto": "Le lacrime hanno il 20% di probabilità di rimpicciolire i nemici per 5 secondi: scappano da te e li puoi schiacciare camminandoci sopra.",
+  "dettagli": [
+   "Prima che l'effetto finisca i nemici lampeggiano di bianco.",
+   "Conta per la trasformazione Fun Guy."
+  ],
+  "sinergie": [
+   {
+    "con": [
+     "Finger!"
+    ],
+    "testo": "Anche Finger! può rimpicciolire."
+   },
+   {
+    "con": [
+     "The Ludovico Technique"
+    ],
+    "testo": "La lacrima lampeggia di blu e in quei momenti rimpicciolisce."
+   }
+  ],
+  "hash": "c0ea5c8c01"
+ },
+ "o399": {
+  "nome_it": "Fauci del Vuoto",
+  "effetto": "Dopo aver sparato per 2,35 secondi, quando smetti si scatena intorno a te un anello nero di Brimstone che danneggia rapidamente i nemici che tocca.",
+  "dettagli": [
+   "L'anello fa il tuo danno per tick, 30 volte, per circa 1,97 secondi.",
+   "Conta per la trasformazione Leviathan."
+  ],
+  "sblocco": "Sconfiggi Hush con Azazel.",
+  "sinergie": [
+   {
+    "con": [
+     "Dark Arts"
+    ],
+    "testo": "L'anello parte mentre usi Dark Arts: danni altissimi."
+   },
+   {
+    "con": [
+     "Ipecac"
+    ],
+    "testo": "Il danno dell'anello aumenta moltissimo e avvelena."
+   },
+   {
+    "con": [
+     "Lost Contact"
+    ],
+    "testo": "L'anello distrugge i proiettili."
+   }
+  ],
+  "hash": "57812faddd"
+ },
+ "o400": {
+  "nome_it": "Lancia del Destino",
+  "effetto": "Oltre alle lacrime, tieni davanti a te una lancia nella direzione in cui hai sparato: fa 2 volte il tuo danno al contatto.",
+  "dettagli": [
+   "Spaventa subito i boss che tocca (se non resistono)."
+  ],
+  "sinergie": [
+   {
+    "con": [
+     "Proptosis"
+    ],
+    "testo": "Triplica il danno, senza calo con la distanza."
+   }
+  ],
+  "hash": "e0c4837e02"
+ },
+ "o401": {
+  "nome_it": "Explosivo",
+  "effetto": "Le lacrime hanno il 25% di probabilità di attaccarsi ai nemici ed esplodere dopo qualche secondo: 60 danni più il tuo danno.",
+  "dettagli": [],
+  "sinergie": [
+   {
+    "con": [
+     "Brimstone",
+     "The Ludovico Technique",
+     "Mom's Knife",
+     "Tech X"
+    ],
+    "testo": "Ogni colpo può attaccare una lacrima esplosiva al nemico."
+   },
+   {
+    "con": [
+     "Soy Milk"
+    ],
+    "testo": "Il bonus di 60 danni non viene ridotto: ottimo con la cadenza alta."
+   },
+   {
+    "con": [
+     "Mr. Mega"
+    ],
+    "testo": "Il bonus delle esplosioni sale a 110."
+   },
+   {
+    "con": [
+     "Fire Mind"
+    ],
+    "testo": "Le esplosioni lasciano un fuoco."
+   }
+  ],
+  "hash": "b81bc5ce81"
+ },
+ "o402": {
+  "nome_it": "Caos",
+  "effetto": "Fa comparire 1-6 raccoglibili casuali. Gli oggetti vengono scelti da pool casuali.",
+  "dettagli": [
+   "Non cambia i premi fissi, come Cube of Meat dopo un Cavaliere (Harbinger)."
+  ],
+  "sinergie": [],
+  "hash": "63de09e3c9"
+ },
+ "o403": {
+  "nome_it": "Spider Mod",
+  "effetto": "Mostra il danno delle tue lacrime e le barre di salute dei nemici. Un ragno grigio vaga per la stanza e dà effetti di stato casuali ai nemici che tocca.",
+  "dettagli": [
+   "A fine stanza ha il 10% di probabilità di creare un ragno blu (2/3) o lasciare una Lil' Battery (1/3).",
+   "Conta per la trasformazione Spider Baby."
+  ],
+  "sinergie": [
+   {
+    "con": [
+     "BFFS!"
+    ],
+    "testo": "La probabilità a fine stanza sale al 12,5%."
+   }
+  ],
+  "hash": "18a7351bd7"
+ },
+ "o404": {
+  "nome_it": "Bimbo Scoreggione",
+  "effetto": "Ti segue un famiglio che blocca i proiettili; bloccandone uno ha il 25% di probabilità di scoreggiare: ammalia, avvelena o respinge i nemici vicini.",
+  "dettagli": [
+   "La scoreggia ha un'attesa di 210 fotogrammi.",
+   "Conta per la trasformazione Conjoined."
+  ],
+  "sblocco": "Sconfiggi Hush con Isaac.",
+  "sinergie": [],
+  "hash": "a113049eb2"
+ },
+ "o405": {
+  "nome_it": "Bug del GB",
+  "effetto": "Ti segue un famiglio; premendo due volte un tasto di tiro lo lanci e trasforma a caso il primo nemico, trinket o raccoglibile che colpisce.",
+  "dettagli": [
+   "Ricompare dopo aver ripulito una stanza.",
+   "Se non può trasformare un nemico (per esempio un boss) gli fa 8 danni.",
+   "Non funziona su oggetti e forzieri aperti; i raccoglibili hanno il 10% di probabilità di diventare forzieri."
+  ],
+  "sblocco": "Sconfiggi Ultra Greed con Eden.",
+  "sinergie": [],
+  "hash": "2f0bf713e1"
+ },
+ "o406": {
+  "nome_it": "D8",
+  "effetto": "Attivo: rimescola danno, lacrime, gittata e velocità: ognuna riceve un moltiplicatore casuale tra ×0,5 e ×2,0.",
+  "dettagli": [],
+  "sblocco": "Completa la sfida PRIDE DAY! (n. 28).",
+  "sinergie": [
+   {
+    "con": [
+     "Rock Bottom"
+    ],
+    "testo": "Le statistiche possono solo salire: usandolo tante volte puoi arrivare a raddoppiarle."
+   },
+   {
+    "con": [
+     "Libra"
+    ],
+    "testo": "Il riequilibrio avviene dopo i moltiplicatori."
+   }
+  ],
+  "hash": "b1570a0bec"
+ },
+ "o407": {
+  "nome_it": "Purezza",
+  "effetto": "Hai un'aura colorata a caso che migliora una statistica: rossa +4 danno, blu +2,0 cadenza, gialla +0,5 velocità, arancione +3,0 gittata.",
+  "dettagli": [
+   "Se subisci danno l'aura sparisce; ricompare con un colore casuale nella stanza successiva."
+  ],
+  "sblocco": "Sconfiggi Hush con Magdalene.",
+  "sinergie": [],
+  "hash": "a1666fa917"
+ },
+ "o408": {
+  "nome_it": "Athame",
+  "effetto": "Quando uccidi un nemico, probabilità che nel suo punto compaia un anello nero che fa rapidamente il tuo danno a tutto ciò che tocca.",
+  "dettagli": [
+   "Probabilità base 25%, +2,5% per ogni punto di fortuna."
+  ],
+  "sblocco": "Sconfiggi Hush con Eve.",
+  "sinergie": [
+   {
+    "con": [
+     "Contagion",
+     "Toxic Shock"
+    ],
+    "testo": "Puoi creare lunghe catene di uccisioni."
+   },
+   {
+    "con": [
+     "Ipecac"
+    ],
+    "testo": "Il danno aumenta moltissimo, l'anello avvelena ed esplode contro muri e ostacoli."
+   }
+  ],
+  "hash": "8c3ec7d70c"
+ },
+ "o409": {
+  "nome_it": "Vaso Vuoto",
+  "effetto": "Ti dà 2 cuori neri. Quando non hai cuori rossi voli e, nelle stanze con nemici, ogni 40 secondi si attiva uno scudo che annulla i danni.",
+  "dettagli": [],
+  "sblocco": "Sconfiggi Hush con Lazarus.",
+  "sinergie": [
+   {
+    "con": [
+     "Brittle Bones"
+    ],
+    "testo": "I cuori d'osso vuoti attivano Empty Vessel."
+   },
+   {
+    "con": [
+     "Gnawed Leaf"
+    ],
+    "testo": "Senza cuori rossi puoi restare fermo e aspettare lo scudo."
+   }
+  ],
+  "hash": "3d0dfb0126"
+ },
+ "o410": {
+  "nome_it": "Malocchio",
+  "effetto": "Ogni tanto spari un occhio lento con gittata infinita, che spara lacrime uguali alle tue nella tua stessa direzione.",
+  "dettagli": [],
+  "sblocco": "Sconfiggi Ultra Greed con Cain.",
+  "sinergie": [
+   {
+    "con": [
+     "Pause"
+    ],
+    "testo": "Dopo Pause gli occhi restano fermi anche a effetto finito."
+   },
+   {
+    "con": [
+     "Spirit Sword"
+    ],
+    "testo": "Gli occhi colpiscono con una spada nella direzione in cui spari."
+   },
+   {
+    "con": [
+     "Trisagion"
+    ],
+    "testo": "Gli occhi sparano raggi."
+   }
+  ],
+  "hash": "27305c5d38"
+ },
+ "o411": {
+  "nome_it": "Sangue Lussurioso",
+  "effetto": "Ogni nemico ucciso ti dà +0,5 danno per la stanza, fino a +5 dopo 10 uccisioni.",
+  "dettagli": [],
+  "sblocco": "Sconfiggi Ultra Greed con Samson.",
+  "sinergie": [
+   {
+    "con": [
+     "Meat Cleaver"
+    ],
+    "testo": "Anche i due nemici più piccoli creati da Meat Cleaver contano."
+   },
+   {
+    "con": [
+     "Samson's Lock"
+    ],
+    "testo": "Si sommano: 1 danno per uccisione."
+   }
+  ],
+  "hash": "c86d087ac2"
+ },
+ "o412": {
+  "nome_it": "Concepimento Cambion",
+  "effetto": "Dopo aver subito danno un certo numero di volte ottieni un famiglio demoniaco permanente (per esempio Dark Bum, Demon Baby, Incubus, Leech).",
+  "dettagli": [
+   "Il primo e il secondo famiglio arrivano ogni 15 colpi subiti; il terzo e il quarto ogni 30 colpi in più. Al massimo 4 famigli."
+  ],
+  "sblocco": "Sconfiggi ??? con Lilith.",
+  "sinergie": [
+   {
+    "con": [
+     "Dull Razor"
+    ],
+    "testo": "Conta come danno subito, senza toglierti salute."
+   }
+  ],
+  "hash": "f2db3e5052"
+ },
+ "o413": {
+  "nome_it": "Immacolata Concezione",
+  "effetto": "Ogni 15 cuori raccolti ottieni un famiglio angelico permanente e un cuore d'anima.",
+  "dettagli": [
+   "Famigli possibili: Holy Water, Guardian Angel, Sworn Protector, The Relic e altri; arrivano in ordine casuale.",
+   "Questi famigli non contano per le trasformazioni."
+  ],
+  "sblocco": "Completa la Boss Rush con Lilith.",
+  "sinergie": [],
+  "hash": "bd309cd21d"
+ },
+ "o414": {
+  "nome_it": "Più Opzioni",
+  "effetto": "In ogni Stanza del Tesoro ci sono due oggetti: puoi prenderne solo uno, l'altro sparisce.",
+  "dettagli": [],
+  "sblocco": "Dona 50 monete alla Donation Machine.",
+  "sinergie": [
+   {
+    "con": [
+     "Crooked Penny",
+     "Diplopia"
+    ],
+    "testo": "Le copie ti permettono di prendere entrambi gli oggetti copiati."
+   },
+   {
+    "con": [
+     "Devil's Crown"
+    ],
+    "testo": "Puoi prendere entrambi, pagandoli con i cuori."
+   },
+   {
+    "con": [
+     "Jacob and Esau"
+    ],
+    "testo": "Se sono allineati bene, i due fratelli prendono un oggetto ciascuno."
+   }
+  ],
+  "hash": "6743c3c514"
+ },
+ "o415": {
+  "nome_it": "Corona di Luce",
+  "effetto": "Ti dà 2 cuori d'anima. Finché i tuoi contenitori di cuore rosso (e d'osso) sono tutti pieni, spari lacrime a diamante blu con danno ×2 e −0,30 velocità del tiro.",
+  "dettagli": [
+   "Funziona anche se non hai contenitori rossi.",
+   "Se subisci danno l'effetto si spegne per il resto della stanza.",
+   "La corona è blu quando è attiva, grigia quando è spenta."
+  ],
+  "sinergie": [
+   {
+    "con": [
+     "Holy Mantle"
+    ],
+    "testo": "Blocca il danno e la corona resta attiva."
+   },
+   {
+    "con": [
+     "Rock Bottom"
+    ],
+    "testo": "Se vieni colpito perdi le lacrime a diamante, ma non l'aumento di danno."
+   }
+  ],
+  "hash": "83ae47dce0"
+ },
+ "o416": {
+  "nome_it": "Tasche Profonde",
+  "effetto": "Puoi tenere fino a 999 monete. Se una stanza non darebbe nessun premio, compaiono 1-3 monete (tutte dello stesso tipo).",
+  "dettagli": [],
+  "sblocco": "Sconfiggi ??? con Keeper.",
+  "sinergie": [
+   {
+    "con": [
+     "Money Power"
+    ],
+    "testo": "Il bonus di danno arriva a +39,96 con 999 monete."
+   },
+   {
+    "con": [
+     "A Dollar"
+    ],
+    "testo": "Ottieni tutte le 100 monete."
+   },
+   {
+    "con": [
+     "Greed's Gullet"
+    ],
+    "testo": "Oltre le 100 monete ottieni un contenitore di cuore ogni 100 monete invece che ogni 25."
+   }
+  ],
+  "hash": "3153afec8b"
+ },
+ "o417": {
+  "nome_it": "Succube",
+  "effetto": "Un famiglio rimbalza per la stanza con un'aura scura che danneggia rapidamente i nemici. Se stai nell'aura, le tue lacrime hanno danno ×1,5.",
+  "dettagli": [],
+  "sblocco": "Sconfiggi The Lamb con Lilith.",
+  "sinergie": [
+   {
+    "con": [
+     "Rock Bottom"
+    ],
+    "testo": "L'aumento di danno diventa permanente."
+   }
+  ],
+  "hash": "dc21bf0cdf"
+ },
+ "o418": {
+  "nome_it": "Torta di Frutta",
+  "effetto": "Ogni lacrima ottiene un effetto casuale preso da molti altri oggetti, diverso a ogni colpo.",
+  "dettagli": [
+   "Gli effetti vengono, per esempio, da Ipecac, Polyphemus, Tiny Planet, Holy Light, Explosivo, The Parasite.",
+   "Si prende solo l'effetto sulle lacrime, senza i bonus o malus alle statistiche (per esempio Ipecac non dà danno extra).",
+   "Altri effetti possibili: i nemici uccisi lasciano raccoglibili, vengono teletrasportati, diventano cacca o fuochi fatui."
+  ],
+  "sinergie": [
+   {
+    "con": [
+     "Brimstone",
+     "Technology 2",
+     "Finger!"
+    ],
+    "testo": "Ogni colpo ha un effetto diverso: tanti effetti di stato insieme."
+   },
+   {
+    "con": [
+     "Dr. Fetus"
+    ],
+    "testo": "Le bombe prendono effetti casuali dagli oggetti per le bombe."
+   },
+   {
+    "con": [
+     "Isaac's Tears",
+     "Tammy's Head",
+     "Tear Detonator"
+    ],
+    "testo": "Ogni lacrima ha il suo effetto."
+   }
+  ],
+  "hash": "1d0219f150"
+ },
+ "o419": {
+  "nome_it": "Teletrasporto 2.0",
+  "effetto": "Attivo: ti teletrasporta in una stanza non ancora esplorata. Prima le stanze normali, poi le speciali più comuni, poi quelle più rare.",
+  "dettagli": [],
+  "sinergie": [],
+  "hash": "6b26b11a3f"
+ },
+ "o420": {
+  "nome_it": "Polvere Nera",
+  "effetto": "Lasci una scia di polvere nera: se disegni un cerchio compare un pentacolo che fa 10 danni per tick ai nemici dentro. Le esplosioni sono più grandi (185 danni invece di 100).",
+  "dettagli": [
+   "Non si somma con Mr. Mega.",
+   "I fuochi distrutti esplodono, senza ferirti."
+  ],
+  "sinergie": [
+   {
+    "con": [
+     "How to Jump"
+    ],
+    "testo": "Saltando puoi disegnare grandi pentacoli."
+   },
+   {
+    "con": [
+     "Spin to Win"
+    ],
+    "testo": "Con la velocità in più disegni pentacoli più grandi."
+   }
+  ],
+  "hash": "70057443ff"
+ },
+ "o421": {
+  "nome_it": "Fagiolo Rosso",
+  "effetto": "Attivo: fai una scoreggia che ammalia tutti i nemici vicini.",
+  "dettagli": [],
+  "sinergie": [
+   {
+    "con": [
+     "Second Hand"
+    ],
+    "testo": "Raddoppia la durata dell'ammaliamento."
+   },
+   {
+    "con": [
+     "Bird's Eye",
+     "Ghost Pepper"
+    ],
+    "testo": "A ogni scoreggia spari una fiamma in direzione casuale."
+   }
+  ],
+  "hash": "adcae71faa"
+ },
+ "o422": {
+  "nome_it": "Clessidra Luminosa",
+  "effetto": "Attivo: torni nella stanza precedente e tutto quello che è successo nella stanza attuale viene annullato.",
+  "dettagli": [
+   "Salute, raccoglibili, oggetti e trinket tornano com'erano prima di entrare.",
+   "Si usa al massimo 3 volte per piano; poi funziona come The Hourglass fino al piano successivo."
+  ],
+  "sinergie": [
+   {
+    "con": [
+     "Mystery Gift",
+     "XVII - The Stars"
+    ],
+    "testo": "Se l'oggetto ottenuto non ti piace, puoi tornare indietro nel tempo."
+   },
+   {
+    "con": [
+     "Duality"
+    ],
+    "testo": "Le porte della Stanza del Diavolo e dell'Angelo possono restare entrambe aperte."
+   },
+   {
+    "con": [
+     "Saturnus"
+    ],
+    "testo": "Riattiva Saturnus: il doppio delle lacrime orbitanti."
+   }
+  ],
+  "hash": "a7d8e9bb89"
+ }
+}

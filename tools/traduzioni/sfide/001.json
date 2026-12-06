@@ -1,0 +1,169 @@
+{
+ "s1": {
+  "nome_it": "Pitch Black",
+  "regole": "Giochi con Isaac e per tutta la partita sono attive Curse of Darkness e Curse of the Unknown. A differenza delle altre sfide ci sono le Stanze del Tesoro, ma non i Negozi. Sbloccata dall'inizio.",
+  "dettagli": [
+   "Curse of the Unknown nasconde la salute: è difficile sapere quanti cuori ti restano, quindi i patti col diavolo e la macchina per donare il sangue diventano rischiosi.",
+   "Curse of Darkness rende più difficile vedere le rocce segnate (tinted rocks), che di solito danno cuori d'anima.",
+   "Black Candle non toglie le maledizioni di questa sfida."
+  ],
+  "consigli": [
+   "I patti col diavolo sono rischiosi se non tieni il conto della salute: rinunciarci può aprirti le Stanze dell'Angelo, che danno oggetti senza costare cuori.",
+   "Alzare la luminosità (gamma) nelle opzioni riduce l'effetto di Curse of Darkness.",
+   "La porta di una Boss Challenge Room ti aiuta a capire la salute: guarda se è aperta o chiusa (entrarci è sconsigliato).",
+   "Le pillole Amnesia non attivano Curse of the Lost: una pillola cattiva in meno di cui preoccuparsi."
+  ],
+  "hash": "901cad3af3"
+ },
+ "s2": {
+  "nome_it": "High Brow",
+  "regole": "Isaac parte con Number One, E. Coli, Butt Bombs, Flush! e Petrified Poop. Sbloccata dall'inizio.",
+  "dettagli": [
+   "Number One riduce di molto la gittata: devi avvicinarti ai nemici per colpirli.",
+   "Gli oggetti iniziali ti danno subito la trasformazione Oh Crap, che aiuta molto a sopravvivere."
+  ],
+  "consigli": [
+   "Flush! è utile contro tanti nemici (per esempio in una stanza 2x2): li trasforma in cacche e Petrified Poop aumenta la probabilità che le cacche lascino raccoglibili.",
+   "E. Coli trasforma i nemici in cacca al contatto: quelli che non fanno danno toccandoti (Fly, Mulligan, Host...) si possono trasformare senza rischi. Skatole e Dirty Mind lo rendono ancora più utile.",
+   "Butt Bombs ti dà 5 bombe in più, utili per trovare oggetti e Stanze Segrete nei primi 2 livelli.",
+   "Brimstone è molto consigliato per la sua sinergia con Number One, anche se costa cuori.",
+   "Con Oh Crap puoi giocare come Tainted Magdalene: tocchi i nemici per attivare E. Coli e poi rompi la cacca per recuperare salute."
+  ],
+  "hash": "0946a9f353"
+ },
+ "s3": {
+  "nome_it": "Head Trauma",
+  "regole": "Isaac parte con Tiny Planet, Soy Milk, The Small Rock e Iron Bar. Sbloccata dall'inizio.",
+  "dettagli": [
+   "Con Tiny Planet e Soy Milk è molto difficile mirare: fai pochissimo danno ed è quasi impossibile aumentarlo.",
+   "Iron Bar confonde i nemici, che si muovono in modo imprevedibile e sono più difficili da colpire.",
+   "Con Tiny Planet non puoi prevedere come una lacrima colpirà un nemico, quindi rischi di spingerlo contro di te."
+  ],
+  "consigli": [
+   "Impara dove si incrociano le lacrime davanti a Isaac: la pratica conta molto.",
+   "Premere velocemente a destra e sinistra per sparare sparge meglio le lacrime intorno a Isaac.",
+   "Le bombe funzionano male perché le lacrime le spostano: usale solo quando le tue lacrime sono sparite.",
+   "Trovare Krampus è prezioso: A Lump of Coal aumenta molto il danno, perché le tue lacrime restano a lungo sullo schermo.",
+   "Gli effetti di paura aiutano: i nemici scappano in linea retta e puoi bloccarli contro un muro. Anche la trasformazione Guppy aiuta molto grazie alle mosche blu."
+  ],
+  "hash": "3bf8e3396e"
+ },
+ "s4": {
+  "nome_it": "Darkness Falls",
+  "regole": "Giochi con Eve, che parte con Pentagram, Dead Bird, Whore of Babylon, Razor Blade, Sacrificial Dagger e Dark Matter. L'obiettivo è sconfiggere Satan.",
+  "dettagli": [
+   "È una sfida ad alto rischio e alto premio: con poca salute Eve fa più danno, quindi passerai quasi tutta la partita vicina alla morte.",
+   "Anche sconfiggere Delirium conta come sfida completata."
+  ],
+  "consigli": [
+   "Con Eve, Whore of Babylon si attiva con 1 cuore rosso o meno: Razor Blade può attivarla subito, e il danno che ti fai attiva anche Dead Bird.",
+   "Sacrificial Dagger e Dark Matter funzionano bene insieme: la paura allontana i nemici e tu li insegui col pugnale.",
+   "Un patto col diavolo può tenere Whore of Babylon sempre attiva (ma con un solo cuore rosso sei in pericolo). Dark Bum toglie un contenitore e trasforma i cuori rossi in tipi più utili.",
+   "Tutti gli oggetti iniziali vengono dalla Stanza del Diavolo, quindi hai più probabilità di trovare oggetti forti come Mom's Knife o Brimstone: apri la Stanza del Diavolo più spesso che puoi e prendi il primo patto che trovi."
+  ],
+  "sblocco": "Sconfiggi Mom's Heart 11 volte e sconfiggi ??? giocando come Eve.",
+  "hash": "469b617e97"
+ },
+ "s5": {
+  "nome_it": "The Tank",
+  "regole": "Giochi con Magdalene, che parte con Bucket of Lard, Infamy, Yum Heart e Thunder Thighs.",
+  "dettagli": [
+   "La difficoltà principale è la velocità: con Bucket of Lard e Thunder Thighs Magdalene arriva a un quarto della velocità media (0,25).",
+   "Thunder Thighs rompe le rocce camminandoci sopra: attento a non far esplodere le Bomb Rocks o liberare nuovi mostri."
+  ],
+  "consigli": [
+   "Thunder Thighs ti fa raggiungere forzieri e oggetti dietro le rocce, così puoi usare le bombe più liberamente.",
+   "I funghi possono dare pillole (magari Speed Up), ma rompendoli possono liberare nubi velenose.",
+   "Rompere più rocce possibile può farti trovare una botola verso un Crawl Space o il Black Market.",
+   "Con tanta salute iniziale i patti col diavolo e la Sacrifice Room costano meno. Gli oggetti che danno il volo, come Lord of the Pit o Spirit of the Night, aiutano a muoversi nei livelli avanzati."
+  ],
+  "sblocco": "Abbi 7 o più contenitori di cuore rosso contemporaneamente (lo stesso requisito che sblocca Magdalene).",
+  "hash": "a5dde456d1"
+ },
+ "s6": {
+  "nome_it": "Solar System",
+  "regole": "Isaac parte con Distant Admiration, Forever Alone, Halo of Flies e Transcendence, ed è bendato: non può sparare lacrime. L'obiettivo è sconfiggere Mom's Heart o It Lives!",
+  "dettagli": [
+   "Senza lacrime fai danno solo con Distant Admiration, Forever Alone e le bombe."
+  ],
+  "consigli": [
+   "Con 3 oggetti mosca parti già con la trasformazione Beelzebub e accumuli molte mosche amiche nei primi piani.",
+   "Le mosche che orbitano possono essere molto forti, soprattutto Distant Admiration: devi muoverti per portarle sui nemici evitando i colpi. Duct Tape blocca la loro posizione.",
+   "Colpisci i nemici che esplodono solo con Forever Alone, altrimenti finisci nella loro esplosione.",
+   "Nei Negozi cerca BFFS! e Hive Mind (aumentano il danno delle mosche) e Broken Watch o Stop Watch (rallentano i nemici).",
+   "Ball of Bandages e Cube of Meat ti danno protezioni che bloccano i proiettili; con due Cube of Meat ottieni un famiglio che spara, anche se sei bendato."
+  ],
+  "sblocco": "Sconfiggi Mom's Heart 3 volte.",
+  "hash": "912908d8cc"
+ },
+ "s7": {
+  "nome_it": "Suicide King",
+  "regole": "Giochi con Lazarus, che parte con Ipecac, Mr. Mega, My Reflection e una pillola casuale. L'obiettivo è sconfiggere Isaac.",
+  "dettagli": [
+   "Ipecac e Mr. Mega sarebbero fortissimi, ma My Reflection fa tornare le lacrime verso Lazarus: devi evitare anche le tue lacrime esplosive, e mirare diventa molto più difficile.",
+   "La Stanza dei Dadi da 1 e da 6 non rimescola gli oggetti iniziali di questa sfida, solo gli altri.",
+   "Se finisci a Sheol invece che alla Cattedrale (per esempio con una botola in Womb II), sconfiggere Satan completa comunque la sfida."
+  ],
+  "consigli": [
+   "Lazarus ha una vita extra; Lazarus Risen la recupera e torna Lazarus a ogni nuovo piano.",
+   "Impara la distanza a cui torna il tiro (aiutati con l'ombra della lacrima) e allinea i nemici a quella distanza.",
+   "Le lacrime di Ipecac rompono rocce, funghi e teschi e aprono le Stanze Segrete: rompere le rocce aiuta a trovare i Crawl Space.",
+   "Pyromaniac e Host Hat ti proteggono da tutti i danni che ti fai da solo; famigli come Cube of Meat o Ball of Bandages ti difendono.",
+   "Raggruppare i nemici ti fa sparare meno lacrime per stanza."
+  ],
+  "sblocco": "Sconfiggi Mom's Heart 11 volte e sblocca Lazarus.",
+  "hash": "e62bc92ea8"
+ },
+ "s8": {
+  "nome_it": "Cat Got Your Tongue",
+  "regole": "Isaac parte con Guppy's Head, Guppy's Tail e Guppy's Hairball, con 3 cuori d'anima e 3 cuori neri oltre ai soliti 3 contenitori rossi. È bendato: non può sparare lacrime.",
+  "dettagli": [
+   "Senza lacrime fai danno soprattutto con Guppy's Hairball, che si muove in modo irregolare."
+  ],
+  "consigli": [
+   "Con 3 oggetti di Guppy parti con la trasformazione Guppy: voli e generi mosche blu quando fai danno con famigli o col bambino co-op.",
+   "Guppy's Hairball è difficile da controllare: fai qualche tentativo di prova. Tutto ciò che aumenta la velocità lo rende più facile da usare.",
+   "Lascia che le mosche si occupino dei nemici che esplodono.",
+   "Nei Negozi cerca 9 Volt, Car Battery o The Battery per usare più spesso Guppy's Head; Fish Tail raddoppia le mosche blu e Hive Mind ne raddoppia il danno.",
+   "Ogni famiglio che spara fa danno più affidabile e genera anche una mosca quando colpisce."
+  ],
+  "sblocco": "Ottieni la trasformazione Guppy.",
+  "hash": "4317eb4d23"
+ },
+ "s9": {
+  "nome_it": "Demo Man",
+  "regole": "Isaac parte con Dr. Fetus, Remote Detonator e il trinket Match Stick. L'obiettivo è sconfiggere Mom's Heart o It Lives!",
+  "dettagli": [
+   "Le uniche armi sono le bombe, che ti feriscono se sei troppo vicino. Remote Detonator le fa esplodere prima, ma non impedisce che esplodano a fine miccia.",
+   "Match Stick fa cadere più bombe degli altri raccoglibili (come cuori rossi o forzieri)."
+  ],
+  "consigli": [
+   "Con Dr. Fetus hai bombe praticamente infinite: puoi provare ogni muro per trovare Stanze Segrete e Super Segrete, e uscire dalle stanze facendo saltare le porte.",
+   "La velocità del tiro fa lanciare le bombe più veloci e più lontano.",
+   "Il volo aiuta a evitare le esplosioni nelle stanze strette (Lord of the Pit, Spirit of the Night).",
+   "Host Hat o Pyromaniac ti rendono immune alle esplosioni e rendono la sfida molto più facile. Anche Rocket in a Jar aiuta.",
+   "Le bombe normali sono più forti di quelle di Dr. Fetus: usa quelle di Dr. Fetus per rompere ostacoli e conserva le altre per combattere."
+  ],
+  "sblocco": "Sconfiggi Mom's Heart 9 volte.",
+  "hash": "5ce9070885"
+ },
+ "s10": {
+  "nome_it": "Cursed!",
+  "regole": "Giochi con Magdalene, che parte con Yum Heart, Raw Liver, The Compass, Treasure Map, Blue Map e Child's Heart. Ogni piano ha Curse of the Cursed.",
+  "dettagli": [
+   "Curse of the Cursed trasforma le porte tra le stanze normali in porte maledette (come quelle delle Curse Room), che ti feriscono. Esiste solo in questa sfida.",
+   "Il volo NON ti protegge dalle porte maledette.",
+   "A differenza delle normali Curse Room, puoi aprire le porte maledette con le bombe.",
+   "Una porta normale che non diventa maledetta porta a uno scontro con un mini-boss."
+  ],
+  "consigli": [
+   "Raw Liver ti dà 2 contenitori in più; oggetti che fanno cadere più cuori o che curano aiutano molto.",
+   "Usa il teletrasporto, le bombe e le Stanze Segrete, e guarda la mappa per attraversare meno porte maledette.",
+   "Giant Cell è ottimo: ogni porta maledetta crea un Minisaac. Placenta e Charm of the Vampire ti fanno rigenerare salute.",
+   "Black Candle non toglie Curse of the Cursed ma blocca le altre maledizioni (per esempio Curse of the Lost, che ti toglierebbe la mappa).",
+   "Holy Mantle, Breath of Life, Isaac's Heart, Ventricle Razor, Tooth and Nail, Stitches e Mars ti aiutano a evitare il danno delle porte maledette."
+  ],
+  "sblocco": "Abbi 7 o più contenitori di cuore rosso contemporaneamente (lo stesso requisito che sblocca Magdalene).",
+  "hash": "0b60d6ad62"
+ }
+}

@@ -1,0 +1,212 @@
+{
+ "g18": {
+  "nome_it": "Tainted Isaac",
+  "effetto": "Ogni piedistallo alterna due oggetti tra cui scegliere, ma puoi tenere solo 8 oggetti passivi.",
+  "dettagli": [
+   "Parti con 3 contenitori di cuore rossi e 1 bomba.",
+   "Gli 8 oggetti passivi sono mostrati in alto a sinistra. Raccogliendo il 9°, quello selezionato (nel riquadro bianco) cade su un piedistallo. Con il tasto di scambio cambi la selezione.",
+   "Anche gli oggetti dei Negozi e i patti col Diavolo alternano due scelte: prendi quello visibile in quel momento.",
+   "Non occupano posto gli oggetti attivi, The Polaroid, The Negative, Key Piece 1 e 2, Knife Piece 1 e 2, Dad's Note e Birthright.",
+   "Se lasci un oggetto perdi i suoi bonus, ma tieni la salute e i raccoglibili che ti aveva dato."
+  ],
+  "birthright": "Puoi tenere fino a 12 oggetti passivi. Birthright non occupa un posto.",
+  "hash": "f9b46ec41b"
+ },
+ "g19": {
+  "nome_it": "Tainted Magdalene",
+  "effetto": "Combatte abbracciando i nemici in corpo a corpo e perde lentamente i cuori oltre i primi due, ma si cura molto.",
+  "dettagli": [
+   "Parti con 2 contenitori di cuore rossi pieni, 2 vuoti e Yum Heart come oggetto tascabile.",
+   "Quando hai più di 2 cuori rossi lasci una scia rossa e perdi mezzo cuore ogni 10 secondi. Non perdi i primi due contenitori rossi, i cuori marci e i cuori eterni.",
+   "Il suo \"abbraccio\" colpisce in automatico i nemici che la toccano e fa 6× il danno. I nemici uccisi così lasciano sempre mezzo cuore rosso, che sparisce dopo 2 secondi.",
+   "Ogni cura le vale doppio (tranne i cuori raccolti da terra).",
+   "Le carte Asso trasformano i mezzi cuori temporanei in raccoglibili normali."
+  ],
+  "birthright": "Aggiunge 1 contenitore di cuore rosso pieno e porta a 3 i cuori che non si svuotano.",
+  "hash": "c85d159390"
+ },
+ "g20": {
+  "nome_it": "Tainted Cain",
+  "effetto": "Non può prendere oggetti dai piedistalli: li scompone in raccoglibili e crea gli oggetti con Bag of Crafting.",
+  "dettagli": [
+   "Parti con 2 contenitori di cuore rossi, 1 chiave e Bag of Crafting come oggetto tascabile.",
+   "Toccare un oggetto lo trasforma in raccoglibili, che dipendono dalla stanza: cuori d'osso nelle Stanze Segrete, cuori marci nelle Stanze Maledette, rune nei Planetari, cuori neri/eterni nelle Stanze del Diavolo/dell'Angelo, Cracked Key nelle Ultra Stanze Segrete.",
+   "Con Bag of Crafting combini i raccoglibili per creare un oggetto. Quasi tutte le ricette cambiano a ogni partita e l'ordine degli ingredienti non conta.",
+   "Gli oggetti di missione (The Polaroid, The Negative, Key Piece, Knife Piece, Dad's Note, Dogma, le parti della pala) si prendono normalmente.",
+   "Come Cain, spara solo dall'occhio destro."
+  ],
+  "birthright": "Raddoppia i raccoglibili ottenuti scomponendo un oggetto.",
+  "hash": "d9bb813156"
+ },
+ "g21": {
+  "nome_it": "Tainted Judas",
+  "effetto": "Con Dark Arts diventa invulnerabile e attraversa i nemici per congelarli e farli esplodere.",
+  "dettagli": [
+   "Parti con 2 cuori neri, 3 monete e Dark Arts come oggetto tascabile.",
+   "Dark Arts ti dà +1,0 velocità e ti rende invulnerabile per poco tempo. I nemici che tocchi restano congelati e alla fine subiscono danni (×2,5 il tuo danno + 3,5); i proiettili che tocchi vengono distrutti.",
+   "Ogni nemico ucciso o proiettile distrutto con Dark Arts ti dà un bonus di danno temporaneo, più grande e lungo quanti più ne colpisci.",
+   "Non può avere cuori rossi: gli aumenti di salute danno cuori neri."
+  ],
+  "birthright": "Aumenta il raggio in cui Dark Arts colpisce nemici e proiettili.",
+  "hash": "468f7938f9"
+ },
+ "g22": {
+  "nome_it": "Tainted ??? (Blue Baby)",
+  "effetto": "Al posto delle bombe usa cacche speciali, ognuna con un effetto diverso.",
+  "dettagli": [
+   "Parti con 3 cuori d'anima, 3 cacche e Hold come oggetto tascabile.",
+   "Le bombe a terra diventano cacche. Il contatore mostra le cacche e il loro effetto; l'ordine dei tipi dipende dal seed.",
+   "Puoi tenere al massimo 10 cacche: 9 nel contatore e 1 in Hold. Hold conserva la prima cacca a sinistra per dopo.",
+   "Le cacche cadono anche dai nemici uccisi e quando fai danni. Quelle piccole valgono 1, quelle grandi 3.",
+   "Gli oggetti che danno bombe creano invece mosche blu."
+  ],
+  "birthright": "Porta a 29 il numero massimo di cacche che puoi tenere.",
+  "hash": "a103c7a530"
+ },
+ "g23": {
+  "nome_it": "Tainted Eve",
+  "effetto": "Ha la cadenza più bassa del gioco, ma trasforma la salute in grumi di sangue che sparano per lei.",
+  "dettagli": [
+   "Parti con 2 contenitori di cuore rossi e Sumptorium come oggetto tascabile.",
+   "Tenendo premuto il tasto di sparo per 2 secondi crei un grumo di sangue (un famiglio che spara) al costo di mezzo cuore. Puoi farlo finché ti resta mezzo cuore.",
+   "Sumptorium ritrasforma i grumi in salute; passando, i grumi fanno 3× il tuo danno ai nemici.",
+   "Se tutti i grumi muoiono e ti resta mezzo cuore rosso, ottieni un effetto simile a Whore of Babylon e usi Sumptorium come un'arma simile a Mom's Knife."
+  ],
+  "birthright": "I grumi nati da cuori rossi lasciano, morendo, mezzo cuore rosso temporaneo che sparisce dopo due secondi.",
+  "hash": "34b95c42bc"
+ },
+ "g24": {
+  "nome_it": "Tainted Samson",
+  "effetto": "Facendo e subendo danni si carica fino a entrare in furia: diventa più forte e combatte con una mascella in corpo a corpo.",
+  "dettagli": [
+   "Parti con 3 contenitori di cuore rossi.",
+   "Per entrare in furia devi fare 120 danni in totale (40 in più per ogni piano successivo); subire un colpo aggiunge il 10% del totale.",
+   "In furia ottieni +0,40 velocità, +3 danno e una mascella che fa 3× il danno in mischia, 1,5× lanciata, e respinge i proiettili.",
+   "La furia dura 5 secondi più 1 secondo per ogni nemico ucciso, e continua tra le stanze. Se finisci la salute in furia sopravvivi finché il timer non scade."
+  ],
+  "birthright": "Ogni nemico ucciso aggiunge 3 secondi alla furia invece di 1.",
+  "hash": "fa2c10f893"
+ },
+ "g25": {
+  "nome_it": "Tainted Azazel",
+  "effetto": "Il suo Brimstone copre tutta la stanza ma è debole; uno starnuto maledice i nemici per fargli subire il danno pieno.",
+  "dettagli": [
+   "Parti con 3 cuori neri e 0 - The Fool. Non vola.",
+   "Il suo Brimstone è lungo quanto la stanza, molto sottile, dura poco e fa solo 0,5× di danno per colpo.",
+   "All'inizio della carica fai uno starnuto (Hemoptysis) a corto raggio che respinge e maledice i nemici; colpire con lo starnuto dimezza il tempo di carica.",
+   "I nemici maledetti subiscono il danno pieno dal Brimstone per circa 5 secondi; se muoiono così esplodono e passano la maledizione ai vicini."
+  ],
+  "birthright": "Raddoppia la dimensione dello starnuto Hemoptysis.",
+  "hash": "a7bf7dd095"
+ },
+ "g26": {
+  "nome_it": "Tainted Lazarus",
+  "effetto": "Ha due forme con oggetti e salute separati, che si scambiano a ogni stanza ripulita. Flip le scambia subito.",
+  "dettagli": [
+   "Tainted Lazarus parte con 3 contenitori di cuore rossi; Dead Tainted Lazarus con 2 cuori d'anima, moltiplicatore di danno ×1,5 e fortuna −2.",
+   "Ogni volta che ripulisci una stanza (anche ogni ondata) cambi forma. Flip, l'oggetto tascabile, ti fa cambiare subito e si carica con 4 stanze.",
+   "Usare Flip in una stanza con oggetti ne mostra la versione \"fantasma\": così puoi prendere oggetti per entrambe le forme.",
+   "Gli oggetti attivi si ricaricano anche quando è attiva l'altra forma.",
+   "Le vite extra valgono solo per la forma che le ha raccolte. Gli oggetti di missione valgono per entrambe."
+  ],
+  "birthright": "La forma non attiva compare come fantasma: è immune ai danni e fa il 25% del danno. Tenendo premuto \"lascia\" muovi le due forme separatamente. Il Birthright vale per entrambe.",
+  "hash": "5b6080066a"
+ },
+ "g27": {
+  "nome_it": "Tainted Eden",
+  "effetto": "Come Eden parte con tutto casuale, ma ogni volta che subisce danni rimescola statistiche, oggetti, trinket e carta/pillola.",
+  "dettagli": [
+   "I danni che ti fai da solo (macchine per donare il sangue, Devil Beggar, Stanze Maledette) e quelli mortali non rimescolano.",
+   "Non vengono rimescolati The Negative, The Polaroid, Dad's Note, Damocles, Dogma, Key Piece 1 e 2, Knife Piece 1 e 2.",
+   "Le trasformazioni sono difficili da tenere, perché si perdono quando gli oggetti cambiano.",
+   "Se puoi, assorbi i trinket (pillola Gulp! o Smelter) per renderli permanenti.",
+   "Se vuoi usare 0 - The Fool contro Mom, posalo a terra all'inizio del combattimento così non lo perdi se vieni colpito."
+  ],
+  "birthright": "Gli oggetti presi prima di Birthright non vengono più rimescolati, né dai danni né da oggetti come D4 e Missing No. Quelli presi dopo sì.",
+  "hash": "3dea5e068e"
+ },
+ "g28": {
+  "nome_it": "Tainted Lost",
+  "effetto": "Come The Lost non ha salute, vola e ha lacrime spettrali; al posto di Holy Mantle parte con una Holy Card e fa più danno.",
+  "dettagli": [
+   "Parti con 1 moneta e una Holy Card, ma senza Eternal D6. Hai un moltiplicatore di danno ×1,3.",
+   "Molti oggetti difensivi vengono rimescolati automaticamente.",
+   "Ogni carta che compare ha circa il 10% di probabilità di diventare una Holy Card.",
+   "Birthright, Missing Poster e Soul of Lazarus lo resuscitano dopo la morte.",
+   "Come The Lost, prende gratis i patti col Diavolo e gli oggetti del Black Market, ma deve sceglierne uno."
+  ],
+  "birthright": "Ti dà una vita extra: rinasci nella stessa stanza facendo 200 danni ai nemici vicini (fino a 4 volte allo stesso nemico).",
+  "hash": "28dfc620f3"
+ },
+ "g29": {
+  "nome_it": "Tainted Lilith",
+  "effetto": "Non spara: lancia Gello, un bambino demoniaco legato al cordone ombelicale, che colpisce i nemici e poi torna da lei.",
+  "dettagli": [
+   "Parti con 1 contenitore di cuore rosso e 2 cuori neri.",
+   "Gello fa 3× il danno ai nemici che colpisce e, tenendo premuto il tasto di sparo, spara lacrime da 1× il danno.",
+   "Gello si può lanciare in tutte le direzioni e mira da solo ai nemici vicini. Torna da Lilith quando lasci il tasto.",
+   "Gello non raccoglie gli oggetti, ma può spingerli verso di te."
+  ],
+  "birthright": "I famigli che la seguono si uniscono a Gello e attaccano con lui. L'attacco ottiene +3 danno per ogni famiglio, e i famigli che sparano sparano insieme a Gello.",
+  "hash": "dac02f2b7f"
+ },
+ "g30": {
+  "nome_it": "Tainted Keeper",
+  "effetto": "Come Keeper usa le monete come salute, ma quasi tutti gli oggetti vanno comprati, anche quelli delle Stanze del Tesoro e del Boss.",
+  "dettagli": [
+   "Parti con 2 cuori-moneta (che sono anche il massimo) e 1 bomba. Spara quattro lacrime alla volta, come Mutant Spider.",
+   "Raccogliendo una moneta recuperi un cuore-moneta, ma la moneta non si aggiunge al contatore. I cuori a terra diventano mosche blu.",
+   "Ogni nemico ucciso lascia una moneta che sparisce in fretta.",
+   "La maggior parte degli oggetti si paga in monete: patti col Diavolo, Stanza dell'Angelo, Stanza del Boss e Stanza del Tesoro."
+  ],
+  "birthright": "Attira con forza, da breve distanza, le monete lasciate dai nemici uccisi. Non ha effetto sulle altre monete.",
+  "hash": "f7dce62264"
+ },
+ "g31": {
+  "nome_it": "Tainted Apollyon",
+  "effetto": "Con Abyss distrugge gli oggetti della stanza e li trasforma in locuste che attaccano i nemici.",
+  "dettagli": [
+   "Parti con 2 contenitori di cuore rossi, Abyss come oggetto tascabile (4 cariche) e 1 locusta rossa.",
+   "Usando Abyss, ogni oggetto della stanza diventa una locusta famiglio; alcuni oggetti danno locuste speciali.",
+   "Le locuste si lanciano nella direzione in cui spari finché non colpiscono qualcosa, facendo il tuo danno."
+  ],
+  "birthright": "Tenendo premuto il tasto di sparo, le locuste di Abyss continuano a colpire i nemici invece di tornare indietro.",
+  "hash": "8492f9a5e8"
+ },
+ "g32": {
+  "nome_it": "Tainted Forgotten",
+  "effetto": "Due personaggi insieme: Tainted Soul si muove e può raccogliere e lanciare Tainted Forgotten, che è invulnerabile e combatte con la clava d'osso.",
+  "dettagli": [
+   "Tainted Soul non spara e quasi non fa danni; Tainted Forgotten non si muove da solo, ma agita e lancia la clava quando è a terra.",
+   "Tainted Forgotten è invulnerabile: i danni li subisce Tainted Soul. Condividono i cuori d'anima (niente contenitori rossi) e muoiono insieme.",
+   "Quando Tainted Soul lo lancia, la clava fa 3× il danno e l'impatto fa 5 danni.",
+   "Lanciando Tainted Forgotten contro una porta entri nella stanza successiva (anche nelle Stanze Maledette, senza subire danni).",
+   "Il corpo di Tainted Forgotten blocca proiettili e nemici."
+  ],
+  "birthright": "Tainted Soul ottiene Recall, un oggetto attivo a uso illimitato che riporta Tainted Forgotten nelle sue mani da lontano, colpendo i nemici lungo il percorso.",
+  "hash": "bc27da153a"
+ },
+ "g33": {
+  "nome_it": "Tainted Bethany",
+  "effetto": "Non usa i cuori rossi come salute: diventano cariche di sangue per usare Lemegeton, che crea fuochi fatui di oggetti.",
+  "dettagli": [
+   "Parti con 3 cuori d'anima, 6 cariche di sangue e Lemegeton come oggetto tascabile.",
+   "Ogni mezzo cuore rosso raccolto diventa una carica di sangue; una carica sostituisce una tacca di carica mancante.",
+   "Velocità, gittata, velocità del tiro, cadenza e danno oltre il valore base valgono solo il 75%. Anche famigli e orbitali fanno il 75% del danno.",
+   "Lemegeton ha il 25% di probabilità di usare il pool della stanza: conserva le cariche di sangue per usarlo in Stanze dell'Angelo, del Diavolo, Segrete, Negozi, Stanze Maledette o Planetari."
+  ],
+  "birthright": "Crea quattro fuochi fatui di Lemegeton di oggetti di qualità 3 o superiore, molto più grandi e resistenti del normale.",
+  "hash": "a949782086"
+ },
+ "g34": {
+  "nome_it": "Tainted Jacob",
+  "effetto": "Per tutta la partita è inseguito da Dark Esau, che cerca di travolgerlo. Se lo tocca, Jacob diventa come The Lost fino al piano successivo.",
+  "dettagli": [
+   "Parti con 3 contenitori di cuore rossi e Anima Sola come oggetto tascabile: blocca il nemico più vicino per 5 secondi e colpisce sempre Dark Esau se è sullo schermo.",
+   "Se Dark Esau ti tocca, \"muori\" e diventi come The Lost, ma senza Holy Mantle. Un cuore eterno nell'ultimo posto della salute blocca il colpo successivo come una Holy Card.",
+   "Al piano successivo torni normale."
+  ],
+  "birthright": "Dark Esau si divide in due, che caricano sempre insieme. Anima Sola li incatena entrambi, si ricarica in 10 secondi e la catena dura 6,67 secondi.",
+  "hash": "bc71956eca"
+ }
+}

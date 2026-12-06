@@ -1,0 +1,654 @@
+{
+ "o1": {
+  "nome_it": "La Cipolla Triste",
+  "effetto": "+0,7 lacrime (cadenza di tiro).",
+  "dettagli": [],
+  "sinergie": [],
+  "hash": "4fc3dcd7ff"
+ },
+ "o8": {
+  "nome_it": "Fratello Bobby",
+  "effetto": "Ti segue un famiglio che spara lacrime normali (1,88 al secondo) da 3,5 danni ciascuna.",
+  "dettagli": [
+   "Conta per la trasformazione Conjoined."
+  ],
+  "sinergie": [
+   {
+    "con": [
+     "Mongo Baby"
+    ],
+    "testo": "Mongo Baby copia le lacrime di Fratello Bobby."
+   }
+  ],
+  "hash": "464def5198"
+ },
+ "o12": {
+  "nome_it": "Fungo Magico",
+  "effetto": "Isaac diventa più grande. +1 contenitore di cuore rosso, +0,3 danno, moltiplicatore di danno ×1,5, +2,5 gittata, +0,3 velocità e cura completa.",
+  "dettagli": [
+   "Il moltiplicatore ×1,5 non si somma con quello di Cricket's Head né con una seconda copia del fungo.",
+   "Conta per le trasformazioni Fun Guy e Stompy."
+  ],
+  "sinergie": [],
+  "hash": "c8f1a0a249"
+ },
+ "o25": {
+  "nome_it": "Colazione",
+  "effetto": "+1 contenitore di cuore rosso e cura 1 cuore rosso in più.",
+  "dettagli": [],
+  "sinergie": [
+   {
+    "con": [
+     "Binge Eater"
+    ],
+    "testo": "La Colazione dà anche +0,2 velocità del tiro e +2,5 gittata permanenti, +3,6 danno temporaneo (sparisce in 30 secondi), cura un cuore in più, ma −0,03 velocità permanente."
+   }
+  ],
+  "hash": "4cb2ea2658"
+ },
+ "o34": {
+  "nome_it": "Il Libro di Belial",
+  "effetto": "Attivo: +2 danno per la stanza in cui lo usi. Finché lo tieni aumenta la probabilità che appaia la Stanza del Diavolo o dell'Angelo.",
+  "dettagli": [
+   "Tenerlo in mano aumenta del 12,5% la probabilità che si apra la Stanza del Diavolo/Angelo dopo il boss.",
+   "Conta per la trasformazione Bookworm."
+  ],
+  "sinergie": [
+   {
+    "con": [
+     "Blood of the Martyr"
+    ],
+    "testo": "Il libro dà anche un moltiplicatore di danno ×1,5 (non si somma con Cricket's Head o Magic Mushroom)."
+   },
+   {
+    "con": [
+     "Car Battery"
+    ],
+    "testo": "Il bonus diventa +3 danno per la stanza."
+   }
+  ],
+  "hash": "87f81a6044"
+ },
+ "o45": {
+  "nome_it": "Cuore Gustoso",
+  "effetto": "Attivo: cura un cuore rosso intero.",
+  "dettagli": [
+   "In cooperativa cura anche mezzo cuore rosso a tutti gli altri giocatori."
+  ],
+  "sinergie": [
+   {
+    "con": [
+     "Car Battery"
+    ],
+    "testo": "Raddoppia la cura."
+   },
+   {
+    "con": [
+     "Jacob and Esau"
+    ],
+    "testo": "Cura un cuore intero al fratello che lo usa e mezzo cuore all'altro."
+   },
+   {
+    "con": [
+     "Keeper",
+     "Tainted Keeper"
+    ],
+    "testo": "Cura un cuore-moneta; non genera la mosca blu."
+   }
+  ],
+  "hash": "f01563f293"
+ },
+ "o105": {
+  "nome_it": "Il D6",
+  "effetto": "Attivo: trasforma tutti gli oggetti sui piedistalli della stanza in altri oggetti casuali, presi dal pool di quella stanza.",
+  "dettagli": [
+   "Non cambia raccoglibili (cuori, monete…) né trinket.",
+   "Una volta sbloccato, Isaac inizia ogni partita con il D6.",
+   "Conviene usarlo dove ci sono più oggetti insieme: negozio, Stanza del Diavolo, stanza del boss dopo Mom."
+  ],
+  "sblocco": "Sconfiggi Isaac (il boss della Cattedrale) giocando con ???.",
+  "sinergie": [],
+  "hash": "d70229050a"
+ },
+ "o114": {
+  "nome_it": "Il Coltello della Mamma",
+  "effetto": "Le lacrime sono sostituite da un coltello che trafigge i nemici e attraversa gli ostacoli. Tenendo premuto il tasto di tiro aumentano gittata e potenza.",
+  "dettagli": [
+   "Il coltello fa danno 20 volte al secondo ai nemici che tocca anche mentre Isaac lo tiene in mano (2× il tuo danno).",
+   "Lanciato con circa 1/3 di carica fa 6× il tuo danno; caricarlo di più aumenta solo la gittata.",
+   "Conta per la trasformazione Yes Mother?."
+  ],
+  "sblocco": "Sconfiggi Satana giocando con Isaac.",
+  "sinergie": [
+   {
+    "con": [
+     "20/20",
+     "The Inner Eye",
+     "Mutant Spider"
+    ],
+    "testo": "Ne tieni uno solo, ma ne lanci più di uno, a ventaglio."
+   },
+   {
+    "con": [
+     "Brimstone",
+     "Sulfur"
+    ],
+    "testo": "Lanciando il coltello parte anche una raffica di coltelli che attraversa lo schermo e non torna indietro; più carichi, più coltelli."
+   },
+   {
+    "con": [
+     "Ipecac"
+    ],
+    "testo": "+2 danno e il coltello esplode al contatto una volta per lancio, avvelenando i nemici."
+   },
+   {
+    "con": [
+     "The Forgotten"
+    ],
+    "testo": "+4 danno: il coltello si unisce alla clava formando una falce, con colpi più ampi che possono colpire due volte."
+   },
+   {
+    "con": [
+     "Epic Fetus"
+    ],
+    "testo": "Ogni esplosione lancia 10 coltelli a cerchio."
+   },
+   {
+    "con": [
+     "Diplopia",
+     "Crooked Penny"
+    ],
+    "testo": "Ogni copia in più aggiunge un coltello leggermente in diagonale (massimo 16)."
+   },
+   {
+    "con": [
+     "The Ludovico Technique"
+    ],
+    "testo": "Controlli un coltello sospeso che fa 2× il tuo danno, a un ritmo fisso che ignora la cadenza."
+   }
+  ],
+  "hash": "e8af8c0165"
+ },
+ "o118": {
+  "nome_it": "Fuoco e Zolfo",
+  "effetto": "Le lacrime sono sostituite da un raggio laser di sangue a carica, che trafigge tutti i nemici e attraversa gli ostacoli, con danno alto.",
+  "dettagli": [
+   "Il raggio fa danno a ogni \"tick\" pari al tuo danno.",
+   "Cadenza di tiro divisa per 3 (devi caricare ogni colpo).",
+   "Dalla cadenza 15 in su il raggio può durare all'infinito tenendo premuto il tiro, e fa più danno.",
+   "Conta per la trasformazione Leviathan."
+  ],
+  "sinergie": [
+   {
+    "con": [
+     "Brimstone",
+     "Sulfur"
+    ],
+    "testo": "Una seconda copia (o Sulfur) dà un raggio più largo, moltiplicatore ×1,2 e +1 danno; le copie successive solo +1 danno."
+   },
+   {
+    "con": [
+     "20/20",
+     "The Inner Eye",
+     "Mutant Spider"
+    ],
+    "testo": "Spari un ventaglio di 2/3/4 raggi."
+   },
+   {
+    "con": [
+     "Soy Milk",
+     "Almond Milk"
+    ],
+    "testo": "Il raggio parte da solo a carica piena e dura finché tieni premuto il tiro; si può orientare mentre spari. Più lacrime = più danno."
+   },
+   {
+    "con": [
+     "Technology"
+    ],
+    "testo": "Il laser di Technology si avvolge al raggio e dà un moltiplicatore di danno ×1,5."
+   },
+   {
+    "con": [
+     "Chocolate Milk"
+    ],
+    "testo": "Puoi rilasciare il raggio in qualsiasi momento: più carichi, più è largo e forte (fino al 250% di danno)."
+   },
+   {
+    "con": [
+     "Tammy's Head"
+    ],
+    "testo": "Spara dieci raggi in tutte le direzioni; si ricarica in una sola stanza, quindi è fortissimo."
+   },
+   {
+    "con": [
+     "Brain Worm"
+    ],
+    "testo": "Il raggio piega di 90° verso i nemici: ottimo contro i boss a segmenti come Pin o Mother."
+   },
+   {
+    "con": [
+     "Azazel",
+     "Tainted Azazel"
+    ],
+    "testo": "Con Azazel ottieni il raggio normale al posto di quello corto."
+   }
+  ],
+  "hash": "a4c9e7cdd3"
+ },
+ "o182": {
+  "nome_it": "Sacro Cuore",
+  "effetto": "+1 contenitore di cuore rosso e cura completa. Lacrime a ricerca, moltiplicatore di danno ×2,3, +1 danno, −0,4 lacrime, −0,25 velocità del tiro.",
+  "dettagli": [
+   "Conta per la trasformazione Seraphim."
+  ],
+  "sinergie": [],
+  "hash": "2aaa553672"
+ },
+ "o245": {
+  "nome_it": "20/20",
+  "effetto": "Spari due lacrime alla volta, una per occhio, senza perdere cadenza. Moltiplicatore di danno ×0,8.",
+  "dettagli": [
+   "A differenza di Mutant Spider e The Inner Eye non riduce la cadenza di tiro.",
+   "Il massimo di lacrime per raffica combinando oggetti di questo tipo è 16."
+  ],
+  "sinergie": [
+   {
+    "con": [
+     "Brimstone"
+    ],
+    "testo": "Spari due raggi di Brimstone senza allungare il tempo di carica."
+   },
+   {
+    "con": [
+     "Polyphemus"
+    ],
+    "testo": "+5 danno extra e nessuna penalità alla cadenza: spari 2 lacrime per colpo."
+   },
+   {
+    "con": [
+     "Technology"
+    ],
+    "testo": "Spari due laser insieme."
+   },
+   {
+    "con": [
+     "Doctor's Remote",
+     "Epic Fetus"
+    ],
+    "testo": "Al posto di un missile ne cadono due di fila."
+   },
+   {
+    "con": [
+     "The Ludovico Technique"
+    ],
+    "testo": "La lacrima controllata ha una seconda lacrima più piccola che le gira intorno, con lo stesso danno."
+   },
+   {
+    "con": [
+     "Diplopia"
+    ],
+    "testo": "Una seconda copia aggiunge un'altra lacrima senza abbassare ancora il danno."
+   }
+  ],
+  "hash": "1388d5b346"
+ },
+ "o252": {
+  "nome_it": "Bustina",
+  "effetto": "Puoi tenere 2 pillole e tutte le carte e rune che trovi diventano pillole.",
+  "dettagli": [
+   "Premendo il tasto Lascia passi da una pillola all'altra.",
+   "Quando lo prendi genera una pillola casuale.",
+   "Le rune già presenti non cambiano; nuove rune compaiono solo da effetti che le creano direttamente."
+  ],
+  "sblocco": "Raccogli 2 oggetti legati alle siringhe nella stessa partita.",
+  "sinergie": [],
+  "hash": "12779d48a5"
+ },
+ "o331": {
+  "nome_it": "Divinità",
+  "effetto": "Lacrime a ricerca circondate da un'aura che fa danno. +0,5 danno, −0,3 lacrime, −0,3 velocità del tiro.",
+  "dettagli": [
+   "L'aura fa 2 danni 30 volte al secondo ai nemici che tocca."
+  ],
+  "sblocco": "Ottieni tutti i 12 segni di completamento in modalità Difficile con The Lost.",
+  "sinergie": [
+   {
+    "con": [
+     "Glass Cannon"
+    ],
+    "testo": "La lacrima enorme ottiene ricerca e un'aura molto più grande e potente."
+   },
+   {
+    "con": [
+     "The Ludovico Technique"
+    ],
+    "testo": "La lacrima controllata si ingrandisce e ottiene aura e ricerca (a volte resta incastrata vicino ai nemici)."
+   },
+   {
+    "con": [
+     "Lachryphagy"
+    ],
+    "testo": "Le lacrime e quelle che si separano mantengono aura e ricerca; con lacrime perforanti le aure si sommano."
+   },
+   {
+    "con": [
+     "Explosivo",
+     "Mucormycosis"
+    ],
+    "testo": "L'aura cresce quando la lacrima si attacca a un nemico."
+   },
+   {
+    "con": [
+     "Saturnus"
+    ],
+    "testo": "Anche le lacrime orbitanti hanno l'aura, ma senza ricerca."
+   },
+   {
+    "con": [
+     "A Lump of Coal"
+    ],
+    "testo": "Cresce solo la dimensione dell'aura."
+   }
+  ],
+  "hash": "0d62725c27"
+ },
+ "o347": {
+  "nome_it": "Diplopia",
+  "effetto": "Attivo: duplica tutti i raccoglibili e gli oggetti sui piedistalli della stanza.",
+  "dettagli": [
+   "Crea subito una copia di tutto ciò che è a terra nella stanza, poi sparisce (si usa una volta sola)."
+  ],
+  "sinergie": [
+   {
+    "con": [],
+    "testo": "Quasi tutti i bonus alle statistiche degli oggetti passivi si sommano se li duplichi."
+   },
+   {
+    "con": [],
+    "testo": "Le copie degli oggetti attivi non condividono la carica e arrivano già cariche."
+   },
+   {
+    "con": [
+     "Brimstone"
+    ],
+    "testo": "Ottieni la versione potenziata di Brimstone: ×1,2 danno e +1 danno."
+   },
+   {
+    "con": [
+     "Mom's Knife"
+    ],
+    "testo": "Lanci due coltelli insieme."
+   },
+   {
+    "con": [
+     "Damocles"
+    ],
+    "testo": "Genera un oggetto in più per ogni oggetto clonato."
+   },
+   {
+    "con": [
+     "Steam Sale"
+    ],
+    "testo": "Ogni copia dimezza ancora i prezzi (minimo 1 centesimo)."
+   },
+   {
+    "con": [
+     "Contract From Below"
+    ],
+    "testo": "Triplica i premi alla fine di ogni stanza."
+   },
+   {
+    "con": [
+     "Wild Card"
+    ],
+    "testo": "Permette usi infiniti: lascia la carta, usa Diplopia, raccogli la carta copiata e usala, e così via."
+   }
+  ],
+  "hash": "7da422861f"
+ },
+ "o360": {
+  "nome_it": "Incubo",
+  "effetto": "Ti segue un famiglio che spara copie più piccole delle tue lacrime (e dei tuoi attacchi speciali).",
+  "dettagli": [
+   "Con personaggi diversi da Lilith e Tainted Lilith il suo danno è ridotto del 25%.",
+   "Conta per la trasformazione Conjoined."
+  ],
+  "sblocco": "Sconfiggi Hush giocando con Lilith.",
+  "sinergie": [
+   {
+    "con": [
+     "BFFS!"
+    ],
+    "testo": "Le sue lacrime fanno il tuo danno pieno."
+   },
+   {
+    "con": [
+     "Forgotten Lullaby"
+    ],
+    "testo": "Raddoppia la sua cadenza: spara più veloce di Isaac."
+   },
+   {
+    "con": [
+     "Berserk!",
+     "The Forgotten",
+     "Spirit Sword"
+    ],
+    "testo": "Incubo usa la stessa arma da mischia di Isaac."
+   },
+   {
+    "con": [
+     "Cursed Eye"
+    ],
+    "testo": "Incubo carica e spara raffiche fino a 5 lacrime, come Isaac."
+   },
+   {
+    "con": [
+     "Technology 2"
+    ],
+    "testo": "Anche Incubo spara il laser di Technology 2."
+   }
+  ],
+  "hash": "cd3f28703d"
+ },
+ "o477": {
+  "nome_it": "Vuoto",
+  "effetto": "Attivo: assorbe tutti gli oggetti sui piedistalli della stanza. Gli attivi assorbiti si aggiungono al suo effetto; i passivi danno potenziamenti casuali alle statistiche.",
+  "dettagli": [
+   "Gli oggetti a pagamento si possono assorbire solo dopo averli comprati.",
+   "Ogni passivo assorbito dà 2 aumenti casuali di statistica.",
+   "Quando usi Vuoto si attivano, nell'ordine in cui li hai assorbiti, tutti gli oggetti attivi assorbiti (ma non i loro effetti passivi)."
+  ],
+  "sblocco": "Sconfiggi Delirium giocando con Apollyon.",
+  "sinergie": [
+   {
+    "con": [
+     "Glass Cannon"
+    ],
+    "testo": "Puoi usarlo senza che si rompa e senza subire danno."
+   },
+   {
+    "con": [
+     "Eraser"
+    ],
+    "testo": "Puoi usare Eraser più volte per piano."
+   },
+   {
+    "con": [
+     "Breath of Life"
+    ],
+    "testo": "Ti dà subito un momento di invincibilità."
+   },
+   {
+    "con": [
+     "Moving Box"
+    ],
+    "testo": "Non viene aggiunto a Vuoto: diventa un aumento di statistiche come un passivo."
+   }
+  ],
+  "hash": "a5f210a51c"
+ },
+ "o532": {
+  "nome_it": "Lacrifagia",
+  "effetto": "Le lacrime rallentano mentre viaggiano; quando si fermano o colpiscono un ostacolo esplodono in 5-8 lacrime in tutte le direzioni. Sparando su una lacrima ferma la \"nutri\" e aumenti il suo danno.",
+  "dettagli": [
+   "Colpire un nemico non le fa esplodere.",
+   "Una lacrima nutrita con altre 5 lacrime esplode subito.",
+   "Le lacrime dell'esplosione fanno metà del danno della lacrima principale.",
+   "Vale anche per le lacrime dei famigli."
+  ],
+  "sblocco": "Raccogli 10 oggetti o pillole \"Tears Up\" (aumento lacrime) in una sola partita.",
+  "sinergie": [
+   {
+    "con": [
+     "Technology 2"
+    ],
+    "testo": "Il laser diventa corto e alla sua punta nasce di continuo una lacrima perforante che si nutre ed esplode: combinazione fortissima, basta da sola per qualsiasi boss."
+   },
+   {
+    "con": [
+     "20/20",
+     "The Inner Eye",
+     "Mutant Spider"
+    ],
+    "testo": "Le lacrime si ammassano subito dopo lo sparo creando colpi molto forti."
+   },
+   {
+    "con": [
+     "Monstro's Lung",
+     "Lead Pencil"
+    ],
+    "testo": "Le lacrime si ammassano e un colpo diretto può fare fino a 20 volte il danno di una lacrima."
+   },
+   {
+    "con": [
+     "Cricket's Body",
+     "The Parasite"
+    ],
+    "testo": "Le lacrime nutrite si dividono in 12."
+   },
+   {
+    "con": [
+     "Eye of Belial"
+    ],
+    "testo": "Le lacrime dell'esplosione mantengono l'effetto: perforanti, spettrali e più forti."
+   },
+   {
+    "con": [
+     "Brimstone"
+    ],
+    "testo": "Il raggio ha gittata limitata, ma alla sua fine si formano lacrime di Lacrifagia perforanti."
+   }
+  ],
+  "hash": "f45589d39d"
+ },
+ "o562": {
+  "nome_it": "Toccare il Fondo",
+  "effetto": "Le tue statistiche non possono più scendere sotto il valore più alto raggiunto.",
+  "dettagli": [
+   "In pratica i malus alle statistiche non fanno più scendere i valori che vedi.",
+   "Internamente le statistiche si calcolano lo stesso: gli effetti successivi agiscono come se non avessi l'oggetto."
+  ],
+  "sblocco": "Completa la Boss Rush giocando con Jacob e Esau.",
+  "sinergie": [
+   {
+    "con": [
+     "Ipecac"
+    ],
+    "testo": "Ottieni l'enorme aumento di danno senza il calo di lacrime (prendi Ipecac prima di Brimstone/Tech X)."
+   },
+   {
+    "con": [
+     "Polyphemus",
+     "Eve's Mascara"
+    ],
+    "testo": "Moltiplicatore di danno ×2 senza perdere lacrime o velocità del tiro."
+   },
+   {
+    "con": [
+     "Soy Milk",
+     "Almond Milk"
+    ],
+    "testo": "Ottieni tutto l'aumento di lacrime mantenendo il danno di prima."
+   },
+   {
+    "con": [
+     "Razor Blade",
+     "Golden Razor"
+    ],
+    "testo": "Usandoli più volte nella stessa stanza ottieni un grosso aumento di danno permanente."
+   },
+   {
+    "con": [
+     "Binge Eater"
+    ],
+    "testo": "Niente malus di velocità dal cibo e tutti i bonus temporanei diventano permanenti."
+   },
+   {
+    "con": [
+     "D8",
+     "Cracked Dice"
+    ],
+    "testo": "Usandoli più volte tieni i risultati migliori: velocità, lacrime, gittata e danno fino a 1,5-2 volte più alti."
+   }
+  ],
+  "hash": "fdba14d3cf"
+ },
+ "o580": {
+  "nome_it": "Chiave Rossa",
+  "effetto": "Attivo: crea una Stanza Rossa accanto a un muro valido (indicato da un contorno rosso di porta). Ha il 10% di probabilità di essere una stanza speciale.",
+  "dettagli": [
+   "Le porte possibili sono segnate da contorni rossi sui muri.",
+   "Le stanze rosse speciali possono essere anche Stanze del Diavolo o dell'Angelo rosse, su qualsiasi piano.",
+   "Sulla mappa hanno un'icona speciale."
+  ],
+  "sblocco": "Apri il Forziere della Mamma in Home (Casa).",
+  "sinergie": [
+   {
+    "con": [
+     "Spelunker Hat"
+    ],
+    "testo": "Rivela subito l'Ultra Stanza Segreta se è accanto alla stanza rossa creata."
+   },
+   {
+    "con": [
+     "Luna"
+    ],
+    "testo": "Ha effetto anche sulle Stanze Segrete e Super Segrete rosse."
+   },
+   {
+    "con": [
+     "Found Soul"
+    ],
+    "testo": "Se Found Soul è contro un altro muro apri due stanze rosse insieme."
+   },
+   {
+    "con": [
+     "Broken Glasses",
+     "Devil's Crown",
+     "More Options"
+    ],
+    "testo": "Hanno effetto anche sulle Stanze del Tesoro rosse."
+   }
+  ],
+  "hash": "4055cbbeb2"
+ },
+ "o723": {
+  "nome_it": "Dado Contavita",
+  "effetto": "Attivo: abbassa di 1 il numero interno (ID) di ogni oggetto della stanza, trasformandolo nell'oggetto con quel numero.",
+  "dettagli": [
+   "Agisce su ogni oggetto separatamente; se l'ID non è valido scende ancora finché trova un oggetto.",
+   "Salta gli oggetti che non hai ancora sbloccato."
+  ],
+  "sblocco": "Sconfiggi Delirium giocando con Tainted Isaac.",
+  "sinergie": [
+   {
+    "con": [
+     "Glitched Crown",
+     "Tainted Isaac"
+    ],
+    "testo": "Sugli oggetti che cambiano a ciclo abbassa l'ID di quello mostrato e rimescola gli altri: così puoi arrivare anche a oggetti con ID alto."
+   }
+  ],
+  "hash": "264e48d993"
+ }
+}

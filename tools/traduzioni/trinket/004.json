@@ -1,0 +1,912 @@
+{
+ "t122": {
+  "nome_it": "Burro!",
+  "effetto": "Quando usi un oggetto attivo ti scivola su un piedistallo a terra. Quando subisci danno hai il 2% di probabilità di perdere a terra un oggetto passivo.",
+  "dettagli": [],
+  "sblocco": "Completa 2 Victory Lap sconfiggendo The Lamb.",
+  "sinergie": [
+   {
+    "con": [
+     "Golden Trinket",
+     "Mom's Box"
+    ],
+    "testo": "Ogni copia aggiunge un altro 2% di perdere un oggetto passivo."
+   },
+   {
+    "con": [
+     "Blank Card",
+     "Clear Rune"
+    ],
+    "testo": "Cadendo a terra la loro ricarica torna a 4: usi carte e rune costose molto più spesso."
+   },
+   {
+    "con": [
+     "Esau Jr."
+    ],
+    "testo": "Usandolo crei un'altra copia di Esau Jr."
+   },
+   {
+    "con": [
+     "Void"
+    ],
+    "testo": "Gli oggetti assorbiti da Void funzionano comunque."
+   }
+  ],
+  "hash": "e7b5951037"
+ },
+ "t123": {
+  "nome_it": "Piuma di Filigrana",
+  "effetto": "Gli angeli sconfitti lasciano un oggetto del pool della Stanza dell'Angelo invece dei Key Piece.",
+  "dettagli": [],
+  "sblocco": "Ottieni sia Key Piece 1 sia Key Piece 2.",
+  "sinergie": [
+   {
+    "con": [
+     "Golden Trinket",
+     "Mom's Box"
+    ],
+    "testo": "Gli angeli lasciano anche mezzo cuore d'anima."
+   },
+   {
+    "con": [
+     "Meat Cleaver"
+    ],
+    "testo": "Ogni angelo dà un oggetto."
+   },
+   {
+    "con": [
+     "The Stairway"
+    ],
+    "testo": "Un angelo in più nell'Angel Shop a ogni piano."
+   }
+  ],
+  "hash": "35f5ef3a1d"
+ },
+ "t124": {
+  "nome_it": "Fermaporta",
+  "effetto": "L'ultima porta che hai attraversato resta aperta: puoi uscire anche se nella stanza ci sono nemici.",
+  "dettagli": [
+   "Non impedisce alle porte di chiudersi mentre sei dentro (es. Challenge Room o angelo che si sveglia)."
+  ],
+  "sblocco": "Fai saltare porte e muri delle Stanze Segrete 50 volte.",
+  "sinergie": [
+   {
+    "con": [
+     "Golden Trinket",
+     "Mom's Box"
+    ],
+    "testo": "L'uscita della Boss Rush resta aperta."
+   },
+   {
+    "con": [
+     "4.5 Volt",
+     "Jumper Cables"
+    ],
+    "testo": "Cariche infinite: uccidi qualche nemico, esci e ripeti."
+   },
+   {
+    "con": [
+     "Charm of the Vampire",
+     "Gimpy"
+    ],
+    "testo": "Puoi ottenere cuori senza limiti."
+   },
+   {
+    "con": [
+     "Head of the Keeper"
+    ],
+    "testo": "Con pazienza raccogli monete all'infinito."
+   },
+   {
+    "con": [
+     "Holy Mantle"
+    ],
+    "testo": "Puoi ricaricare lo scudo quando vuoi."
+   }
+  ],
+  "hash": "44fed12f64"
+ },
+ "t125": {
+  "nome_it": "Prolunga",
+  "effetto": "Archi elettrici collegano te e i tuoi famigli, facendo 6 danni a colpo ai nemici in mezzo.",
+  "dettagli": [
+   "L'elettricità passa dai famigli in ordine inverso di acquisizione e arriva a te per ultimo.",
+   "Un arco ogni 2 secondi con un famiglio, 3 al secondo con due, 7,5 al secondo con tre o più."
+  ],
+  "sblocco": "Possiedi insieme The Battery, 9 Volt e Car Battery.",
+  "sinergie": [],
+  "hash": "0928f27a1c"
+ },
+ "t126": {
+  "nome_it": "Penny Marcio",
+  "effetto": "Ogni moneta raccolta crea una mosca blu.",
+  "dettagli": [],
+  "sblocco": "Abbi 20 mosche blu contemporaneamente.",
+  "sinergie": [
+   {
+    "con": [
+     "Golden Trinket",
+     "Mom's Box"
+    ],
+    "testo": "Ogni copia crea una mosca blu in più."
+   }
+  ],
+  "hash": "749a24ae79"
+ },
+ "t127": {
+  "nome_it": "Piega-Bimbi",
+  "effetto": "I tuoi famigli sparano colpi a ricerca.",
+  "dettagli": [
+   "Vale anche per il famiglio di Lilith e Tainted Lilith."
+  ],
+  "sblocco": "Usa I - The Magician o Telepathy For Dummies quando hai già lacrime a ricerca.",
+  "sinergie": [
+   {
+    "con": [
+     "Golden Trinket",
+     "Mom's Box"
+    ],
+    "testo": "Con uno dei due le lacrime dei famigli hanno anche l'effetto di Brain Worm; con entrambi anche quello di Tape Worm."
+   },
+   {
+    "con": [
+     "The Intruder"
+    ],
+    "testo": "Vale anche per i colpi di The Intruder mentre è nella tua testa."
+   }
+  ],
+  "hash": "8f9c56fcef"
+ },
+ "t128": {
+  "nome_it": "Falange",
+  "effetto": "Quando subisci danno hai il 4% di probabilità di ottenere un cuore d'osso.",
+  "dettagli": [],
+  "sblocco": "Sconfiggi Ultra Greed con The Forgotten.",
+  "sinergie": [
+   {
+    "con": [
+     "Golden Trinket",
+     "Mom's Box"
+    ],
+    "testo": "Ogni copia aggiunge un altro 4%."
+   }
+  ],
+  "hash": "6ce85c5602"
+ },
+ "t129": {
+  "nome_it": "Spaccamascelle",
+  "effetto": "Puoi sparare un dente al posto di una lacrima, che fa 3,2 volte il tuo danno (come Tough Love).",
+  "dettagli": [],
+  "sinergie": [],
+  "hash": "cd82c3c663"
+ },
+ "t130": {
+  "nome_it": "Penna Masticata",
+  "effetto": "Puoi sparare lacrime che rallentano i nemici.",
+  "dettagli": [],
+  "sinergie": [],
+  "hash": "c31c5d08f6"
+ },
+ "t131": {
+  "nome_it": "Penny Benedetto",
+  "effetto": "Raccogliendo monete puoi trovare mezzo cuore d'anima; la probabilità dipende dal valore della moneta.",
+  "dettagli": [],
+  "sblocco": "Sconfiggi ??? con Bethany.",
+  "sinergie": [],
+  "hash": "96180157da"
+ },
+ "t132": {
+  "nome_it": "Siringa Rotta",
+  "effetto": "Entrando in una nuova stanza hai il 25% di probabilità di ottenere per quella stanza l'effetto di una siringa casuale.",
+  "dettagli": [],
+  "sinergie": [
+   {
+    "con": [
+     "Golden Trinket",
+     "Mom's Box"
+    ],
+    "testo": "Una copia porta la probabilità al 50%, altre copie al 100%."
+   }
+  ],
+  "hash": "13e42a7c0b"
+ },
+ "t133": {
+  "nome_it": "Miccia Corta",
+  "effetto": "Le tue bombe esplodono in 0,66 secondi invece di 1,5 e fanno +15 danni.",
+  "dettagli": [],
+  "sinergie": [
+   {
+    "con": [
+     "Blood Bombs"
+    ],
+    "testo": "Le bombe piazzate con la vita esplodono mentre sei ancora invulnerabile."
+   },
+   {
+    "con": [
+     "Golden Trinket",
+     "Mom's Box"
+    ],
+    "testo": "Le bombe fanno +30 danni; con entrambi +50."
+   }
+  ],
+  "hash": "b31416786c"
+ },
+ "t134": {
+  "nome_it": "Fagiolo Gigante",
+  "effetto": "Le tue scoregge (es. Butter Bean) diventano molto più grandi.",
+  "dettagli": [],
+  "sinergie": [
+   {
+    "con": [
+     "Golden Trinket",
+     "Mom's Box"
+    ],
+    "testo": "Con uno dei due le scoregge respingono; con entrambi respingono e confondono."
+   },
+   {
+    "con": [
+     "Contagion"
+    ],
+    "testo": "I nemici infetti creano nubi molto più grandi: il contagio si diffonde meglio."
+   },
+   {
+    "con": [
+     "Jupiter"
+    ],
+    "testo": "Tutte le nubi di gas diventano enormi."
+   },
+   {
+    "con": [
+     "Linger Bean"
+    ],
+    "testo": "Nubi più grandi, con molta più portata; il danno non cambia."
+   },
+   {
+    "con": [
+     "Mucormycosis"
+    ],
+    "testo": "Le esplosioni di spore contano come scoregge e diventano più grandi."
+   }
+  ],
+  "hash": "4692614c8d"
+ },
+ "t135": {
+  "nome_it": "Un Accendino",
+  "effetto": "Entrando in una nuova stanza puoi dare fuoco ai nemici.",
+  "dettagli": [
+   "La probabilità va dal 20% con fortuna base al 100% con 40 di fortuna.",
+   "Il fuoco fa il tuo danno per colpo, fino a 5 volte."
+  ],
+  "sinergie": [
+   {
+    "con": [
+     "Golden Trinket",
+     "Mom's Box"
+    ],
+    "testo": "Con fortuna base, uno dei due porta la probabilità al 33%, entrambi al 50%."
+   },
+   {
+    "con": [
+     "Tick"
+    ],
+    "testo": "Raccogliendo A Lighter ti liberi di Tick."
+   }
+  ],
+  "hash": "19c6a28829"
+ },
+ "t136": {
+  "nome_it": "Lucchetto Rotto",
+  "effetto": "Puoi aprire con le esplosioni porte e Chest che richiedono un raccoglibile, e distruggere i blocchi a chiave.",
+  "dettagli": [],
+  "sinergie": [
+   {
+    "con": [
+     "Golden Trinket",
+     "Mom's Box"
+    ],
+    "testo": "Le bombe aprono anche Challenge Room (normali e Boss), Arcade e la porta di Mega Satan."
+   },
+   {
+    "con": [
+     "Notched Axe"
+    ],
+    "testo": "L'ascia apre Chest e porte chiuse a chiave."
+   },
+   {
+    "con": [
+     "Sulfuric Acid",
+     "Terra"
+    ],
+    "testo": "Apri le porte chiuse a chiave sparandoci contro."
+   }
+  ],
+  "hash": "b5dce6042e"
+ },
+ "t137": {
+  "nome_it": "Myosotis",
+  "effetto": "Entrando in un nuovo piano, fino a 4 raccoglibili lasciati nel piano precedente compaiono nella stanza iniziale.",
+  "dettagli": [],
+  "sinergie": [
+   {
+    "con": [
+     "Golden Trinket",
+     "Mom's Box"
+    ],
+    "testo": "Ogni copia aggiunge 2 raccoglibili, fino a 8 per piano."
+   }
+  ],
+  "hash": "0d860c43f1"
+ },
+ "t138": {
+  "nome_it": "'M",
+  "effetto": "Ogni volta che usi un oggetto attivo, questo si trasforma in un altro oggetto.",
+  "dettagli": [],
+  "sblocco": "Sconfiggi Mother con Eden.",
+  "sinergie": [
+   {
+    "con": [
+     "Golden Trinket",
+     "Mom's Box"
+    ],
+    "testo": "Con uno dei due 10% di probabilità che il nuovo oggetto sia già carico; con entrambi 20%."
+   }
+  ],
+  "hash": "beba30ce86"
+ },
+ "t139": {
+  "nome_it": "Ciondolo a Lacrima",
+  "effetto": "Gli effetti delle lacrime legati alla fortuna (stati alterati, Euthanasia ecc.) si attivano più spesso, come con +4 fortuna.",
+  "dettagli": [
+   "Gli altri vantaggi della fortuna non si applicano."
+  ],
+  "sinergie": [
+   {
+    "con": [
+     "Golden Trinket",
+     "Mom's Box"
+    ],
+    "testo": "Ogni copia aggiunge altri +2 di fortuna per questo effetto."
+   }
+  ],
+  "hash": "95c16d5862"
+ },
+ "t140": {
+  "nome_it": "Mela di Sodoma",
+  "effetto": "Raccogliendo un cuore rosso hai il 50% di probabilità di consumarlo e creare ragni blu, con una scoreggia innocua.",
+  "dettagli": [
+   "Puoi raccogliere cuori anche a vita piena: in quel caso la probabilità è del 100%.",
+   "Non funziona con cuori marci, misti o di altri tipi. Può consumare cuori che ti servirebbero per curarti."
+  ],
+  "sinergie": [
+   {
+    "con": [
+     "Golden Trinket",
+     "Mom's Box"
+    ],
+    "testo": "Tutti i tipi di cuore possono diventare ragni."
+   },
+   {
+    "con": [
+     "Hypercoagulation",
+     "Soul of Magdalene",
+     "Tainted Magdalene"
+    ],
+    "testo": "Anche i cuori temporanei diventano ragni blu."
+   },
+   {
+    "con": [
+     "Options?"
+    ],
+    "testo": "Trasformare i cuori di Options? non fa sparire l'altro raccoglibile."
+   }
+  ],
+  "hash": "d874210c10"
+ },
+ "t141": {
+  "nome_it": "Ninna Nanna Dimenticata",
+  "effetto": "Raddoppia la cadenza di tiro dei tuoi famigli.",
+  "dettagli": [
+   "I famigli con colpi a carica caricano in metà tempo."
+  ],
+  "sblocco": "Fai saltare il teschio di The Siren dopo averla sconfitta.",
+  "sinergie": [],
+  "hash": "5747730227"
+ },
+ "t142": {
+  "nome_it": "La Fede di Beth",
+  "effetto": "All'inizio di ogni piano ottieni 4 fuochi fatui che ti orbitano intorno e sparano con te.",
+  "dettagli": [
+   "Sono gli stessi fuochi fatui base di Book of Virtues."
+  ],
+  "sblocco": "Completa la Boss Rush con Bethany.",
+  "sinergie": [
+   {
+    "con": [
+     "Golden Trinket",
+     "Mom's Box"
+    ],
+    "testo": "Ottieni 8 fuochi fatui insieme."
+   }
+  ],
+  "hash": "cb1caf36e2"
+ },
+ "t143": {
+  "nome_it": "Vecchio Condensatore",
+  "effetto": "Gli oggetti attivi non si ricaricano più ripulendo le stanze, ma ripulendo una stanza hai alta probabilità di trovare una Lil' Battery, oltre al premio normale.",
+  "dettagli": [],
+  "sblocco": "Uccidi 10 Battery Bum.",
+  "sinergie": [
+   {
+    "con": [
+     "Golden Trinket",
+     "Mom's Box"
+    ],
+    "testo": "La probabilità della batteria è sempre del 33%."
+   },
+   {
+    "con": [
+     "4.5 Volt"
+    ],
+    "testo": "Anche 4.5 Volt blocca la ricarica a fine stanza: nessuno svantaggio in più."
+   },
+   {
+    "con": [
+     "Dim Bulb"
+    ],
+    "testo": "Puoi tenere attiva Dim Bulb a lungo."
+   },
+   {
+    "con": [
+     "Jacob's Ladder",
+     "120 Volt"
+    ],
+    "testo": "Le scariche possono colpire più volte lo stesso nemico."
+   }
+  ],
+  "hash": "808824e8e6"
+ },
+ "t144": {
+  "nome_it": "Verme Cerebrale",
+  "effetto": "Le lacrime curvano di 90 gradi verso i nemici che stanno per mancare.",
+  "dettagli": [],
+  "sinergie": [
+   {
+    "con": [
+     "Golden Trinket",
+     "Mom's Box"
+    ],
+    "testo": "Con uno dei due 25% di lacrime perforanti, con entrambi 50%."
+   }
+  ],
+  "hash": "e9f37cc192"
+ },
+ "t145": {
+  "nome_it": "Perfezione",
+  "effetto": "+10 fortuna. Se subisci danno non causato da te, il trinket sparisce.",
+  "dettagli": [
+   "Il danno che ti fai da solo non lo distrugge."
+  ],
+  "sinergie": [
+   {
+    "con": [
+     "Blanket",
+     "Holy Card",
+     "Holy Mantle",
+     "Wooden Cross"
+    ],
+    "testo": "Perdere lo scudo non distrugge Perfection."
+   },
+   {
+    "con": [
+     "Blood Oath",
+     "Blood Rights",
+     "Dull Razor",
+     "IV Bag",
+     "Razor Blade"
+    ],
+    "testo": "Contano come danno autoinflitto: non distruggono Perfection."
+   },
+   {
+    "con": [
+     "Crooked Penny",
+     "Mom's Box"
+    ],
+    "testo": "Ogni copia dà altri +10 di fortuna; a ogni colpo se ne distrugge una sola."
+   },
+   {
+    "con": [
+     "Rock Bottom"
+    ],
+    "testo": "I +10 di fortuna restano anche cambiando trinket."
+   }
+  ],
+  "hash": "3e8fa444dd"
+ },
+ "t146": {
+  "nome_it": "La Corona del Diavolo",
+  "effetto": "Ogni Stanza del Tesoro diventa una Stanza del Tesoro del Diavolo: gli oggetti vengono dal pool della Stanza del Diavolo e si pagano con contenitori di cuore come nella Stanza del Diavolo.",
+  "dettagli": [],
+  "sblocco": "Sconfiggi Mother con Azazel.",
+  "sinergie": [
+   {
+    "con": [
+     "Coupon"
+    ],
+    "testo": "L'oggetto è gratis: una Stanza del Tesoro con oggetti del diavolo."
+   },
+   {
+    "con": [
+     "Dream Catcher"
+    ],
+    "testo": "Ti mostra l'oggetto che ci sarebbe senza il trinket, così puoi decidere se lasciarlo prima di entrare."
+   },
+   {
+    "con": [
+     "Glowing Hourglass"
+    ],
+    "testo": "Puoi vedere l'oggetto con e senza trinket e scegliere il migliore."
+   },
+   {
+    "con": [
+     "More Options"
+    ],
+    "testo": "Ogni Stanza del Tesoro del Diavolo ha due oggetti, entrambi acquistabili."
+   }
+  ],
+  "hash": "5428c30631"
+ },
+ "t147": {
+  "nome_it": "Penny Carico",
+  "effetto": "Raccogliendo monete puoi aggiungere una carica al tuo oggetto attivo.",
+  "dettagli": [
+   "La probabilità è 1/6 del valore della moneta, al massimo una carica per moneta."
+  ],
+  "sblocco": "Dona ai Battery Bum finché ti danno un oggetto, 5 volte.",
+  "sinergie": [
+   {
+    "con": [
+     "Golden Trinket",
+     "Mom's Box"
+    ],
+    "testo": "Ogni copia aggiunge una carica in più."
+   }
+  ],
+  "hash": "dd3ebb0c51"
+ },
+ "t148": {
+  "nome_it": "Collana dell'Amicizia",
+  "effetto": "I famigli che normalmente ti seguono ti orbitano invece intorno.",
+  "dettagli": [
+   "Non cambia la loro capacità di bloccare i proiettili."
+  ],
+  "sinergie": [
+   {
+    "con": [
+     "Golden Trinket",
+     "Mom's Box"
+    ],
+    "testo": "Ogni copia aumenta la velocità di rotazione."
+   },
+   {
+    "con": [
+     "Spin to Win"
+    ],
+    "testo": "Mentre Spin to Win è attivo, questi famigli fanno danno a contatto e bloccano i proiettili."
+   }
+  ],
+  "hash": "b6c28c8d83"
+ },
+ "t149": {
+  "nome_it": "Pulsante Antipanico",
+  "effetto": "Il tuo oggetto attivo si attiva da solo appena prima che tu subisca danno.",
+  "dettagli": [
+   "Usa comunque le cariche: se l'oggetto è scarico non succede niente. Gli oggetti monouso vengono consumati."
+  ],
+  "sinergie": [
+   {
+    "con": [
+     "Golden Trinket",
+     "Mom's Box"
+    ],
+    "testo": "Con uno dei due 10% di probabilità di non consumare la carica, con entrambi 20%."
+   }
+  ],
+  "hash": "e87e5e8e17"
+ },
+ "t150": {
+  "nome_it": "Chiave Blu",
+  "effetto": "Le porte che richiedono una chiave si aprono senza consumarla, ma ti portano prima in una stanza intermedia in stile ??? con alcuni nemici.",
+  "dettagli": [
+   "Le stanze blu contengono Blue Gaper, Blue Boil e/o Blue Conjoined Fatty e sono sempre lunghe.",
+   "Una volta uscito non puoi più rientrarci."
+  ],
+  "sblocco": "Sconfiggi The Beast con Tainted Cain.",
+  "sinergie": [
+   {
+    "con": [
+     "Golden Trinket",
+     "Mom's Box"
+    ],
+    "testo": "Con uno dei due le stanze blu danno premi doppi, con entrambi tripli."
+   },
+   {
+    "con": [
+     "Door Stop",
+     "Mercurius"
+    ],
+    "testo": "Puoi uscire dalla stanza blu senza combattere e la porta resta aperta."
+   }
+  ],
+  "hash": "b9650aff4b"
+ },
+ "t151": {
+  "nome_it": "Lima Piatta",
+  "effetto": "Tutte le punte si ritirano e non fanno più danno.",
+  "dettagli": [
+   "Spariscono le punte intorno alle porte delle Stanze Maledette: entri ed esci senza danno.",
+   "Vale anche per Spiked Rock, Spiked Chest, Mimic Chest e per Poky, Slide e Wall Hugger."
+  ],
+  "sinergie": [],
+  "hash": "b5e94ee69b"
+ },
+ "t152": {
+  "nome_it": "Lente del Telescopio",
+  "effetto": "La probabilità base di trovare un Planetario sale dall'1% al 10% (anche dopo averne visitato uno), e del 15% in più se non ne hai ancora visitato nessuno.",
+  "dettagli": [
+   "In tutto, appena raccolta, sembra un +24% di probabilità.",
+   "I Planetari possono comparire anche nel capitolo 4 e nel Corpse."
+  ],
+  "sblocco": "Raccogli 3 oggetti con l'etichetta 'stelle' nella stessa partita.",
+  "sinergie": [
+   {
+    "con": [
+     "Golden Trinket",
+     "Mom's Box"
+    ],
+    "testo": "Con uno dei due la probabilità base sale del 18%, con entrambi del 33%."
+   }
+  ],
+  "hash": "a17d66dd62"
+ },
+ "t153": {
+  "nome_it": "La Ciocca della Mamma",
+  "effetto": "In ogni stanza hai il 25% di probabilità di ottenere l'effetto di un oggetto passivo 'Mom' casuale.",
+  "dettagli": [],
+  "sblocco": "Sconfiggi Isaac, ???, Satan e The Lamb con Tainted Isaac.",
+  "sinergie": [
+   {
+    "con": [
+     "Golden Trinket",
+     "Mom's Box"
+    ],
+    "testo": "Una copia porta la probabilità al 50%, altre copie al 100%."
+   }
+  ],
+  "hash": "b131260cb0"
+ },
+ "t154": {
+  "nome_it": "Sacchetto dei Dadi",
+  "effetto": "Entrando in una nuova stanza hai il 50% di probabilità di ricevere un dado monouso come consumabile, valido solo in quella stanza.",
+  "dettagli": [
+   "Il dado sparisce quando esci, non puoi lasciarlo e non sostituisce i tuoi consumabili."
+  ],
+  "sblocco": "Sconfiggi Mother con Tainted Isaac.",
+  "sinergie": [
+   {
+    "con": [
+     "Golden Trinket",
+     "Mom's Box"
+    ],
+    "testo": "Ricevi un dado nel 100% dei casi."
+   },
+   {
+    "con": [
+     "Glowing Hourglass"
+    ],
+    "testo": "Il dado della stanza in cui la usi ti viene dato nella stanza nuova successiva."
+   },
+   {
+    "con": [
+     "Moving Box"
+    ],
+    "testo": "Puoi conservare oggetti e raccoglibili finché non ricevi un dado per cambiarli."
+   }
+  ],
+  "hash": "49ad7bca79"
+ },
+ "t155": {
+  "nome_it": "Corona Santa",
+  "effetto": "Nella Cathedral compaiono una Stanza del Tesoro e un Negozio.",
+  "dettagli": [],
+  "sblocco": "Sconfiggi Isaac, ???, Satan e The Lamb con Tainted Magdalene.",
+  "sinergie": [
+   {
+    "con": [
+     "Golden Trinket",
+     "Mom's Box"
+    ],
+    "testo": "Le Stanze del Tesoro della Cathedral danno una scelta tra oggetti (come More Options) e il Negozio è migliore."
+   }
+  ],
+  "hash": "5ea7150d03"
+ },
+ "t156": {
+  "nome_it": "Il Bacio della Madre",
+  "effetto": "Finché lo tieni hai un contenitore di cuore in più, pieno la prima volta che lo raccogli.",
+  "dettagli": [],
+  "sblocco": "Sconfiggi Mother con Tainted Magdalene.",
+  "sinergie": [
+   {
+    "con": [
+     "Golden Trinket",
+     "Mom's Box"
+    ],
+    "testo": "Ogni copia aggiunge un contenitore di cuore."
+   },
+   {
+    "con": [
+     "Guppy's Paw"
+    ],
+    "testo": "Il trinket viene consumato, ma tieni i cuori d'anima ottenuti."
+   },
+   {
+    "con": [
+     "Potato Peeler"
+    ],
+    "testo": "Il trinket viene consumato, ma tieni il danno e il Cube of Meat."
+   }
+  ],
+  "hash": "8dae108514"
+ },
+ "t157": {
+  "nome_it": "Carta Strappata",
+  "effetto": "Ogni 15 colpi spari una lacrima Ipecac + My Reflection con gittata altissima, che torna verso di te finché non colpisce un nemico o tocca terra ed esplode.",
+  "dettagli": [
+   "Attento: se non colpisce niente può esplodere su di te."
+  ],
+  "sblocco": "Sconfiggi Mother con Tainted Lazarus.",
+  "sinergie": [
+   {
+    "con": [
+     "Golden Trinket",
+     "Mom's Box"
+    ],
+    "testo": "Ogni copia riduce di 5 i colpi necessari, fino a un minimo di 5."
+   },
+   {
+    "con": [
+     "Pyromaniac"
+    ],
+    "testo": "Annulla lo svantaggio e ti cura se il colpo ti prende."
+   },
+   {
+    "con": [
+     "Host Hat"
+    ],
+    "testo": "Annulla del tutto lo svantaggio."
+   },
+   {
+    "con": [
+     "Fire Mind"
+    ],
+    "testo": "Nel punto dell'esplosione compare sempre un fuoco."
+   },
+   {
+    "con": [
+     "Monstro's Lung"
+    ],
+    "testo": "Il colpo Ipecac esce molto spesso: Torn Card diventa molto costante."
+   }
+  ],
+  "hash": "617f6d60bd"
+ },
+ "t158": {
+  "nome_it": "Tasca Bucata",
+  "effetto": "Quando subisci danno perdi a terra 2 raccoglibili a caso (non cuori, pillole o carte); quelli che hai in quantità maggiore cadono più spesso.",
+  "dettagli": [],
+  "sblocco": "Sconfiggi Isaac, ???, Satan e The Lamb con Tainted Lazarus.",
+  "sinergie": [
+   {
+    "con": [
+     "Golden Trinket",
+     "Mom's Box"
+    ],
+    "testo": "Ogni copia fa cadere un raccoglibile in più."
+   },
+   {
+    "con": [
+     "BOGO Bombs"
+    ],
+    "testo": "Le bombe cadute sono doppie."
+   },
+   {
+    "con": [
+     "Humbleing Bundle"
+    ],
+    "testo": "I raccoglibili caduti possono diventare doppi."
+   },
+   {
+    "con": [
+     "Keeper",
+     "Tainted Keeper"
+    ],
+    "testo": "Puoi perdere monete quando vieni colpito e così recuperare vita."
+   },
+   {
+    "con": [
+     "Scapular"
+    ],
+    "testo": "Raccoglibili infiniti a mezzo cuore, rientrando nella stanza per ricaricare il cuore d'anima."
+   }
+  ],
+  "hash": "7a0adb8fa2"
+ },
+ "t159": {
+  "nome_it": "Chiave Dorata",
+  "effetto": "Tutti i nuovi Chest diventano Locked Chest (tranne Old Chest e Mega Chest). Quando lo raccogli la prima volta ottieni una chiave.",
+  "dettagli": [
+   "I Golden Chest danno un oggetto oppure più raccoglibili, anche carte, rune, trinket, Lil' Battery e pillole."
+  ],
+  "sblocco": "Sconfiggi Isaac, ???, Satan e The Lamb con Tainted Cain.",
+  "sinergie": [
+   {
+    "con": [
+     "Golden Trinket",
+     "Mom's Box"
+    ],
+    "testo": "Ogni copia dà +10% di probabilità di un Chest come premio della stanza."
+   },
+   {
+    "con": [
+     "Paper Clip"
+    ],
+    "testo": "Apri tutti i Golden Chest senza chiavi."
+   },
+   {
+    "con": [
+     "Sharp Key"
+    ],
+    "testo": "I nemici uccisi dalle chiavi danno il contenuto dei Locked Chest: più oggetti."
+   }
+  ],
+  "hash": "c154f7a33c"
+ },
+ "t160": {
+  "nome_it": "Sacco Fortunato",
+  "effetto": "Passando al piano successivo crei un Grab Bag.",
+  "dettagli": [],
+  "sblocco": "Sconfiggi Mother con Tainted Cain.",
+  "sinergie": [
+   {
+    "con": [
+     "Found Soul"
+    ],
+    "testo": "Compare un sacchetto in più accanto a Found Soul."
+   },
+   {
+    "con": [
+     "Golden Trinket",
+     "Mom's Box"
+    ],
+    "testo": "Ogni copia aggiunge un sacchetto per piano."
+   }
+  ],
+  "hash": "7843eb3f01"
+ },
+ "t161": {
+  "nome_it": "Corona Malvagia",
+  "effetto": "In Sheol compaiono una Stanza del Tesoro e un Negozio.",
+  "dettagli": [],
+  "sblocco": "Sconfiggi Isaac, ???, Satan e The Lamb con Tainted Azazel.",
+  "sinergie": [
+   {
+    "con": [
+     "Golden Trinket",
+     "Mom's Box"
+    ],
+    "testo": "Le Stanze del Tesoro di Sheol danno una scelta tra oggetti (come More Options) e il Negozio è migliore."
+   }
+  ],
+  "hash": "42f0a43cca"
+ }
+}

@@ -1,0 +1,779 @@
+{
+ "o520": {
+  "nome_it": "Cavi per Batteria",
+  "effetto": "Ottieni una carica dell'oggetto attivo ogni 15 nemici uccisi.",
+  "dettagli": [],
+  "sblocco": "Raccogli 2 oggetti legati alle batterie in una sola partita.",
+  "sinergie": [
+   {
+    "con": [
+     "Jacob's Ladder",
+     "120 Volt"
+    ],
+    "testo": "Aumenta il numero di archi elettrici che una scintilla può generare."
+   }
+  ],
+  "hash": "10fd0bfe08"
+ },
+ "o521": {
+  "nome_it": "Buono Sconto",
+  "effetto": "Usandolo rendi gratis un oggetto casuale della stanza che costa monete o cuori. Finché lo tieni, nel Negozio un oggetto o raccoglibile casuale è sempre a metà prezzo.",
+  "dettagli": [],
+  "sblocco": "Compra qualcosa da Negozi, Stanza del Diavolo o Black Market 50 volte.",
+  "sinergie": [
+   {
+    "con": [
+     "Car Battery"
+    ],
+    "testo": "Rende gratis due oggetti a ogni uso."
+   },
+   {
+    "con": [
+     "Satanic Bible"
+    ],
+    "testo": "Il patto col diavolo nella stanza del boss diventa gratis."
+   }
+  ],
+  "hash": "ee7ead1b9e"
+ },
+ "o522": {
+  "nome_it": "Telecinesi",
+  "effetto": "Usandolo, per 3 secondi i proiettili nemici che ti arrivano vicino restano sospesi, poi vengono rilanciati indietro.",
+  "dettagli": [
+   "Finché dura l'effetto, un'onda blu respinge anche i nemici."
+  ],
+  "sblocco": "Completa il Capitolo 2 senza subire danni.",
+  "sinergie": [],
+  "hash": "e8b9ceeb60"
+ },
+ "o523": {
+  "nome_it": "Scatolone",
+  "effetto": "Se la scatola è vuota, raccoglie oggetti e raccoglibili della stanza e li conserva; se è piena, li rimette tutti nella stanza attuale.",
+  "dettagli": [
+   "Può contenere fino a 10 oggetti o raccoglibili, scelti a caso."
+  ],
+  "sblocco": "Usa Pandora's Box nella Dark Room.",
+  "sinergie": [
+   {
+    "con": [
+     "Glowing Hourglass"
+    ],
+    "testo": "Una Glowing Hourglass carica messa nella scatola può essere tirata fuori e usata per tornare indietro nel tempo."
+   }
+  ],
+  "hash": "ef8c8f9f19"
+ },
+ "o524": {
+  "nome_it": "Tecnologia Zero",
+  "effetto": "Le tue lacrime sono collegate tra loro da elettricità che danneggia i nemici.",
+  "dettagli": [
+   "L'elettricità fa il 30% del tuo danno 15 volte al secondo, cioè 4,5 volte il tuo danno al secondo.",
+   "Ogni lacrima crea un solo collegamento, e non ne crea un altro dopo averlo perso.",
+   "Le lacrime si collegano anche a quelle alleate, comprese quelle dei famigli che sparano."
+  ],
+  "sblocco": "Raccogli 2 oggetti legati alla tecnologia in una sola partita.",
+  "sinergie": [
+   {
+    "con": [
+     "Anti-Gravity"
+    ],
+    "testo": "Tutte le lacrime sospese sono collegate, creando recinti elettrici."
+   },
+   {
+    "con": [
+     "Cricket's Body",
+     "Compound Fracture",
+     "The Parasite"
+    ],
+    "testo": "Le lacrime divise sono collegate dall'elettricità."
+   },
+   {
+    "con": [
+     "Proptosis"
+    ],
+    "testo": "Triplica il danno dell'elettricità, senza penalità di gittata."
+   },
+   {
+    "con": [
+     "Sinus Infection",
+     "Nose Goblin"
+    ],
+    "testo": "Le caccole sono collegate anche se attaccate allo stesso nemico: danno enorme ai boss."
+   },
+   {
+    "con": [
+     "Tiny Planet"
+    ],
+    "testo": "Crea campi laser in movimento che ti orbitano intorno."
+   }
+  ],
+  "hash": "6e901edd3d"
+ },
+ "o525": {
+  "nome_it": "Lebbra",
+  "effetto": "Quando subisci danno ottieni un pezzo di corpo orbitante che blocca i proiettili e fa 7 danni per colpo (35 al secondo) a contatto.",
+  "dettagli": [
+   "Puoi averne al massimo tre insieme.",
+   "Ogni pezzo si distrugge dopo 30 colpi di danno o 3 proiettili bloccati.",
+   "Restano anche cambiando piano."
+  ],
+  "sblocco": "Completa il Capitolo 3 senza subire danni.",
+  "sinergie": [],
+  "hash": "c3987a289f"
+ },
+ "o526": {
+  "nome_it": "7 Sigilli",
+  "effetto": "Ottieni un famiglio Harbinger casuale che cambia ogni 10 secondi. Tutti fanno danno a contatto e, se non ne hai, creano locuste a tema.",
+  "dettagli": [
+   "Famine vaga per la stanza, lascia una scia nera rallentante e crea locuste gialle.",
+   "Pestilence vaga per la stanza e lascia una scia verde che fa danno.",
+   "War insegue i nemici, è più veloce degli altri e crea locuste rosse ogni 5 secondi.",
+   "Death insegue i nemici e crea ogni 3 secondi locuste nere che fanno il quadruplo del tuo danno."
+  ],
+  "sblocco": "Sconfiggi tutti e 5 gli Harbinger.",
+  "sinergie": [
+   {
+    "con": [
+     "BFFS!"
+    ],
+    "testo": "Gli Harbinger sono più grandi e fanno il doppio del danno a contatto; le locuste non cambiano."
+   },
+   {
+    "con": [
+     "Box of Friends"
+    ],
+    "testo": "Crea un altro Harbinger casuale, che può essere diverso."
+   },
+   {
+    "con": [
+     "Brimstone Bombs"
+    ],
+    "testo": "Le locuste di War, colpito un nemico, sparano quattro raggi Brimstone a croce."
+   },
+   {
+    "con": [
+     "Glitter Bombs"
+    ],
+    "testo": "Le esplosioni delle locuste possono creare raccoglibili o trinket."
+   },
+   {
+    "con": [
+     "Hive Mind"
+    ],
+    "testo": "Le locuste sono più grandi e fanno il doppio del danno."
+   }
+  ],
+  "hash": "754ba50d90"
+ },
+ "o527": {
+  "nome_it": "Mr. ME!",
+  "effetto": "Usandolo evochi un fantasma e un mirino blu che puoi muovere; dopo qualche secondo il fantasma agisce su ciò che il mirino indica.",
+  "dettagli": [
+   "Oggetti, raccoglibili, trinket e forzieri normali: te li porta.",
+   "Forzieri chiusi a chiave, eterni o con bomba: li apre gratis.",
+   "Piastre a pressione: le preme (anche il pulsante di pausa delle ondate in Greed Mode).",
+   "Nemici: li attacca finché non muoiono, facendo 3 danni per colpo."
+  ],
+  "sblocco": "Apri 20 forzieri chiusi a chiave.",
+  "sinergie": [],
+  "hash": "f133daf450"
+ },
+ "o528": {
+  "nome_it": "Prisma Angelico",
+  "effetto": "Ottieni un prisma che ti orbita intorno a grande distanza; le lacrime che lo attraversano si dividono in quattro lacrime colorate.",
+  "dettagli": [],
+  "sblocco": "Sconfiggi un Angelo 10 volte.",
+  "sinergie": [
+   {
+    "con": [
+     "Duct Tape"
+    ],
+    "testo": "Tenendo il prisma fermo aumenti molto il danno in quella direzione."
+   },
+   {
+    "con": [
+     "Immaculate Heart"
+    ],
+    "testo": "Le lacrime spettrali extra orbitano come il prisma, quindi si dividono facilmente."
+   },
+   {
+    "con": [
+     "Jacob's Ladder"
+    ],
+    "testo": "Tutte le lacrime divise sono elettrificate e anche gli archi elettrici si dividono."
+   },
+   {
+    "con": [
+     "The Ludovico Technique"
+    ],
+    "testo": "Mentre tocca il prisma, la lacrima spara 4 lacrime extra nelle quattro direzioni alla tua cadenza."
+   },
+   {
+    "con": [
+     "Tractor Beam"
+    ],
+    "testo": "Le lacrime si dividono ma restano sovrapposte lungo il raggio, quadruplicando di fatto il danno."
+   }
+  ],
+  "hash": "8bdd38a523"
+ },
+ "o529": {
+  "nome_it": "Pop!",
+  "effetto": "Le tue lacrime diventano bulbi oculari che rimbalzano tra loro. Non hanno limite di gittata: spariscono quando si fermano o colpiscono un nemico o un ostacolo.",
+  "dettagli": [
+   "Dopo 8 rimbalzi tra loro cominciano a cadere a terra."
+  ],
+  "sblocco": "Completa il Capitolo 4 senza subire danni.",
+  "sinergie": [
+   {
+    "con": [
+     "Continuum"
+    ],
+    "testo": "Le lacrime si urtano e accelerano attraversando la stanza."
+   },
+   {
+    "con": [
+     "Godhead"
+    ],
+    "testo": "Le lacrime ottengono un alone che fa danno."
+   },
+   {
+    "con": [
+     "My Reflection"
+    ],
+    "testo": "Le lacrime ti girano continuamente intorno e riempiono la stanza in fretta."
+   },
+   {
+    "con": [
+     "Rubber Cement"
+    ],
+    "testo": "Le lacrime non spariscono colpendo nemici e oggetti, quindi restano molto più a lungo."
+   },
+   {
+    "con": [
+     "Tech.5",
+     "Technology",
+     "Technology 2"
+    ],
+    "testo": "Il laser diventa molto corto e alla sua fine compare un bulbo oculare a ogni colpo."
+   }
+  ],
+  "hash": "b7663aa5cb"
+ },
+ "o530": {
+  "nome_it": "La Lista della Morte",
+  "effetto": "Entrando in una stanza compare un teschio sopra un nemico; se uccidi tutti i nemici nell'ordine in cui vengono segnati ottieni un premio casuale (raccoglibile o aumento di statistica).",
+  "dettagli": [
+   "Il nemico segnato ha un'ombra più grande.",
+   "Se uccidi un nemico non segnato il teschio sparisce e in quella stanza non ottieni bonus."
+  ],
+  "sblocco": "Fai 25 patti col diavolo.",
+  "sinergie": [
+   {
+    "con": [
+     "Door Stop"
+    ],
+    "testo": "Se hai fallito ma non hai ripulito la stanza, uscendo e rientrando la lista ricomincia."
+   },
+   {
+    "con": [
+     "E. Coli",
+     "Flush!"
+    ],
+    "testo": "I nemici trasformati in cacca non interrompono la lista."
+   },
+   {
+    "con": [
+     "Eraser"
+    ],
+    "testo": "I nemici cancellati non interrompono la lista, così è più facile completarla."
+   }
+  ],
+  "hash": "45a2beac09"
+ },
+ "o531": {
+  "nome_it": "Emolacria",
+  "effetto": "Le tue lacrime diventano grosse lacrime di sangue lanciate ad arco che, toccando pavimento, ostacoli o nemici, esplodono in lacrime più piccole in tutte le direzioni. La cadenza cala molto.",
+  "dettagli": [
+   "Le lacrime sparse sono da 6 a 11 e fanno a caso dal 50% all'83,33% del danno della lacrima principale (in media il 66%).",
+   "Ritardo tra le lacrime: ×2 + 11.",
+   "+1 danno e moltiplicatore di danno ×1,5; gittata ×0,8.",
+   "La lacrima principale è circa 1,71 volte più grande."
+  ],
+  "sblocco": "Ottieni Blood Clot 10 volte.",
+  "sinergie": [
+   {
+    "con": [
+     "Bob's Rotten Head"
+    ],
+    "testo": "Quando la testa atterra spara lacrime."
+   },
+   {
+    "con": [
+     "Lead Pencil"
+    ],
+    "testo": "Spari 12 lacrime di Haemolacria, che esplodono tutte."
+   },
+   {
+    "con": [
+     "Mom's Knife"
+    ],
+    "testo": "Le lacrime di Haemolacria partono mentre carichi il coltello."
+   },
+   {
+    "con": [
+     "Monstro's Lung"
+    ],
+    "testo": "Ha la precedenza Monstro's Lung: cadenza più bassa, spari 8 lacrime di Haemolacria che esplodono tutte."
+   },
+   {
+    "con": [
+     "Technology"
+    ],
+    "testo": "Ha la precedenza Haemolacria: le lacrime ad arco, esplodendo, sparano laser di Technology che fanno il 100% del tuo danno."
+   }
+  ],
+  "hash": "92a3a5a92e"
+ },
+ "o533": {
+  "nome_it": "Trisagion",
+  "effetto": "Le lacrime diventano lampi di luce bianca perforanti: fanno meno danno, ma colpiscono più volte lo stesso nemico.",
+  "dettagli": [
+   "Ogni lampo fa il 33% del danno normale, ma può colpire ogni nemico fino a 15 volte al secondo.",
+   "I lampi si rimpiccioliscono finché spariscono."
+  ],
+  "sblocco": "Prendi 25 oggetti delle Stanze dell'Angelo.",
+  "sinergie": [
+   {
+    "con": [
+     "Chocolate Milk"
+    ],
+    "testo": "I lampi caricati al massimo fanno 4 volte più danno, superando il tuo danno normale."
+   },
+   {
+    "con": [
+     "Euthanasia",
+     "Explosivo",
+     "Head of the Keeper",
+     "Holy Light",
+     "Nose Goblin",
+     "Sinus Infection"
+    ],
+    "testo": "Gli effetti possono attivarsi a ogni colpo di danno, anche molto di seguito."
+   },
+   {
+    "con": [
+     "Guppy"
+    ],
+    "testo": "Colpendo più volte crea molte mosche per ogni lacrima: fortissimo."
+   },
+   {
+    "con": [
+     "The Ludovico Technique"
+    ],
+    "testo": "Il raggio diventa controllabile: danno ridotto ma con frequenza altissima."
+   },
+   {
+    "con": [
+     "Proptosis"
+    ],
+    "testo": "I lampi fanno 2 volte il tuo danno invece di 0,33 volte."
+   }
+  ],
+  "hash": "a2aff69ac1"
+ },
+ "o534": {
+  "nome_it": "Zaino",
+  "effetto": "Puoi tenere due oggetti attivi.",
+  "dettagli": [
+   "Li scambi con CTRL su PC, R2 su PS4, RT su Xbox One o ZR su Switch."
+  ],
+  "sblocco": "Entra in 6 Negozi in una partita.",
+  "sinergie": [
+   {
+    "con": [
+     "Best Friend",
+     "Mr. Boom",
+     "Remote Detonator"
+    ],
+    "testo": "Le bombe degli oggetti attivi si fanno esplodere con Remote Detonator."
+   },
+   {
+    "con": [
+     "Blood Rights",
+     "Razor Blade",
+     "Habit"
+    ],
+    "testo": "Il danno dell'oggetto dà una carica all'altro oggetto attivo."
+   },
+   {
+    "con": [
+     "Converter",
+     "Guppy's Paw"
+    ],
+    "testo": "Converter trasforma un cuore d'anima in 1 cuore rosso e Guppy's Paw 1 cuore rosso in 3 cuori d'anima: in pratica guadagni cuori."
+   },
+   {
+    "con": [
+     "Kamikaze!"
+    ],
+    "testo": "Scambiando oggetto azzeri l'attesa prima di poter riusare Kamikaze!."
+   },
+   {
+    "con": [
+     "A Pony",
+     "White Pony"
+    ],
+    "testo": "Continuano a darti volo e bonus di velocità anche nello spazio secondario."
+   }
+  ],
+  "hash": "16a84bf7d7"
+ },
+ "o535": {
+  "nome_it": "Coperta",
+  "effetto": "Recuperi un cuore rosso e ottieni un cuore d'anima. Entrando nella stanza del boss ottieni uno scudo che blocca un colpo.",
+  "dettagli": [
+   "Se non usi lo scudo, sparisce quando esci dalla stanza."
+  ],
+  "sblocco": "Dormi in 10 letti.",
+  "sinergie": [],
+  "hash": "1e1aec5f0c"
+ },
+ "o536": {
+  "nome_it": "Altare Sacrificale",
+  "effetto": "Usandolo sacrifichi fino a due famigli scelti a caso e ottieni un oggetto su piedistallo per ognuno.",
+  "dettagli": [
+   "Mosche blu, ragni blu, locuste, Clot, Dip e Minisaac diventano 1 penny ciascuno.",
+   "I fuochi fatui diventano mezzi cuori rossi; i fuochi fatui degli oggetti diventano mezzi cuori d'anima.",
+   "Tra i premi possibili ci sono 7 Seals, Abaddon, Athame e Betrayal; se li hai già tutti ottieni Pentagram.",
+   "Se non hai nessun famiglio non fa nulla e non si consuma."
+  ],
+  "sblocco": "Fai 50 patti col diavolo.",
+  "sinergie": [
+   {
+    "con": [
+     "Brown Nugget"
+    ],
+    "testo": "Le torrette contano come mosche blu e diventano penny."
+   },
+   {
+    "con": [
+     "Cambion Conception",
+     "Immaculate Conception"
+    ],
+    "testo": "Puoi sacrificare i loro famigli senza consumare l'altare, e i famigli ricompaiono entrando in una stanza."
+   },
+   {
+    "con": [
+     "Guardian Angel",
+     "Seraphim",
+     "Sworn Protector"
+    ],
+    "testo": "Compaiono anche 2 cuori neri."
+   },
+   {
+    "con": [
+     "Plum Flute"
+    ],
+    "testo": "Usando prima Plum Flute, l'altare toglie la Baby Plum evocata e crea un oggetto."
+   }
+  ],
+  "hash": "54a2b43362"
+ },
+ "o537": {
+  "nome_it": "Piccolo Spewer",
+  "effetto": "Lascia a terra una pillola casuale. Ottieni un piccolo Spewer che si carica e sputa vari tipi di scia; quando usi una pillola cambia tipo.",
+  "dettagli": [
+   "Verde: una linea che fa 0,4 danni per colpo (12 al secondo).",
+   "Nera: una lunga linea rallentante.",
+   "Rossa: una linea breve che fa danno, con una pozza più grande alla fine che dura di più.",
+   "Gialla: un cono corto che si allarga e fa più danno quanto più va lontano."
+  ],
+  "sblocco": "Muori per la tua stessa esplosione da una lacrima esplosiva e velenosa (Ipecac, Bob's Rotten Head, Fire Mind / Explosivo + Scorpio, o una pillola Horf!).",
+  "sinergie": [],
+  "hash": "d35d5c1b36"
+ },
+ "o538": {
+  "nome_it": "Biglie",
+  "effetto": "Lascia a terra 3 trinket casuali. Quando subisci danno hai il 10% di probabilità di ingoiare il trinket che tieni, ottenendo il suo effetto per sempre (come Smelter).",
+  "dettagli": [],
+  "sblocco": "Usa 5 pillole Gulp! in una partita.",
+  "sinergie": [
+   {
+    "con": [
+     "Glyph of Balance"
+    ],
+    "testo": "Un trinket può comparire a ogni premio di fine stanza quando le altre condizioni non sono soddisfatte."
+   },
+   {
+    "con": [
+     "Tainted Eden"
+    ],
+    "testo": "I trinket assorbiti non vengono cambiati dall'effetto di Tainted Eden."
+   },
+   {
+    "con": [
+     "Tainted Isaac"
+    ],
+    "testo": "I trinket assorbiti non occupano spazi oggetto."
+   }
+  ],
+  "hash": "01eaa12887"
+ },
+ "o539": {
+  "nome_it": "Uovo Misterioso",
+  "effetto": "Ottieni un uovo che, quando subisci danno, si schiude in un mostro amico casuale.",
+  "dettagli": [
+   "L'uovo ricompare quando entri in un'altra stanza.",
+   "Più stanze ripulisci di fila senza subire danni, più il mostro è forte."
+  ],
+  "sblocco": "Crea tre nemici ammaliati nella stessa stanza.",
+  "sinergie": [
+   {
+    "con": [
+     "BFFS!"
+    ],
+    "testo": "L'uovo è più grande e i mostri sono varianti Champion."
+   }
+  ],
+  "hash": "2b55bb8af6"
+ },
+ "o540": {
+  "nome_it": "Sasso Piatto",
+  "effetto": "Le tue lacrime rimbalzano sul pavimento; a ogni rimbalzo creano uno schizzo che fa il 25% del danno delle tue lacrime ai nemici vicini.",
+  "dettagli": [],
+  "sblocco": "Ottieni Rubber Cement 5 volte.",
+  "sinergie": [
+   {
+    "con": [
+     "Cricket's Body",
+     "Haemolacria",
+     "The Parasite"
+    ],
+    "testo": "Le lacrime liberano lacrime più piccole a ogni rimbalzo."
+   },
+   {
+    "con": [
+     "Dr. Fetus"
+    ],
+    "testo": "Le bombe rimbalzano e fanno danno ai nemici vicini a ogni rimbalzo."
+   },
+   {
+    "con": [
+     "Ipecac"
+    ],
+    "testo": "Il colpo esplosivo rimbalza, avvelenando e facendo molto danno a ogni rimbalzo."
+   },
+   {
+    "con": [
+     "Mom's Knife"
+    ],
+    "testo": "Il coltello rimbalza mentre si allontana; ogni rimbalzo fa uno schizzo con il danno delle tue lacrime."
+   },
+   {
+    "con": [
+     "Mysterious Liquid"
+    ],
+    "testo": "Le lacrime lasciano una pozza a ogni rimbalzo."
+   }
+  ],
+  "hash": "720ad68f09"
+ },
+ "o541": {
+  "nome_it": "Midollo",
+  "effetto": "Ottieni un cuore d'osso e lasci a terra tre cuori rossi.",
+  "dettagli": [],
+  "sblocco": "Sconfiggi Mom's Heart o It Lives! in modalità Difficile con The Forgotten.",
+  "sinergie": [],
+  "hash": "b68cd79193"
+ },
+ "o542": {
+  "nome_it": "Costola Lussata",
+  "effetto": "Ottieni un osso che ti gira intorno e riflette i proiettili nemici.",
+  "dettagli": [
+   "I proiettili riflessi fanno 6 danni se ti avrebbero tolto mezzo cuore, 7 se un cuore intero, e non prendono gli effetti delle tue lacrime.",
+   "Non fa danno a contatto, ma uccide le stesse mosche dei famigli di Pretty Fly."
+  ],
+  "sblocco": "Sconfiggi Isaac con The Forgotten.",
+  "sinergie": [],
+  "hash": "1d3aa96a69"
+ },
+ "o543": {
+  "nome_it": "Terra Consacrata",
+  "effetto": "Ottieni una cacchina bianca che, quando subisci danno, diventa una White Poop: stando nel suo alone hai più cadenza, +20% danno, lacrime a ricerca e il 50% di probabilità di ignorare il danno.",
+  "dettagli": [
+   "La cacca bianca resiste come una Golden Poop.",
+   "Non si attiva se il danno viene annullato, per esempio da Holy Mantle.",
+   "Il famiglio ricompare quando esci dalla stanza.",
+   "Conta per la trasformazione Oh Crap."
+  ],
+  "sblocco": "Sconfiggi Hush con The Forgotten.",
+  "sinergie": [
+   {
+    "con": [
+     "A Card Against Humanity"
+    ],
+    "testo": "Le cacche create hanno il 33% di probabilità di essere bianche."
+   },
+   {
+    "con": [
+     "Dirty Mind"
+    ],
+    "testo": "Distruggendo la White Poop crei Dip bianchi amici con un piccolo alone."
+   },
+   {
+    "con": [
+     "Everything Jar"
+    ],
+    "testo": "La prima carica crea sempre una cacca bianca."
+   },
+   {
+    "con": [
+     "The Poop"
+    ],
+    "testo": "The Poop crea sempre una cacca bianca."
+   },
+   {
+    "con": [
+     "Rock Bottom"
+    ],
+    "testo": "Tieni gli aumenti di statistiche anche fuori dall'alone, ma non le lacrime a ricerca."
+   }
+  ],
+  "hash": "a835e7b67c"
+ },
+ "o544": {
+  "nome_it": "Costola Appuntita",
+  "effetto": "Ottieni un osso che punta dove spari e va avanti e indietro, facendo a contatto il danno delle tue lacrime 6 volte al secondo.",
+  "dettagli": [
+   "Se ti muovi nella direzione in cui punta, il danno aumenta in base alla tua velocità, fino al doppio.",
+   "Danneggia anche cacche e fuochi."
+  ],
+  "sblocco": "Sconfiggi Satan con The Forgotten.",
+  "sinergie": [
+   {
+    "con": [
+     "Proptosis"
+    ],
+    "testo": "Triplica il danno a contatto, senza penalità di gittata."
+   },
+   {
+    "con": [
+     "Spin to Win"
+    ],
+    "testo": "Potendo andare oltre la velocità massima, il bonus di danno può superare il 100%."
+   },
+   {
+    "con": [
+     "Spirit Sword"
+    ],
+    "testo": "Nell'attacco rotante l'osso gira insieme alla spada."
+   }
+  ],
+  "hash": "5a0c1506d4"
+ },
+ "o545": {
+  "nome_it": "Il Libro dei Morti",
+  "effetto": "Usandolo, per ogni nemico già ucciso nella stanza (massimo 8) ottieni un osso orbitante (80%) o un mostro d'osso amico (20%).",
+  "dettagli": [
+   "Conta per la trasformazione Bookworm."
+  ],
+  "sblocco": "Sconfiggi Delirium con The Forgotten.",
+  "sinergie": [
+   {
+    "con": [
+     "Car Battery"
+    ],
+    "testo": "Più probabilità di ossa o mostri amici, fino a 16 per uso."
+   }
+  ],
+  "hash": "47ce5f98bf"
+ },
+ "o546": {
+  "nome_it": "L'Anello di Papà",
+  "effetto": "Hai intorno un anello di luce che pietrifica i nemici che lo toccano.",
+  "dettagli": [
+   "I nemici normali restano pietrificati finché sono nell'anello; i boss ricevono una pietrificazione normale che continua anche fuori."
+  ],
+  "sblocco": "Sconfiggi Ultra Greedier con The Forgotten.",
+  "sinergie": [],
+  "hash": "d56d050f4a"
+ },
+ "o547": {
+  "nome_it": "Carte del Divorzio",
+  "effetto": "Ottieni un cuore d'osso e +0,7 cadenza. Lascia a terra Mysterious Paper, se è sbloccato e non l'hai già trovato in questa partita.",
+  "dettagli": [],
+  "sblocco": "Completa Boss Rush con The Forgotten.",
+  "sinergie": [],
+  "hash": "0a41a2f514"
+ },
+ "o548": {
+  "nome_it": "Mascella",
+  "effetto": "Ottieni un osso che, quando spari, attraversa la stanza nella direzione della prima lacrima e torna da te dopo aver toccato un muro, facendo 7 danni fissi ai nemici.",
+  "dettagli": [
+   "Attraversa e uccide alcune mosche, ma rimbalza subito sugli altri nemici.",
+   "Passa attraverso gli ostacoli e raccoglie i raccoglibili come The Boomerang.",
+   "Blocca i proiettili nemici, sia fermo sia lanciato."
+  ],
+  "sblocco": "Sconfiggi ??? con The Forgotten.",
+  "sinergie": [
+   {
+    "con": [
+     "BFFS!"
+    ],
+    "testo": "L'osso è più grande e fa 14 danni fissi."
+   },
+   {
+    "con": [
+     "King Baby"
+    ],
+    "testo": "Dopo il lancio torna da te e poi ricompare dietro King Baby."
+   }
+  ],
+  "hash": "146e76d528"
+ },
+ "o549": {
+  "nome_it": "Ossa Fragili",
+  "effetto": "Ottieni 6 cuori d'osso vuoti e perdi tutti i cuori rossi. Quando perdi un cuore d'osso spari un anello di 8 ossa e ottieni +0,4 cadenza permanente.",
+  "dettagli": [
+   "I cuori d'osso che avevi restano, ma si svuotano.",
+   "Vale per tutti i cuori d'osso, anche quelli presi altrove; il bonus di cadenza può superare il limite massimo.",
+   "Ogni osso fa il doppio del tuo danno più 22; le ossa divise fanno la metà."
+  ],
+  "sblocco": "Sconfiggi The Lamb con The Forgotten.",
+  "sinergie": [
+   {
+    "con": [
+     "Empty Vessel"
+    ],
+    "testo": "I cuori d'osso vuoti attivano l'effetto di Empty Vessel."
+   }
+  ],
+  "hash": "d97b5aabb7"
+ },
+ "o550": {
+  "nome_it": "Pala Rotta 1",
+  "effetto": "Finché la tieni, Mom cerca continuamente di calpestarti; usandola la fermi per la stanza o l'ondata attuale. È uno dei due pezzi di Mom's Shovel.",
+  "dettagli": [],
+  "sinergie": [],
+  "hash": "6cf9e521c1"
+ },
+ "o551": {
+  "nome_it": "Pala Rotta 2",
+  "effetto": "È uno dei due pezzi di Mom's Shovel. Da solo non ha effetto.",
+  "dettagli": [],
+  "sinergie": [],
+  "hash": "973257725a"
+ },
+ "o552": {
+  "nome_it": "La Pala della Mamma",
+  "effetto": "Usandola crei una botola verso il piano successivo o un Crawl Space, come We Need To Go Deeper!.",
+  "dettagli": [
+   "Usata sulla terra smossa nelle Grave Room della Dark Room sblocca The Forgotten.",
+   "Dopo aver sbloccato The Forgotten, scavando nella terra smossa trovi un forziere casuale.",
+   "Conta per la trasformazione Yes Mother?."
+  ],
+  "sinergie": [],
+  "hash": "02b50de5ee"
+ }
+}

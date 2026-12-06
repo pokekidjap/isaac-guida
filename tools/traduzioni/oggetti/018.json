@@ -1,0 +1,859 @@
+{
+ "o553": {
+  "nome_it": "Mucormicosi",
+  "effetto": "Hai il 25% di probabilità di sparare una spora che si attacca ai nemici: dopo 2,5 secondi esplode, fa 5 danni, avvelena i nemici vicini e spara altre quattro spore a croce.",
+  "dettagli": [
+   "La probabilità non dipende dalla fortuna.",
+   "Le spore nate dall'esplosione sono a ricerca.",
+   "Le spore non ti fanno danno.",
+   "Conta per la trasformazione Fun Guy."
+  ],
+  "sinergie": [
+   {
+    "con": [
+     "Bird's Eye",
+     "Ghost Pepper",
+     "Gigante Bean"
+    ],
+    "testo": "Le esplosioni delle spore contano come scorregge, quindi possono creare fiamme."
+   },
+   {
+    "con": [
+     "C Section"
+    ],
+    "testo": "Alcuni feti si attaccano ai nemici, si gonfiano e scoppiano."
+   },
+   {
+    "con": [
+     "Godhead"
+    ],
+    "testo": "L'alone di Godhead si allarga mentre la spora cresce sul nemico."
+   },
+   {
+    "con": [
+     "Lodestone"
+    ],
+    "testo": "I nemici magnetizzati attirano gli altri, così le spore si diffondono molto di più."
+   },
+   {
+    "con": [
+     "My Reflection"
+    ],
+    "testo": "Le piccole spore dell'esplosione seguono l'effetto di My Reflection."
+   }
+  ],
+  "hash": "bcfc09d32e"
+ },
+ "o554": {
+  "nome_it": "2Spooky",
+  "effetto": "I nemici vicini a te vengono spaventati. +0,5 cadenza e +0,2 velocità del tiro.",
+  "dettagli": [],
+  "sinergie": [],
+  "hash": "7230f55aad"
+ },
+ "o555": {
+  "nome_it": "Rasoio d'Oro",
+  "effetto": "Usandolo spendi 5 penny e ottieni +1,2 danno per la stanza attuale. La prima volta che lo raccogli ricevi 5 penny.",
+  "dettagli": [
+   "L'effetto si accumula.",
+   "Se hai meno di 5 monete non succede nulla."
+  ],
+  "sblocco": "In una sola partita arriva a 99 monete, poi spendile tutte.",
+  "sinergie": [
+   {
+    "con": [
+     "Deep Pockets"
+    ],
+    "testo": "Potendo tenere più monete, puoi usarlo molte più volte."
+   },
+   {
+    "con": [
+     "Rock Bottom"
+    ],
+    "testo": "Il bonus di danno più alto raggiunto in una stanza resta per sempre."
+   }
+  ],
+  "hash": "2974fde574"
+ },
+ "o556": {
+  "nome_it": "Zolfo",
+  "effetto": "Usandolo diventi un demone e ottieni l'effetto di Brimstone per la stanza attuale.",
+  "dettagli": [
+   "Se l'hai già usato nella stanza, ottieni invece moltiplicatore di danno ×1,2, +1 danno e un raggio più grande.",
+   "Conta per la trasformazione Leviathan."
+  ],
+  "sinergie": [
+   {
+    "con": [
+     "Brimstone",
+     "Car Battery"
+    ],
+    "testo": "Si attiva due volte: bonus di danno extra e raggio più largo."
+   }
+  ],
+  "hash": "c9f0fcd9df"
+ },
+ "o557": {
+  "nome_it": "Biscotto della Fortuna",
+  "effetto": "Usandolo ottieni una frase della fortuna, un cuore d'anima, una carta, una runa o un trinket, come con una Fortune Telling Machine. Quasi sempre esce la frase della fortuna.",
+  "dettagli": [],
+  "sinergie": [],
+  "hash": "873d2c436b"
+ },
+ "o558": {
+  "nome_it": "Occhio Dolente",
+  "effetto": "Quando spari hai una probabilità di sparare 1-3 lacrime extra in direzioni casuali.",
+  "dettagli": [
+   "La probabilità non dipende dalla fortuna."
+  ],
+  "sinergie": [
+   {
+    "con": [
+     "Brimstone"
+    ],
+    "testo": "Puoi sparare 1-3 raggi Brimstone extra in direzioni casuali."
+   },
+   {
+    "con": [
+     "Epic Fetus"
+    ],
+    "testo": "Compaiono altri mirini che girano intorno al punto in cui miri."
+   },
+   {
+    "con": [
+     "Monstro's Lung"
+    ],
+    "testo": "Puoi sparare 1-3 raffiche extra in direzioni casuali."
+   },
+   {
+    "con": [
+     "Technology"
+    ],
+    "testo": "Puoi sparare 1-3 laser extra in direzioni casuali."
+   },
+   {
+    "con": [
+     "Tiny Planet"
+    ],
+    "testo": "Le lacrime extra orbitano come le altre, aumentando parecchio il danno."
+   }
+  ],
+  "hash": "ee8fd657f7"
+ },
+ "o559": {
+  "nome_it": "120 Volt",
+  "effetto": "Colpisci ripetutamente con scariche elettriche i nemici vicini a te.",
+  "dettagli": [
+   "Fino a cinque scariche al secondo, ognuna fa 0,75 volte il tuo danno.",
+   "Ogni scarica può colpire fino a 4 nemici vicini tra loro.",
+   "Il raggio d'azione è di circa due caselle: puoi colpire un nemico anche dall'altra parte di una roccia."
+  ],
+  "sinergie": [
+   {
+    "con": [
+     "Camo Undies"
+    ],
+    "testo": "I nemici non ti prendono di mira, quindi puoi stare loro vicino e colpirli in sicurezza (non vale con i boss)."
+   },
+   {
+    "con": [
+     "Isaac's Heart"
+    ],
+    "testo": "Il tuo corpo non subisce danno, quindi avvicinarti ai nemici è molto più sicuro."
+   },
+   {
+    "con": [
+     "Pause"
+    ],
+    "testo": "Le scariche non interrompono la pausa: puoi stare vicino ai boss e ucciderli facilmente."
+   },
+   {
+    "con": [
+     "Tainted Forgotten"
+    ],
+    "testo": "Le scariche partono da Tainted Forgotten, così Tainted Soul colpisce da lontano."
+   }
+  ],
+  "hash": "7477112c15"
+ },
+ "o560": {
+  "nome_it": "Fa Male",
+  "effetto": "Quando subisci danno spari un anello di 10 lacrime e ottieni più cadenza per la stanza; per il resto della stanza le tue lacrime lasciano pozze rosse dove cadono.",
+  "dettagli": [
+   "Il primo colpo dà +1,2 lacrime al secondo, ogni colpo successivo nella stessa stanza +0,4; può superare il limite massimo.",
+   "Ogni lacrima dell'anello fa 10 danni e non usa i tuoi effetti delle lacrime."
+  ],
+  "sinergie": [],
+  "hash": "8849560af5"
+ },
+ "o561": {
+  "nome_it": "Latte di Mandorla",
+  "effetto": "Cadenza quadruplicata, ma danno ×0,3. Ogni lacrima ottiene un effetto casuale che cambia il suo movimento.",
+  "dettagli": [
+   "Le lacrime sono più piccole (-0,16 dimensione).",
+   "Gli effetti possibili sono quelli di Flat Worm, Pulse Worm, Wiggle Worm, Hook Worm, Ring Worm, Whip Worm, Lazy Worm, Tape Worm, Ouroboros Worm, Brain Worm, Rubber Cement, My Reflection o Tiny Planet; alcune lacrime ne hanno più di uno.",
+   "Prendono solo movimento, velocità del tiro, gittata ed effetto spettrale, non i cambi di danno."
+  ],
+  "sinergie": [
+   {
+    "con": [
+     "Brimstone",
+     "Azazel",
+     "Tainted Azazel"
+    ],
+    "testo": "Il raggio spara di continuo finché tieni premuto e puoi puntarlo in qualsiasi direzione."
+   },
+   {
+    "con": [
+     "Chocolate Milk",
+     "Cursed Eye",
+     "Monstro's Lung",
+     "Tech X"
+    ],
+    "testo": "Spari automaticamente appena la carica è piena."
+   },
+   {
+    "con": [
+     "Tractor Beam"
+    ],
+    "testo": "Tutte le lacrime viaggiano lungo il raggio: più precisione e più danno."
+   }
+  ],
+  "hash": "f00320e08c"
+ },
+ "o563": {
+  "nome_it": "Bombe di Nancy",
+  "effetto": "+5 bombe. Ogni bomba ottiene da 1 a 4 effetti casuali di altre bombe speciali (di solito 1).",
+  "dettagli": [
+   "Oltre ai normali oggetti per bombe possono uscire anche Bob's Bladder, Strange Attractor e Golden Bombs (ma le bombe non diventano gratis)."
+  ],
+  "sinergie": [],
+  "hash": "09f6a0090c"
+ },
+ "o564": {
+  "nome_it": "Saponetta",
+  "effetto": "+0,5 cadenza e +0,2 velocità del tiro.",
+  "dettagli": [],
+  "sinergie": [],
+  "hash": "4a2af7ef05"
+ },
+ "o565": {
+  "nome_it": "Cucciolo di Sangue",
+  "effetto": "Ottieni un cagnolino che insegue i nemici vicini e fa 2 danni per colpo. Dopo 15 uccisioni si arrabbia: diventa più forte ma cerca di attaccare anche te.",
+  "dettagli": [
+   "Arrabbiato fa 7,5 danni per colpo, carica i nemici in linea retta, lascia mezzo cuore rosso ogni 10 uccisioni e ti toglie mezzo cuore se ti tocca.",
+   "Dopo altre 25 uccisioni (40 in tutto) diventa enorme: 15 danni per colpo, distrugge gli ostacoli quando carica, lascia un cuore rosso ogni 10 uccisioni e ti toglie un cuore intero.",
+   "Facendogli abbastanza danno torna normale.",
+   "Ogni boss ucciso da lui vale come 4 nemici."
+  ],
+  "sblocco": "Sconfiggi Mother con Lilith.",
+  "sinergie": [],
+  "hash": "0309e89067"
+ },
+ "o566": {
+  "nome_it": "Acchiappasogni",
+  "effetto": "Nel passaggio tra i piani, l'incubo ti mostra l'oggetto della Stanza del Tesoro e il boss del piano successivo. Entrando in un nuovo piano ottieni mezzo cuore d'anima.",
+  "dettagli": [
+   "Rivela anche gli oggetti nascosti da Curse of the Blind e il secondo oggetto nascosto dei piani alternativi (Downpour ecc.).",
+   "Il mezzo cuore d'anima arriva anche in ogni piano dell'Ascent."
+  ],
+  "sinergie": [
+   {
+    "con": [
+     "Book of Revelations"
+    ],
+    "testo": "Se il boss sarà un Harbinger, puoi usare Book of Revelations in anticipo senza svantaggi."
+   }
+  ],
+  "hash": "265a0761af"
+ },
+ "o567": {
+  "nome_it": "Cero Pasquale",
+  "effetto": "Ottieni una candela che dà +0,4 cadenza per ogni stanza ripulita di fila senza subire danni, fino a 5 volte (+2 cadenza).",
+  "dettagli": [
+   "Più la fiamma è viva, più è alto il bonus.",
+   "Parti da 1 livello; se subisci danno torna a zero."
+  ],
+  "sinergie": [
+   {
+    "con": [
+     "Holy Mantle"
+    ],
+    "testo": "La fiamma non si spegne quando lo scudo annulla il danno."
+   }
+  ],
+  "hash": "f24dc1fc58"
+ },
+ "o568": {
+  "nome_it": "Intervento Divino",
+  "effetto": "Premendo due volte di fila un tasto di sparo crei uno scudo divino che avanza lentamente: respinge i nemici e riflette proiettili e laser nemici.",
+  "dettagli": [
+   "I proiettili riflessi danneggiano i nemici; i laser Brimstone riflessi fanno 7 danni per colpo (105 al secondo).",
+   "Lo scudo dura 1 secondo e si ricarica in 3 secondi.",
+   "Conta per la trasformazione Seraphim."
+  ],
+  "sblocco": "Sconfiggi Hush con Bethany.",
+  "sinergie": [],
+  "hash": "dba1e46c2c"
+ },
+ "o569": {
+  "nome_it": "Patto di Sangue",
+  "effetto": "A inizio piano un famiglio ti pugnala e ti toglie quanti più cuori rossi possibile senza ucciderti. Per il resto del piano ottieni danno e velocità extra in base ai cuori persi.",
+  "dettagli": [
+   "Ti lascia mezzo cuore rosso se hai solo cuori rossi, nessuno se hai anche cuori d'anima, neri o d'osso.",
+   "Il bonus di danno cresce in fretta: ogni cuore perso vale più del precedente (circa +0,15 × cuori persi² danno e +0,1 × cuori persi velocità)."
+  ],
+  "sinergie": [
+   {
+    "con": [
+     "Adrenaline"
+    ],
+    "testo": "I contenitori svuotati attivano il bonus di danno di Adrenaline."
+   },
+   {
+    "con": [
+     "Magdalene",
+     "Birthright"
+    ],
+    "testo": "Con tutti i cuori rossi Magdalene può arrivare a +46,3 danno e +1,75 velocità."
+   },
+   {
+    "con": [
+     "Placenta"
+    ],
+    "testo": "Con pazienza puoi recuperare la vita a ogni piano aspettando nella stanza iniziale."
+   },
+   {
+    "con": [
+     "Stem Cell"
+    ],
+    "testo": "Ti cura prima del prelievo, quindi il bonus è più alto."
+   },
+   {
+    "con": [
+     "Whore of Babylon"
+    ],
+    "testo": "Attiva Whore of Babylon all'inizio di ogni piano."
+   }
+  ],
+  "hash": "c0f71f1c76"
+ },
+ "o570": {
+  "nome_it": "Biscotto di Plastilina",
+  "effetto": "Ogni lacrima ha un colore diverso, e ogni colore dà un effetto diverso.",
+  "dettagli": [
+   "Per esempio: marrone nessun effetto; rosso doppio danno, Fire Mind o pietrificazione; rosa ammalia; viola ricerca o Brain Worm."
+  ],
+  "sinergie": [
+   {
+    "con": [
+     "Aquarius"
+    ],
+    "testo": "Ogni pozza dà un effetto diverso e prende il colore corrispondente."
+   },
+   {
+    "con": [
+     "Brimstone",
+     "Azazel",
+     "Tainted Azazel",
+     "Trisagion",
+     "Technology 2",
+     "Tech X"
+    ],
+    "testo": "I raggi applicano un effetto diverso a ogni colpo, così applichi molti effetti in fretta."
+   },
+   {
+    "con": [
+     "Spirit Sword"
+    ],
+    "testo": "Ogni fendente ha un colore e un effetto diverso."
+   }
+  ],
+  "hash": "1241c628a4"
+ },
+ "o571": {
+  "nome_it": "Calzini Spaiati",
+  "effetto": "+0,3 velocità e 2 cuori d'anima. Diventi immune alle punte e alle scie sul pavimento.",
+  "dettagli": [],
+  "sinergie": [],
+  "hash": "57cb41e609"
+ },
+ "o572": {
+  "nome_it": "Occhio dell'Occulto",
+  "effetto": "+1 danno, +2 gittata, -0,16 velocità del tiro. Guidi le lacrime in volo con i tasti di sparo; se non premi nulla restano ferme.",
+  "dettagli": [
+   "La durata del volo dipende dalla gittata.",
+   "Conta per la trasformazione Leviathan."
+  ],
+  "sinergie": [
+   {
+    "con": [
+     "Anti-Gravity",
+     "Proptosis"
+    ],
+    "testo": "Le lacrime restano grandi finché tieni premuto: danno enorme."
+   },
+   {
+    "con": [
+     "Bob's Rotten Head"
+    ],
+    "testo": "Puoi guidare la testa in volo, ma non vola più a lungo."
+   },
+   {
+    "con": [
+     "Brimstone",
+     "Technology"
+    ],
+    "testo": "Il laser diventa viola scuro e spara da solo verso un mirino che controlli."
+   },
+   {
+    "con": [
+     "Cain's Other Eye",
+     "Sprinkler"
+    ],
+    "testo": "Le loro lacrime fanno un breve tratto e poi puoi guidarle."
+   },
+   {
+    "con": [
+     "Conjoined",
+     "Eye Sore",
+     "Loki's Horns",
+     "Mom's Eye",
+     "The Wiz"
+    ],
+    "testo": "Le lacrime extra vanno nella stessa direzione, quindi colpisci molto di più."
+   }
+  ],
+  "hash": "b6d85f1b83"
+ },
+ "o573": {
+  "nome_it": "Cuore Immacolato",
+  "effetto": "Ottieni un contenitore di cuore e recuperi tutta la vita. Moltiplicatore di danno ×1,2. Spesso spari lacrime spettrali extra che ti orbitano intorno finché toccano terra.",
+  "dettagli": [
+   "Le lacrime extra copiano quasi sempre le tue.",
+   "Il moltiplicatore non si somma con più copie.",
+   "Conta per la trasformazione Seraphim."
+  ],
+  "sinergie": [
+   {
+    "con": [
+     "Angelic Prism"
+    ],
+    "testo": "Le lacrime extra orbitano come il prisma, quindi si dividono facilmente."
+   },
+   {
+    "con": [
+     "Chemical Peel"
+    ],
+    "testo": "Alcune lacrime orbitanti ottengono i 2 danni extra di Chemical Peel."
+   },
+   {
+    "con": [
+     "Eye of Belial"
+    ],
+    "testo": "Le lacrime orbitanti diventano perforanti e a ricerca sui nemici vicini, poi tornano a orbitare."
+   },
+   {
+    "con": [
+     "The Ludovico Technique"
+    ],
+    "testo": "Spari spesso lacrime orbitanti anche senza premere i tasti di sparo."
+   },
+   {
+    "con": [
+     "Monstro's Lung"
+    ],
+    "testo": "Insieme alla raffica spari molte lacrime extra che poi iniziano a orbitare."
+   }
+  ],
+  "hash": "90d825c54b"
+ },
+ "o574": {
+  "nome_it": "Ostensorio",
+  "effetto": "Hai intorno un grande alone pulsante che fa danno ai nemici dentro: più sono vicini a te, più danno subiscono.",
+  "dettagli": [
+   "Il danno va da 0,4 sul bordo fino a 3,9 + 0,3 × piano al centro.",
+   "Colpisce fino a 7,5 volte al secondo."
+  ],
+  "sinergie": [
+   {
+    "con": [
+     "Camo Undies"
+    ],
+    "testo": "I nemici non ti prendono di mira, quindi puoi stare loro vicino in sicurezza (non vale con i boss)."
+   },
+   {
+    "con": [
+     "Isaac's Heart"
+    ],
+    "testo": "Il tuo corpo non subisce danno, quindi avvicinarti ai nemici è molto più sicuro."
+   },
+   {
+    "con": [
+     "Pause"
+    ],
+    "testo": "L'alone non interrompe la pausa: puoi stare vicino ai boss e ucciderli facilmente."
+   },
+   {
+    "con": [
+     "Tainted Forgotten"
+    ],
+    "testo": "L'alone circonda Tainted Forgotten, così Tainted Soul colpisce da lontano."
+   }
+  ],
+  "hash": "ffd66bb890"
+ },
+ "o575": {
+  "nome_it": "L'Intruso",
+  "effetto": "Un ragno si infila nella tua testa e, insieme alle tue lacrime, spara quattro lacrime rallentanti.",
+  "dettagli": [
+   "Le lacrime rallentanti fanno 1,5 danni e partono ogni 1,5 secondi, senza dipendere dalle tue statistiche.",
+   "Quando subisci danno la tua testa può scoppiare: escono ragni amici e il ragno salta sui nemici sparando loro contro. Con 4 di fortuna succede sempre.",
+   "Il ragno resta fuori per la stanza attuale; entrando in una nuova stanza la testa torna a posto.",
+   "Conta per la trasformazione Spider Baby."
+  ],
+  "sinergie": [
+   {
+    "con": [
+     "Baby-Bender"
+    ],
+    "testo": "I colpi sono a ricerca anche quando il ragno è nella tua testa."
+   },
+   {
+    "con": [
+     "Box of Friends"
+    ],
+    "testo": "Raddoppia le lacrime sparate dalla testa."
+   },
+   {
+    "con": [
+     "Hive Mind",
+     "BFFS!"
+    ],
+    "testo": "Aumentano il danno delle sue lacrime e a contatto (i due non si sommano)."
+   }
+  ],
+  "hash": "db01fd60bd"
+ },
+ "o576": {
+  "nome_it": "Mente Sporca",
+  "effetto": "Distruggendo le cacche crei 1-4 Dip amici che ti seguono, bloccano i proiettili e fanno danno a contatto. I Dip e i Drip nemici diventano amici.",
+  "dettagli": [
+   "Le rocce possono essere sostituite da cacche (fino al 10% con 7,5 di fortuna).",
+   "Ogni Dip fa danno a contatto pari al tuo danno di quando è nato.",
+   "Le cacche speciali creano Dip speciali: di mais (1 mosca blu alla morte), rossi (doppio danno, durano 15 secondi), d'oro (Midas' Touch), arcobaleno (ammaliano e possono lasciare mezzo cuore rosso).",
+   "Conta per la trasformazione Oh Crap."
+  ],
+  "sblocco": "Completa la sfida Scat Man (n. 36).",
+  "sinergie": [
+   {
+    "con": [
+     "BFFS!"
+    ],
+    "testo": "I Dip fanno il doppio del danno, ne subiscono la metà e sono più grandi."
+   },
+   {
+    "con": [
+     "Butt Penny"
+    ],
+    "testo": "Raccogliendo una moneta puoi creare un Dip."
+   },
+   {
+    "con": [
+     "E. Coli",
+     "Flush!"
+    ],
+    "testo": "Le cacche create da questi oggetti danno il doppio dei Dip."
+   },
+   {
+    "con": [
+     "Mom's Bracelet"
+    ],
+    "testo": "Puoi raccogliere e lanciare i Dip amici."
+   },
+   {
+    "con": [
+     "The Poop"
+    ],
+    "testo": "Ti dà Dip extra dopo ogni stanza."
+   }
+  ],
+  "hash": "7556e8938a"
+ },
+ "o577": {
+  "nome_it": "Damocle",
+  "effetto": "Usandola compare una spada sopra la tua testa: finché c'è, ogni oggetto su piedistallo è raddoppiato. Ma dopo che subisci danno la spada può cadere in qualsiasi momento e ucciderti all'istante.",
+  "dettagli": [
+   "Raddoppia anche gli oggetti da macchine, Beggar e alcuni oggetti e carte; la copia viene dal pool della stanza attuale.",
+   "La spada ha 1 probabilità su 10000 di cadere ogni 0,133 secondi, con solo un breve avviso, qualunque sia la tua vita.",
+   "Il danno che ti fai da solo (Blood Donation Machine, Devil Beggar, Stanza Maledetta, Sacrifice Room ecc.) non la attiva."
+  ],
+  "sblocco": "Sconfiggi The Lamb con Jacob and Esau.",
+  "sinergie": [
+   {
+    "con": [
+     "Blanket",
+     "Holy Mantle",
+     "Holy Card",
+     "Wooden Cross"
+    ],
+    "testo": "Il danno bloccato dallo scudo non conta, ma lo scudo non ti protegge dalla spada."
+   },
+   {
+    "con": [
+     "Book of Shadows",
+     "Empty Vessel",
+     "Algiz"
+    ],
+    "testo": "Se lo scudo è attivo quando la spada cade, non muori."
+   },
+   {
+    "con": [
+     "Gnawed Leaf"
+    ],
+    "testo": "Quando sei una statua sei immune alla spada."
+   },
+   {
+    "con": [
+     "Magic Skin"
+    ],
+    "testo": "Ogni uso crea 2 oggetti invece di 1."
+   },
+   {
+    "con": [
+     "My Little Unicorn",
+     "Unicorn Stump"
+    ],
+    "testo": "Se sono attivi, annullano la caduta della spada."
+   }
+  ],
+  "hash": "efccf82b40"
+ },
+ "o578": {
+  "nome_it": "Limonata Gratis",
+  "effetto": "Usandola crei sotto di te una grande pozza di limonata gialla, come la pillola Lemon Party.",
+  "dettagli": [
+   "La pozza fa 8 danni per colpo (24 al secondo) e dura circa 19 secondi."
+  ],
+  "sinergie": [],
+  "hash": "4125acc388"
+ },
+ "o579": {
+  "nome_it": "Spada Spirituale",
+  "effetto": "Invece delle lacrime agiti una spada. Caricando fai un attacco rotante che lancia un proiettile; se i tuoi contenitori di cuore sono pieni, anche i fendenti normali lanciano un proiettile.",
+  "dettagli": [
+   "Il fendente fa 3 volte il tuo danno +3,5, respinge te e il nemico, raccoglie i raccoglibili e apre i forzieri.",
+   "Il proiettile normale fa il tuo danno +2 e si ricarica in 2 volte il tuo tempo di sparo.",
+   "L'attacco rotante fa 8 volte il tuo danno +10, riflette i proiettili e lancia un proiettile da 4 volte il tuo danno +4.",
+   "La carica dura circa 4 volte il tuo tempo di sparo; se la spada tocca un nemico mentre carichi, l'attacco si annulla."
+  ],
+  "sblocco": "Completa la sfida Isaac's Awakening (n. 39).",
+  "sinergie": [
+   {
+    "con": [
+     "20/20",
+     "Keeper",
+     "The Inner Eye",
+     "Mutant Spider",
+     "Conjoined"
+    ],
+    "testo": "Fai un giro in più per ogni lacrima extra, sparando più proiettili."
+   },
+   {
+    "con": [
+     "Haemolacria"
+    ],
+    "testo": "La spada è più grande e il proiettile va ad arco e si divide."
+   },
+   {
+    "con": [
+     "Mom's Knife"
+    ],
+    "testo": "Con l'attacco rotante lanci la spada per un breve tratto, facendola girare."
+   },
+   {
+    "con": [
+     "Proptosis"
+    ],
+    "testo": "Il fendente fa 9 volte il tuo danno invece di 3."
+   },
+   {
+    "con": [
+     "Technology"
+    ],
+    "testo": "La spada diventa una spada laser e ti circonda di un laser a ogni fendente."
+   }
+  ],
+  "hash": "0de41820e2"
+ },
+ "o581": {
+  "nome_it": "Mosca Psichica",
+  "effetto": "Ottieni una mosca orbitante che insegue e blocca i proiettili nemici.",
+  "dettagli": [
+   "Dopo averne bloccati un certo numero si riposa per poco: li blocca ancora, ma non li insegue.",
+   "Fa 1 danno a contatto per colpo (15 al secondo) e uccide all'istante alcune mosche (Army Fly, Attack Fly, Fly, Ring Fly, Swarm, Willo).",
+   "Conta per la trasformazione Beelzebub."
+  ],
+  "sinergie": [],
+  "hash": "34ef1290db"
+ },
+ "o582": {
+  "nome_it": "Fungo Ondulato",
+  "effetto": "Usandolo ottieni +0,75 cadenza e -0,03 velocità, e schermo e musica si distorcono. Puoi accumulare più usi nella stessa stanza; gli effetti calano ripulendo stanze.",
+  "dettagli": [
+   "Ogni uso allunga la ricarica: da 0,5 secondi al primo uso fino a 15 secondi al nono.",
+   "Uscendo dalla stanza la penalità di velocità raddoppia e il bonus di cadenza viene moltiplicato per 0,4.",
+   "Ogni stanza ripulita toglie un uso: +0,06 velocità e -0,3 cadenza.",
+   "Conta per la trasformazione Fun Guy."
+  ],
+  "sinergie": [
+   {
+    "con": [
+     "Rock Bottom"
+    ],
+    "testo": "La distorsione passa, ma il bonus di cadenza più alto resta."
+   }
+  ],
+  "hash": "847fe94e7d"
+ },
+ "o583": {
+  "nome_it": "Razzo in Barattolo",
+  "effetto": "+5 bombe. Se piazzi una bomba mentre spari, lanci invece un razzo esplosivo veloce in quella direzione.",
+  "dettagli": [
+   "Con mouse o levetta puoi lanciare i razzi in qualsiasi direzione.",
+   "Se non spari piazzi una bomba normale."
+  ],
+  "sinergie": [
+   {
+    "con": [
+     "Bob's Bladder"
+    ],
+    "testo": "I razzi lasciano una scia, anche se lentamente."
+   },
+   {
+    "con": [
+     "Bobby-Bomb"
+    ],
+    "testo": "I razzi diventano a ricerca."
+   },
+   {
+    "con": [
+     "Dr. Fetus"
+    ],
+    "testo": "Spari razzi come lacrime normali, con tutte le sinergie delle bombe."
+   },
+   {
+    "con": [
+     "Giga Bomb"
+    ],
+    "testo": "Lanci un razzo gigante più lento, con gli effetti di una Giga Bomb."
+   },
+   {
+    "con": [
+     "Ring Cap"
+    ],
+    "testo": "Lanci due razzi insieme."
+   }
+  ],
+  "hash": "29d4921823"
+ },
+ "o584": {
+  "nome_it": "Il Libro delle Virtù",
+  "effetto": "Usandolo crei un fuoco fatuo che ti orbita intorno, spara piccole lacrime spettrali, blocca i proiettili e fa danno a contatto, finché non subisce troppo danno.",
+  "dettagli": [
+   "Se prendi un altro oggetto attivo il libro diventa passivo: gli oggetti attivi creano fuochi fatui a tema, spesso con effetti speciali.",
+   "Finché lo tieni, la prima Stanza del Diavolo diventa una Stanza dell'Angelo e la probabilità della Stanza dell'Angelo aumenta del 25%, anche dopo un patto col diavolo.",
+   "Puoi avere molti fuochi fatui insieme, disposti su tre anelli.",
+   "Conta per la trasformazione Bookworm."
+  ],
+  "sblocco": "Sconfiggi Isaac con Bethany.",
+  "sinergie": [
+   {
+    "con": [
+     "Baby-Bender"
+    ],
+    "testo": "I fuochi fatui sparano lacrime a ricerca."
+   },
+   {
+    "con": [
+     "BFFS!"
+    ],
+    "testo": "I fuochi fatui hanno lacrime più grandi e fanno il doppio del danno."
+   },
+   {
+    "con": [
+     "The Book of Belial"
+    ],
+    "testo": "Puoi tenerli entrambi come libri passivi, più un oggetto attivo."
+   },
+   {
+    "con": [
+     "Car Battery"
+    ],
+    "testo": "Crea il doppio dei fuochi fatui."
+   },
+   {
+    "con": [
+     "Tear Detonator"
+    ],
+    "testo": "Fa esplodere anche le lacrime dei fuochi fatui."
+   }
+  ],
+  "hash": "7ecf921142"
+ },
+ "o585": {
+  "nome_it": "Scatola d'Alabastro",
+  "effetto": "Parte senza cariche e si carica solo con cuori d'anima o neri (6 in tutto), che non vanno alla tua vita. Usandola crei 3 cuori d'anima e 2 oggetti della Stanza dell'Angelo, poi sparisce.",
+  "dettagli": [
+   "Ogni mezzo cuore vale una carica.",
+   "Ogni cuore d'anima creato ha una piccola probabilità di essere un cuore eterno.",
+   "Se hai già fatto un patto col diavolo ottieni solo 2 cuori d'anima e 1 oggetto."
+  ],
+  "sblocco": "Sconfiggi The Lamb con Bethany.",
+  "sinergie": [
+   {
+    "con": [
+     "? Card"
+    ],
+    "testo": "Attiva la scatola senza consumarla."
+   },
+   {
+    "con": [
+     "Bethany",
+     "Tainted Bethany"
+    ],
+    "testo": "Le loro cariche d'anima o di sangue valgono come cariche della scatola."
+   },
+   {
+    "con": [
+     "Found Soul"
+    ],
+    "testo": "Anche Found Soul attiva la scatola, raddoppiando i premi."
+   },
+   {
+    "con": [
+     "Metronome"
+    ],
+    "testo": "Se Metronome sceglie Alabaster Box, si attiva subito senza bisogno di cuori d'anima."
+   },
+   {
+    "con": [
+     "Void"
+    ],
+    "testo": "Puoi attivarla senza cuori d'anima, ma Void ne usa l'effetto una sola volta."
+   }
+  ],
+  "hash": "96db466d92"
+ },
+ "o586": {
+  "nome_it": "La Scalinata",
+  "effetto": "All'inizio di ogni piano compare una scala che porta a uno speciale Negozio angelico, anche se hai fatto patti col diavolo.",
+  "dettagli": [
+   "Contiene tre oggetti o raccoglibili in vendita (possono essere in saldo), una statua d'angelo da combattere per un Key Piece, un Beggar o Rotten Beggar e, se sbloccato, un Confessionale.",
+   "La scala sparisce se esci dalla stanza iniziale, che tu l'abbia usata o no."
+  ],
+  "sblocco": "Sconfiggi Isaac con Jacob and Esau.",
+  "sinergie": [],
+  "hash": "eebfb99536"
+ }
+}

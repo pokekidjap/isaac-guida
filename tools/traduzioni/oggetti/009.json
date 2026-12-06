@@ -1,0 +1,684 @@
+{
+ "o260": {
+  "nome_it": "Candela Nera",
+  "effetto": "Ti rende immune alle maledizioni del piano. Ti dà un cuore nero. +15% di probabilità che si apra la Stanza del Diavolo o dell'Angelo.",
+  "dettagli": [
+   "Toglie subito le maledizioni del piano attuale, tranne Curse of the Labyrinth."
+  ],
+  "sblocco": "Dona 150 monete alla Donation Machine.",
+  "sinergie": [
+   {
+    "con": [
+     "Black Feather"
+    ],
+    "testo": "Ti dà un aumento di danno."
+   },
+   {
+    "con": [
+     "Cursed Eye"
+    ],
+    "testo": "Elimina il teletrasporto di Cursed Eye."
+   },
+   {
+    "con": [
+     "Cursed Penny"
+    ],
+    "testo": "Impedisce il teletrasporto con quasi tutte le monete."
+   }
+  ],
+  "hash": "179c96d626"
+ },
+ "o261": {
+  "nome_it": "Proptosi",
+  "effetto": "+0,5 danno. Le lacrime partono enormi (3× danno da vicino), poi si rimpiccioliscono e perdono danno: dopo 0,8 secondi non fanno più nulla.",
+  "dettagli": [
+   "Le lacrime sono grandi il doppio."
+  ],
+  "sinergie": [
+   {
+    "con": [
+     "Brimstone"
+    ],
+    "testo": "Il danno doppio resta, senza calare con la distanza."
+   },
+   {
+    "con": [
+     "Mom's Knife"
+    ],
+    "testo": "Il danno del coltello è triplicato a qualsiasi distanza."
+   },
+   {
+    "con": [
+     "Technology",
+     "Technology 2"
+    ],
+    "testo": "Raddoppia il danno."
+   },
+   {
+    "con": [
+     "Anti-Gravity"
+    ],
+    "testo": "Le lacrime non si rimpiccioliscono finché non partono."
+   },
+   {
+    "con": [
+     "Polyphemus"
+    ],
+    "testo": "Danni enormi, e le lacrime proseguono col danno rimasto mentre si rimpiccioliscono."
+   }
+  ],
+  "hash": "998a70e5f5"
+ },
+ "o262": {
+  "nome_it": "Pagina Mancante 2",
+  "effetto": "Ti dà un cuore nero. Quando un colpo ti lascia con un cuore o meno di salute totale, si attiva l'effetto di The Necronomicon.",
+  "dettagli": [
+   "Aggiunge +40 danni a The Necronomicon e agli effetti simili, come i cuori neri.",
+   "Conta per la trasformazione Necromancer."
+  ],
+  "sinergie": [
+   {
+    "con": [
+     "Black Feather"
+    ],
+    "testo": "Conta come oggetto malvagio e dà un aumento di danno."
+   },
+   {
+    "con": [
+     "Blood Rights",
+     "Dry Baby",
+     "The Negative",
+     "XIII - Death",
+     "Black Rune"
+    ],
+    "testo": "Anche questi effetti ottengono il bonus di danno."
+   },
+   {
+    "con": [
+     "A Missing Page",
+     "Missing Page 2"
+    ],
+    "testo": "I bonus si sommano: +40 danni per ciascuno."
+   }
+  ],
+  "hash": "6e561865e5"
+ },
+ "o263": {
+  "nome_it": "Runa Chiara",
+  "effetto": "Attivo: copia l'effetto della runa o della pietra dell'anima che hai in mano. La prima volta che la prendi compare una runa casuale.",
+  "dettagli": [
+   "Il tempo di ricarica dipende dalla potenza della runa."
+  ],
+  "sblocco": "Completa la sfida The Guardian (n. 30).",
+  "sinergie": [
+   {
+    "con": [
+     "Car Battery"
+    ],
+    "testo": "In pratica usi la runa due volte."
+   },
+   {
+    "con": [
+     "Jera"
+    ],
+    "testo": "A ogni uso duplichi i raccoglibili della stanza."
+   }
+  ],
+  "hash": "b779c233a3"
+ },
+ "o264": {
+  "nome_it": "Mosca Intelligente",
+  "effetto": "Una mosca ti orbita intorno e blocca i proiettili. Quando subisci danno, attacca i nemici vicini per il resto della stanza.",
+  "dettagli": [
+   "Fa 1,5 danni per tick (6,4 al secondo).",
+   "Conta per la trasformazione Beelzebub."
+  ],
+  "sinergie": [],
+  "hash": "2bf52d8b78"
+ },
+ "o265": {
+  "nome_it": "Bimbo Secco",
+  "effetto": "Ti segue un famiglio che blocca i proiettili. Quando ne blocca uno ha il 25% di probabilità di attivare The Necronomicon: 40 danni a tutti i nemici della stanza.",
+  "dettagli": [
+   "L'effetto ha un tempo di attesa di 150 fotogrammi.",
+   "Conta per la trasformazione Conjoined."
+  ],
+  "sinergie": [
+   {
+    "con": [
+     "A Missing Page",
+     "Missing Page 2"
+    ],
+    "testo": "+40 danni in più; gli effetti si sommano."
+   },
+   {
+    "con": [
+     "Duct Tape"
+    ],
+    "testo": "Se Dry Baby è nella tua stessa posizione quando prendi Duct Tape, blocca quasi tutti i proiettili diretti a te."
+   }
+  ],
+  "hash": "322d279ff6"
+ },
+ "o266": {
+  "nome_it": "Sacco Succoso",
+  "effetto": "Ti segue un famiglio che lascia una scia bianca che rallenta i nemici. Dopo ogni stanza compaiono 1-2 ragni blu.",
+  "dettagli": [
+   "Conta per la trasformazione Spider Baby."
+  ],
+  "sinergie": [
+   {
+    "con": [
+     "BFFS!"
+    ],
+    "testo": "Crea un ragno blu in più."
+   }
+  ],
+  "hash": "f3445bdacb"
+ },
+ "o267": {
+  "nome_it": "Robo-Bimbo 2.0",
+  "effetto": "Un famiglio che si muove nella direzione in cui spari e, quando è allineato con un nemico, gli spara da solo laser di Technology da 3,5 danni.",
+  "dettagli": [
+   "Conta per la trasformazione Conjoined."
+  ],
+  "sblocco": "Completa la sfida Computer Savvy (n. 16).",
+  "sinergie": [],
+  "hash": "d246956bbf"
+ },
+ "o268": {
+  "nome_it": "Bimbo Marcio",
+  "effetto": "Mentre tieni premuto un tasto di tiro in una stanza con nemici, questo famiglio crea mosche blu alleate.",
+  "dettagli": [
+   "Le mosche successive puntano automaticamente lo stesso nemico della prima.",
+   "Conta per la trasformazione Conjoined."
+  ],
+  "sinergie": [
+   {
+    "con": [
+     "Fish Tail"
+    ],
+    "testo": "Crea due mosche alla volta."
+   },
+   {
+    "con": [
+     "Mongo Baby"
+    ],
+    "testo": "Anche Mongo Baby crea mosche."
+   }
+  ],
+  "hash": "7bc9ca5ef4"
+ },
+ "o269": {
+  "nome_it": "Bimbo Senza Testa",
+  "effetto": "Ti segue un famiglio che lascia una scia rossa che danneggia i nemici a terra.",
+  "dettagli": [
+   "La scia fa 2 danni per tick (6 al secondo).",
+   "Conta per la trasformazione Conjoined."
+  ],
+  "sinergie": [
+   {
+    "con": [
+     "Lost Cork"
+    ],
+    "testo": "La scia è più grande."
+   }
+  ],
+  "hash": "30dee93856"
+ },
+ "o270": {
+  "nome_it": "Sanguisuga",
+  "effetto": "Una sanguisuga ti segue e insegue i nemici vicini: 1,5 danni per tick (circa 3,2 al secondo). Ogni nemico che uccide ti cura mezzo cuore rosso.",
+  "dettagli": [],
+  "sinergie": [
+   {
+    "con": [
+     "BFFS!"
+    ],
+    "testo": "Diventa più grande e fa il doppio dei danni; cura sempre mezzo cuore."
+   },
+   {
+    "con": [
+     "Tainted Magdalene"
+    ],
+    "testo": "Cura un cuore rosso intero."
+   },
+   {
+    "con": [
+     "Tainted Bethany"
+    ],
+    "testo": "Uccidendo i nemici ti dà cariche di sangue."
+   },
+   {
+    "con": [
+     "Gnawed Leaf"
+    ],
+    "testo": "Puoi restare fermo e lasciarle ripulire la stanza, recuperando salute."
+   }
+  ],
+  "hash": "dc3ab29900"
+ },
+ "o271": {
+  "nome_it": "Sacco Misterioso",
+  "effetto": "Un famiglio che lascia un cuore, una moneta, una bomba o una chiave (anche varianti speciali) ogni 5 o 6 stanze, alternando.",
+  "dettagli": [],
+  "sblocco": "Sconfiggi The Lamb con Eden.",
+  "sinergie": [
+   {
+    "con": [
+     "BFFS!"
+    ],
+    "testo": "Lascia raccoglibili ogni 4 o 5 stanze, alternando."
+   }
+  ],
+  "hash": "b6e9c781ae"
+ },
+ "o272": {
+  "nome_it": "BBF",
+  "effetto": "Un famiglio vola per la stanza come una Boom Fly ed esplode quando tocca un nemico: 100 danni a tutti i nemici nel raggio e 10 a quello toccato.",
+  "dettagli": [
+   "Ricompare 10 secondi dopo l'esplosione o quando cambi stanza.",
+   "Conta per la trasformazione Beelzebub."
+  ],
+  "sinergie": [
+   {
+    "con": [
+     "BFFS!",
+     "Hive Mind"
+    ],
+    "testo": "Danno da contatto raddoppiato a 20 e +25 danni all'esplosione."
+   },
+   {
+    "con": [
+     "Mr. Mega"
+    ],
+    "testo": "L'esplosione fa 50 danni in più."
+   }
+  ],
+  "hash": "cd42f884cf"
+ },
+ "o273": {
+  "nome_it": "Il Cervello di Bob",
+  "effetto": "Un cervello fluttuante che lanci contro i nemici sparando. Colpendo fa 3,5 danni ed esplode: 100 danni e veleno.",
+  "dettagli": [
+   "L'esplosione ignora l'armatura; il veleno colpisce 4 volte con il tuo danno.",
+   "L'esplosione può ferirti per un cuore intero, e il cervello parte sempre, anche se sei vicino.",
+   "Dopo l'esplosione ricompare in pochi secondi.",
+   "Conta per la trasformazione Bob."
+  ],
+  "sinergie": [
+   {
+    "con": [
+     "BFFS!"
+    ],
+    "testo": "Il colpo fa 7 danni e l'esplosione 25 in più."
+   },
+   {
+    "con": [
+     "Mr. Mega"
+    ],
+    "testo": "L'esplosione fa 50 danni in più."
+   }
+  ],
+  "hash": "a93e89b657"
+ },
+ "o274": {
+  "nome_it": "Miglior Compagno",
+  "effetto": "Quando subisci danno compare per la stanza una mosca bianca che ti orbita intorno molto velocemente, come Forever alone: 10 danni per tick (150 al secondo).",
+  "dettagli": [
+   "Conta per la trasformazione Beelzebub."
+  ],
+  "sinergie": [],
+  "hash": "03ec81118b"
+ },
+ "o275": {
+  "nome_it": "Piccolo Brimstone",
+  "effetto": "Ti segue un famiglio che spara un sottile raggio di Brimstone: va caricato tenendo premuto il tiro e parte quando lo lasci.",
+  "dettagli": [
+   "Il raggio fa 3 danni per tick e può colpire un nemico fino a 8 volte (24 danni in tutto).",
+   "Conta per la trasformazione Conjoined."
+  ],
+  "sinergie": [
+   {
+    "con": [
+     "Baby-Bender"
+    ],
+    "testo": "Il raggio si curva verso i nemici."
+   },
+   {
+    "con": [
+     "BFFS!"
+    ],
+    "testo": "Il raggio fa il doppio dei danni."
+   },
+   {
+    "con": [
+     "King Baby",
+     "Marked"
+    ],
+    "testo": "Mentre spari il raggio si carica da solo e parte appena è pieno."
+   }
+  ],
+  "hash": "dbf9788621"
+ },
+ "o276": {
+  "nome_it": "Il Cuore di Isaac",
+  "effetto": "Il corpo di Isaac diventa immune a ogni danno, ma un cuore lo segue: se il cuore viene colpito, Isaac subisce danno.",
+  "dettagli": [
+   "Il cuore cerca di stare dalla parte opposta a quella in cui spari.",
+   "Sparando il cuore si carica; a carica piena, lasciando il tasto, respinge nemici e proiettili, lascia una pozza rossa e spara in 8 direzioni colpi da 8 danni.",
+   "I nemici che ti toccano subiscono 2× il tuo danno per tick.",
+   "Non ti protegge da macchine per il sangue e Devil Beggar."
+  ],
+  "sblocco": "Sconfiggi Isaac con The Lost.",
+  "sinergie": [
+   {
+    "con": [
+     "Breath of Life",
+     "Holy Mantle"
+    ],
+    "testo": "L'invulnerabilità vale anche per il cuore."
+   },
+   {
+    "con": [
+     "Pyromaniac",
+     "Host Hat"
+    ],
+    "testo": "Anche il cuore diventa immune alle esplosioni."
+   },
+   {
+    "con": [
+     "Aries",
+     "E. Coli",
+     "The Virus",
+     "Cube of Meat",
+     "Sacrificial Dagger"
+    ],
+    "testo": "Puoi correre addosso ai nemici senza rischi."
+   }
+  ],
+  "hash": "8aa0a59487"
+ },
+ "o277": {
+  "nome_it": "Piccolo Spettro",
+  "effetto": "Un famiglio che insegue i nemici, fa 2 danni per tick (4 al secondo) e li spaventa.",
+  "dettagli": [
+   "Individua i nemici da molto più lontano rispetto ad altri famigli simili."
+  ],
+  "sinergie": [],
+  "hash": "639176735c"
+ },
+ "o278": {
+  "nome_it": "Barbone Oscuro",
+  "effetto": "Ti segue un famiglio che raccoglie i cuori rossi. Ogni cuore rosso e mezzo raccolto ti dà un premio.",
+  "dettagli": [
+   "Premi possibili: un cuore nero, un ragno nemico, un ragno blu alleato, una pillola, carta o runa.",
+   "Conta per la trasformazione Super Bum."
+  ],
+  "sinergie": [
+   {
+    "con": [
+     "Humbleing Bundle"
+    ],
+    "testo": "Molti cuori diventano doppi: contano come due cuori interi."
+   }
+  ],
+  "hash": "b454790f09"
+ },
+ "o279": {
+  "nome_it": "Ciccione",
+  "effetto": "Un grande famiglio orbitante e lento blocca i proiettili e fa 2 danni per tick (circa 8,57 al secondo). Rallenta la rotazione di tutti i tuoi famigli orbitanti.",
+  "dettagli": [
+   "Conta per la trasformazione Beelzebub."
+  ],
+  "sinergie": [
+   {
+    "con": [
+     "BFFS!",
+     "Hive Mind"
+    ],
+    "testo": "Diventa più grande e fa più danni."
+   },
+   {
+    "con": [
+     "Guillotine"
+    ],
+    "testo": "La testa gira più lentamente: è più facile mirare."
+   }
+  ],
+  "hash": "8f034aaed5"
+ },
+ "o280": {
+  "nome_it": "Sorella Gambalunga",
+  "effetto": "Un famiglio che vaga per la stanza e ogni tanto crea ragni blu alleati. Ammalia per poco i nemici che tocca.",
+  "dettagli": [
+   "Crea un ragno ogni 10-15 secondi se ci sono nemici, al massimo 5 alla volta.",
+   "Conta per la trasformazione Spider Baby."
+  ],
+  "sinergie": [
+   {
+    "con": [
+     "BFFS!",
+     "Hive Mind"
+    ],
+    "testo": "Crea ragni ogni 7-11 secondi."
+   },
+   {
+    "con": [
+     "Mom's Wig"
+    ],
+    "testo": "Il massimo di ragni sale a 10."
+   }
+  ],
+  "hash": "e1d6357239"
+ },
+ "o281": {
+  "nome_it": "Sacco da Boxe",
+  "effetto": "Un famiglio Mulligan cammina per la stanza e fa da esca: i nemici più vicini a lui che a te attaccano lui.",
+  "dettagli": [
+   "Anche i proiettili nemici a ricerca vanno verso l'esca se è più vicina di te."
+  ],
+  "sinergie": [],
+  "hash": "2b2a8842c8"
+ },
+ "o282": {
+  "nome_it": "Come Saltare",
+  "effetto": "Attivo: salti nella direzione in cui ti muovi, superando rocce, buche, nemici e proiettili.",
+  "dettagli": [
+   "La lunghezza del salto dipende da quanto veloce e da quanto tempo ti stavi muovendo.",
+   "In aria non ti feriscono nemici, proiettili, bombe e spuntoni, ma non puoi raccogliere nulla.",
+   "Conta per la trasformazione Bookworm."
+  ],
+  "sinergie": [
+   {
+    "con": [
+     "Panic Button"
+    ],
+    "testo": "Sei immune a contatto e proiettili mentre ti muovi."
+   },
+   {
+    "con": [
+     "Broken Remote"
+    ],
+    "testo": "Puoi teletrasportarti all'infinito, ma il salto si interrompe."
+   }
+  ],
+  "hash": "14aa90fe7c"
+ },
+ "o283": {
+  "nome_it": "D100",
+  "effetto": "Attivo: unisce gli effetti di D1, D4, The D6, D7, D8, D10, D12 e D20.",
+  "dettagli": [
+   "Rimescola i tuoi oggetti passivi, gli oggetti sui piedistalli, i raccoglibili e le rocce della stanza.",
+   "Fa ricominciare la stanza con i nemici (D7) e rimescola danno, lacrime, gittata e velocità (D8).",
+   "Indebolisce i nemici (D10) e duplica un raccoglibile casuale (D1)."
+  ],
+  "sblocco": "Completa la Boss Rush con The Lost.",
+  "sinergie": [],
+  "hash": "36b9809fe4"
+ },
+ "o284": {
+  "nome_it": "D4",
+  "effetto": "Attivo: rimescola tutti i tuoi oggetti passivi in oggetti nuovi.",
+  "dettagli": [
+   "I nuovi oggetti vengono dal pool in cui avevi trovato gli originali.",
+   "Se perdi oggetti che davano salute, perdi anche quella salute."
+  ],
+  "sblocco": "Fai esplodere 30 slot machine.",
+  "sinergie": [
+   {
+    "con": [
+     "Abyss"
+    ],
+    "testo": "Le locuste di Abyss non vengono rimescolate."
+   }
+  ],
+  "hash": "507694bfcd"
+ },
+ "o285": {
+  "nome_it": "D10",
+  "effetto": "Attivo: trasforma tutti i nemici della stanza in nemici più deboli.",
+  "dettagli": [
+   "Ogni tipo di nemico ha una versione più debole fissa; quelli già al minimo di solito diventano innocui o muoiono.",
+   "Alcuni nemici possono diventare ostacoli o raccoglibili."
+  ],
+  "sinergie": [
+   {
+    "con": [
+     "Car Battery"
+    ],
+    "testo": "Indebolisce i nemici due volte."
+   }
+  ],
+  "hash": "e209a5884b"
+ },
+ "o286": {
+  "nome_it": "Carta Bianca",
+  "effetto": "Attivo: copia l'effetto della carta che hai in mano. Il tempo di ricarica cambia in base alla carta copiata.",
+  "dettagli": [],
+  "sblocco": "Sconfiggi Isaac con Eden.",
+  "sinergie": [
+   {
+    "con": [
+     "Car Battery"
+    ],
+    "testo": "Usa la carta due volte."
+   },
+   {
+    "con": [
+     "Tarot Cloth"
+    ],
+    "testo": "Attiva anche l'effetto extra della carta."
+   },
+   {
+    "con": [
+     "Butter!"
+    ],
+    "testo": "Lasciando cadere Blank Card la ricarica torna a 4: puoi usare spesso carte costose."
+   },
+   {
+    "con": [
+     "? Card"
+    ],
+    "testo": "Ti porta nella stanza I AM ERROR; consuma entrambe le carte."
+   }
+  ],
+  "hash": "046e9f49aa"
+ },
+ "o287": {
+  "nome_it": "Il Libro dei Segreti",
+  "effetto": "Attivo: per il piano ti dà a caso l'effetto di Treasure Map, The Compass o Blue Map. Se li hai già tutti, ti dà X-Ray Vision. Evidenzia le rocce colorate e quelle con un Crawl Space.",
+  "dettagli": [
+   "Non ti dà un effetto di mappa che hai già.",
+   "Conta per la trasformazione Bookworm."
+  ],
+  "sblocco": "Sconfiggi Satan con Eden.",
+  "sinergie": [
+   {
+    "con": [
+     "The Mind"
+    ],
+    "testo": "Ti dà subito X-Ray Vision per il piano."
+   }
+  ],
+  "hash": "f4aa34ca0d"
+ },
+ "o288": {
+  "nome_it": "Scatola di Ragni",
+  "effetto": "Attivo: crea 4-8 ragni blu dove ti trovi.",
+  "dettagli": [
+   "Conta per la trasformazione Spider Baby."
+  ],
+  "sinergie": [
+   {
+    "con": [
+     "Hive Mind"
+    ],
+    "testo": "Raddoppia il danno dei ragni."
+   }
+  ],
+  "hash": "1bb6b71fe3"
+ },
+ "o289": {
+  "nome_it": "Candela Rossa",
+  "effetto": "Attivo: alzi la candela e, premendo un tasto di tiro, lanci una fiamma rossa che danneggia i nemici e blocca i proiettili, rimpicciolendosi a ogni colpo.",
+  "dettagli": [
+   "La fiamma colpisce fino a 4 volte: 23 danni al primo colpo, 17,5 al secondo, poi meno.",
+   "Passa sopra le buche ma non attraverso gli ostacoli; sparisce da sola dopo 10 secondi."
+  ],
+  "sblocco": "Dona 400 monete alla Donation Machine.",
+  "sinergie": [],
+  "hash": "631f925bda"
+ },
+ "o290": {
+  "nome_it": "Il Barattolo",
+  "effetto": "Quando hai la salute piena puoi conservare fino a 4 cuori rossi in più nel barattolo. Usandolo, i cuori conservati cadono a terra.",
+  "dettagli": [],
+  "sinergie": [
+   {
+    "con": [
+     "The Book of Belial"
+    ],
+    "testo": "Invece di farli cadere, consuma un cuore alla volta dal barattolo."
+   },
+   {
+    "con": [
+     "Mom's Locket"
+    ],
+    "testo": "I mezzi cuori conservati diventano cuori interi quando cadono."
+   }
+  ],
+  "hash": "38bf640682"
+ },
+ "o291": {
+  "nome_it": "Scarico!",
+  "effetto": "Attivo: trasforma in cacca tutti i nemici della stanza tranne i boss, e allaga la stanza.",
+  "dettagli": [
+   "Uccide all'istante quasi tutti i boss a tema cacca (Dingle, Dangle, Brownie, Clog, Turdlings).",
+   "Spegne i fuochi normali e rossi; nelle Mines solidifica le buche di lava. Nel Womb allaga di sangue.",
+   "Conta per la trasformazione Oh Crap."
+  ],
+  "sinergie": [
+   {
+    "con": [
+     "120 Volt",
+     "Jacob's Ladder"
+    ],
+    "testo": "La stanza bagnata aumenta molto la portata delle scariche elettriche."
+   },
+   {
+    "con": [
+     "Oh Crap"
+    ],
+    "testo": "Ti curi distruggendo le cacche nate dai nemici."
+   },
+   {
+    "con": [
+     "Dirty Mind"
+    ],
+    "testo": "I nemici trasformati in cacca creano il doppio dei Dip."
+   }
+  ],
+  "hash": "a500b389b5"
+ }
+}

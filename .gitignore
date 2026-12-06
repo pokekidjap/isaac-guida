@@ -1,0 +1,6 @@
+# dati grezzi scaricati dalla wiki (si rigenerano con tools/scarica_wiki.py)
+tools/raw/
+__pycache__/
+*.pyc
+# impostazioni locali di Claude Code
+.claude/

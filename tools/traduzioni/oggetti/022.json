@@ -1,0 +1,998 @@
+{
+ "o691": {
+  "nome_it": "Sfera Sacra",
+  "effetto": "Gli oggetti di bassa qualità non compaiono più: quelli di qualità 0-1 vengono sempre rimescolati e quelli di qualità 2 nel 33% dei casi.",
+  "dettagli": [
+   "Gli oggetti di missione non vengono rimescolati.",
+   "Conta per la trasformazione Seraphim."
+  ],
+  "sblocco": "Sconfiggi The Beast con Tainted Lost.",
+  "sinergie": [],
+  "hash": "76ffd645b4"
+ },
+ "o692": {
+  "nome_it": "Legame di Sangue",
+  "effetto": "Nella Stanza del Diavolo compare un gruppo speciale di punte: ogni volta che le calpesti perdi un cuore intero e hai una probabilità di ottenere un premio.",
+  "dettagli": [],
+  "sblocco": "Sconfiggi The Beast con Tainted Judas.",
+  "sinergie": [
+   {
+    "con": [
+     "Goat Head"
+    ],
+    "testo": "Puoi entrare e uscire dalla Stanza del Diavolo quando vuoi: l'oggetto diventa molto più forte."
+   },
+   {
+    "con": [
+     "Keeper",
+     "Tainted Keeper",
+     "Strawman"
+    ],
+    "testo": "I penny creati dalle punte curano Keeper: premi infiniti."
+   },
+   {
+    "con": [
+     "Placenta"
+    ],
+    "testo": "Con molta pazienza puoi usare le punte all'infinito."
+   },
+   {
+    "con": [
+     "Portable Slot"
+    ],
+    "testo": "Puoi giocare i penny per ottenere cuori e altri usi."
+   },
+   {
+    "con": [
+     "The Wafer"
+    ],
+    "testo": "I cuori durano il doppio: più usi."
+   }
+  ],
+  "hash": "1f40b1067a"
+ },
+ "o693": {
+  "nome_it": "Lo Sciame",
+  "effetto": "Ottieni otto mosche orbitanti; ognuna diventa una mosca blu dopo aver bloccato un proiettile. Ogni stanza ripulita aggiunge una mosca orbitante.",
+  "dettagli": [
+   "Puoi avere al massimo 16 mosche orbitanti.",
+   "Conta per la trasformazione Beelzebub."
+  ],
+  "sblocco": "Sconfiggi The Beast con Tainted ???.",
+  "sinergie": [],
+  "hash": "012cb6b0a4"
+ },
+ "o694": {
+  "nome_it": "Crepacuore",
+  "effetto": "Ottieni 3 cuori spezzati e +0,25 danno per ogni cuore spezzato. Ogni colpo che ti ucciderebbe aggiunge invece 2 cuori spezzati e fa 40 danni a tutti i nemici della stanza (come The Necronomicon).",
+  "dettagli": [
+   "Quando hai solo cuori spezzati muori (le vite extra funzionano)."
+  ],
+  "sblocco": "Sconfiggi The Beast con Tainted Eve.",
+  "sinergie": [
+   {
+    "con": [
+     "A Missing Page",
+     "Missing Page 2"
+    ],
+    "testo": "+40 danni in più quando dovresti morire; gli effetti si sommano."
+   },
+   {
+    "con": [
+     "Found Soul"
+    ],
+    "testo": "Il fantasma regge 2 colpi in più per piano e ogni colpo danneggia tutti i nemici della stanza."
+   }
+  ],
+  "hash": "b821b2e485"
+ },
+ "o695": {
+  "nome_it": "Raffica di Sangue",
+  "effetto": "Ogni volta che subisci danno ottieni velocità e cadenza per il resto del piano (fino a +1,02 velocità e +3,00 cadenza dopo 6 colpi).",
+  "dettagli": [
+   "Ogni colpo dà più del precedente: velocità +0,07 + 0,04 × colpi già presi, cadenza +0,25 + 0,1 × colpi già presi."
+  ],
+  "sblocco": "Sconfiggi Mother con Samson.",
+  "sinergie": [
+   {
+    "con": [
+     "Blood Rights",
+     "Razor Blade",
+     "IV Bag"
+    ],
+    "testo": "Il danno dell'oggetto conta per i bonus."
+   },
+   {
+    "con": [
+     "Dull Razor"
+    ],
+    "testo": "Ottieni i bonus senza subire danno."
+   }
+  ],
+  "hash": "7d390deef1"
+ },
+ "o696": {
+  "nome_it": "Salvezza",
+  "effetto": "Hai intorno un'aureola: se un nemico ci resta dentro per circa un secondo, gli cade addosso un raggio di luce che ne crea altri 4 nelle quattro direzioni.",
+  "dettagli": [
+   "Il raggio principale fa 3,5 danni per colpo e gli altri 1,75, fino a 15 colpi ciascuno.",
+   "Ogni danno subito allarga l'aureola (fino a 10 volte); torna normale al piano successivo.",
+   "Conta per la trasformazione Seraphim."
+  ],
+  "sblocco": "Sconfiggi The Beast con Tainted Lazarus.",
+  "sinergie": [
+   {
+    "con": [
+     "Camo Undies"
+    ],
+    "testo": "I raggi non rompono la mimetizzazione."
+   },
+   {
+    "con": [
+     "Dark Arts"
+    ],
+    "testo": "Funziona anche durante Dark Arts, per fare più danno mentre sei invulnerabile."
+   },
+   {
+    "con": [
+     "Gnawed Leaf"
+    ],
+    "testo": "I raggi si attivano anche quando sei una statua."
+   }
+  ],
+  "hash": "c596dbe868"
+ },
+ "o697": {
+  "nome_it": "Gemello Evanescente",
+  "effetto": "Ottieni un feto piatto che ti segue. Nella Stanza del Boss diventa una copia del boss: devi sconfiggerli entrambi, e la copia lascia un oggetto del pool del boss.",
+  "dettagli": [
+   "Il boss e la copia hanno il 75% della vita e sono circa il 20% più lenti.",
+   "Non funziona con mini-boss e boss di fine capitolo (Mom, Mom's Heart, Isaac, Satan ecc.).",
+   "Il famiglio torna al piano successivo."
+  ],
+  "sblocco": "Sconfiggi Hush con Jacob and Esau.",
+  "sinergie": [
+   {
+    "con": [
+     "Sacrificial Altar"
+    ],
+    "testo": "Puoi sacrificare il gemello quando vuoi."
+   },
+   {
+    "con": [
+     "Satanic Bible"
+    ],
+    "testo": "Se lo usi prima di uccidere la copia, l'oggetto viene dal pool della Stanza del Diavolo."
+   },
+   {
+    "con": [
+     "There's Options"
+    ],
+    "testo": "Ottieni un oggetto in più tra cui scegliere."
+   },
+   {
+    "con": [
+     "Tick"
+    ],
+    "testo": "Riduce ancora la vita di boss e copia."
+   },
+   {
+    "con": [
+     "Vanishing Twin"
+    ],
+    "testo": "Più copie creano più cloni."
+   }
+  ],
+  "hash": "3aa0543474"
+ },
+ "o698": {
+  "nome_it": "Coppia Intrecciata",
+  "effetto": "Ottieni due famigli ai tuoi lati che sparano con la tua cadenza, gittata, velocità del tiro ed effetti delle lacrime, facendo ciascuno 0,375 volte il tuo danno.",
+  "dettagli": [
+   "Conta per la trasformazione Conjoined."
+  ],
+  "sblocco": "Sconfiggi The Beast con Tainted Lilith.",
+  "sinergie": [
+   {
+    "con": [
+     "BFFS!"
+    ],
+    "testo": "Le loro lacrime fanno il doppio del danno."
+   },
+   {
+    "con": [
+     "Box of Friends",
+     "Crooked Penny",
+     "Diplopia"
+    ],
+    "testo": "Ogni copia aggiunge altri due famigli."
+   },
+   {
+    "con": [
+     "Forgotten Lullaby"
+    ],
+    "testo": "Sparano più veloce."
+   },
+   {
+    "con": [
+     "Friendship Necklace"
+    ],
+    "testo": "Ti orbitano intorno, sparando con più precisione."
+   },
+   {
+    "con": [
+     "Tractor Beam"
+    ],
+    "testo": "Le loro lacrime seguono il raggio."
+   }
+  ],
+  "hash": "2095990069"
+ },
+ "o699": {
+  "nome_it": "La Furia di Azazel",
+  "effetto": "Ogni stanza ripulita accumula rabbia; dopo quattro stanze, entrando in una stanza con nemici spari un grosso raggio Brimstone per circa 3,33 secondi.",
+  "dettagli": [
+   "Il raggio fa il tuo danno per colpo (15 volte al secondo)."
+  ],
+  "sblocco": "Sconfiggi The Beast con Tainted Azazel.",
+  "sinergie": [],
+  "hash": "6d0a3d85fe"
+ },
+ "o700": {
+  "nome_it": "Camera dell'Eco",
+  "effetto": "Quando usi una carta, pillola o runa, usi anche una copia delle ultime tre che hai usato dopo averlo preso.",
+  "dettagli": [],
+  "sblocco": "Sconfiggi The Beast con Tainted Apollyon.",
+  "sinergie": [
+   {
+    "con": [
+     "Ancient Recall"
+    ],
+    "testo": "Puoi creare tantissime carte."
+   },
+   {
+    "con": [
+     "Jera"
+    ],
+    "testo": "Duplichi più volte i consumabili della stanza."
+   },
+   {
+    "con": [
+     "PHD",
+     "Virgo",
+     "Lucky Foot"
+    ],
+    "testo": "Le ultime tre pillole attivate diventano la loro versione buona."
+   },
+   {
+    "con": [
+     "Suicide King",
+     "Dead Cat"
+    ],
+    "testo": "Puoi creare molti raccoglibili e oggetti al costo di tre vite extra."
+   },
+   {
+    "con": [
+     "Tarot Cloth"
+    ],
+    "testo": "Ogni carta dei tarocchi attivata riceve il bonus."
+   }
+  ],
+  "hash": "d3f82f8a2a"
+ },
+ "o701": {
+  "nome_it": "La Tomba di Isaac",
+  "effetto": "All'inizio di ogni piano compare un Old Chest.",
+  "dettagli": [
+   "Si apre con una chiave e contiene 1-3 cuori d'anima (43%), 3 trinket (42%), un oggetto del pool Old Chest (10%) o un oggetto della Stanza dell'Angelo (5%)."
+  ],
+  "sblocco": "Sconfiggi The Beast con Tainted Forgotten.",
+  "sinergie": [],
+  "hash": "62034abda8"
+ },
+ "o702": {
+  "nome_it": "Spirito Vendicativo",
+  "effetto": "Quando subisci danno ottieni un fuoco fatuo rosso che spara lacrime spettrali e fa danno a contatto (ma non blocca i proiettili). Dura tutto il piano; puoi averne fino a 6.",
+  "dettagli": [
+   "Ogni lacrima fa 3 + 0,1 per ogni piano dopo il primo; spara una volta al secondo.",
+   "A contatto fa 0,5 volte il tuo danno per colpo (7,5 volte al secondo)."
+  ],
+  "sblocco": "Sconfiggi The Beast con Tainted Bethany.",
+  "sinergie": [
+   {
+    "con": [
+     "BFFS!"
+    ],
+    "testo": "Fuochi fatui grandi il doppio e danno doppio."
+   },
+   {
+    "con": [
+     "Blood Oath"
+    ],
+    "testo": "Ogni mezzo cuore perso a inizio piano crea un fuoco fatuo."
+   }
+  ],
+  "hash": "0d67fa8724"
+ },
+ "o703": {
+  "nome_it": "Esau Jr.",
+  "effetto": "Usandolo passi da un personaggio all'altro: Esau Jr. ha tre cuori neri, +2 danno e volo. I due hanno oggetti e vita separati; se muore uno, muoiono entrambi.",
+  "dettagli": [
+   "Monete, bombe e chiavi sono in comune; tutto il resto no.",
+   "Al primo uso Esau Jr. riceve un oggetto passivo casuale per ogni oggetto passivo del personaggio, dallo stesso pool.",
+   "Dalla quinta copia in poi, invece dell'effetto normale, crea un famiglio come Abel che fa 7,5 danni per colpo."
+  ],
+  "sblocco": "Sconfiggi The Beast con Tainted Jacob.",
+  "sinergie": [
+   {
+    "con": [
+     "Butter!"
+    ],
+    "testo": "Lascia Esau Jr. su un piedistallo e ne crea una copia: lo duplichi."
+   }
+  ],
+  "hash": "6f960d5a9d"
+ },
+ "o704": {
+  "nome_it": "Berserk!",
+  "effetto": "Usandolo vai su tutte le furie per 5 secondi: +0,4 velocità, +3 danno e più cadenza, ma al posto delle lacrime usi una mascella come arma corpo a corpo.",
+  "dettagli": [
+   "La cadenza viene dimezzata e poi aumentata di 2.",
+   "Si ricarica facendo danno ai nemici: servono 120 danni, più 40 per ogni piano successivo."
+  ],
+  "sblocco": "Sconfiggi Delirium con Tainted Samson.",
+  "sinergie": [
+   {
+    "con": [
+     "C Section"
+    ],
+    "testo": "Ogni lancio diventa due colpi rapidi che sparano feti armati di clava."
+   },
+   {
+    "con": [
+     "Scapular"
+    ],
+    "testo": "Se subisci un colpo mortale durante la furia, Scapular si attiva."
+   },
+   {
+    "con": [
+     "The Lost",
+     "Tainted Lost"
+    ],
+    "testo": "Puoi sopravvivere a un colpo se arriva durante la furia."
+   }
+  ],
+  "hash": "dc5aaca17a"
+ },
+ "o705": {
+  "nome_it": "Arti Oscure",
+  "effetto": "Usandolo, per 1 secondo (o finché non spari) hai +1,0 velocità e attraversi nemici e proiettili; quelli che attraversi si bloccano e alla fine subiscono danno.",
+  "dettagli": [
+   "Ogni nemico attraversato subisce 2 volte il tuo danno + 3,5; l'esplosione finale somma tutto il danno fatto."
+  ],
+  "sblocco": "Sconfiggi Delirium con Tainted Judas.",
+  "sinergie": [
+   {
+    "con": [
+     "9 Volt"
+    ],
+    "testo": "Dimezza il tempo di ricarica."
+   },
+   {
+    "con": [
+     "Backstabber"
+    ],
+    "testo": "Toccare un nemico alle spalle lo fa sanguinare."
+   },
+   {
+    "con": [
+     "Car Battery"
+    ],
+    "testo": "Dura il doppio: 2 secondi."
+   },
+   {
+    "con": [
+     "Euthanasia"
+    ],
+    "testo": "Può applicare l'effetto di Euthanasia."
+   },
+   {
+    "con": [
+     "Pause"
+    ],
+    "testo": "Non annulla la pausa."
+   }
+  ],
+  "hash": "300a33f477"
+ },
+ "o706": {
+  "nome_it": "Abisso",
+  "effetto": "Usandolo distruggi tutti gli oggetti su piedistallo della stanza e ottieni una locusta rossa permanente per ognuno, che si lancia dove spari e danneggia i nemici.",
+  "dettagli": [
+   "Puoi avere fino a 64 locuste (limite condiviso con mosche e ragni blu).",
+   "Il danno dipende dalla qualità dell'oggetto distrutto: da 0,5 volte il tuo danno (qualità 0) a 1,5 volte (qualità 3).",
+   "Alcuni oggetti danno locuste con effetti speciali."
+  ],
+  "sblocco": "Sconfiggi Delirium con Tainted Apollyon.",
+  "sinergie": [
+   {
+    "con": [
+     "BFFS!",
+     "Hive Mind"
+    ],
+    "testo": "Locuste più grandi e +25% di danno."
+   },
+   {
+    "con": [
+     "Extension Cord"
+    ],
+    "testo": "L'elettricità scorre tra te e le locuste."
+   },
+   {
+    "con": [
+     "Guppy"
+    ],
+    "testo": "Le locuste possono creare mosche blu."
+   },
+   {
+    "con": [
+     "Ipecac"
+    ],
+    "testo": "+2 danno alle locuste."
+   },
+   {
+    "con": [
+     "Tainted Eden"
+    ],
+    "testo": "Abyss può essere cambiato, ma le locuste restano."
+   }
+  ],
+  "hash": "336b96b800"
+ },
+ "o707": {
+  "nome_it": "Cenetta",
+  "effetto": "Ottieni un contenitore di cuore pieno e recuperi 1 cuore rosso in più.",
+  "dettagli": [],
+  "sinergie": [
+   {
+    "con": [
+     "Binge Eater"
+    ],
+    "testo": "Ti dà anche +0,5 cadenza e +1,0 fortuna permanenti, più bonus temporanei."
+   }
+  ],
+  "hash": "9004b03424"
+ },
+ "o708": {
+  "nome_it": "Spillatrice",
+  "effetto": "+1 danno. Non spari più dall'occhio sinistro, come Cain.",
+  "dettagli": [],
+  "sinergie": [],
+  "hash": "7e34c85b30"
+ },
+ "o709": {
+  "nome_it": "Suplex!",
+  "effetto": "Usandolo scatti in avanti; se prendi un nemico lo sollevi, scegli dove atterrare con un mirino e dopo un secondo lo schianti a terra, facendo danno e creando un'onda di roccia.",
+  "dettagli": [
+   "Lo schianto fa 50 danni (±10 per ogni taglia più grande o più piccola).",
+   "Ogni spuntone dell'onda fa 10 danni.",
+   "Per tutta la durata sei immune al danno: puoi usarlo per entrare nelle Stanze Maledette, aprire Spiked Chest e passare sulle punte."
+  ],
+  "sblocco": "Sconfiggi Delirium con Jacob and Esau.",
+  "sinergie": [
+   {
+    "con": [
+     "Panic Button"
+    ],
+    "testo": "Se Suplex! è carico e ti stai muovendo, si attiva da solo prima di un colpo."
+   },
+   {
+    "con": [
+     "The Virus"
+    ],
+    "testo": "Afferrando i nemici li avveleni quasi sempre senza conseguenze."
+   }
+  ],
+  "hash": "7469f904dc"
+ },
+ "o710": {
+  "nome_it": "Borsa da Artigiano",
+  "effetto": "Usandola colpisci con una borsa che raccoglie fino a 8 raccoglibili; con 8 dentro puoi creare un oggetto, tanto più forte quanto migliori sono i raccoglibili usati.",
+  "dettagli": [
+   "Il colpo fa 3 danni, respinge forte, blocca i proiettili e apre Spiked Chest e Mimic Chest senza danno.",
+   "Ci sono 29 tipi di raccoglibili; l'ordine non conta e vedi un'anteprima dell'oggetto.",
+   "Oltre gli 8 raccoglibili il più vecchio viene scartato; puoi ruotarli con il tasto di cambio.",
+   "Se la ricetta darebbe un oggetto non sbloccato, ne ottieni uno casuale."
+  ],
+  "sblocco": "Sconfiggi Delirium con Tainted Cain.",
+  "sinergie": [
+   {
+    "con": [
+     "Abyss",
+     "Void"
+    ],
+    "testo": "Insieme danno moltissime locuste o aumenti di statistiche."
+   },
+   {
+    "con": [
+     "Everything Jar"
+    ],
+    "testo": "Produci in modo costante raccoglibili di qualità o di tipo preciso per le ricette."
+   },
+   {
+    "con": [
+     "Pay to Win",
+     "XX - Judgement?"
+    ],
+    "testo": "Se non sei Tainted Cain puoi creare più oggetti nella Stanza del Tesoro."
+   }
+  ],
+  "hash": "622806d5dc"
+ },
+ "o711": {
+  "nome_it": "Capovolgi",
+  "effetto": "Dietro gli oggetti su piedistallo compare un secondo oggetto fantasma; usandolo li scambi e puoi prendere quello fantasma.",
+  "dettagli": [
+   "Finché resti nella stanza puoi capovolgere anche piedistalli vuoti, prendendo entrambi gli oggetti.",
+   "L'oggetto fantasma sparisce se il piedistallo è vuoto quando esci.",
+   "Con Tainted Lazarus passi anche dalla forma viva a quella morta, e servono solo 4 cariche."
+  ],
+  "sblocco": "Sconfiggi Delirium con Tainted Lazarus.",
+  "sinergie": [
+   {
+    "con": [
+     "Eternal D6"
+    ],
+    "testo": "Se Eternal D6 fa sparire un oggetto, quello fantasma resta e puoi prenderlo con Flip."
+   }
+  ],
+  "hash": "29b57c0f26"
+ },
+ "o712": {
+  "nome_it": "Lemegeton",
+  "effetto": "Usandolo ottieni un oggetto passivo casuale sotto forma di fuoco fatuo orbitante: finché il fuoco fatuo vive hai l'effetto dell'oggetto.",
+  "dettagli": [
+   "L'oggetto viene dal pool della stanza nel 25% dei casi, altrimenti da un pool casuale.",
+   "I fuochi fatui reggono 4 proiettili o 2 esplosioni e fanno a contatto 2 volte il tuo danno per colpo.",
+   "Puoi averne fino a 26, su tre anelli.",
+   "Conta per la trasformazione Bookworm."
+  ],
+  "sblocco": "Sconfiggi Delirium con Tainted Bethany.",
+  "sinergie": [
+   {
+    "con": [
+     "BFFS!"
+    ],
+    "testo": "Raddoppia il danno dei fuochi fatui."
+   },
+   {
+    "con": [
+     "Rock Bottom"
+    ],
+    "testo": "Gli aumenti di statistiche restano anche dopo la distruzione."
+   },
+   {
+    "con": [
+     "Satanic Bible"
+    ],
+    "testo": "Usato nella Stanza del Boss dopo Satanic Bible prende dal pool della Stanza del Diavolo."
+   }
+  ],
+  "hash": "8c8d2176f0"
+ },
+ "o713": {
+  "nome_it": "Sumptorium",
+  "effetto": "Usandolo perdi mezzo cuore e crei un famiglio-grumo che copia i tuoi movimenti, i tuoi spari e gli effetti delle lacrime.",
+  "dettagli": [
+   "Ogni tipo di cuore crea un tipo di grumo diverso.",
+   "Tenendo premuto il tasto di cambio ti muovi senza i grumi.",
+   "Con Tainted Eve: sparando crea grumi da sola ogni due secondi; usandolo i grumi tornano a lei come vita, facendo 3 volte il suo danno ai nemici che attraversano, e la ricarica dura 1 secondo."
+  ],
+  "sblocco": "Sconfiggi Delirium con Tainted Eve.",
+  "sinergie": [
+   {
+    "con": [
+     "Baby-Bender"
+    ],
+    "testo": "I grumi sparano a ricerca."
+   },
+   {
+    "con": [
+     "BFFS!"
+    ],
+    "testo": "Grumi grandi il doppio e danno doppio."
+   },
+   {
+    "con": [
+     "Forgotten Lullaby"
+    ],
+    "testo": "I grumi sparano più veloce."
+   },
+   {
+    "con": [
+     "Sacrificial Altar"
+    ],
+    "testo": "Trasforma ogni grumo in un penny."
+   },
+   {
+    "con": [
+     "The Ludovico Technique"
+    ],
+    "testo": "Ogni grumo ha una lacrima Ludovico controllabile."
+   }
+  ],
+  "hash": "dcd669cf8e"
+ },
+ "o714": {
+  "nome_it": "Richiamo",
+  "effetto": "Riporta automaticamente il corpo di Tainted Forgotten, anche da lontano. Disponibile solo come Birthright di Tainted Forgotten.",
+  "dettagli": [
+   "Mentre il corpo torna, Tainted Soul è invincibile (tranne il danno che si fa da solo).",
+   "Il corpo che torna fa circa 4-6 volte il tuo danno ai nemici che colpisce."
+  ],
+  "sinergie": [],
+  "hash": "8a2ea9db96"
+ },
+ "o715": {
+  "nome_it": "Tieni",
+  "effetto": "Solo per Tainted ???: mette da parte la cacca più a sinistra per usarla dopo; usandolo di nuovo la usi.",
+  "dettagli": [],
+  "sinergie": [],
+  "hash": "4ebbe365fb"
+ },
+ "o716": {
+  "nome_it": "Il Sacco di Keeper",
+  "effetto": "Lascia a terra 3 monete casuali e una chiave. Ogni 3 monete spese ottieni a turno +0,5 danno, +0,25 gittata e +0,03 velocità.",
+  "dettagli": [],
+  "sblocco": "Sconfiggi Mother con Keeper.",
+  "sinergie": [],
+  "hash": "35c320f1c6"
+ },
+ "o717": {
+  "nome_it": "I Parenti di Keeper",
+  "effetto": "Nelle stanze con nemici, rocce e ostacoli simili creano ogni tanto ragni blu; ogni roccia distrutta ne crea 0-2.",
+  "dettagli": [
+   "Conta per la trasformazione Spider Baby."
+  ],
+  "sblocco": "Sconfiggi Delirium con Tainted Keeper.",
+  "sinergie": [
+   {
+    "con": [
+     "Compost"
+    ],
+    "testo": "Raddoppia i ragni blu."
+   },
+   {
+    "con": [
+     "D12"
+    ],
+    "testo": "Sostituisce spesso le rocce con TNT, che distrugge le rocce vicine: tanti ragni."
+   },
+   {
+    "con": [
+     "Leo",
+     "Mega Mush",
+     "Notched Axe",
+     "Stompy",
+     "Sulfuric Acid",
+     "Terra",
+     "Thunder Thighs"
+    ],
+    "testo": "Puoi rompere tutte le rocce e accumulare moltissimi ragni blu."
+   }
+  ],
+  "hash": "2dc53be5c4"
+ },
+ "o719": {
+  "nome_it": "La Scatola di Keeper",
+  "effetto": "Usandola crei un raccoglibile o un oggetto casuale del Negozio, da comprare al prezzo normale.",
+  "dettagli": [
+   "Ogni tipo ha circa l'11,1% di probabilità: carta, pillola, bomba, chiave, batteria, oggetto, cuore d'anima, cuore rosso o sacchetto."
+  ],
+  "sblocco": "Sconfiggi The Beast con Keeper.",
+  "sinergie": [
+   {
+    "con": [
+     "Coupon",
+     "Mr. ME!",
+     "Crooked Penny",
+     "Schoolbag"
+    ],
+    "testo": "Puoi rendere gratis ciò che crea."
+   },
+   {
+    "con": [
+     "Keeper's Sack"
+    ],
+    "testo": "Ottieni i bonus di statistiche anche dove non ci sono Negozi."
+   },
+   {
+    "con": [
+     "Restock"
+    ],
+    "testo": "Comprando nel Negozio ciò che crea, ricompare sempre lo stesso articolo."
+   },
+   {
+    "con": [
+     "Steam Sale"
+    ],
+    "testo": "Ciò che crea è in saldo."
+   }
+  ],
+  "hash": "330ebc6d44"
+ },
+ "o720": {
+  "nome_it": "Barattolo di Tutto",
+  "effetto": "Puoi usarlo anche non carico: con 1 carica crea una cacca, con 2 un penny, con 3 una bomba, con 4 una chiave. Da carico ha un effetto casuale tra molti.",
+  "dettagli": [
+   "Tra gli effetti da carico: tanti raccoglibili diversi, una mosca, Dip amici con ragni e mosche blu, oppure nemici davanti a ogni porta (con le porte chiuse)."
+  ],
+  "sblocco": "Sconfiggi The Beast con Eden.",
+  "sinergie": [
+   {
+    "con": [
+     "Bag of Crafting"
+    ],
+    "testo": "Produci in modo costante raccoglibili di qualità o di tipo preciso per le ricette."
+   },
+   {
+    "con": [
+     "Hallowed Ground"
+    ],
+    "testo": "La prima carica crea sempre una cacca bianca."
+   },
+   {
+    "con": [
+     "Mama Mega!",
+     "Schoolbag"
+    ],
+    "testo": "Crei bombe d'oro di continuo, così puoi riusare Mama Mega!."
+   },
+   {
+    "con": [
+     "Midas' Touch"
+    ],
+    "testo": "Con 1 carica può creare una cacca d'oro."
+   }
+  ],
+  "hash": "7c9914c8a3"
+ },
+ "o721": {
+  "nome_it": "TMTRAINER",
+  "effetto": "Da quando lo prendi, tutti gli oggetti futuri diventano glitch: combinazioni casuali di 2-3 effetti di altri oggetti, legate a eventi casuali.",
+  "dettagli": [
+   "Gli oggetti di missione (The Polaroid, The Negative, Key Piece, Knife Piece, Dad's Note) non cambiano.",
+   "Il 75% degli oggetti glitch è passivo.",
+   "La musica si spegne e i nemici nella stanza vengono congelati e incendiati.",
+   "Nei negozi costano un numero casuale di penny, fino a 99."
+  ],
+  "sblocco": "Sconfiggi The Beast con Tainted Eden.",
+  "sinergie": [],
+  "hash": "ef4926a6fe"
+ },
+ "o722": {
+  "nome_it": "Anima Sola",
+  "effetto": "Usandolo incateni il nemico più vicino per 5 secondi: non può muoversi né attaccare.",
+  "dettagli": [
+   "Funziona anche sui nemici invulnerabili; usandolo di nuovo lo liberi prima.",
+   "Con Tainted Jacob prende sempre di mira Dark Esau; liberandolo, Dark Esau carica verso Jacob danneggiando e bruciando i nemici sul percorso.",
+   "Con Tainted Jacob, se lo usi senza nemici evochi subito Dark Esau."
+  ],
+  "sblocco": "Sconfiggi Delirium con Tainted Jacob.",
+  "sinergie": [
+   {
+    "con": [
+     "9 Volt"
+    ],
+    "testo": "Dimezza la ricarica: incateni i nemici molto più spesso."
+   },
+   {
+    "con": [
+     "Car Battery"
+    ],
+    "testo": "Incateni due nemici insieme, o uno solo per il doppio del tempo."
+   }
+  ],
+  "hash": "0f1de9d01b"
+ },
+ "o724": {
+  "nome_it": "Ipercoagulazione",
+  "effetto": "Quando subisci danno da un nemico o doni sangue, lasci cadere un cuore rosso che sparisce dopo 1,5 secondi.",
+  "dettagli": [
+   "Mezzo cuore di danno lascia mezzo cuore, un cuore intero lascia un cuore intero.",
+   "I cuori schizzano via con forza (nella direzione in cui spari), quindi sono difficili da prendere."
+  ],
+  "sblocco": "Sconfiggi Delirium con Tainted Magdalene.",
+  "sinergie": [
+   {
+    "con": [
+     "Blood Rights",
+     "Razor Blade"
+    ],
+    "testo": "Anche il danno di questi oggetti crea cuori, riducendone il costo."
+   },
+   {
+    "con": [
+     "Cancer",
+     "The Wafer"
+    ],
+    "testo": "Le fonti che darebbero un cuore intero lo danno comunque, anche se perdi solo mezzo cuore."
+   },
+   {
+    "con": [
+     "Diplopia",
+     "D1",
+     "Jera"
+    ],
+    "testo": "I cuori copiati o trasformati non spariscono."
+   },
+   {
+    "con": [
+     "Dull Razor"
+    ],
+    "testo": "Crea cuori rossi interi da raccogliere."
+   },
+   {
+    "con": [
+     "Humbleing Bundle"
+    ],
+    "testo": "I cuori possono diventare cuori doppi."
+   }
+  ],
+  "hash": "a9519fab18"
+ },
+ "o725": {
+  "nome_it": "IBS",
+  "effetto": "Mentre combatti, a volte lanci cacche, crei pozze che ti potenziano o lasci bombe.",
+  "dettagli": [],
+  "sblocco": "Sconfiggi Delirium con Tainted ???.",
+  "sinergie": [],
+  "hash": "458438739b"
+ },
+ "o726": {
+  "nome_it": "Emottisi",
+  "effetto": "Premendo due volte lo sparo starnutisci sangue: fai 1,5 volte il tuo danno ai nemici davanti a te e respingi nemici e proiettili. I nemici colpiti vengono maledetti per 5 secondi.",
+  "dettagli": [
+   "Lo starnuto si ricarica in 1 secondo.",
+   "I nemici maledetti subiscono più danno dagli attacchi tipo Brimstone (2 volte + 3) ed esplodono morendo, passando la maledizione ai vicini.",
+   "I proiettili respinti fanno 6 danni se ti avrebbero tolto mezzo cuore, 7 se un cuore intero."
+  ],
+  "sblocco": "Sconfiggi Delirium con Tainted Azazel.",
+  "sinergie": [
+   {
+    "con": [
+     "Fire Mind"
+    ],
+    "testo": "Lo starnuto incendia i nemici, ma senza esplosioni."
+   },
+   {
+    "con": [
+     "Ipecac"
+    ],
+    "testo": "Lo starnuto causa un'esplosione da 3 volte il tuo danno + 10, che non ti ferisce."
+   },
+   {
+    "con": [
+     "Loki's Horns"
+    ],
+    "testo": "Puoi starnutire in tutte e quattro le direzioni."
+   },
+   {
+    "con": [
+     "Monstro's Lung"
+    ],
+    "testo": "Starnuti multipli intorno a te."
+   },
+   {
+    "con": [
+     "The Wiz"
+    ],
+    "testo": "Due starnuti in diagonale invece di uno dritto."
+   }
+  ],
+  "hash": "f1a1bac8a0"
+ },
+ "o727": {
+  "nome_it": "Bombe Fantasma",
+  "effetto": "+5 bombe. Esplodendo, le bombe creano fantasmi che inseguono i nemici e fanno danno a contatto, poi esplodono dopo 10 secondi.",
+  "dettagli": [
+   "A contatto il fantasma fa metà del tuo danno per colpo (2 volte al secondo).",
+   "L'esplosione fa 7 danni ai nemici vicini fino a 3 volte e distrugge i proiettili; non ti ferisce.",
+   "Senza nemici il fantasma ti segue, ma non cambia stanza con te."
+  ],
+  "sblocco": "Sconfiggi Delirium con Tainted Lost.",
+  "sinergie": [
+   {
+    "con": [
+     "Dr. Fetus"
+    ],
+    "testo": "Può sparare bombe fantasma che attraversano gli ostacoli."
+   },
+   {
+    "con": [
+     "Mr. Mega"
+    ],
+    "testo": "Fantasmi più grandi, con più danno solo nell'esplosione."
+   },
+   {
+    "con": [
+     "Scatter Bombs"
+    ],
+    "testo": "Le bombe piccole creano fantasmi che si lanciano subito sui nemici ed esplodono."
+   }
+  ],
+  "hash": "8a8dc9185b"
+ },
+ "o728": {
+  "nome_it": "Gello",
+  "effetto": "Usandolo, per la stanza attuale ottieni un famiglio demoniaco legato a te da un cordone: va dove spari e, mentre spari, tira da solo al nemico più vicino con le tue statistiche ed effetti.",
+  "dettagli": [
+   "All'inizio lo tieni sopra la testa: sparando lo lanci, facendo 3 volte il tuo danno ai nemici colpiti.",
+   "Le sue lacrime fanno 0,75 volte il tuo danno (1,0 con Lilith e Tainted Lilith).",
+   "Con attacchi a carica (es. Brimstone) spara da solo appena è carico."
+  ],
+  "sblocco": "Sconfiggi Delirium con Tainted Lilith.",
+  "sinergie": [
+   {
+    "con": [
+     "Tainted Azazel"
+    ],
+    "testo": "Starnutisce come Tainted Azazel, maledicendo i nemici."
+   },
+   {
+    "con": [
+     "Tainted Lazarus"
+    ],
+    "testo": "Il famiglio resta quando cambi forma."
+   },
+   {
+    "con": [
+     "Uranus"
+    ],
+    "testo": "Lanciandolo congela i nemici che uccide."
+   }
+  ],
+  "hash": "c0f3b79add"
+ },
+ "o729": {
+  "nome_it": "Attacco Decapitato",
+  "effetto": "Usandolo lanci la tua testa: spara da dove atterra, blocca i proiettili e fa danno ai nemici vicini, mentre il corpo non può sparare.",
+  "dettagli": [
+   "Atterrando fa 24 danni; a terra fa 4 danni a contatto per colpo (12 al secondo).",
+   "Riprendi la testa raccogliendola col corpo o riusando l'oggetto, senza bisogno di cariche."
+  ],
+  "sblocco": "Sconfiggi Delirium con Tainted Forgotten.",
+  "sinergie": [
+   {
+    "con": [
+     "The Book of Belial"
+    ],
+    "testo": "Mentre la testa è staccata Judas ha +2 danno e il triplo delle lacrime al secondo."
+   }
+  ],
+  "hash": "972e638c5c"
+ },
+ "o730": {
+  "nome_it": "Occhio di Vetro",
+  "effetto": "+0,75 danno e +1 fortuna.",
+  "dettagli": [],
+  "sinergie": [],
+  "hash": "70b5433d8e"
+ },
+ "o731": {
+  "nome_it": "Orzaiolo",
+  "effetto": "Le lacrime dell'occhio destro hanno +28% danno, +6,5 gittata e -0,3 velocità del tiro.",
+  "dettagli": [],
+  "sinergie": [],
+  "hash": "303458aff6"
+ },
+ "o732": {
+  "nome_it": "L'Anello della Mamma",
+  "effetto": "+1 danno. Lascia a terra una runa o pietra dell'anima casuale.",
+  "dettagli": [
+   "Conta per la trasformazione Yes Mother?."
+  ],
+  "sinergie": [],
+  "hash": "0a63a1365e"
+ }
+}

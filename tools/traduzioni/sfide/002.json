@@ -1,0 +1,153 @@
+{
+ "s11": {
+  "nome_it": "Glass Cannon",
+  "regole": "Giochi con Judas, che parte con Epic Fetus e Loki's Horns e un solo contenitore di cuore. L'obiettivo è sconfiggere Satan.",
+  "dettagli": [
+   "Con un solo contenitore, senza altri cuori qualsiasi danno che ti fai da solo uccide subito Judas.",
+   "In compenso Epic Fetus ti apre tutte le Stanze Segrete, Super Segrete e i Crawl Space, e rompe rocce segnate, urne, funghi e teschi."
+  ],
+  "consigli": [
+   "Epic Fetus è già fortissimo in attacco: cerca soprattutto salute e difese (Pretty Fly, Sacrificial Dagger, Cube of Meat, Ball of Bandages). Demon Baby e Rotten Baby aiutano perché non serve mirare.",
+   "Pyromaniac o Host Hat sono molto utili perché impediscono di ferirti da solo.",
+   "Rompi tutte le rocce e gli oggetti distruttibili e visita entrambe le Stanze Segrete di ogni piano.",
+   "Con Loki's Horns compaiono mirini in più: ignorali e pensa solo a non farti colpire dal mirino principale.",
+   "Brimstone rende la sfida facilissima grazie alla sinergia con Epic Fetus; Spirit Sword sostituisce Epic Fetus e toglie il rischio di ferirti da solo."
+  ],
+  "sblocco": "Completa la sfida The Family Man (n. 19), sconfiggi Lokii e sblocca Judas e It Lives!",
+  "hash": "216b38e141"
+ },
+ "s12": {
+  "nome_it": "When Life Gives You Lemons",
+  "regole": "Isaac parte con Lemon Mishap, 9 Volt, Habit e una pillola Lemon Party. Sbloccata dall'inizio.",
+  "dettagli": [
+   "Senza Stanze del Tesoro è molto più difficile di una partita normale."
+  ],
+  "consigli": [
+   "Lemon Mishap ha poca portata ed è scomodo; 9 Volt e Habit lo fanno ricaricare più spesso. Grazie a 9 Volt qualsiasi oggetto attivo che trovi si ricarica prima.",
+   "Il trinket The Lost Cork allarga la pozza di Lemon Mishap e ti permette di stare più lontano dai nemici.",
+   "Shoop da Whoop! è un ottimo ritrovamento: con 9 Volt lo usi in ogni stanza."
+  ],
+  "hash": "45bc543a1c"
+ },
+ "s13": {
+  "nome_it": "Beans!",
+  "regole": "Isaac parte con Pyro, The Bean, The Black Bean, 9 Volt e Butt Bombs, ed è bendato: non può sparare lacrime. Sbloccata dall'inizio.",
+  "dettagli": [
+   "Uccidi quasi tutti i nemici col veleno.",
+   "Se stai finendo le bombe conviene ricominciare: è facile che compaiano nemici che non riesci a raggiungere.",
+   "Brownie quasi sempre chiude la partita: non subisce danno da veleno e le Butt Bombs lo curano."
+  ],
+  "consigli": [
+   "The Bean ha poca portata: scambialo con un oggetto più efficace come The Candle, Red Candle, The Boomerang, Guppy's Head o Tammy's Head.",
+   "Se trovi Mom's Knife o Brimstone in una Stanza del Diavolo non prenderli: non hanno effetto.",
+   "Le Butt Bombs sono un'arma migliore di The Bean: confondono e feriscono tutti i nemici della stanza. Compra bombe nei Negozi (BOGO Bombs e Humbleing Bundle rendono di più).",
+   "La carta 2 of Clubs è preziosa perché ti permette di piazzare bombe molto più liberamente (rende al massimo con 49-50 bombe); la pillola Bombs Are Key invece è un grosso problema.",
+   "Remote Detonator e famigli forti come Incubus e Succubus rendono la sfida molto più facile."
+  ],
+  "hash": "e0c5653610"
+ },
+ "s14": {
+  "nome_it": "It's in the Cards",
+  "regole": "Isaac parte con Deck of Cards, Starter Deck, The Battery, 9 Volt e due carte dei tarocchi casuali. Sbloccata dall'inizio.",
+  "dettagli": [
+   "È una sfida semplice, ma senza Stanze del Tesoro. Usa le carte senza paura: Deck of Cards si ricarica abbastanza in fretta."
+  ],
+  "consigli": [
+   "Avrai carte per gran parte della partita: impara cosa fanno e usale al momento giusto.",
+   "Puoi ricominciare finché non ottieni la carta Joker e buoni oggetti nella Stanza del Diavolo o dell'Angelo.",
+   "Se hai sbloccato VI - The Lovers?, ricominciare finché non la trovi è una buona strategia: dà oggetti forti delle Stanze Segrete come Echo Chamber e Rock Bottom.",
+   "Little Baggy fa comparire anche le pillole insieme alle carte; il trinket Endless Nameless, con il 25% di possibilità di duplicare una carta usata, è molto utile."
+  ],
+  "hash": "0c3d99df15"
+ },
+ "s15": {
+  "nome_it": "Slow Roll",
+  "regole": "Isaac parte con Polyphemus, Cupid's Arrow e My Reflection. Il danno è fisso a 100, la velocità del tiro a 1,0 e la cadenza a 0,49 lacrime al secondo. Sbloccata dall'inizio.",
+  "dettagli": [
+   "Le lacrime sono enormi, vengono bloccate dagli ostacoli, sono lente, hanno poca gittata e c'è una lunga pausa tra un tiro e l'altro."
+  ],
+  "consigli": [
+   "Le lacrime fanno tantissimo danno: se hai il tiro libero, uccidere un nemico non è difficile. Con Cupid's Arrow non spariscono quando colpiscono.",
+   "My Reflection riduce la gittata a circa mezza stanza: basta un po' di pratica.",
+   "Il problema maggiore sono gli ostacoli: le lacrime spettrali di Spirit of the Night (Stanza del Diavolo) o Dead Dove (Stanza dell'Angelo) lo risolvono.",
+   "Mom's Knife (e Spirit Sword) è ad alto rischio e alto premio: si usa quasi solo da vicino, ma uccide in un colpo quasi tutto, boss compresi.",
+   "Guppy's Head, Succubus e Chocolate Milk sono ottimi ritrovamenti."
+  ],
+  "hash": "849b1af743"
+ },
+ "s16": {
+  "nome_it": "Computer Savvy",
+  "regole": "Isaac parte con Technology, Technology 2 e Spoon Bender. Sbloccata dall'inizio.",
+  "dettagli": [
+   "Con i laser a ricerca è considerata la sfida più facile di tutte: l'unico problema sono rocce e ostacoli che bloccano i laser."
+  ],
+  "consigli": [
+   "Un oggetto che rompe gli ostacoli, come Thunder Thighs o Leo, la rende banale.",
+   "Fai attenzione alla posizione di Isaac per sparare i laser nella direzione giusta, dritti o curvando verso i nemici.",
+   "Le lacrime spettrali (Dead Dove nella Stanza dell'Angelo, Spirit of the Night o Ouija Board nella Stanza del Diavolo) aiutano molto."
+  ],
+  "hash": "694cfa8531"
+ },
+ "s17": {
+  "nome_it": "Waka Waka",
+  "regole": "Isaac parte con Strange Attractor e Anti-Gravity. Sbloccata dall'inizio.",
+  "dettagli": [
+   "Le lacrime restano ferme invece di partire subito e attirano i nemici come calamite: i nemici possono essere lanciati contro Isaac."
+  ],
+  "consigli": [
+   "Puoi lasciare una scia di lacrime che attira i nemici, ma tieni una distanza di sicurezza prima di sparare, altrimenti lo slancio li porta addosso a te.",
+   "Cerca di essere preciso: le lacrime che mancano il bersaglio possono attirare altri nemici verso di te.",
+   "I nemici che ti inseguono (Lust, Globin) sono pericolosi: tieniti lontano, spara, scappa e ripeti.",
+   "Cursed Eye annulla l'effetto delle lacrime ferme; Tammy's Head, Mom's Knife e Pyro sono ottimi ritrovamenti.",
+   "Puoi attirare verso di te gli oggetti oltre buchi o spuntoni sparando lacrime oltre di essi."
+  ],
+  "hash": "6de5f6e8c2"
+ },
+ "s18": {
+  "nome_it": "The Host",
+  "regole": "Isaac parte con Spiderbaby, The Mulligan e il trinket Tick. Sbloccata dall'inizio.",
+  "dettagli": [
+   "Tick non si può lasciare: senza Mom's Purse o Belly Button non puoi raccogliere altri trinket. Si toglie con Match Stick o A Lighter, oppure si assorbe con Marbles, Smelter o la pillola Gulp!",
+   "Gli oggetti iniziali compensano poco la mancanza di Stanze del Tesoro e non hai un oggetto attivo."
+  ],
+  "consigli": [
+   "Nei Negozi puoi trovare Mom's Purse (secondo trinket), Smelter (per assorbire Tick) e Hive Mind (mosche e ragni blu più grandi e forti).",
+   "Parti con un oggetto per la trasformazione Spider Baby e uno per Beelzebub: ne bastano altri due per ciascuna. Hive Mind conta per entrambe.",
+   "Sparando agli Host abbassati generi comunque mosche: puoi accumularle."
+  ],
+  "hash": "f112562c5b"
+ },
+ "s19": {
+  "nome_it": "The Family Man",
+  "regole": "Isaac parte con Brother Bobby, Sister Maggy, Rotten Baby, BFFS! e Dad's Key, ed è bendato: fai danno solo coi famigli. L'obiettivo è sconfiggere Isaac.",
+  "dettagli": [
+   "Parti con la trasformazione Conjoined, che riduce il tuo danno, e il danno delle mosche blu di Rotten Baby dipende proprio da quello.",
+   "I famigli sparano lentamente e restano dietro Isaac, quindi sono difficili da mirare, soprattutto nel Womb e nella Cattedrale. Brother Bobby e Sister Maggy sono stati potenziati (Sister Maggy fa 6 danni, 12 con BFFS!) e la sfida ora è più facile."
+  ],
+  "consigli": [
+   "Dad's Key apre Stanze Segrete e Negozi senza bombe né chiavi: risparmia raccoglibili per mendicanti e macchinette. Ti fa anche uscire dalla Boss Rush senza combattere.",
+   "Il volo ti permette di stare lontano mentre i famigli fanno danno.",
+   "Il danno delle mosche blu cresce col tuo danno: Hive Mind lo raddoppia, Polyphemus o Ipecac lo aumentano molto.",
+   "Sacrificial Dagger con BFFS! fa 30 danni per colpo, ottimo contro i boss. Lil Brimstone, ???'s Only Friend e Bob's Brain sono famigli molto forti.",
+   "Oggetti attivi che fanno danno (The Candle, Red Candle, The Boomerang) si trovano nel Negozio; le macchinette (Slot Machine) danno spesso mosche difensive."
+  ],
+  "sblocco": "Raccogli entrambi i pezzi della chiave (Key Piece) dagli Angeli nella stessa partita e sconfiggi Mom's Heart 11 volte.",
+  "hash": "8ad3999d75"
+ },
+ "s20": {
+  "nome_it": "Purist",
+  "regole": "Isaac parte senza nessun oggetto. L'obiettivo è sconfiggere Mom's Heart o It Lives!",
+  "dettagli": [
+   "Non ci sono Stanze del Tesoro, come nella maggior parte delle sfide, e in più non hai oggetti iniziali: trovare oggetti è più difficile."
+  ],
+  "consigli": [
+   "Le altre stanze speciali diventano più importanti: Stanze del Diavolo e dell'Angelo valgono più del solito.",
+   "Credit Card, Diplopia, Coupon e Mr. ME! aiutano con gli oggetti del Negozio e della Stanza del Diavolo, senza impedire le Stanze dell'Angelo.",
+   "Le bombe valgono di più: le Stanze Segrete danno oggetti gratis.",
+   "Il danno delle Curse Room non riduce più la probabilità della Stanza del Diavolo.",
+   "The Bible vince all'istante contro Mom e contro Mom's Heart / It Lives!, e quest'ultimo completa la sfida."
+  ],
+  "sblocco": "Sconfiggi Mom.",
+  "hash": "5e869fc82f"
+ }
+}

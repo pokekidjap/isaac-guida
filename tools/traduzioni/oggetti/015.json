@@ -1,0 +1,632 @@
+{
+ "o455": {
+  "nome_it": "La Moneta Perduta di Papà",
+  "effetto": "+2,5 gittata. Lascia a terra un Lucky Penny.",
+  "dettagli": [],
+  "sblocco": "Sconfiggi Ultra Greedier con The Lost.",
+  "sinergie": [],
+  "hash": "6e55820a17"
+ },
+ "o456": {
+  "nome_it": "Spuntino di Mezzanotte",
+  "effetto": "Ottieni un contenitore di cuore pieno e recuperi 1 cuore rosso in più.",
+  "dettagli": [],
+  "sinergie": [
+   {
+    "con": [
+     "Binge Eater"
+    ],
+    "testo": "Ti dà anche +1,0 danno e +1,0 fortuna permanenti, più bonus temporanei."
+   }
+  ],
+  "hash": "60c0a2956e"
+ },
+ "o457": {
+  "nome_it": "Testa a Cono",
+  "effetto": "Ottieni un cuore d'anima. Ogni danno che subisci ha il 20% di probabilità di essere ignorato.",
+  "dettagli": [
+   "Vale anche per lacrime, contatto, esplosioni, Stanza Maledetta, Blood Donation Machine, Devil Beggar e pillole Bad Trip.",
+   "Quando il danno viene annullato lampeggi brevemente di blu."
+  ],
+  "sinergie": [
+   {
+    "con": [
+     "Blood Rights",
+     "IV Bag",
+     "Kamikaze!",
+     "Razor Blade"
+    ],
+    "testo": "Può bloccare il danno, ma l'effetto dell'oggetto avviene comunque."
+   },
+   {
+    "con": [
+     "Hallowed Ground",
+     "Host Hat",
+     "Infamy",
+     "Belly Jelly",
+     "Metal Plate",
+     "Star of Bethlehem"
+    ],
+    "testo": "Ti dà un'altra probabilità separata di annullare il danno."
+   },
+   {
+    "con": [
+     "Holy Mantle"
+    ],
+    "testo": "Cone Head viene controllato prima di Holy Mantle, così lo scudo può essere risparmiato."
+   }
+  ],
+  "hash": "30268360ff"
+ },
+ "o458": {
+  "nome_it": "Ombelico",
+  "effetto": "Lascia a terra un trinket casuale e ti dà un secondo spazio per i trinket.",
+  "dettagli": [],
+  "sinergie": [],
+  "hash": "84d78c8e18"
+ },
+ "o459": {
+  "nome_it": "Sinusite",
+  "effetto": "Hai il 20% di probabilità di sparare una caccola che si attacca al primo nemico colpito e gli fa danno nel tempo.",
+  "dettagli": [
+   "Ogni caccola fa, ogni secondo, un danno pari a quello delle tue lacrime.",
+   "La caccola dura 10 secondi."
+  ],
+  "sinergie": [
+   {
+    "con": [
+     "Brimstone",
+     "The Ludovico Technique",
+     "Tech X",
+     "Trisagion"
+    ],
+    "testo": "Ogni colpo di danno ha una probabilità di attaccare una caccola al nemico."
+   },
+   {
+    "con": [
+     "Cricket's Body"
+    ],
+    "testo": "Le caccole si dividono in caccole più piccole che si attaccano anch'esse ai nemici."
+   },
+   {
+    "con": [
+     "Lost Contact"
+    ],
+    "testo": "Le caccole attaccate ai nemici bloccano i proiettili senza distruggersi."
+   },
+   {
+    "con": [
+     "Technology"
+    ],
+    "testo": "I nemici colpiti hanno una probabilità di ricevere una caccola."
+   },
+   {
+    "con": [
+     "Technology Zero"
+    ],
+    "testo": "Le caccole attaccate vengono collegate dall'elettricità e fanno moltissimo danno al nemico."
+   }
+  ],
+  "hash": "9aa7c7f8e3"
+ },
+ "o460": {
+  "nome_it": "Glaucoma",
+  "effetto": "Hai il 5% di probabilità di sparare lacrime che confondono i nemici, facendoli camminare a caso.",
+  "dettagli": [
+   "Sui nemici normali la confusione è praticamente permanente; sui boss dura molto più degli altri effetti di stato.",
+   "Lo schermo diventa più scuro."
+  ],
+  "sinergie": [],
+  "hash": "dfb7b2e02b"
+ },
+ "o461": {
+  "nome_it": "Parassitoide",
+  "effetto": "Hai una probabilità di sparare un sacco di uova che lascia una scia rallentante; se colpisce un nemico crea 1-2 mosche blu o ragni blu.",
+  "dettagli": [
+   "I sacchi di uova volano due volte più in alto, quindi arrivano anche più lontano.",
+   "Conta per la trasformazione Beelzebub.",
+   "Conta per la trasformazione Spider Baby."
+  ],
+  "sinergie": [
+   {
+    "con": [
+     "C Section"
+    ],
+    "testo": "I feti creano ragni o mosche e scia rallentante a ogni colpo."
+   },
+   {
+    "con": [
+     "Compound Fracture",
+     "Cricket's Body",
+     "The Parasite"
+    ],
+    "testo": "I sacchi di uova si dividono in sacchi più piccoli."
+   },
+   {
+    "con": [
+     "Cupid's Arrow"
+    ],
+    "testo": "I sacchi di uova applicano l'effetto a ogni nemico che attraversano."
+   },
+   {
+    "con": [
+     "Fire Mind",
+     "Explosivo"
+    ],
+    "testo": "Se il sacco esplode lascia una pozza rallentante molto più grande."
+   },
+   {
+    "con": [
+     "Hive Mind"
+    ],
+    "testo": "Mosche e ragni sono più grandi e fanno il doppio del danno."
+   }
+  ],
+  "hash": "369eff7dc4"
+ },
+ "o462": {
+  "nome_it": "Occhio di Belial",
+  "effetto": "+1,5 gittata e lacrime perforanti. Dopo aver attraversato un nemico, la lacrima diventa a ricerca, fa il doppio del danno e si ingrandisce.",
+  "dettagli": [],
+  "sblocco": "Sconfiggi Ultra Greedier con Judas.",
+  "sinergie": [
+   {
+    "con": [
+     "Compound Fracture",
+     "Cricket's Body",
+     "The Parasite"
+    ],
+    "testo": "Le lacrime che attraversano un nemico diventano lacrime di Belial e si dividono in lacrime di Belial più piccole."
+   },
+   {
+    "con": [
+     "Lost Contact"
+    ],
+    "testo": "Anche attraversare un proiettile nemico attiva doppio danno e ricerca."
+   },
+   {
+    "con": [
+     "Remote Detonator"
+    ],
+    "testo": "Le bombe piazzate non esplodono da sole: puoi sparare attraverso di loro per attivare il doppio danno."
+   },
+   {
+    "con": [
+     "Tiny Planet"
+    ],
+    "testo": "Dopo il primo nemico le lacrime continuano a orbitare invece di cercare, ma possono accumulare più aumenti di danno e dimensione."
+   },
+   {
+    "con": [
+     "Technology Zero"
+    ],
+    "testo": "Tutte le lacrime sono collegate dall'elettricità, che raddoppia il danno quando le lacrime cambiano."
+   }
+  ],
+  "hash": "8e44b1110e"
+ },
+ "o463": {
+  "nome_it": "Acido Solforico",
+  "effetto": "+0,3 danno. Hai il 25% di probabilità di sparare lacrime acide che distruggono gli ostacoli e aprono le porte, comprese le entrate delle Stanze Segrete.",
+  "dettagli": [],
+  "sinergie": [],
+  "hash": "867460f054"
+ },
+ "o464": {
+  "nome_it": "Glifo dell'Equilibrio",
+  "effetto": "Ottieni 2 cuori d'anima. Ogni stanza dà sempre un premio, e i premi (anche quelli dei nemici Champion) scelgono ciò che ti manca di più.",
+  "dettagli": [
+   "Ordine di priorità: cuori d'anima se non hai contenitori di cuore rossi e meno di 2 cuori d'anima; cuori rossi se sei a mezzo cuore; chiavi se non ne hai; bombe se non ne hai."
+  ],
+  "sblocco": "Sconfiggi Ultra Greedier con Magdalene.",
+  "sinergie": [],
+  "hash": "c2969c0787"
+ },
+ "o465": {
+  "nome_it": "Levetta Analogica",
+  "effetto": "+0,35 cadenza. Puoi sparare anche in diagonale.",
+  "dettagli": [
+   "Con tastiera o pulsanti, tenendo premuti due tasti spari a 45 gradi (otto direzioni).",
+   "Con una levetta analogica vera puoi sparare in qualsiasi direzione."
+  ],
+  "sinergie": [],
+  "hash": "a2738474c2"
+ },
+ "o466": {
+  "nome_it": "Contagio",
+  "effetto": "In ogni stanza il primo nemico ucciso esplode in una nube di gas che avvelena i nemici vicini; anche i nemici avvelenati, morendo, liberano gas e diffondono l'effetto.",
+  "dettagli": [
+   "L'esplosione iniziale fa 5 danni; il veleno fa il danno delle tue lacrime a ogni colpo, per 6 colpi."
+  ],
+  "sinergie": [
+   {
+    "con": [
+     "Gigante Bean"
+    ],
+    "testo": "Le esplosioni di gas sono molto più grandi e il veleno si diffonde molto meglio."
+   }
+  ],
+  "hash": "3b9b68cda0"
+ },
+ "o467": {
+  "nome_it": "Dito!",
+  "effetto": "Ottieni un famiglio a forma di dito che punta dove spari e colpisce rapidamente i nemici con laser spettrali invisibili, facendo il 10% del tuo danno.",
+  "dettagli": [
+   "I laser sparano 10 volte al secondo e non dipendono dalla tua cadenza.",
+   "Più danno hai, più i laser sono spessi e facili da usare.",
+   "Se non spari, il dito punta dove ti muovi, o in basso se stai fermo."
+  ],
+  "sinergie": [
+   {
+    "con": [
+     "BFFS!"
+    ],
+    "testo": "Raddoppia il danno del dito, ma non lo spessore dei laser."
+   },
+   {
+    "con": [
+     "Box of Friends"
+    ],
+    "testo": "Aggiunge un altro dito sopra il primo, raddoppiando di fatto il danno."
+   },
+   {
+    "con": [
+     "Spirit Sword"
+    ],
+    "testo": "Quando fai l'attacco rotante, il dito gira insieme alla spada."
+   },
+   {
+    "con": [
+     "Guppy"
+    ],
+    "testo": "Il danno del dito crea mosche."
+   },
+   {
+    "con": [
+     "Sulfuric Acid",
+     "Terra"
+    ],
+    "testo": "Il dito può distruggere le rocce a cui punta."
+   }
+  ],
+  "hash": "e64cea8ce9"
+ },
+ "o468": {
+  "nome_it": "Ombra",
+  "effetto": "Ottieni un famiglio-ombra che ripete i tuoi movimenti con 0,66 secondi di ritardo e fa 5 danni a contatto per colpo (75 al secondo).",
+  "dettagli": [
+   "Dopo aver fatto più di 666 danni l'ombra viene assorbita: sparisce, diventa ombre scure amiche identiche a quelle di My Shadow, e da allora fai tu lo stesso danno a contatto."
+  ],
+  "sblocco": "Sconfiggi Delirium con Judas.",
+  "sinergie": [],
+  "hash": "28c4c90e6f"
+ },
+ "o469": {
+  "nome_it": "Depressione",
+  "effetto": "Ottieni una nuvoletta che ti segue e lascia una scia blu che fa 6 danni al secondo ai nemici a terra.",
+  "dettagli": [
+   "La scia fa 2 danni per colpo.",
+   "Se la nuvola tocca un nemico, ha l'1% di probabilità di far cadere su di lui un raggio di Holy Light.",
+   "Il raggio fa 20 + il danno delle tue lacrime per colpo e può colpire fino a 8 volte."
+  ],
+  "sinergie": [],
+  "hash": "dbb3ddb067"
+ },
+ "o470": {
+  "nome_it": "Hushy",
+  "effetto": "Ottieni un piccolo Hush che rimbalza in diagonale per la stanza e fa danno a contatto. Mentre spari si ferma, blocca i proiettili nemici e lancia anelli di proiettili.",
+  "dettagli": [
+   "A contatto fa 2 danni per colpo (30 al secondo).",
+   "Da fermo spara anelli di 8 proiettili blu da 6 danni ciascuno, ogni 1,033 secondi."
+  ],
+  "sblocco": "Sconfiggi Hush con Apollyon.",
+  "sinergie": [],
+  "hash": "f0702c846a"
+ },
+ "o471": {
+  "nome_it": "Piccolo Monstro",
+  "effetto": "Ottieni un piccolo Monstro volante che si carica e poi spara un grosso grappolo di lacrime, come l'attacco di Monstro.",
+  "dettagli": [
+   "Spara da 12 a 14 lacrime da 3,5 danni ciascuna."
+  ],
+  "sinergie": [],
+  "hash": "b6742fe306"
+ },
+ "o472": {
+  "nome_it": "Bimbo Re",
+  "effetto": "Ottieni un famiglio che sta sempre in testa alla fila dei famigli. Mentre spari si ferma, e con lui si fermano anche gli altri famigli.",
+  "dettagli": [
+   "Quando smetti di sparare torna velocemente da te.",
+   "Da fermi, i famigli che sparano mirano da soli ai nemici vicini e quelli da lancio si lanciano da soli.",
+   "Conta per la trasformazione Conjoined."
+  ],
+  "sblocco": "Sconfiggi Delirium con ???.",
+  "sinergie": [
+   {
+    "con": [
+     "Lil Brimstone"
+    ],
+    "testo": "Può sparare in tutte le direzioni appena è carico, diventando molto efficace."
+   }
+  ],
+  "hash": "1add8bdaae"
+ },
+ "o473": {
+  "nome_it": "Grande Chubby",
+  "effetto": "Ottieni un famiglio che ti segue e, quando spari, carica lentamente attraverso la stanza facendo 2,7 danni per colpo (40,5 al secondo).",
+  "dettagli": [
+   "Carica molto più lentamente di Little Chubby.",
+   "Blocca i proiettili nemici."
+  ],
+  "sinergie": [],
+  "hash": "56d8c078c0"
+ },
+ "o474": {
+  "nome_it": "Cannone di Vetro Rotto",
+  "effetto": "Lo ottieni solo subendo danno mentre hai Glass Cannon. Parte senza cariche e, una volta carico, torna automaticamente Glass Cannon.",
+  "dettagli": [],
+  "sinergie": [],
+  "hash": "df67aa4014"
+ },
+ "o475": {
+  "nome_it": "Piano C",
+  "effetto": "Usandolo fai 9.999.999 danni a ogni nemico nella stanza, ma 3 secondi dopo muori.",
+  "dettagli": [
+   "Nella stanza di Delirium muori dopo 10 secondi, in quella di Mother dopo 11,5 secondi."
+  ],
+  "sblocco": "Sconfiggi Ultra Greedier con Lazarus.",
+  "sinergie": [
+   {
+    "con": [
+     "The Book of Belial"
+    ],
+    "testo": "Se Judas ha una vita extra, rinasce come Black Judas."
+   }
+  ],
+  "hash": "7f1edef48d"
+ },
+ "o476": {
+  "nome_it": "D1",
+  "effetto": "Usandolo duplichi un raccoglibile casuale nella stanza (anche carte, rune, forzieri e trinket). La copia può essere diversa dall'originale, ad esempio un'altra carta.",
+  "dettagli": [],
+  "sblocco": "Sconfiggi Ultra Greedier con Isaac.",
+  "sinergie": [
+   {
+    "con": [
+     "Car Battery"
+    ],
+    "testo": "Crea due raccoglibili invece di uno."
+   },
+   {
+    "con": [
+     "Tainted Lost"
+    ],
+    "testo": "Le carte duplicate hanno più probabilità di essere Holy Card."
+   }
+  ],
+  "hash": "c549a98ffa"
+ },
+ "o478": {
+  "nome_it": "Pausa",
+  "effetto": "Usandolo blocchi tutti i nemici, boss compresi, finché non premi un tasto di sparo.",
+  "dettagli": [
+   "Non ferma le bombe troll.",
+   "Toccare i nemici bloccati ti fa comunque danno.",
+   "In cooperativa i bimbi possono sparare senza interrompere l'effetto.",
+   "Ferma anche lo sparo dei fuochi rossi e viola."
+  ],
+  "sinergie": [
+   {
+    "con": [
+     "120 Volt",
+     "Monstrance",
+     "Mom's Knife"
+    ],
+    "testo": "Continuano a fare danno anche durante la pausa, per quantità enormi di danno."
+   },
+   {
+    "con": [
+     "Daddy Longlegs"
+    ],
+    "testo": "Daddy Longlegs continua ad attaccare mentre i nemici sono fermi."
+   },
+   {
+    "con": [
+     "Tainted Jacob"
+    ],
+    "testo": "Anche Dark Esau viene fermato; con il tempismo giusto può distruggere i boss finali."
+   },
+   {
+    "con": [
+     "The Ludovico Technique"
+    ],
+    "testo": "La lacrima gigante continua a fare danno a tempo fermo: ottimo contro i boss."
+   }
+  ],
+  "hash": "f27ba5638d"
+ },
+ "o479": {
+  "nome_it": "Fonditore",
+  "effetto": "Usandolo distruggi i trinket che hai in mano e il loro effetto diventa permanente.",
+  "dettagli": [
+   "I trinket assorbiti compaiono nell'elenco oggetti dell'HUD.",
+   "Aumenta la probabilità che a fine stanza esca un trinket (2% che il premio diventi un trinket)."
+  ],
+  "sblocco": "Sconfiggi Mom's Heart o It Lives! in modalità Difficile con Apollyon.",
+  "sinergie": [
+   {
+    "con": [
+     "Glyph of Balance"
+    ],
+    "testo": "Un trinket può comparire a ogni premio di fine stanza quando le altre condizioni non sono soddisfatte."
+   },
+   {
+    "con": [
+     "Tainted Eden"
+    ],
+    "testo": "I trinket assorbiti non vengono cambiati dall'effetto di Tainted Eden."
+   },
+   {
+    "con": [
+     "Tainted Isaac"
+    ],
+    "testo": "I trinket assorbiti non occupano spazi oggetto."
+   }
+  ],
+  "hash": "4d6e780e6e"
+ },
+ "o480": {
+  "nome_it": "Compost",
+  "effetto": "Usandolo trasformi i raccoglibili della stanza in mosche blu o ragni blu, e raddoppi quelli che hai già (se non ne hai, ne crei uno).",
+  "dettagli": [],
+  "sinergie": [
+   {
+    "con": [
+     "Car Battery"
+    ],
+    "testo": "Crea 2 mosche o ragni per ogni raccoglibile, quadruplica quelli che hai e ne crea due se non ne hai."
+   },
+   {
+    "con": [
+     "Fish Tail"
+    ],
+    "testo": "Ottieni il doppio delle mosche: ognuna viene di fatto triplicata."
+   }
+  ],
+  "hash": "0cf3ffe14f"
+ },
+ "o481": {
+  "nome_it": "Dataminer",
+  "effetto": "Usandolo aumenti una statistica e ne riduci un'altra, scombini la grafica della stanza e trasformi gli oggetti presenti in oggetti glitch di TMTRAINER.",
+  "dettagli": [
+   "Nemici e raccoglibili vengono ruotati e spostati graficamente per la stanza attuale, ma le loro aree di contatto restano uguali.",
+   "Possibili cambi: ±1 danno, ±0,5 cadenza, ±0,2 velocità, ±0,2 velocità del tiro.",
+   "Per la stanza attuale aggiunge effetti casuali alle lacrime e distorce la musica."
+  ],
+  "sinergie": [
+   {
+    "con": [
+     "Rock Bottom"
+    ],
+    "testo": "Le statistiche restano al valore più alto raggiunto, ma quella ridotta sarà più difficile da aumentare."
+   }
+  ],
+  "hash": "ba69b9f878"
+ },
+ "o482": {
+  "nome_it": "Clicker",
+  "effetto": "Usandolo ti trasformi in un personaggio casuale e hai il 50% di probabilità di perdere l'ultimo oggetto preso (o trinket ingoiato).",
+  "dettagli": [
+   "Ricevi tutte le modifiche alle statistiche del nuovo personaggio.",
+   "I personaggi normali si trasformano solo in personaggi normali, quelli Tainted solo in Tainted."
+  ],
+  "sinergie": [
+   {
+    "con": [
+     "The Book of Belial"
+    ],
+    "testo": "L'ultimo oggetto viene sostituito da Pentagram invece di essere tolto."
+   }
+  ],
+  "hash": "52d527dbf3"
+ },
+ "o483": {
+  "nome_it": "Mama Mega!",
+  "effetto": "Usandolo distruggi tutti gli ostacoli della stanza e fai 200 danni a ogni nemico, boss compresi. L'effetto si ripete in ogni stanza per il resto del piano.",
+  "dettagli": [
+   "Distrugge anche macchine, Beggar, Shopkeeper e fuochi, e gli ostacoli delle stanze già ripulite.",
+   "Distrugge anche le Donation Machine, riducendo le monete donate e togliendole per il resto della partita.",
+   "Apre tutte le porte delle Stanze Segrete e Super Segrete del piano.",
+   "Apre le strade per Boss Rush e ??? anche dopo il limite di tempo."
+  ],
+  "sinergie": [
+   {
+    "con": [
+     "Broken Padlock"
+    ],
+    "testo": "L'esplosione apre anche le serrature."
+   }
+  ],
+  "hash": "23f291b0c7"
+ },
+ "o484": {
+  "nome_it": "Wait What?",
+  "effetto": "Usandolo fai una scorreggia che respinge nemici e proiettili e crea un'onda di roccia circolare che fa 10 danni per colpo ai nemici vicini e rompe gli ostacoli.",
+  "dettagli": [
+   "I proiettili respinti fanno 6 danni se ti avrebbero tolto mezzo cuore, 7 se un cuore intero."
+  ],
+  "sinergie": [
+   {
+    "con": [
+     "Ghost Pepper",
+     "Bird's Eye"
+    ],
+    "testo": "A ogni uso spari una fiammata dietro di te."
+   }
+  ],
+  "hash": "cd9fd00b1f"
+ },
+ "o485": {
+  "nome_it": "Moneta Storta",
+  "effetto": "Usandolo hai il 50% di probabilità di raddoppiare tutti gli oggetti, raccoglibili, trinket e forzieri della stanza. Se fallisce, spariscono tutti e compare un penny.",
+  "dettagli": [],
+  "sblocco": "Sconfiggi Delirium con Keeper.",
+  "sinergie": [
+   {
+    "con": [
+     "Void"
+    ],
+    "testo": "Se Crooked Penny fallisce, Void non assorbe l'oggetto, ma il penny compare comunque."
+   }
+  ],
+  "hash": "fbb8fde410"
+ },
+ "o486": {
+  "nome_it": "Rasoio Spuntato",
+  "effetto": "Usandolo ti fai male senza perdere vita: ottieni l'invincibilità come per un danno da un cuore intero e attivi gli oggetti che reagiscono quando vieni colpito.",
+  "dettagli": [],
+  "sblocco": "Sconfiggi Delirium con Eve.",
+  "sinergie": [
+   {
+    "con": [
+     "Car Battery"
+    ],
+    "testo": "Si attiva due volte, attivando due volte gli oggetti legati al danno."
+   },
+   {
+    "con": [
+     "Cambion Conception"
+    ],
+    "testo": "Usandolo più volte crei famigli gratis."
+   }
+  ],
+  "hash": "a99eb527c3"
+ },
+ "o487": {
+  "nome_it": "Pelapatate",
+  "effetto": "Usandolo perdi un contenitore di cuore rosso, ottieni +0,2 danno e ricevi un Cube of Meat (o un'altra copia di Ball of Bandages, se ce l'hai).",
+  "dettagli": [],
+  "sinergie": [
+   {
+    "con": [
+     "The Book of Belial"
+    ],
+    "testo": "Ogni uso dà anche +0,5 danno permanente."
+   },
+   {
+    "con": [
+     "III - The Empress?",
+     "XI - Strength"
+    ],
+    "testo": "Puoi usare i cuori temporanei delle carte per creare un Cube of Meat."
+   },
+   {
+    "con": [
+     "Tainted Eden"
+    ],
+    "testo": "Il Cube of Meat non viene cambiato quando Tainted Eden subisce danno, ma la perdita del contenitore di cuore è permanente."
+   }
+  ],
+  "hash": "47cae03bad"
+ }
+}

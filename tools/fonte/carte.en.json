@@ -1,0 +1,3183 @@
+[
+ {
+  "id": 1,
+  "nome_en": "0 - The Fool",
+  "pagina": "0 - The Fool",
+  "tipo": "carta",
+  "dlc": "rebirth",
+  "descrizione_en": "Teleports Isaac to the starting room of the current floor.",
+  "sblocco": null,
+  "revid": 271620,
+  "effetti_en": [
+   {
+    "testo": "Teleports Isaac to the starting room of the current floor.",
+    "partner": [],
+    "dettagli": []
+   }
+  ],
+  "sinergie_en": [],
+  "hash": "848b29c5f2"
+ },
+ {
+  "id": 2,
+  "nome_en": "I - The Magician",
+  "pagina": "I - The Magician",
+  "tipo": "carta",
+  "dlc": "rebirth",
+  "descrizione_en": "Grants homing tears and +3 Range for the current room.",
+  "sblocco": null,
+  "revid": 265723,
+  "effetti_en": [
+   {
+    "testo": "Grants homing tears and +3 Range for the current room.",
+    "partner": [],
+    "dettagli": []
+   }
+  ],
+  "sinergie_en": [
+   {
+    "testo": "Tarot Cloth: Gives The Book of Belial effect on top of homing.",
+    "partner": [
+     "Tarot Cloth"
+    ],
+    "dettagli": [
+     "Tarot Cloth + Blank Card + Car Battery: Only damage is doubled."
+    ]
+   }
+  ],
+  "hash": "6b9a81bd87"
+ },
+ {
+  "id": 3,
+  "nome_en": "II - The High Priestess",
+  "pagina": "II - The High Priestess",
+  "tipo": "carta",
+  "dlc": "rebirth",
+  "descrizione_en": "Mom's dismembered leg stomps on the enemy with the most health, dealing 300 damage and destroying obstacles in the area. If used in an empty room or during the Mom fight, stomps Isaac instead. Isaac can move to avoid the stomp.",
+  "sblocco": null,
+  "revid": 274031,
+  "effetti_en": [
+   {
+    "testo": "Mom's dismembered leg stomps on the enemy with the most health, dealing 300 damage and destroying obstacles in the area.",
+    "partner": [],
+    "dettagli": []
+   },
+   {
+    "testo": "If used in an empty room or during the Mom fight, the foot stomps Isaac instead, dealing a full heart of damage.",
+    "partner": [],
+    "dettagli": [
+     "Isaac can move to avoid the stomp."
+    ]
+   }
+  ],
+  "sinergie_en": [
+   {
+    "testo": "Tarot Cloth: Another foot strikes down shortly after the first.",
+    "partner": [
+     "Tarot Cloth"
+    ],
+    "dettagli": [
+     "Tarot Cloth + Blank Card + Car Battery: No extra effect, only two feet are spawned."
+    ]
+   }
+  ],
+  "hash": "c48882fe38"
+ },
+ {
+  "id": 4,
+  "nome_en": "III - The Empress",
+  "pagina": "III - The Empress",
+  "tipo": "carta",
+  "dlc": "rebirth",
+  "descrizione_en": "Triggers the Whore of Babylon effect (+1.5 Damage, +0.3 Speed) for the current room, regardless of Isaac's total health.",
+  "sblocco": null,
+  "revid": 265724,
+  "effetti_en": [
+   {
+    "testo": "Triggers the Whore of Babylon effect (+1.5 Damage, +0.3 Speed) for the current room, regardless of Isaac's total health.",
+    "partner": [],
+    "dettagli": []
+   }
+  ],
+  "sinergie_en": [
+   {
+    "testo": "Tarot Cloth: Doubles the speed increase and quadruples the damage increase.",
+    "partner": [
+     "Tarot Cloth"
+    ],
+    "dettagli": []
+   },
+   {
+    "testo": "Whore of Babylon: The effect stacks with each other, as they are the same.",
+    "partner": [
+     "Whore of Babylon"
+    ],
+    "dettagli": []
+   }
+  ],
+  "hash": "95d5318f7c"
+ },
+ {
+  "id": 5,
+  "nome_en": "IV - The Emperor",
+  "pagina": "IV - The Emperor",
+  "tipo": "carta",
+  "dlc": "rebirth",
+  "descrizione_en": "Teleports Isaac into the Boss Room.",
+  "sblocco": null,
+  "revid": 276134,
+  "effetti_en": [
+   {
+    "testo": "Teleports Isaac into the Boss Room.",
+    "partner": [],
+    "dettagli": []
+   }
+  ],
+  "sinergie_en": [
+   {
+    "testo": "Tarot Cloth: If the boss has not yet been defeated, grants a Soul Heart on top of teleporting Isaac.",
+    "partner": [
+     "Tarot Cloth"
+    ],
+    "dettagli": [
+     "Tarot Cloth + Blank Card + Car Battery: Grants 2 soul hearts."
+    ]
+   }
+  ],
+  "hash": "78700ed320"
+ },
+ {
+  "id": 6,
+  "nome_en": "V - The Hierophant",
+  "pagina": "V - The Hierophant",
+  "tipo": "carta",
+  "dlc": "rebirth",
+  "descrizione_en": "Spawns 2 Soul Hearts on the ground.",
+  "sblocco": null,
+  "revid": 262151,
+  "effetti_en": [
+   {
+    "testo": "Spawns 2 Soul Hearts on the ground near Isaac.",
+    "partner": [],
+    "dettagli": []
+   }
+  ],
+  "sinergie_en": [],
+  "hash": "7c486b1678"
+ },
+ {
+  "id": 7,
+  "nome_en": "VI - The Lovers",
+  "pagina": "VI - The Lovers",
+  "tipo": "carta",
+  "dlc": "rebirth",
+  "descrizione_en": "Spawns 2 full Red Hearts on the ground.",
+  "sblocco": null,
+  "revid": 262152,
+  "effetti_en": [
+   {
+    "testo": "Spawns 2 Red Hearts on the ground near Isaac.",
+    "partner": [],
+    "dettagli": []
+   }
+  ],
+  "sinergie_en": [],
+  "hash": "1b410b95c1"
+ },
+ {
+  "id": 8,
+  "nome_en": "VII - The Chariot",
+  "pagina": "VII - The Chariot",
+  "tipo": "carta",
+  "dlc": "rebirth",
+  "descrizione_en": "Gives invulnerability and +0.28 speed for six seconds, removing the ability to shoot tears and replacing it with the ability to deal contact damage to enemies.",
+  "sblocco": null,
+  "revid": 274235,
+  "effetti_en": [
+   {
+    "testo": "For 6 seconds:",
+    "partner": [],
+    "dettagli": [
+     "Gives invulnerability",
+     "+0.28 speed",
+     "Removes the ability to shoot tears, replacing it with the ability to deal contact damage to enemies."
+    ]
+   }
+  ],
+  "sinergie_en": [
+   {
+    "testo": "Tarot Cloth: The effect's length is doubled to 12 seconds.",
+    "partner": [
+     "Tarot Cloth"
+    ],
+    "dettagli": [
+     "Tarot Cloth + Blank Card + Car Battery: The effect is quadrupled to 24 seconds."
+    ]
+   }
+  ],
+  "hash": "dea20a2b54"
+ },
+ {
+  "id": 9,
+  "nome_en": "VIII - Justice",
+  "pagina": "VIII - Justice",
+  "tipo": "carta",
+  "dlc": "rebirth",
+  "descrizione_en": "Drops a random type of Heart, Key, Bomb, and Coin pickup on the ground.",
+  "sblocco": null,
+  "revid": 262154,
+  "effetti_en": [
+   {
+    "testo": "Drops a random type of Heart, Key, Bomb, and Coin pickup on the ground.",
+    "partner": [],
+    "dettagli": []
+   }
+  ],
+  "sinergie_en": [
+   {
+    "testo": "Tarot Cloth: Spawns two of each pickup.",
+    "partner": [
+     "Tarot Cloth"
+    ],
+    "dettagli": [
+     "Each pickup can independently be of any type.",
+     "Tarot Cloth + Blank Card + Car Battery: Spawns four of each pickup."
+    ]
+   }
+  ],
+  "hash": "7fc7d533bc"
+ },
+ {
+  "id": 10,
+  "nome_en": "IX - The Hermit",
+  "pagina": "IX - The Hermit",
+  "tipo": "carta",
+  "dlc": "rebirth",
+  "descrizione_en": "Teleports Isaac to the Shop.",
+  "sblocco": null,
+  "revid": 261885,
+  "effetti_en": [
+   {
+    "testo": "Teleports Isaac to the Shop.",
+    "partner": [],
+    "dettagli": []
+   }
+  ],
+  "sinergie_en": [
+   {
+    "testo": "Tarot Cloth: Prevents Greed / Super Greed from spawning in the shop. If Greed was already defeated in the shop, using the card turns it into a normal shop (Does not create a working shop in the Mirrored World).",
+    "partner": [
+     "Tarot Cloth"
+    ],
+    "dettagli": []
+   }
+  ],
+  "hash": "01f142dd7a"
+ },
+ {
+  "id": 11,
+  "nome_en": "X - Wheel of Fortune",
+  "pagina": "X - Wheel of Fortune",
+  "tipo": "carta",
+  "dlc": "rebirth",
+  "descrizione_en": "Spawns a Slot Machine or Fortune Telling Machine near Isaac. Also has a 1% chance to spawn a Crane Game.",
+  "sblocco": null,
+  "revid": 274108,
+  "effetti_en": [
+   {
+    "testo": "Spawns a Slot Machine (75% chance) or Fortune Telling Machine (25% chance) near Isaac.",
+    "partner": [],
+    "dettagli": [
+     "Also has a 1% chance to spawn a Crane Game."
+    ]
+   }
+  ],
+  "sinergie_en": [
+   {
+    "testo": "Tarot Cloth: Spawns 2 machines.",
+    "partner": [
+     "Tarot Cloth"
+    ],
+    "dettagli": [
+     "Each machine can be any of the two types.",
+     "Tarot Cloth + Blank Card + Car Battery: Spawns 4 machines.",
+     "Tarot Cloth + Blank Card: Only spawns one machine when used with Blank Card."
+    ]
+   }
+  ],
+  "hash": "00225e4bb9"
+ },
+ {
+  "id": 12,
+  "nome_en": "XI - Strength",
+  "pagina": "XI - Strength",
+  "tipo": "carta",
+  "dlc": "rebirth",
+  "descrizione_en": "Grants the effects of Magic Mushroom (minus the health restoration) for one room. The added Red Heart container is not removed if doing so would kill Isaac.",
+  "sblocco": null,
+  "revid": 262173,
+  "effetti_en": [
+   {
+    "testo": "Grants the effects of Magic Mushroom (minus the health restoration) for one room. The added Red Heart container is not removed if doing so would kill Isaac.",
+    "partner": [],
+    "dettagli": []
+   }
+  ],
+  "sinergie_en": [
+   {
+    "testo": "Tarot Cloth: Doubles the stat increases, but the damage multiplier applies only once.",
+    "partner": [
+     "Tarot Cloth"
+    ],
+    "dettagli": [
+     "Tarot Cloth + Blank Card + Car Battery: Quadruples the stat increases.",
+     "Tarot Cloth + Blank Card: Does not double stat increases if used with Blank card."
+    ]
+   }
+  ],
+  "hash": "c5139714cb"
+ },
+ {
+  "id": 13,
+  "nome_en": "XII - The Hanged Man",
+  "pagina": "XII - The Hanged Man",
+  "tipo": "carta",
+  "dlc": "rebirth",
+  "descrizione_en": "Grants flight for the duration of the room.",
+  "sblocco": null,
+  "revid": 262174,
+  "effetti_en": [
+   {
+    "testo": "Grants flight for the duration of the room.",
+    "partner": [],
+    "dettagli": []
+   }
+  ],
+  "sinergie_en": [],
+  "hash": "79b709f00c"
+ },
+ {
+  "id": 14,
+  "nome_en": "XIII - Death",
+  "pagina": "XIII - Death",
+  "tipo": "carta",
+  "dlc": "rebirth",
+  "descrizione_en": "Triggers The Necronomicon effect, dealing 40 damage to all enemies in the room.",
+  "sblocco": null,
+  "revid": 268640,
+  "effetti_en": [
+   {
+    "testo": "Deals 40 damage to all enemies in the room.",
+    "partner": [],
+    "dettagli": []
+   }
+  ],
+  "sinergie_en": [
+   {
+    "testo": "Tarot Cloth: Deals 80 damage.",
+    "partner": [
+     "Tarot Cloth"
+    ],
+    "dettagli": [
+     "Tarot Cloth + Blank Card: Deals 40 damage."
+    ]
+   },
+   {
+    "testo": "A Missing Page / Missing Page 2: Deals +40 damage per copy.",
+    "partner": [
+     "A Missing Page",
+     "Missing Page 2"
+    ],
+    "dettagli": []
+   }
+  ],
+  "hash": "fb8be98ecf"
+ },
+ {
+  "id": 15,
+  "nome_en": "XIV - Temperance",
+  "pagina": "XIV - Temperance",
+  "tipo": "carta",
+  "dlc": "rebirth",
+  "descrizione_en": "Creates a Blood Donation Machine near Isaac. Spawns a Devil Beggar instead in Greed mode.",
+  "sblocco": null,
+  "revid": 274098,
+  "effetti_en": [
+   {
+    "testo": "Spawns a Blood Donation Machine near Isaac.",
+    "partner": [],
+    "dettagli": []
+   },
+   {
+    "testo": "In greedGreed mode, spawns a Devil Beggar instead.",
+    "partner": [],
+    "dettagli": []
+   }
+  ],
+  "sinergie_en": [
+   {
+    "testo": "Tarot Cloth: Spawns 2 machines.",
+    "partner": [
+     "Tarot Cloth"
+    ],
+    "dettagli": [
+     "Tarot Cloth + Blank Card + Car Battery: Spawns 4 machines.",
+     "Tarot Cloth + Blank Card: Only spawns one machine when used with Blank Card."
+    ]
+   }
+  ],
+  "hash": "b473f05e66"
+ },
+ {
+  "id": 16,
+  "nome_en": "XV - The Devil",
+  "pagina": "XV - The Devil",
+  "tipo": "carta",
+  "dlc": "rebirth",
+  "descrizione_en": "Triggers The Book of Belial effect, granting +2 Damage for the current room.",
+  "sblocco": null,
+  "revid": 262178,
+  "effetti_en": [
+   {
+    "testo": "Grants +2 Damage for the current room.",
+    "partner": [],
+    "dettagli": []
+   }
+  ],
+  "sinergie_en": [
+   {
+    "testo": "Tarot Cloth / The Book of Belial / XV - The Devil: The effects stack, every copy of the effect gives +1 damage.",
+    "partner": [
+     "Tarot Cloth",
+     "The Book of Belial"
+    ],
+    "dettagli": []
+   },
+   {
+    "testo": "Blood of the Martyr: Also applies a temporary x1,5 damage multiplier.",
+    "partner": [
+     "Blood of the Martyr"
+    ],
+    "dettagli": []
+   }
+  ],
+  "hash": "3c639b1c23"
+ },
+ {
+  "id": 17,
+  "nome_en": "XVI - The Tower",
+  "pagina": "XVI - The Tower",
+  "tipo": "carta",
+  "dlc": "rebirth",
+  "descrizione_en": "Spawns 6 Troll Bombs randomly around the room.",
+  "sblocco": null,
+  "revid": 262734,
+  "effetti_en": [
+   {
+    "testo": "Spawns 6 Troll Bombs, generally near the center of the room.",
+    "partner": [],
+    "dettagli": []
+   }
+  ],
+  "sinergie_en": [
+   {
+    "testo": "Tarot Cloth: Spawns 13 troll bombs.",
+    "partner": [
+     "Tarot Cloth"
+    ],
+    "dettagli": [
+     "Tarot Cloth + Blank Card: Only spawns 6 troll bombs if used with blank card."
+    ]
+   },
+   {
+    "testo": "Blasting Cap: All troll bombs have a 10% chance to drop a Bomb pickup when it explodes.",
+    "partner": [
+     "Blasting Cap"
+    ],
+    "dettagli": []
+   },
+   {
+    "testo": "Remote Detonator: The Troll Bombs generated will not explode until Remote Detonator is activated.",
+    "partner": [
+     "Remote Detonator"
+    ],
+    "dettagli": []
+   }
+  ],
+  "hash": "b39a4a418c"
+ },
+ {
+  "id": 18,
+  "nome_en": "XVII - The Stars",
+  "pagina": "XVII - The Stars",
+  "tipo": "carta",
+  "dlc": "rebirth",
+  "descrizione_en": "Teleports Isaac to the Treasure Room. If there is a Planetarium, teleports Isaac there instead.",
+  "sblocco": null,
+  "revid": 262181,
+  "effetti_en": [
+   {
+    "testo": "Teleports Isaac to the Treasure Room.",
+    "partner": [],
+    "dettagli": []
+   },
+   {
+    "testo": "If there is a Planetarium, teleports Isaac there instead.",
+    "partner": [],
+    "dettagli": []
+   }
+  ],
+  "sinergie_en": [
+   {
+    "testo": "Tarot Cloth: If the treasure room was unexplored before using XVII - The Stars, it will contain two choice item pedestals, as if More Options was active.",
+    "partner": [
+     "Tarot Cloth"
+    ],
+    "dettagli": [
+     "It has no effect if it teleports to a planetarium."
+    ]
+   }
+  ],
+  "hash": "0ffb5e3e26"
+ },
+ {
+  "id": 19,
+  "nome_en": "XVIII - The Moon",
+  "pagina": "XVIII - The Moon",
+  "tipo": "carta",
+  "dlc": "rebirth",
+  "descrizione_en": "Teleports Isaac to the Secret Room.",
+  "sblocco": null,
+  "revid": 262182,
+  "effetti_en": [
+   {
+    "testo": "Teleports Isaac to the Secret Room.",
+    "partner": [],
+    "dettagli": []
+   }
+  ],
+  "sinergie_en": [],
+  "hash": "751183b6c2"
+ },
+ {
+  "id": 20,
+  "nome_en": "XIX - The Sun",
+  "pagina": "XIX - The Sun",
+  "tipo": "carta",
+  "dlc": "rebirth",
+  "descrizione_en": "Restores Isaac to full health, deals 100 damage to all enemies in the room, and reveals the map for the current floor, except for the Super Secret Room and Ultra Secret Room. Removes Curse of Darkness for the current floor.",
+  "sblocco": null,
+  "revid": 274101,
+  "effetti_en": [
+   {
+    "testo": "Deals 100 damage to all enemies in the room.",
+    "partner": [],
+    "dettagli": []
+   },
+   {
+    "testo": "Reveals the map for the current floor, except for the Super Secret Room and Ultra Secret Room.",
+    "partner": [],
+    "dettagli": []
+   },
+   {
+    "testo": "Restores Isaac to full health.",
+    "partner": [],
+    "dettagli": []
+   },
+   {
+    "testo": "Removes Curse of Darkness for the current floor.",
+    "partner": [],
+    "dettagli": []
+   }
+  ],
+  "sinergie_en": [
+   {
+    "testo": "Tarot Cloth: Deals 400 damage.",
+    "partner": [
+     "Tarot Cloth"
+    ],
+    "dettagli": [
+     "Tarot Cloth + Blank Card: Deals 200 damage when used with blank card."
+    ]
+   }
+  ],
+  "hash": "abc89c0763"
+ },
+ {
+  "id": 21,
+  "nome_en": "XX - Judgement",
+  "pagina": "XX - Judgement",
+  "tipo": "carta",
+  "dlc": "rebirth",
+  "descrizione_en": "Spawns a Beggar near Isaac. The beggar can sometimes be a Devil Beggar and rarely a Battery Bum, Rotten Beggar, Key Master, or Bomb Bum instead.",
+  "sblocco": null,
+  "revid": 274103,
+  "effetti_en": [
+   {
+    "testo": "Spawns a Beggar near Isaac.",
+    "partner": [],
+    "dettagli": [
+     "The beggar can sometimes be a Devil Beggar and rarely a Key Master, Bomb Bum, Battery Bum, or Rotten Beggar instead."
+    ]
+   }
+  ],
+  "sinergie_en": [
+   {
+    "testo": "Tarot Cloth: Spawns two beggars. Each beggar can be any of type.",
+    "partner": [
+     "Tarot Cloth"
+    ],
+    "dettagli": [
+     "Tarot Cloth + Blank Card: Only spawns one beggar when used with blank card."
+    ]
+   }
+  ],
+  "hash": "e9f5d6f36e"
+ },
+ {
+  "id": 22,
+  "nome_en": "XXI - The World",
+  "pagina": "XXI - The World",
+  "tipo": "carta",
+  "dlc": "rebirth",
+  "descrizione_en": "Reveals the entire floor, except for the Super Secret Room and Ultra Secret Room.",
+  "sblocco": null,
+  "revid": 262184,
+  "effetti_en": [
+   {
+    "testo": "Reveals the current floor's entire map, except for the Super Secret Room and Ultra Secret Room.",
+    "partner": [],
+    "dettagli": []
+   }
+  ],
+  "sinergie_en": [],
+  "hash": "966d332179"
+ },
+ {
+  "id": 23,
+  "nome_en": "2 of Clubs",
+  "pagina": "2 of Clubs",
+  "tipo": "carta",
+  "dlc": "rebirth",
+  "descrizione_en": "Doubles Isaac's Bombs. If he has no bombs, gives him 2 instead.",
+  "sblocco": null,
+  "revid": 262751,
+  "effetti_en": [
+   {
+    "testo": "Doubles Isaac's Bombs.",
+    "partner": [],
+    "dettagli": []
+   },
+   {
+    "testo": "If Isaac has no bombs, gives 2 bombs instead.",
+    "partner": [],
+    "dettagli": []
+   }
+  ],
+  "sinergie_en": [],
+  "hash": "832f803008"
+ },
+ {
+  "id": 24,
+  "nome_en": "2 of Diamonds",
+  "pagina": "2 of Diamonds",
+  "tipo": "carta",
+  "dlc": "rebirth",
+  "descrizione_en": "Doubles Isaac's Coins. If he has no coins, gives him 2 instead.",
+  "sblocco": null,
+  "revid": 273995,
+  "effetti_en": [
+   {
+    "testo": "Doubles Isaac's Penny.",
+    "partner": [],
+    "dettagli": []
+   },
+   {
+    "testo": "If Isaac has no pennies, gives 2 pennies instead.",
+    "partner": [],
+    "dettagli": []
+   }
+  ],
+  "sinergie_en": [
+   {
+    "testo": "Deep Pockets: Allows for enormous wealth to be accumulated, as the coin limit is increased to 999.",
+    "partner": [
+     "Deep Pockets"
+    ],
+    "dettagli": []
+   },
+   {
+    "testo": "Keeper / Tainted Keeper: Can refill coin health at the cost of 1 coin after doubling.",
+    "partner": [
+     "Keeper",
+     "Tainted Keeper"
+    ],
+    "dettagli": []
+   }
+  ],
+  "hash": "461c0c1035"
+ },
+ {
+  "id": 25,
+  "nome_en": "2 of Spades",
+  "pagina": "2 of Spades",
+  "tipo": "carta",
+  "dlc": "rebirth",
+  "descrizione_en": "Doubles Isaac's Keys. If he has no keys, gives him 2 instead.",
+  "sblocco": null,
+  "revid": 266934,
+  "effetti_en": [
+   {
+    "testo": "Doubles Isaac's Key.",
+    "partner": [],
+    "dettagli": []
+   },
+   {
+    "testo": "If Isaac has no keys, gives 2 keys instead.",
+    "partner": [],
+    "dettagli": []
+   }
+  ],
+  "sinergie_en": [],
+  "hash": "a22d4c8c2a"
+ },
+ {
+  "id": 26,
+  "nome_en": "2 of Hearts",
+  "pagina": "2 of Hearts",
+  "tipo": "carta",
+  "dlc": "rebirth",
+  "descrizione_en": "Doubles Isaac's current number of Red Hearts. If Isaac only has empty Red Heart containers, he is healed for 1 Red Heart.",
+  "sblocco": null,
+  "revid": 273993,
+  "effetti_en": [
+   {
+    "testo": "Doubles Isaac's Red Hearts.",
+    "partner": [],
+    "dettagli": []
+   },
+   {
+    "testo": "If Isaac only has empty Red Heart containers, he is healed for 1 Red Heart.",
+    "partner": [],
+    "dettagli": []
+   }
+  ],
+  "sinergie_en": [
+   {
+    "testo": "Tainted Bethany: Doubles her Blood Charges.",
+    "partner": [
+     "Tainted Bethany"
+    ],
+    "dettagli": []
+   }
+  ],
+  "hash": "8123d9e20d"
+ },
+ {
+  "id": 27,
+  "nome_en": "Ace of Clubs",
+  "pagina": "Ace of Clubs",
+  "tipo": "carta",
+  "dlc": "afterbirth+",
+  "descrizione_en": "Turns all pickups, trinkets and chests in the room into Bombs. All non-boss enemies in the room are also transformed.",
+  "sblocco": {
+   "achievement_id": 322,
+   "achievement": "Hat trick!",
+   "requisito_en": "Get a 3-win streak"
+  },
+  "revid": 262755,
+  "effetti_en": [
+   {
+    "testo": "Turns all pickups, trinkets and chests in the room into Bombs.",
+    "partner": [],
+    "dettagli": []
+   },
+   {
+    "testo": "All non-boss enemies in the room are also transformed into bombs.",
+    "partner": [],
+    "dettagli": []
+   }
+  ],
+  "sinergie_en": [],
+  "hash": "5f512db09d"
+ },
+ {
+  "id": 28,
+  "nome_en": "Ace of Diamonds",
+  "pagina": "Ace of Diamonds",
+  "tipo": "carta",
+  "dlc": "afterbirth+",
+  "descrizione_en": "Turns all pickups, trinkets and chests in the room into coins. All non-boss enemies in the room are also transformed into coins.",
+  "sblocco": {
+   "achievement_id": 326,
+   "achievement": "ZIP!",
+   "requisito_en": "Defeat The Lamb in under 20 minutes"
+  },
+  "revid": 266938,
+  "effetti_en": [
+   {
+    "testo": "Turns all pickups, trinkets and chests in the room into Penny.",
+    "partner": [],
+    "dettagli": []
+   },
+   {
+    "testo": "All non-boss enemies in the room are also transformed into coins.",
+    "partner": [],
+    "dettagli": []
+   }
+  ],
+  "sinergie_en": [],
+  "hash": "4cf2d811b0"
+ },
+ {
+  "id": 29,
+  "nome_en": "Ace of Spades",
+  "pagina": "Ace of Spades (Card)",
+  "tipo": "carta",
+  "dlc": "afterbirth+",
+  "descrizione_en": "Turns all pickups, trinkets and chests in the room into Keys. All non-boss enemies in the room are also transformed into keys.",
+  "sblocco": {
+   "achievement_id": 327,
+   "achievement": "It's the Key",
+   "requisito_en": "Defeat The Lamb without taking Hearts, Coins, or Bombs through the entire run"
+  },
+  "revid": 262757,
+  "effetti_en": [
+   {
+    "testo": "Turns all pickups, trinkets and chests in the room into Keys.",
+    "partner": [],
+    "dettagli": []
+   },
+   {
+    "testo": "All non-boss enemies in the room are also transformed into keys.",
+    "partner": [],
+    "dettagli": []
+   }
+  ],
+  "sinergie_en": [],
+  "hash": "a794be399e"
+ },
+ {
+  "id": 30,
+  "nome_en": "Ace of Hearts",
+  "pagina": "Ace of Hearts",
+  "tipo": "carta",
+  "dlc": "afterbirth+",
+  "descrizione_en": "Turns all pickups, trinkets and chests in the room into hearts. All non-boss enemies in the room are also transformed into hearts.",
+  "sblocco": {
+   "achievement_id": 329,
+   "achievement": "Living on the edge",
+   "requisito_en": "Complete a Chapter (floors I and II) after Basement, start-to-finish, with only half a Heart total (can use The Lost)"
+  },
+  "revid": 262758,
+  "effetti_en": [
+   {
+    "testo": "Turns all pickups, trinkets and chests in the room into hearts.",
+    "partner": [],
+    "dettagli": []
+   },
+   {
+    "testo": "All non-boss enemies in the room are also transformed into hearts.",
+    "partner": [],
+    "dettagli": []
+   }
+  ],
+  "sinergie_en": [],
+  "hash": "9fd3d06f60"
+ },
+ {
+  "id": 31,
+  "nome_en": "Joker",
+  "pagina": "Joker",
+  "tipo": "carta",
+  "dlc": "rebirth",
+  "descrizione_en": "Teleports Isaac to the Devil Room or Angel Room.",
+  "sblocco": null,
+  "revid": 265548,
+  "effetti_en": [
+   {
+    "testo": "Teleports Isaac to the Devil Room or Angel Room.",
+    "partner": [],
+    "dettagli": []
+   }
+  ],
+  "sinergie_en": [
+   {
+    "testo": "Eucharist: Always teleports to an Angel Room.",
+    "partner": [
+     "Eucharist"
+    ],
+    "dettagli": []
+   }
+  ],
+  "hash": "bfbd8be099"
+ },
+ {
+  "id": 32,
+  "nome_en": "Hagalaz",
+  "pagina": "Hagalaz",
+  "tipo": "runa",
+  "dlc": "rebirth",
+  "descrizione_en": "Destroys all breakable obstacles in the room. Does not affect Key Blocks. Also destroys or removes the armor of most stone-themed and/or invulnerable enemies, such as Hosts, Stone Grimaces, and Knights, among many others.",
+  "sblocco": {
+   "achievement_id": 89,
+   "achievement": "Rune of Hagalaz",
+   "requisito_en": "Complete Pitch Black (challenge #1)"
+  },
+  "revid": 273957,
+  "effetti_en": [
+   {
+    "testo": "Destroys all breakable obstacles in the room.",
+    "partner": [],
+    "dettagli": [
+     "Does not affect Key Blocks.",
+     "Does not destroy Movable TNTs (though it does destroy TNTs)."
+    ]
+   },
+   {
+    "testo": "Kills all of the following stone-themed enemies:",
+    "partner": [],
+    "dettagli": []
+   },
+   {
+    "testo": "Has special interactions with the following stone-themed enemies:",
+    "partner": [],
+    "dettagli": [
+     "Host - Destroys and leaves behind a Red Host",
+     "Hard Host - Destroys and leaves behind a Red Host",
+     "Mobile Host - Destroys and leaves behind a Flesh Mobile Host",
+     "Knight - Destroys and leaves behind a Brain",
+     "Loose Knight - Destroys and leaves behind a Pon",
+     "Black Knight - Destroys and leaves behind a Pon",
+     "Floating Knight - Destroys and leaves behind a Brain",
+     "Bone Knight - Destroys and leaves behind a Brain",
+     "Rock Spider - Destroys and leaves behind a Spider",
+     "Tinted Rock Spider - Destroys and leaves behind a Soul Heart",
+     "Coal Spider - Destroys and leaves behind a hot coal",
+     "Death's Head - Destroys and leaves behind a Flesh Death's Head",
+     "Brimstone Death's Head - Destroys and leaves behind a Flesh Death's Head",
+     "Hardy - Destroys and leaves behind a Dip",
+     "Tuff Twins - Removes their armor plating",
+     "The Shell - Removes their armor plating, minus the head"
+    ]
+   }
+  ],
+  "sinergie_en": [],
+  "hash": "353c20fa95"
+ },
+ {
+  "id": 33,
+  "nome_en": "Jera",
+  "pagina": "Jera",
+  "tipo": "runa",
+  "dlc": "rebirth",
+  "descrizione_en": "Duplicates all pickups and chests in the room. Cannot clone other Jera runes and trinkets.",
+  "sblocco": {
+   "achievement_id": 90,
+   "achievement": "Rune of Jera",
+   "requisito_en": "Complete High Brow (challenge #2)"
+  },
+  "revid": 260322,
+  "effetti_en": [
+   {
+    "testo": "Duplicates all pickups and chests in the room.",
+    "partner": [],
+    "dettagli": [
+     "This includes pickups for sale in the Shop; the duplicates can then be picked up for free."
+    ]
+   }
+  ],
+  "sinergie_en": [
+   {
+    "testo": "Wild Card: Jera can duplicate the Wild card, allowing for infinite duplication on the room's pickups.",
+    "partner": [
+     "Wild Card"
+    ],
+    "dettagli": []
+   }
+  ],
+  "hash": "d4f4e13321"
+ },
+ {
+  "id": 34,
+  "nome_en": "Ehwaz",
+  "pagina": "Ehwaz",
+  "tipo": "runa",
+  "dlc": "rebirth",
+  "descrizione_en": "Creates a trapdoor leading to the next floor. Guaranteed to create a trap door to a Crawl Space if used on floor tiles containing certain patterns. Will not create trapdoors if used on the end floor of a challenge.",
+  "sblocco": {
+   "achievement_id": 91,
+   "achievement": "Rune of Ehwaz",
+   "requisito_en": "Complete Head Trauma (challenge #3)"
+  },
+  "revid": 265746,
+  "effetti_en": [
+   {
+    "testo": "Creates a trapdoor leading to the next floor.",
+    "partner": [],
+    "dettagli": [
+     "Some floor tiles will appear with a special decorative graphic (for example, grass or paper in Basement). Using this item on these tiles will guarantee a Crawl Space. Only one Crawl Space can be made per floor, as all subsequent uses will only spawn trapdoors."
+    ]
+   }
+  ],
+  "sinergie_en": [],
+  "hash": "c82a46e2ad"
+ },
+ {
+  "id": 35,
+  "nome_en": "Dagaz",
+  "pagina": "Dagaz",
+  "tipo": "runa",
+  "dlc": "rebirth",
+  "descrizione_en": "Removes any Curses from the current floor and grants a Soul Heart. (This will not remove Curse of the Labyrinth.)",
+  "sblocco": {
+   "achievement_id": 92,
+   "achievement": "Rune of Dagaz",
+   "requisito_en": "Complete Darkness Falls (challenge #4)"
+  },
+  "revid": 260324,
+  "effetti_en": [
+   {
+    "testo": "Removes any Curses from the current floor.",
+    "partner": [],
+    "dettagli": []
+   },
+   {
+    "testo": "Grants a Soul Heart.",
+    "partner": [],
+    "dettagli": []
+   }
+  ],
+  "sinergie_en": [],
+  "hash": "6099c089bc"
+ },
+ {
+  "id": 36,
+  "nome_en": "Ansuz",
+  "pagina": "Ansuz",
+  "tipo": "runa",
+  "dlc": "rebirth",
+  "descrizione_en": "Reveals the whole map, including the Secret Room and the Super Secret Room. (This will not remove Curse of the Lost.) Does not reveal the Ultra Secret Room.",
+  "sblocco": {
+   "achievement_id": 93,
+   "achievement": "Rune of Ansuz",
+   "requisito_en": "Complete The Tank (challenge #5)"
+  },
+  "revid": 260325,
+  "effetti_en": [
+   {
+    "testo": "Reveals the whole map, including the Secret Room and the Super Secret Room.",
+    "partner": [],
+    "dettagli": []
+   }
+  ],
+  "sinergie_en": [
+   {
+    "testo": "Book of Secrets: The mapping provided by Ansuz counts as one mapping effect. After using Ansuz, the X-Ray Vision effect can be activated by using the Book of Secrets three times instead of four.",
+    "partner": [
+     "Book of Secrets"
+    ],
+    "dettagli": []
+   }
+  ],
+  "hash": "7de4eece1a"
+ },
+ {
+  "id": 37,
+  "nome_en": "Perthro",
+  "pagina": "Perthro",
+  "tipo": "runa",
+  "dlc": "rebirth",
+  "descrizione_en": "Rerolls all items in the room (the same effect as The D6).",
+  "sblocco": {
+   "achievement_id": 94,
+   "achievement": "Rune of Perthro",
+   "requisito_en": "Complete Solar System (challenge #6)"
+  },
+  "revid": 260326,
+  "effetti_en": [
+   {
+    "testo": "Rerolls all items in the room.",
+    "partner": [],
+    "dettagli": []
+   }
+  ],
+  "sinergie_en": [],
+  "hash": "c160160aea"
+ },
+ {
+  "id": 38,
+  "nome_en": "Berkano",
+  "pagina": "Berkano",
+  "tipo": "runa",
+  "dlc": "rebirth",
+  "descrizione_en": "Gives Isaac 3 standard Abyss locusts for the room.",
+  "sblocco": {
+   "achievement_id": 95,
+   "achievement": "Rune of Berkano",
+   "requisito_en": "Complete Purist (challenge #20)"
+  },
+  "revid": 265714,
+  "effetti_en": [
+   {
+    "testo": "Gives Isaac 3 standard Abyss locusts for the room.",
+    "partner": [],
+    "dettagli": []
+   }
+  ],
+  "sinergie_en": [
+   {
+    "testo": "BFFS! / Hive Mind: Increases the locusts' size and damage by 25%.",
+    "partner": [
+     "BFFS!",
+     "Hive Mind"
+    ],
+    "dettagli": [
+     "These two items don't stack."
+    ]
+   },
+   {
+    "testo": "Extension Cord: Electricity will flow between Isaac and the locusts.",
+    "partner": [
+     "Extension Cord"
+    ],
+    "dettagli": []
+   },
+   {
+    "testo": "Ipecac: Locusts gain a flat +2 damage.",
+    "partner": [
+     "Ipecac"
+    ],
+    "dettagli": []
+   },
+   {
+    "testo": "Sacrificial Altar: Locust summoned for the room can be sacrificed as regular Abyss locust, allowing to use the item even if no familiars have been yet obtained.",
+    "partner": [
+     "Sacrificial Altar"
+    ],
+    "dettagli": []
+   }
+  ],
+  "hash": "a0423606d4"
+ },
+ {
+  "id": 39,
+  "nome_en": "Algiz",
+  "pagina": "Algiz",
+  "tipo": "runa",
+  "dlc": "rebirth",
+  "descrizione_en": "Grants a shield which lasts for 20 seconds.",
+  "sblocco": {
+   "achievement_id": 96,
+   "achievement": "Rune of Algiz",
+   "requisito_en": "Complete Cat Got Your Tongue (challenge #8)"
+  },
+  "revid": 274110,
+  "effetti_en": [
+   {
+    "testo": "Grants a shield which lasts for 20 seconds.",
+    "partner": [],
+    "dettagli": []
+   }
+  ],
+  "sinergie_en": [
+   {
+    "testo": "Book of Shadows: The shield effects also stack.",
+    "partner": [
+     "Book of Shadows"
+    ],
+    "dettagli": []
+   }
+  ],
+  "hash": "1f05e92726"
+ },
+ {
+  "id": 40,
+  "nome_en": "Blank Rune",
+  "pagina": "Blank Rune",
+  "tipo": "runa",
+  "dlc": "afterbirth",
+  "descrizione_en": "Grants a random rune effect and has a 25% chance to drop another Blank Rune on the ground upon use.",
+  "sblocco": {
+   "achievement_id": 233,
+   "achievement": "Blank Rune",
+   "requisito_en": "Complete The Guardian (challenge #30)"
+  },
+  "revid": 265837,
+  "effetti_en": [
+   {
+    "testo": "Grants a random rune effect.",
+    "partner": [],
+    "dettagli": [
+     "Rune Shard is excluded."
+    ]
+   },
+   {
+    "testo": "Has a 25% chance to drop another Blank Rune on the ground upon use.",
+    "partner": [],
+    "dettagli": []
+   }
+  ],
+  "sinergie_en": [],
+  "hash": "0ad506a721"
+ },
+ {
+  "id": 41,
+  "nome_en": "Black Rune",
+  "pagina": "Black Rune",
+  "tipo": "runa",
+  "dlc": "afterbirth+",
+  "descrizione_en": "Deals 40 damage to all enemies in the room. Consumes all pickups in the room and turns them into Blue Flies and Spiders. Consumes all pedestal items in the room and turns them into random stat upgrades.",
+  "sblocco": {
+   "achievement_id": 309,
+   "achievement": "Black Rune",
+   "requisito_en": "Defeat Ultra Greedier as Apollyon"
+  },
+  "revid": 276173,
+  "effetti_en": [
+   {
+    "testo": "Deals 40 damage to all enemies in the room.",
+    "partner": [],
+    "dettagli": []
+   },
+   {
+    "testo": "Turns pickups into Blue Flies and Spiders.",
+    "partner": [],
+    "dettagli": []
+   },
+   {
+    "testo": "Absorbs items and turns them into random stat upgrades.",
+    "partner": [],
+    "dettagli": []
+   }
+  ],
+  "sinergie_en": [
+   {
+    "testo": "A Missing Page / Missing Page 2: Deals +40 damage per copy.",
+    "partner": [
+     "A Missing Page",
+     "Missing Page 2"
+    ],
+    "dettagli": []
+   }
+  ],
+  "hash": "1a362f6d6a"
+ },
+ {
+  "id": 42,
+  "nome_en": "Chaos Card",
+  "pagina": "Chaos Card",
+  "tipo": "carta speciale",
+  "dlc": "rebirth",
+  "descrizione_en": "Throws the card in the direction Isaac is moving, which opens doors, breaks obstacles, and instantly kills any enemy in its path.",
+  "sblocco": {
+   "achievement_id": 97,
+   "achievement": "Chaos Card",
+   "requisito_en": "Complete Demo Man (challenge #9)"
+  },
+  "revid": 274132,
+  "effetti_en": [
+   {
+    "testo": "Upon activation, Isaac throws the card in front of himself.",
+    "partner": [],
+    "dettagli": [
+     "The card is thrown in the direction Isaac's body is facing, meaning the card will be thrown in the direction Isaac is moving. If he is stationary, it will be thrown in the last direction that Isaac moved."
+    ]
+   },
+   {
+    "testo": "The thrown card kills anything in its path (including end-game bosses like ??? and otherwise indestructible entities like Stone Grimaces and Wall Huggers) and gets stuck in the ground/wall after being thrown.",
+    "partner": [],
+    "dettagli": [
+     "The only exceptions to this are Delirium, The Beast, Mother's Shadow and Dark Esau."
+    ]
+   },
+   {
+    "testo": "The card can open doors as if a Bomb had exploded them, although it cannot open any locked doors or open the big door in the starting room of Dark Room and Chest.",
+    "partner": [],
+    "dettagli": []
+   },
+   {
+    "testo": "The card can extinguish fires, break rocks, and open secret rooms.",
+    "partner": [],
+    "dettagli": []
+   }
+  ],
+  "sinergie_en": [
+   {
+    "testo": "Angelic Prism: If the Chaos Card passes through the prism, it will replicate the Chaos Card four times each in their respective colors.",
+    "partner": [
+     "Angelic Prism"
+    ],
+    "dettagli": []
+   },
+   {
+    "testo": "Blank Card: Allows for an easy run by allowing repeated use of the card.",
+    "partner": [
+     "Blank Card"
+    ],
+    "dettagli": [
+     "Items such as Habit, 9 Volt, and Charged Baby give more opportunities to use the card since all these items decrease the charge time of Blank Card.",
+     "The Battery allows Blank Card to be used twice in a room, allowing multi-phase bosses to be killed instantly."
+    ]
+   }
+  ],
+  "hash": "6b95a278f8"
+ },
+ {
+  "id": 43,
+  "nome_en": "Credit Card",
+  "pagina": "Credit Card",
+  "tipo": "carta speciale",
+  "dlc": "rebirth",
+  "descrizione_en": "Makes all pickups and items that cost money or health in the room free.",
+  "sblocco": {
+   "achievement_id": 98,
+   "achievement": "Credit Card",
+   "requisito_en": "Complete Cursed! (challenge #10)"
+  },
+  "revid": 274007,
+  "effetti_en": [
+   {
+    "testo": "Using the Credit Card in a Shop instantly removes the cost of all items in that shop, allowing Isaac to take all of them for free.",
+    "partner": [],
+    "dettagli": []
+   },
+   {
+    "testo": "Using the Credit Card in a Devil Room or Black Market allows Isaac to take all the items without any health cost.",
+    "partner": [],
+    "dettagli": [
+     "Taking Devil Room items with the Credit Card does not prevent Angel Rooms from appearing."
+    ]
+   }
+  ],
+  "sinergie_en": [],
+  "hash": "a81eb7cd2a"
+ },
+ {
+  "id": 44,
+  "nome_en": "Rules Card",
+  "pagina": "Rules Card",
+  "tipo": "carta speciale",
+  "dlc": "rebirth",
+  "descrizione_en": "Displays a cryptic statement on the screen, similar to a Fortune Telling Machine. These messages (often) provide hints on bosses, bonus areas, etc.",
+  "sblocco": {
+   "achievement_id": 99,
+   "achievement": "Rules Card",
+   "requisito_en": "Complete Glass Cannon (challenge #11)"
+  },
+  "revid": 274201,
+  "effetti_en": [
+   {
+    "testo": "Upon activation, displays one of the following messages:",
+    "partner": [],
+    "dettagli": []
+   },
+   {
+    "testo": "BOOB TOOB",
+    "partner": [],
+    "dettagli": []
+   },
+   {
+    "testo": "BRWN SNKE",
+    "partner": [],
+    "dettagli": []
+   },
+   {
+    "testo": "B911 TCZL",
+    "partner": [],
+    "dettagli": []
+   },
+   {
+    "testo": "CAMO K1DD",
+    "partner": [],
+    "dettagli": []
+   },
+   {
+    "testo": "CAMO FOES",
+    "partner": [],
+    "dettagli": []
+   },
+   {
+    "testo": "CAMO DROP",
+    "partner": [],
+    "dettagli": []
+   },
+   {
+    "testo": "CHAM P1ON",
+    "partner": [],
+    "dettagli": []
+   },
+   {
+    "testo": "CLST RPHO",
+    "partner": [],
+    "dettagli": []
+   },
+   {
+    "testo": "COCK FGHT",
+    "partner": [],
+    "dettagli": []
+   },
+   {
+    "testo": "COME BACK",
+    "partner": [],
+    "dettagli": []
+   },
+   {
+    "testo": "CONF ETTI",
+    "partner": [],
+    "dettagli": []
+   },
+   {
+    "testo": "DONT STOP",
+    "partner": [],
+    "dettagli": []
+   },
+   {
+    "testo": "DRAW KCAB",
+    "partner": [],
+    "dettagli": []
+   },
+   {
+    "testo": "DYSL EX1A",
+    "partner": [],
+    "dettagli": []
+   },
+   {
+    "testo": "FACE DOWN",
+    "partner": [],
+    "dettagli": []
+   },
+   {
+    "testo": "FART SNDS",
+    "partner": [],
+    "dettagli": []
+   },
+   {
+    "testo": "FREE 2PAY",
+    "partner": [],
+    "dettagli": []
+   },
+   {
+    "testo": "IMNO BODY",
+    "partner": [],
+    "dettagli": []
+   },
+   {
+    "testo": "GGGG GGGG",
+    "partner": [],
+    "dettagli": []
+   },
+   {
+    "testo": "HART BEAT",
+    "partner": [],
+    "dettagli": []
+   },
+   {
+    "testo": "ISAA AACE",
+    "partner": [],
+    "dettagli": []
+   },
+   {
+    "testo": "KEEP AWAY",
+    "partner": [],
+    "dettagli": []
+   },
+   {
+    "testo": "NICA LISY",
+    "partner": [],
+    "dettagli": []
+   },
+   {
+    "testo": "PAC1 F1SM",
+    "partner": [],
+    "dettagli": []
+   },
+   {
+    "testo": "SLOW 4ME2",
+    "partner": [],
+    "dettagli": []
+   },
+   {
+    "testo": "TARO TARJ",
+    "partner": [],
+    "dettagli": []
+   },
+   {
+    "testo": "THEG HOST",
+    "partner": [],
+    "dettagli": []
+   },
+   {
+    "testo": "XXXX XXZX",
+    "partner": [],
+    "dettagli": []
+   },
+   {
+    "testo": "8AJJ AASE",
+    "partner": [],
+    "dettagli": []
+   },
+   {
+    "testo": "BLCK CNDL",
+    "partner": [],
+    "dettagli": []
+   },
+   {
+    "testo": "LABY RNTH",
+    "partner": [],
+    "dettagli": []
+   },
+   {
+    "testo": "KAPP A",
+    "partner": [],
+    "dettagli": []
+   },
+   {
+    "testo": "M0DE SEVN",
+    "partner": [],
+    "dettagli": []
+   }
+  ],
+  "sinergie_en": [],
+  "hash": "3be119ca95"
+ },
+ {
+  "id": 45,
+  "nome_en": "A Card Against Humanity",
+  "pagina": "A Card Against Humanity",
+  "tipo": "carta speciale",
+  "dlc": "rebirth",
+  "descrizione_en": "Covers the entire room with Poop. The process is not instant, and the room will not get filled if Isaac leaves before it's done filling.",
+  "sblocco": {
+   "achievement_id": 100,
+   "achievement": "Card Against Humanity",
+   "requisito_en": "Complete When Life Gives You Lemons (challenge #12)"
+  },
+  "revid": 274351,
+  "effetti_en": [
+   {
+    "testo": "Fills the entire room with Poop.",
+    "partner": [],
+    "dettagli": []
+   }
+  ],
+  "sinergie_en": [
+   {
+    "testo": "Dirty Mind: Each poop spawns 1-4 Dip Familiars when destroyed.",
+    "partner": [
+     "Dirty Mind"
+    ],
+    "dettagli": []
+   },
+   {
+    "testo": "Meconium: Spawned Poops have a 33% chance to turn into Black Poop.",
+    "partner": [
+     "Meconium"
+    ],
+    "dettagli": []
+   },
+   {
+    "testo": "Infested! pill: Every Poop spawns a Blue Spider.",
+    "partner": [],
+    "dettagli": []
+   },
+   {
+    "testo": "Lil Larva /???: Every Poop spawns a Blue Fly.",
+    "partner": [
+     "Lil Larva",
+     "???"
+    ],
+    "dettagli": []
+   },
+   {
+    "testo": "Hallowed Ground: Spawned Poops have a 33% chance to turn into White Poop.",
+    "partner": [
+     "Hallowed Ground"
+    ],
+    "dettagli": []
+   },
+   {
+    "testo": "Butt Penny: Spawned Poops drop coins 20% more often.",
+    "partner": [
+     "Butt Penny"
+    ],
+    "dettagli": []
+   },
+   {
+    "testo": "Midas' Touch: Spawned Poops have a great chance to turn into Golden Poops. (11% when 0 Luck)",
+    "partner": [
+     "Midas' Touch"
+    ],
+    "dettagli": []
+   },
+   {
+    "testo": "Petrified Poop: Pickup drop rate set to 50%. It's extremely likely to be obtained when using the card in larger, less obstructed rooms.",
+    "partner": [
+     "Petrified Poop"
+    ],
+    "dettagli": []
+   }
+  ],
+  "hash": "6e0021d246"
+ },
+ {
+  "id": 46,
+  "nome_en": "Suicide King",
+  "pagina": "Suicide King",
+  "tipo": "carta speciale",
+  "dlc": "rebirth",
+  "descrizione_en": "Kills Isaac and spawns lots of Pickups, items, and/or Chests in the same room.",
+  "sblocco": {
+   "achievement_id": 120,
+   "achievement": "Suicide King",
+   "requisito_en": "Complete Suicide King (challenge #7)"
+  },
+  "revid": 274074,
+  "effetti_en": [
+   {
+    "testo": "Kills Isaac and spawns 10 consumables and/or items around the location of use.",
+    "partner": [],
+    "dettagli": []
+   }
+  ],
+  "sinergie_en": [],
+  "hash": "90e482895c"
+ },
+ {
+  "id": 47,
+  "nome_en": "Get out of Jail Free Card",
+  "pagina": "Get out of Jail Free Card",
+  "tipo": "carta speciale",
+  "dlc": "afterbirth",
+  "descrizione_en": "Upon use, opens all doors in the current room, exactly like Dad's Key.",
+  "sblocco": {
+   "achievement_id": 225,
+   "achievement": "Get out of Jail Free Card",
+   "requisito_en": "Complete SPEED! (challenge #22)"
+  },
+  "revid": 261833,
+  "effetti_en": [
+   {
+    "testo": "Opens all doors in the current room, just like Dad's Key.",
+    "partner": [],
+    "dettagli": []
+   }
+  ],
+  "sinergie_en": [],
+  "hash": "ca0042e9ee"
+ },
+ {
+  "id": 48,
+  "nome_en": "? Card",
+  "pagina": "? Card",
+  "tipo": "carta speciale",
+  "dlc": "afterbirth",
+  "descrizione_en": "When used, copies the effect of Isaac's currently held activated collectible.",
+  "sblocco": null,
+  "revid": 262938,
+  "effetti_en": [
+   {
+    "testo": "Replicates the effect of Isaac's activated collectible.",
+    "partner": [],
+    "dettagli": [
+     "Single-use items do not disappear after using ? Card, allowing for potential multiple uses of the items."
+    ]
+   }
+  ],
+  "sinergie_en": [
+   {
+    "testo": "Alabaster Box: Causes the Alabaster Box to yield rewards without destroying the item or depleting any of its current charges.",
+    "partner": [
+     "Alabaster Box"
+    ],
+    "dettagli": []
+   },
+   {
+    "testo": "Blank Card: Teleports Isaac to the I AM ERROR room of the current floor. This will consume both the Blank Card and the ? Card. If done on Chest or Dark Room, will instead spawn an I AM ERROR shopkeeper.",
+    "partner": [
+     "Blank Card"
+    ],
+    "dettagli": []
+   },
+   {
+    "testo": "Diplopia: Duplicates all pedestal items and pickups in the room, without expending Diplopia.",
+    "partner": [
+     "Diplopia"
+    ],
+    "dettagli": [
+     "If used with another ? Card dropped on the floor in the room, allows for infinite duplication."
+    ]
+   },
+   {
+    "testo": "Eden's Soul: Spawns two items without consuming Eden's Soul or depleting its charge.",
+    "partner": [
+     "Eden's Soul"
+    ],
+    "dettagli": []
+   },
+   {
+    "testo": "Glowing Hourglass: The card is no longer refunded if you enter the room with it in your inventory and use it.",
+    "partner": [
+     "Glowing Hourglass"
+    ],
+    "dettagli": []
+   },
+   {
+    "testo": "Mystery Gift: Grants an item without consuming Mystery Gift.",
+    "partner": [
+     "Mystery Gift"
+    ],
+    "dettagli": []
+   }
+  ],
+  "hash": "f38a90e9d5"
+ },
+ {
+  "id": 49,
+  "nome_en": "Dice Shard",
+  "pagina": "Dice Shard",
+  "tipo": "altro consumabile",
+  "dlc": "afterbirth",
+  "descrizione_en": "Upon use, invokes the effects of The D6 and the D20 at the same time, rerolling all item pedestals and pickups in the room.",
+  "sblocco": null,
+  "revid": 261251,
+  "effetti_en": [
+   {
+    "testo": "rerolls all pedestal items in the room (like The D6)",
+    "partner": [],
+    "dettagli": []
+   },
+   {
+    "testo": "rerolls all pickups and trinkets in the room (like the D20)",
+    "partner": [],
+    "dettagli": []
+   }
+  ],
+  "sinergie_en": [],
+  "hash": "40151f5ea4"
+ },
+ {
+  "id": 50,
+  "nome_en": "Emergency Contact",
+  "pagina": "Emergency Contact",
+  "tipo": "altro consumabile",
+  "dlc": "afterbirth",
+  "descrizione_en": "When used, will cause two Mom's Hands to come down and grab two random enemies, dealing damage and, if they have 40 or more HP, immobilizing them temporarily.",
+  "sblocco": null,
+  "revid": 264515,
+  "effetti_en": [
+   {
+    "testo": "Spawns up to two of Mom's Hands that fall down onto two random enemies in the room, dealing 40 damage.",
+    "partner": [],
+    "dettagli": [
+     "Enemies with more than 40 HP and bosses will be immobilized for 5 seconds, rendering them unable to move and attack."
+    ]
+   }
+  ],
+  "sinergie_en": [],
+  "hash": "52f8537838"
+ },
+ {
+  "id": 51,
+  "nome_en": "Holy Card",
+  "pagina": "Holy Card",
+  "tipo": "carta speciale",
+  "dlc": "afterbirth+",
+  "descrizione_en": "Grants a shield that blocks the next hostile damage that would be taken.",
+  "sblocco": {
+   "achievement_id": 293,
+   "achievement": "Holy Card",
+   "requisito_en": "Defeat Delirium as The Lost"
+  },
+  "revid": 265605,
+  "effetti_en": [
+   {
+    "testo": "Grants a one-time Holy Mantle effect.",
+    "partner": [],
+    "dettagli": [
+     "The effect lasts until damage is taken."
+    ]
+   }
+  ],
+  "sinergie_en": [],
+  "hash": "98f3cef640"
+ },
+ {
+  "id": 52,
+  "nome_en": "Huge Growth",
+  "pagina": "Huge Growth",
+  "tipo": "carta speciale",
+  "dlc": "afterbirth+",
+  "descrizione_en": "For the current room, makes Isaac larger, allows him to crush obstacles he walks on, and grants +7 flat Damage and +3 Range.",
+  "sblocco": {
+   "achievement_id": 361,
+   "achievement": "Huge Growth",
+   "requisito_en": "Be 3 times larger than the starting size. Depending on the item/card/pill size's multiplier, 5 to 7 size increases will be required."
+  },
+  "revid": 269278,
+  "effetti_en": [
+   {
+    "testo": "Grants the following effects for the current room:",
+    "partner": [],
+    "dettagli": [
+     "Increases Isaac's sprite size and hitbox by 60%. Hitbox cannot be increased past the standard value.",
+     "+7 flat damage.",
+     "+3 range.",
+     "Allows Isaac to walk over obstacles to destroy them."
+    ]
+   }
+  ],
+  "sinergie_en": [],
+  "hash": "ad5e7872ee"
+ },
+ {
+  "id": 53,
+  "nome_en": "Ancient Recall",
+  "pagina": "Ancient Recall",
+  "tipo": "carta speciale",
+  "dlc": "afterbirth+",
+  "descrizione_en": "Spawns 3 random cards.",
+  "sblocco": {
+   "achievement_id": 362,
+   "achievement": "Ancient Recall",
+   "requisito_en": "Use Cards and Runes 20 times"
+  },
+  "revid": 262766,
+  "effetti_en": [
+   {
+    "testo": "Spawns 3 random cards.",
+    "partner": [],
+    "dettagli": []
+   }
+  ],
+  "sinergie_en": [],
+  "hash": "9dc8794b2a"
+ },
+ {
+  "id": 54,
+  "nome_en": "Era Walk",
+  "pagina": "Era Walk",
+  "tipo": "carta speciale",
+  "dlc": "afterbirth+",
+  "descrizione_en": "For the current room, enemies are slowed, Isaac's speed is increased by 0.50, and his shot speed is decreased by 1.00.",
+  "sblocco": {
+   "achievement_id": 363,
+   "achievement": "Era Walk",
+   "requisito_en": "Add both the Broken Watch and the Stop Watch to your collection"
+  },
+  "revid": 262767,
+  "effetti_en": [
+   {
+    "testo": "For the current room, enemies are slowed, Isaac's speed is increased by 0.50, and his shot speed is decreased by 1.00.",
+    "partner": [],
+    "dettagli": []
+   }
+  ],
+  "sinergie_en": [],
+  "hash": "b9bad96819"
+ },
+ {
+  "id": 55,
+  "nome_en": "Rune Shard",
+  "pagina": "Rune Shard",
+  "tipo": "runa",
+  "dlc": "repentance",
+  "descrizione_en": "Activates a random rune effect that's weaker than normal. Only spawns when less than 6 different runes have been unlocked.",
+  "sblocco": null,
+  "revid": 269360,
+  "effetti_en": [
+   {
+    "testo": "Activates a random, weakened rune effect:",
+    "partner": [],
+    "dettagli": [
+     "Algiz grants a 3 second shield.",
+     "Ansuz reveals the map up to 3 rooms away (including Ultra Secret Room).",
+     "Berkano:",
+     "Dagaz gives a Half Soul Heart.",
+     "Ehwaz makes a trapdoor.",
+     "Hagalaz destroys some rocks.",
+     "Jera duplicates one pickup.",
+     "Perthro rerolls one item."
+    ]
+   }
+  ],
+  "sinergie_en": [],
+  "hash": "422a3e9fb2"
+ },
+ {
+  "id": 56,
+  "nome_en": "0 - The Fool?",
+  "pagina": "0 - The Fool?",
+  "tipo": "carta",
+  "dlc": "repentance",
+  "descrizione_en": "Drops all hearts, trinkets, and pickups Isaac currently possesses on the floor, leaving Isaac at half a heart. Pickups may be dropped as items such as A Quarter and Boom!.",
+  "sblocco": {
+   "achievement_id": 524,
+   "achievement": "The Fool",
+   "requisito_en": "Defeat Ultra Greedier as Tainted Lost"
+  },
+  "revid": 273985,
+  "effetti_en": [
+   {
+    "testo": "Drops all hearts, trinkets, and pickups Isaac currently possesses on the ground near him, leaving Isaac at half a heart.",
+    "partner": [],
+    "dettagli": []
+   },
+   {
+    "testo": "Pickups will be dropped grouped in their highest possible value:",
+    "partner": [],
+    "dettagli": [
+     "Every 25 cents will first be dropped as the A Quarter, then Dimes for every remaining 10 cents, Nickels for every 5 cents, Double Penny for every 2 cents, then finally a Penny if Isaac has 1 remaining cent.",
+     "If Isaac has exactly 99 bombs, they will be dropped as Pyro. If less than 99, then Boom! for every 10 bombs, Double Bombs for every 2 bombs, then finally a Bomb if Isaac has 1 remaining.",
+     "If Isaac has exactly 99 keys, they will be dropped as Skeleton Key. If less than 99, then Key Rings for every 2 Keys, then finally a Key if Isaac has 1 remaining.",
+     "Every 2 full red hearts will first be dropped as Double Hearts, then Red Hearts for every remaining red heart, then finally a Half Red Heart if Isaac has one red heart remaining.",
+     "Soul Hearts, Half Soul Hearts, and Black Hearts will be dropped as usual. If half a Black Heart needs to be dropped, it will drop as a Half Soul Heart. If Isaac only has Soul Hearts, then he will be left at half a Soul Heart. However, if Isaac has only Black Hearts or a mix of Black and Soul Hearts, then he will always be left at half a Black Heart.",
+     "Gold Hearts will be dropped as usual.",
+     "Bone Hearts will also be dropped. If Isaac only has Bone Hearts, then he can go down to one empty Bone Heart.",
+     "A single Rotten Heart will not be dropped, and always stay in the container as the last remaining heart. Any additional Rotten Hearts will be dropped as usual."
+    ]
+   }
+  ],
+  "sinergie_en": [
+   {
+    "testo": "Deep Pockets: Every 100 cents will first be dropped as A Dollar.",
+    "partner": [
+     "Deep Pockets"
+    ],
+    "dettagli": []
+   },
+   {
+    "testo": "Tarot Cloth: Drops Isaac's 6 most recently collected items on the floor, alongside pickups. Does not affect quest items (e.g. The Polaroid) or Missing No..",
+    "partner": [
+     "Tarot Cloth"
+    ],
+    "dettagli": [
+     "Tarot Cloth + Blank Card: Only 3 items drop instead of 6; this also applies with Car Battery."
+    ]
+   }
+  ],
+  "hash": "b478b3b51e"
+ },
+ {
+  "id": 57,
+  "nome_en": "I - The Magician?",
+  "pagina": "I - The Magician?",
+  "tipo": "carta",
+  "dlc": "repentance",
+  "descrizione_en": "Grants a repelling blue aura for one minute that strongly pushes enemies and projectiles away from Isaac.",
+  "sblocco": {
+   "achievement_id": 525,
+   "achievement": "The Magician",
+   "requisito_en": "Defeat Ultra Greedier as Tainted Judas"
+  },
+  "revid": 268403,
+  "effetti_en": [
+   {
+    "testo": "Grants a repelling blue aura that strongly pushes projectiles and enemies away from Isaac for one minute.",
+    "partner": [],
+    "dettagli": []
+   }
+  ],
+  "sinergie_en": [],
+  "hash": "5a6ca411a3"
+ },
+ {
+  "id": 58,
+  "nome_en": "II - The High Priestess?",
+  "pagina": "II - The High Priestess?",
+  "tipo": "carta",
+  "dlc": "repentance",
+  "descrizione_en": "Mom's leg starts stomping down repeatedly, targeting Isaac, for one minute, like holding Broken Shovel.",
+  "sblocco": {
+   "achievement_id": 526,
+   "achievement": "The High Priestess",
+   "requisito_en": "Defeat Ultra Greedier as Tainted Lilith"
+  },
+  "revid": 258509,
+  "effetti_en": [
+   {
+    "testo": "Mom's leg starts stomping down repeatedly, targeting Isaac, for one minute.",
+    "partner": [],
+    "dettagli": []
+   }
+  ],
+  "sinergie_en": [],
+  "hash": "160c1bf3c2"
+ },
+ {
+  "id": 59,
+  "nome_en": "III - The Empress?",
+  "pagina": "III - The Empress?",
+  "tipo": "carta",
+  "dlc": "repentance",
+  "descrizione_en": "Grants 2 temporary Red Heart Containers, +1.5 Fire Rate, and -0.1 Speed for one minute, along with Magdalene's hairstyle. The effect does not stack with itself.",
+  "sblocco": {
+   "achievement_id": 527,
+   "achievement": "The Empress",
+   "requisito_en": "Defeat Ultra Greedier as Tainted Eve"
+  },
+  "revid": 258510,
+  "effetti_en": [
+   {
+    "testo": "Grants 2 temporary Red Heart Containers, +1.5 Fire Rate, and -0.1 Speed for one minute.",
+    "partner": [],
+    "dettagli": []
+   },
+   {
+    "testo": "Visually grants Magdalene's hairstyle while the effect is active.",
+    "partner": [],
+    "dettagli": []
+   }
+  ],
+  "sinergie_en": [
+   {
+    "testo": "Tarot Cloth: Adds a total of three temporary heart containers.",
+    "partner": [
+     "Tarot Cloth"
+    ],
+    "dettagli": []
+   }
+  ],
+  "hash": "85031a4edc"
+ },
+ {
+  "id": 60,
+  "nome_en": "IV - The Emperor?",
+  "pagina": "IV - The Emperor?",
+  "tipo": "carta",
+  "dlc": "repentance",
+  "descrizione_en": "Teleports Isaac into an extra Boss Room from the boss pool two floors deeper than the current floor (but never a final boss). The boss will drop a reward. Exiting the room returns Isaac to where he used the card.",
+  "sblocco": {
+   "achievement_id": 528,
+   "achievement": "The Emperor",
+   "requisito_en": "Defeat Ultra Greedier as Tainted ???"
+  },
+  "revid": 258519,
+  "effetti_en": [
+   {
+    "testo": "Teleports Isaac into an extra Boss Room from the boss pool two floors deeper than the current floor (but never a final boss). The boss will drop a reward. Exiting the room returns Isaac to where he used the card.",
+    "partner": [],
+    "dettagli": []
+   }
+  ],
+  "sinergie_en": [
+   {
+    "testo": "Blanket: A shield is granted upon teleporting to the extra boss room.",
+    "partner": [
+     "Blanket"
+    ],
+    "dettagli": []
+   },
+   {
+    "testo": "Hairpin: The currently held active item is fully charged the first time the extra boss room is teleported to. The normal boss room also charges the active item.",
+    "partner": [
+     "Hairpin"
+    ],
+    "dettagli": []
+   },
+   {
+    "testo": "There's Options: The extra boss room's reward will be two choice pedestals.",
+    "partner": [
+     "There's Options"
+    ],
+    "dettagli": []
+   },
+   {
+    "testo": "Tick: Heals 1 Red Heart upon teleporting to the extra boss room. The normal boss room also provides healing.",
+    "partner": [
+     "Tick"
+    ],
+    "dettagli": []
+   }
+  ],
+  "hash": "7017248239"
+ },
+ {
+  "id": 61,
+  "nome_en": "V - The Hierophant?",
+  "pagina": "V - The Hierophant?",
+  "tipo": "carta",
+  "dlc": "repentance",
+  "descrizione_en": "Spawns 2 Bone Hearts on the ground.",
+  "sblocco": {
+   "achievement_id": 529,
+   "achievement": "The Hierophant",
+   "requisito_en": "Defeat Ultra Greedier as Tainted Bethany"
+  },
+  "revid": 264775,
+  "effetti_en": [
+   {
+    "testo": "Spawns 2 Bone Hearts on the ground near Isaac.",
+    "partner": [],
+    "dettagli": []
+   }
+  ],
+  "sinergie_en": [],
+  "hash": "0b340c812f"
+ },
+ {
+  "id": 62,
+  "nome_en": "VI - The Lovers?",
+  "pagina": "VI - The Lovers?",
+  "tipo": "carta",
+  "dlc": "repentance",
+  "descrizione_en": "Creates a random item from the current room's item pool. Turns one Red Heart Container or two Soul Hearts into a Broken Heart.",
+  "sblocco": {
+   "achievement_id": 530,
+   "achievement": "The Lovers",
+   "requisito_en": "Defeat Ultra Greedier as Tainted Magdalene"
+  },
+  "revid": 267635,
+  "effetti_en": [
+   {
+    "testo": "Creates a random item pedestal from the current room's item pool.",
+    "partner": [],
+    "dettagli": []
+   },
+   {
+    "testo": "Turns one Red Heart Container or two Soul Hearts into a Broken Heart.",
+    "partner": [],
+    "dettagli": []
+   }
+  ],
+  "sinergie_en": [
+   {
+    "testo": "Tarot Cloth: Removes 2 heart containers or 4 Soul Heart, then adds 2 broken hearts and spawns 2 items.",
+    "partner": [
+     "Tarot Cloth"
+    ],
+    "dettagli": []
+   }
+  ],
+  "hash": "843d6dbfaf"
+ },
+ {
+  "id": 63,
+  "nome_en": "VII - The Chariot?",
+  "pagina": "VII - The Chariot?",
+  "tipo": "carta",
+  "dlc": "repentance",
+  "descrizione_en": "Isaac becomes an invincible statue with 4× fire rate for 10 seconds. The statue can be nudged slightly by moving and is affected by knockback.",
+  "sblocco": {
+   "achievement_id": 531,
+   "achievement": "The Chariot",
+   "requisito_en": "Complete Hot Potato (challenge #42)"
+  },
+  "revid": 274097,
+  "effetti_en": [
+   {
+    "testo": "Isaac becomes an invincible statue with 4× fire rate for 10 seconds. The statue can no longer move normally, and will only be nudged slightly when pressing a movement key. However, it is still affected by knockback.",
+    "partner": [],
+    "dettagli": []
+   }
+  ],
+  "sinergie_en": [
+   {
+    "testo": "Rock Bottom: The fire rate bonus is retained after the card's effect runs out.",
+    "partner": [
+     "Rock Bottom"
+    ],
+    "dettagli": []
+   }
+  ],
+  "hash": "b48e2b14ff"
+ },
+ {
+  "id": 64,
+  "nome_en": "VIII - Justice?",
+  "pagina": "VIII - Justice?",
+  "tipo": "carta",
+  "dlc": "repentance",
+  "descrizione_en": "Creates 2 to 4 Locked Chests near Isaac.",
+  "sblocco": {
+   "achievement_id": 532,
+   "achievement": "Justice",
+   "requisito_en": "Complete Cantripped (challenge #43)"
+  },
+  "revid": 269159,
+  "effetti_en": [
+   {
+    "testo": "Spawns 2 - 4 Locked Chests.",
+    "partner": [],
+    "dettagli": []
+   }
+  ],
+  "sinergie_en": [
+   {
+    "testo": "Tarot Cloth: Spawns 4-14 Locked Chests.",
+    "partner": [
+     "Tarot Cloth"
+    ],
+    "dettagli": [
+     "Tarot Cloth + Blank Card: Only 2-7 chests spawn."
+    ]
+   }
+  ],
+  "hash": "3652bcbaf3"
+ },
+ {
+  "id": 65,
+  "nome_en": "IX - The Hermit?",
+  "pagina": "IX - The Hermit?",
+  "tipo": "carta",
+  "dlc": "repentance",
+  "descrizione_en": "Turns items, trinkets, and pickups in the room into coins. If there is nothing to sell, drops a Penny.",
+  "sblocco": {
+   "achievement_id": 533,
+   "achievement": "The Hermit",
+   "requisito_en": "Complete Red Redemption (challenge #44)"
+  },
+  "revid": 267143,
+  "effetti_en": [
+   {
+    "testo": "Turns items, trinkets, and pickups in the room into Penny, essentially selling them.",
+    "partner": [],
+    "dettagli": [
+     "All items will be sold for 15 pennies, including items that usually have a different price in the shop, such as R Key.",
+     "Other pickups and trinkets are sold for their normal Shop price.",
+     "If there is nothing to sell, drops a single Penny."
+    ]
+   }
+  ],
+  "sinergie_en": [
+   {
+    "testo": "Tarot Cloth: Spawns 1 additional Penny.",
+    "partner": [
+     "Tarot Cloth"
+    ],
+    "dettagli": []
+   },
+   {
+    "testo": "Moving Box: Allows for transport of items and pickups to the same room. Making more money from one use of IX - The Hermit?.",
+    "partner": [
+     "Moving Box"
+    ],
+    "dettagli": []
+   }
+  ],
+  "hash": "834e357cd2"
+ },
+ {
+  "id": 66,
+  "nome_en": "X - Wheel of Fortune?",
+  "pagina": "X - Wheel of Fortune?",
+  "tipo": "carta",
+  "dlc": "repentance",
+  "descrizione_en": "Invokes a random Dice Room effect.",
+  "sblocco": {
+   "achievement_id": 534,
+   "achievement": "Wheel of Fortune",
+   "requisito_en": "Defeat Ultra Greedier as Tainted Cain"
+  },
+  "revid": 258530,
+  "effetti_en": [
+   {
+    "testo": "Invokes a random Dice Room effect.",
+    "partner": [],
+    "dettagli": []
+   }
+  ],
+  "sinergie_en": [
+   {
+    "testo": "Tarot Cloth: Invokes an additional random Dice Room effect.",
+    "partner": [
+     "Tarot Cloth"
+    ],
+    "dettagli": []
+   }
+  ],
+  "hash": "70f78c9b58"
+ },
+ {
+  "id": 67,
+  "nome_en": "XI - Strength?",
+  "pagina": "XI - Strength?",
+  "tipo": "carta",
+  "dlc": "repentance",
+  "descrizione_en": "All enemies in the room are weakened, becoming slightly slower and taking double damage from all sources. Affected enemies also have their damage reduced to half a heart. The effect lasts up to one minute, or until the room is left.",
+  "sblocco": {
+   "achievement_id": 535,
+   "achievement": "Strength",
+   "requisito_en": "Defeat Ultra Greedier as Tainted Samson"
+  },
+  "revid": 269442,
+  "effetti_en": [
+   {
+    "testo": "All enemies (including bosses) in the room are weakened, becoming slightly slower, having slightly slowed projectile speed, and taking double damage from all sources for up to a minute or until the room is cleared. Afflicted enemies also have their damage reduced to half a heart.",
+    "partner": [],
+    "dettagli": []
+   },
+   {
+    "testo": "Causes a purple fog to cover the room; this effect is purely visual.",
+    "partner": [],
+    "dettagli": []
+   },
+   {
+    "testo": "The effect lasts up to one minute, or until the room is left.",
+    "partner": [],
+    "dettagli": []
+   }
+  ],
+  "sinergie_en": [],
+  "hash": "bd49eb9fbf"
+ },
+ {
+  "id": 68,
+  "nome_en": "XII - The Hanged Man?",
+  "pagina": "XII - The Hanged Man?",
+  "tipo": "carta",
+  "dlc": "repentance",
+  "descrizione_en": "Isaac turns visually into Keeper for 30 seconds, with triple shot and -0.1 speed. Killed enemies drop a random coin.",
+  "sblocco": {
+   "achievement_id": 536,
+   "achievement": "The Hanged Man",
+   "requisito_en": "Defeat Ultra Greedier as Tainted Keeper"
+  },
+  "revid": 274799,
+  "effetti_en": [
+   {
+    "testo": "Isaac turns visually into Keeper for 30 seconds, with triple shot, -0.1 Speed and a tears multiplier of x0.51.",
+    "partner": [],
+    "dettagli": []
+   },
+   {
+    "testo": "Killing an enemy during the effect makes them drop a random Penny.",
+    "partner": [],
+    "dettagli": []
+   }
+  ],
+  "sinergie_en": [
+   {
+    "testo": "Tarot Cloth: Doubles the effect's duration.",
+    "partner": [
+     "Tarot Cloth"
+    ],
+    "dettagli": []
+   },
+   {
+    "testo": "Nuh Uh!: Slain enemies drop random pickups other than coins and Keys on Chapter 4 and beyond.",
+    "partner": [
+     "Nuh Uh!"
+    ],
+    "dettagli": []
+   }
+  ],
+  "hash": "12df96aaae"
+ },
+ {
+  "id": 69,
+  "nome_en": "XIII - Death?",
+  "pagina": "XIII - Death?",
+  "tipo": "carta",
+  "dlc": "repentance",
+  "descrizione_en": "Creates a friendly Bony, Black Bony, Bone Fly, Revenant, Big Bony, or an orbital bone for each enemy killed in the current room.",
+  "sblocco": {
+   "achievement_id": 537,
+   "achievement": "Death",
+   "requisito_en": "Defeat Ultra Greedier as Tainted Forgotten"
+  },
+  "revid": 258516,
+  "effetti_en": [
+   {
+    "testo": "Spawns one of the following for each enemy already killed in the current room:",
+    "partner": [],
+    "dettagli": [
+     "An orbital bone familiar (very common).",
+     "A friendly Bony (uncommon).",
+     "A friendly Black Bony (rare).",
+     "A friendly Bone Fly (uncommon).",
+     "A friendly Revenant (rare).",
+     "A friendly Big Bony (uncommon chance only if the killed enemy has high enough HP)"
+    ]
+   },
+   {
+    "testo": "The chance to spawn Revenants is greatly increased in Mausoleum / Gehenna / Sheol / Dark Room.",
+    "partner": [],
+    "dettagli": []
+   }
+  ],
+  "sinergie_en": [],
+  "hash": "85cea1b351"
+ },
+ {
+  "id": 70,
+  "nome_en": "XIV - Temperance?",
+  "pagina": "XIV - Temperance?",
+  "tipo": "carta",
+  "dlc": "repentance",
+  "descrizione_en": "Forces Isaac to eat 5 random pills in quick succession. Eaten pill types become identified.",
+  "sblocco": {
+   "achievement_id": 538,
+   "achievement": "Temperance",
+   "requisito_en": "Complete DELETE THIS (challenge #45)"
+  },
+  "revid": 274854,
+  "effetti_en": [
+   {
+    "testo": "Forces Isaac to eat 5 random pills (from the run's pill pool) in quick succession.",
+    "partner": [],
+    "dettagli": [
+     "Eaten pill types become identified."
+    ]
+   }
+  ],
+  "sinergie_en": [
+   {
+    "testo": "Tarot Cloth: Forces Isaac to eat 10 pills.",
+    "partner": [
+     "Tarot Cloth"
+    ],
+    "dettagli": []
+   }
+  ],
+  "hash": "6885cbb862"
+ },
+ {
+  "id": 71,
+  "nome_en": "XV - The Devil?",
+  "pagina": "XV - The Devil?",
+  "tipo": "carta",
+  "dlc": "repentance",
+  "descrizione_en": "Invokes The Bible (which can kill Mom). Grants Flight and spawns a Seraphim familiar for 30 seconds.",
+  "sblocco": {
+   "achievement_id": 539,
+   "achievement": "The Devil",
+   "requisito_en": "Defeat Ultra Greedier as Tainted Azazel"
+  },
+  "revid": 258528,
+  "effetti_en": [
+   {
+    "testo": "Invokes The Bible effect.",
+    "partner": [],
+    "dettagli": []
+   },
+   {
+    "testo": "Grants Flight and spawns a Seraphim familiar for 30 seconds.",
+    "partner": [],
+    "dettagli": []
+   }
+  ],
+  "sinergie_en": [],
+  "hash": "d194c49d00"
+ },
+ {
+  "id": 72,
+  "nome_en": "XVI - The Tower?",
+  "pagina": "XVI - The Tower?",
+  "tipo": "carta",
+  "dlc": "repentance",
+  "descrizione_en": "Creates 7 clusters of random rocks and other obstacles. Spawned clusters will often contain tinted rocks, with the possibility of finding more than one in the same room. The pathways between exits can't be blocked.",
+  "sblocco": {
+   "achievement_id": 540,
+   "achievement": "The Tower",
+   "requisito_en": "Defeat Ultra Greedier as Tainted Apollyon"
+  },
+  "revid": 269561,
+  "effetti_en": [
+   {
+    "testo": "Creates 7 clusters of random rocks and other obstacles. The pathways between exits can't be blocked.",
+    "partner": [],
+    "dettagli": [
+     "Every rock has a 3% chance to be a tinted rock."
+    ]
+   }
+  ],
+  "sinergie_en": [
+   {
+    "testo": "Tarot Cloth: Spawns 14 rock clusters.",
+    "partner": [
+     "Tarot Cloth"
+    ],
+    "dettagli": []
+   }
+  ],
+  "hash": "6184b80c07"
+ },
+ {
+  "id": 73,
+  "nome_en": "XVII - The Stars?",
+  "pagina": "XVII - The Stars?",
+  "tipo": "carta",
+  "dlc": "repentance",
+  "descrizione_en": "Removes Isaac's oldest passive item (ignoring starting items) and creates 2 random item pedestals from the current room's item pool. Does nothing if Isaac has no items.",
+  "sblocco": {
+   "achievement_id": 541,
+   "achievement": "The Stars",
+   "requisito_en": "Defeat Ultra Greedier as Tainted Isaac"
+  },
+  "revid": 268638,
+  "effetti_en": [
+   {
+    "testo": "Removes Isaac's oldest passive item (ignoring starting items) and creates 2 random item pedestals from the current room's item pool. Does nothing if Isaac has no items.",
+    "partner": [],
+    "dettagli": []
+   }
+  ],
+  "sinergie_en": [
+   {
+    "testo": "Tarot Cloth: Removes 2 items and spawns 4.",
+    "partner": [
+     "Tarot Cloth"
+    ],
+    "dettagli": [
+     "Tarot Cloth + Blank Card: Only removes one item and spawns two when used by Blank card."
+    ]
+   }
+  ],
+  "hash": "95dba6ac23"
+ },
+ {
+  "id": 74,
+  "nome_en": "XVIII - The Moon?",
+  "pagina": "XVIII - The Moon?",
+  "tipo": "carta",
+  "dlc": "repentance",
+  "descrizione_en": "Teleports Isaac to the Ultra Secret Room. The pathway back to the normal rooms will be made of Red Rooms.",
+  "sblocco": {
+   "achievement_id": 542,
+   "achievement": "The Sun and the Moon",
+   "requisito_en": "Defeat Ultra Greedier as Tainted Jacob"
+  },
+  "revid": 258524,
+  "effetti_en": [
+   {
+    "testo": "Teleports Isaac to the Ultra Secret Room.",
+    "partner": [],
+    "dettagli": [
+     "The pathway back to the normal rooms will be made of Red Rooms."
+    ]
+   }
+  ],
+  "sinergie_en": [],
+  "hash": "5986aae0be"
+ },
+ {
+  "id": 75,
+  "nome_en": "XIX - The Sun?",
+  "pagina": "XIX - The Sun?",
+  "tipo": "carta",
+  "dlc": "repentance",
+  "descrizione_en": "Gain Spirit of the Night and +1.5 Damage for the current floor. Turns Isaac's Red Heart Containers into Bone Hearts, but they revert once the effect ends. Also causes Curse of Darkness that cannot be dispelled.",
+  "sblocco": {
+   "achievement_id": 542,
+   "achievement": "The Sun and the Moon",
+   "requisito_en": "Defeat Ultra Greedier as Tainted Jacob"
+  },
+  "revid": 267138,
+  "effetti_en": [
+   {
+    "testo": "For the duration of the current floor:",
+    "partner": [],
+    "dettagli": [
+     "Grants Spirit of the Night and +1.5 Damage.",
+     "Turns Isaac's red heart containers into Bone Heart.",
+     "Causes a Curse of Darkness that cannot be dispelled."
+    ]
+   }
+  ],
+  "sinergie_en": [],
+  "hash": "f3c4e05a66"
+ },
+ {
+  "id": 76,
+  "nome_en": "XX - Judgement?",
+  "pagina": "XX - Judgement?",
+  "tipo": "carta",
+  "dlc": "repentance",
+  "descrizione_en": "Spawns a Shop Restock Machine near Isaac.",
+  "sblocco": {
+   "achievement_id": 543,
+   "achievement": "Judgement",
+   "requisito_en": "Defeat Ultra Greedier as Tainted Lazarus"
+  },
+  "revid": 274106,
+  "effetti_en": [
+   {
+    "testo": "Spawns a Shop Restock Machine near Isaac.",
+    "partner": [],
+    "dettagli": []
+   }
+  ],
+  "sinergie_en": [
+   {
+    "testo": "Tarot Cloth: Spawns 2 restock machines.",
+    "partner": [
+     "Tarot Cloth"
+    ],
+    "dettagli": []
+   }
+  ],
+  "hash": "df601e55cd"
+ },
+ {
+  "id": 77,
+  "nome_en": "XXI - The World?",
+  "pagina": "XXI - The World?",
+  "tipo": "carta",
+  "dlc": "repentance",
+  "descrizione_en": "Creates a trap door which always leads to a Crawl Space.",
+  "sblocco": {
+   "achievement_id": 544,
+   "achievement": "The World",
+   "requisito_en": "Defeat Ultra Greedier as Tainted Eden"
+  },
+  "revid": 258521,
+  "effetti_en": [
+   {
+    "testo": "Creates a trap door which always leads to a Crawl Space.",
+    "partner": [],
+    "dettagli": []
+   }
+  ],
+  "sinergie_en": [],
+  "hash": "00d572bb59"
+ },
+ {
+  "id": 78,
+  "nome_en": "Cracked Key",
+  "pagina": "Cracked Key",
+  "tipo": "carta speciale",
+  "dlc": "repentance",
+  "descrizione_en": "Creates a room adjacent to a viable wall, like Red Key.",
+  "sblocco": {
+   "achievement_id": 415,
+   "achievement": "Red Key",
+   "requisito_en": "Open Mom's Chest in Home"
+  },
+  "revid": 269022,
+  "effetti_en": [
+   {
+    "testo": "Acts as a single-use Red Key, allowing Isaac to create new rooms by using the key next to a wall where there would be no conditions that could prevent a (secret) room from appearing there. This is indicated by walls that have red door outlines on them.",
+    "partner": [],
+    "dettagli": [
+     "These rooms are most commonly normal rooms, but have a chance to be various special rooms instead, including Devil Rooms, Angel Rooms, Shops, Treasure Rooms, etc. The red rooms can be connected to the floor's Ultra Secret Room."
+    ]
+   }
+  ],
+  "sinergie_en": [],
+  "hash": "79738be913"
+ },
+ {
+  "id": 79,
+  "nome_en": "Queen of Hearts",
+  "pagina": "Queen of Hearts",
+  "tipo": "carta",
+  "dlc": "repentance",
+  "descrizione_en": "Drops 1-20 full Red Hearts on the ground.",
+  "sblocco": {
+   "achievement_id": 602,
+   "achievement": "Queen of Hearts",
+   "requisito_en": "Defeat Mega Satan as Tainted Magdalene"
+  },
+  "revid": 274266,
+  "effetti_en": [
+   {
+    "testo": "Drops 1-20 full Red Hearts on the ground.",
+    "partner": [],
+    "dettagli": []
+   }
+  ],
+  "sinergie_en": [
+   {
+    "testo": "Maggy's Bow: With the increased healing, Isaac could get up to 40 hearts.",
+    "partner": [
+     "Maggy's Bow"
+    ],
+    "dettagli": []
+   }
+  ],
+  "hash": "367b6b00a4"
+ },
+ {
+  "id": 80,
+  "nome_en": "Wild Card",
+  "pagina": "Wild Card",
+  "tipo": "carta speciale",
+  "dlc": "repentance",
+  "descrizione_en": "Copies the effect of the most recently used Pill, Card, Rune, Soul Stone, or activated item.",
+  "sblocco": {
+   "achievement_id": 610,
+   "achievement": "Wild Card",
+   "requisito_en": "Defeat Mega Satan as Tainted Eden"
+  },
+  "revid": 259767,
+  "effetti_en": [
+   {
+    "testo": "Copies the effect of the most recently used Pill, Card, Rune, Soul Stone, or activated item.",
+    "partner": [],
+    "dettagli": []
+   }
+  ],
+  "sinergie_en": [
+   {
+    "testo": "Plan C: Activating the Plan C effect resets Isaac's 3 second death timer, allowing for longer boss death animations to play out.",
+    "partner": [
+     "Plan C"
+    ],
+    "dettagli": [
+     "Bosses with longer death animations now make Plan C's cooldown longer, therefore making this strategy a little less useful."
+    ]
+   }
+  ],
+  "hash": "63a063cf63"
+ },
+ {
+  "id": 81,
+  "nome_en": "Soul of Isaac",
+  "pagina": "Soul of Isaac",
+  "tipo": "pietra dell'anima",
+  "dlc": "repentance",
+  "descrizione_en": "Rerolls all items in the room, but they cycle back to the original item after one second, repeating. If more uses are stacked, an additional item per use will be cycled through.",
+  "sblocco": {
+   "achievement_id": 618,
+   "achievement": "Soul of Isaac",
+   "requisito_en": "Defeat Hush and Boss Rush as Tainted Isaac"
+  },
+  "revid": 274212,
+  "effetti_en": [
+   {
+    "testo": "Rerolls all items in the room, but they cycle back to the original item after one second, repeating.",
+    "partner": [],
+    "dettagli": []
+   }
+  ],
+  "sinergie_en": [],
+  "hash": "cd6048f25b"
+ },
+ {
+  "id": 82,
+  "nome_en": "Soul of Magdalene",
+  "pagina": "Soul of Magdalene",
+  "tipo": "pietra dell'anima",
+  "dlc": "repentance",
+  "descrizione_en": "Surrounds Isaac with a bubbling red aura for the current room. All enemies killed drop Half Red Hearts that disappear in 2 seconds.",
+  "sblocco": {
+   "achievement_id": 619,
+   "achievement": "Soul of Magdalene",
+   "requisito_en": "Defeat Hush and Boss Rush as Tainted Magdalene"
+  },
+  "revid": 260314,
+  "effetti_en": [
+   {
+    "testo": "Surrounds Isaac with a bubbling red aura for the current room. All enemies killed drop Half Red Hearts that disappear in 2 seconds.",
+    "partner": [],
+    "dettagli": []
+   }
+  ],
+  "sinergie_en": [],
+  "hash": "bc0b104fa3"
+ },
+ {
+  "id": 83,
+  "nome_en": "Soul of Cain",
+  "pagina": "Soul of Cain",
+  "tipo": "pietra dell'anima",
+  "dlc": "repentance",
+  "descrizione_en": "Opens all doors in the room and creates a Red Room on all valid walls. This also destroys the mirror located in Downpour / Dross II.",
+  "sblocco": {
+   "achievement_id": 620,
+   "achievement": "Soul of Cain",
+   "requisito_en": "Defeat Hush and Boss Rush as Tainted Cain"
+  },
+  "revid": 260309,
+  "effetti_en": [
+   {
+    "testo": "Opens all doors in the room.",
+    "partner": [],
+    "dettagli": []
+   },
+   {
+    "testo": "Creates a Red Room on all valid walls of the room. This is indicated by walls that have red door outlines on them.",
+    "partner": [],
+    "dettagli": []
+   }
+  ],
+  "sinergie_en": [],
+  "hash": "0fd0fedbd7"
+ },
+ {
+  "id": 84,
+  "nome_en": "Soul of Judas",
+  "pagina": "Soul of Judas",
+  "tipo": "pietra dell'anima",
+  "dlc": "repentance",
+  "descrizione_en": "Increases Isaac's speed and makes him invulnerable for 3 seconds and allows him to pass through enemies. Damages all enemies and destroys all projectiles Isaac ran through when the effect ends, and grants a temporary Damage bonus for each enemy and projectile hit.",
+  "sblocco": {
+   "achievement_id": 621,
+   "achievement": "Soul of Judas",
+   "requisito_en": "Defeat Hush and Boss Rush as Tainted Judas"
+  },
+  "revid": 262069,
+  "effetti_en": [
+   {
+    "testo": "Activates the effect of Dark Arts for 3 seconds. Grants a temporary damage up for each enemy and projectile hit.",
+    "partner": [],
+    "dettagli": []
+   }
+  ],
+  "sinergie_en": [],
+  "hash": "538eabacaa"
+ },
+ {
+  "id": 85,
+  "nome_en": "Soul of ???",
+  "pagina": "Soul of ???",
+  "tipo": "pietra dell'anima",
+  "dlc": "repentance",
+  "descrizione_en": "Causes 8 poison farts that leave lingering brown creep, then plants a trail of 7 Butt Bombs in quick succession. Standing on the creep gives +1.5 Fire Rate and +1 Damage.",
+  "sblocco": {
+   "achievement_id": 622,
+   "achievement": "Soul of ???",
+   "requisito_en": "Defeat Hush and Boss Rush as Tainted ???"
+  },
+  "revid": 260303,
+  "effetti_en": [
+   {
+    "testo": "Releases in this order:",
+    "partner": [],
+    "dettagli": [
+     "8 poison farts over 2 seconds while brown creep is released for 1 second.",
+     "7 Butt Bombs are then released at the same rate as the farts."
+    ]
+   }
+  ],
+  "sinergie_en": [],
+  "hash": "1a1731860e"
+ },
+ {
+  "id": 86,
+  "nome_en": "Soul of Eve",
+  "pagina": "Soul of Eve",
+  "tipo": "pietra dell'anima",
+  "dlc": "repentance",
+  "descrizione_en": "14 Dead Bird familiars fly in and attack enemies. They last 10 seconds and will begin to leave after the limit, but will stay as long as an enemy is alive. They will disappear if Isaac leaves the room.",
+  "sblocco": {
+   "achievement_id": 623,
+   "achievement": "Soul of Eve",
+   "requisito_en": "Defeat Hush and Boss Rush as Tainted Eve"
+  },
+  "revid": 262346,
+  "effetti_en": [
+   {
+    "testo": "Spawns 14 Dead Bird familiars that fly in from off-screen and attack enemies.",
+    "partner": [],
+    "dettagli": [
+     "They last 10 seconds and will begin to leave after the limit, but will stay as long as an enemy is alive. They will disappear if Isaac leaves the room."
+    ]
+   }
+  ],
+  "sinergie_en": [],
+  "hash": "3575cd5632"
+ },
+ {
+  "id": 87,
+  "nome_en": "Soul of Samson",
+  "pagina": "Soul of Samson",
+  "tipo": "pietra dell'anima",
+  "dlc": "repentance",
+  "descrizione_en": "Isaac turns berserk for 10 seconds, replacing his tears with a melee jawbone club and gaining +0.4 Speed, some Tears, and +3 flat Damage.",
+  "sblocco": {
+   "achievement_id": 624,
+   "achievement": "Soul of Samson",
+   "requisito_en": "Defeat Hush and Boss Rush as Tainted Samson"
+  },
+  "revid": 260316,
+  "effetti_en": [
+   {
+    "testo": "Isaac turns berserk for 10 seconds, replacing Isaac's tears with a melee jawbone club and gaining +0.4 Speed, some Tears, and +3 flat Damage.",
+    "partner": [],
+    "dettagli": [
+     "The jawbone club works similar to The Forgotten's bone club."
+    ]
+   }
+  ],
+  "sinergie_en": [],
+  "hash": "8ba72196ee"
+ },
+ {
+  "id": 88,
+  "nome_en": "Soul of Azazel",
+  "pagina": "Soul of Azazel",
+  "tipo": "pietra dell'anima",
+  "dlc": "repentance",
+  "descrizione_en": "Activates Mega Blast for 7.5 seconds.",
+  "sblocco": {
+   "achievement_id": 625,
+   "achievement": "Soul of Azazel",
+   "requisito_en": "Defeat Hush and Boss Rush as Tainted Azazel"
+  },
+  "revid": 260307,
+  "effetti_en": [
+   {
+    "testo": "Activates Mega Blast for 7.5 seconds.",
+    "partner": [],
+    "dettagli": []
+   }
+  ],
+  "sinergie_en": [],
+  "hash": "8a1d268d06"
+ },
+ {
+  "id": 89,
+  "nome_en": "Soul of Lazarus",
+  "pagina": "Soul of Lazarus",
+  "tipo": "pietra dell'anima",
+  "dlc": "repentance",
+  "descrizione_en": "Isaac dies, and is immediately revived at half a Heart in the same room, with 1.5 second of invincibility time. The soul stone is automatically used upon taking fatal damage, acting as an extra life.",
+  "sblocco": {
+   "achievement_id": 626,
+   "achievement": "Soul of Lazarus",
+   "requisito_en": "Defeat Hush and Boss Rush as Tainted Lazarus"
+  },
+  "revid": 260313,
+  "effetti_en": [
+   {
+    "testo": "Isaac dies, and is immediately revived at half a Heart in the same room, with 1.5 second of invincibility time.",
+    "partner": [],
+    "dettagli": [
+     "The soul stone is automatically used upon taking fatal damage, acting as an extra life."
+    ]
+   }
+  ],
+  "sinergie_en": [
+   {
+    "testo": "Plan C: Soul of Lazarus allow to use Plan C safely on bosses that have a death animation longer than 3 seconds.",
+    "partner": [
+     "Plan C"
+    ],
+    "dettagli": []
+   }
+  ],
+  "hash": "c85387a298"
+ },
+ {
+  "id": 90,
+  "nome_en": "Soul of Eden",
+  "pagina": "Soul of Eden",
+  "tipo": "pietra dell'anima",
+  "dlc": "repentance",
+  "descrizione_en": "Rerolls all pickups, trinkets, and items in the room. The rerolled items use random pools, as if Chaos were held.",
+  "sblocco": {
+   "achievement_id": 627,
+   "achievement": "Soul of Eden",
+   "requisito_en": "Defeat Hush and Boss Rush as Tainted Eden"
+  },
+  "revid": 260304,
+  "effetti_en": [
+   {
+    "testo": "Rerolls all pickups, trinkets, and items in the room.",
+    "partner": [],
+    "dettagli": [
+     "Rerolled items use random item pools, as if Chaos were held.",
+     "Rerolled pickups and trinkets work identically to the D20."
+    ]
+   }
+  ],
+  "sinergie_en": [],
+  "hash": "798bbf2615"
+ },
+ {
+  "id": 91,
+  "nome_en": "Soul of the Lost",
+  "pagina": "Soul of the Lost",
+  "tipo": "pietra dell'anima",
+  "dlc": "repentance",
+  "descrizione_en": "Turns Isaac into a ghost for the current room as if he touched the White Fire Place in Downpour II / Dross II, temporarily granting The Lost's properties.",
+  "sblocco": {
+   "achievement_id": 628,
+   "achievement": "Soul of the Lost",
+   "requisito_en": "Defeat Hush and Boss Rush as Tainted Lost"
+  },
+  "revid": 269249,
+  "effetti_en": [
+   {
+    "testo": "Turns Isaac into a ghost for the current room as if he touched the White Fire Place in Downpour II / Dross II, temporarily granting The Lost's properties.",
+    "partner": [],
+    "dettagli": []
+   }
+  ],
+  "sinergie_en": [],
+  "hash": "07195639d8"
+ },
+ {
+  "id": 92,
+  "nome_en": "Soul of Lilith",
+  "pagina": "Soul of Lilith",
+  "tipo": "pietra dell'anima",
+  "dlc": "repentance",
+  "descrizione_en": "Grants one permanent familiar from the Baby Shop pool. Can give familiars that Isaac already has.",
+  "sblocco": {
+   "achievement_id": 629,
+   "achievement": "Soul of Lilith",
+   "requisito_en": "Defeat Hush and Boss Rush as Tainted Lilith"
+  },
+  "revid": 260315,
+  "effetti_en": [
+   {
+    "testo": "Grants one permanent familiar from the Baby Shop pool.",
+    "partner": [],
+    "dettagli": [
+     "Soul of Lilith can give familiars that Isaac already has.",
+     "Unique familiars can be received only once."
+    ]
+   }
+  ],
+  "sinergie_en": [],
+  "hash": "75c7193be0"
+ },
+ {
+  "id": 93,
+  "nome_en": "Soul of the Keeper",
+  "pagina": "Soul of the Keeper",
+  "tipo": "pietra dell'anima",
+  "dlc": "repentance",
+  "descrizione_en": "Drops 1-25 random Coins on the ground.",
+  "sblocco": {
+   "achievement_id": 630,
+   "achievement": "Soul of the Keeper",
+   "requisito_en": "Defeat Hush and Boss Rush as Tainted Keeper"
+  },
+  "revid": 267088,
+  "effetti_en": [
+   {
+    "testo": "Drops 1-25 random Penny on the ground.",
+    "partner": [],
+    "dettagli": [
+     "These coins may be any normal type with their respective usual chances: Penny, Nickels, Dimes, Lucky Penny, Sticky Nickels or Golden Penny.",
+     "Denomination of coins that spawn is not affected by luck."
+    ]
+   }
+  ],
+  "sinergie_en": [],
+  "hash": "8b5c87167c"
+ },
+ {
+  "id": 94,
+  "nome_en": "Soul of Apollyon",
+  "pagina": "Soul of Apollyon",
+  "tipo": "pietra dell'anima",
+  "dlc": "repentance",
+  "descrizione_en": "Spawns 15 random locusts.",
+  "sblocco": {
+   "achievement_id": 631,
+   "achievement": "Soul of Apollyon",
+   "requisito_en": "Defeat Hush and Boss Rush as Tainted Apollyon"
+  },
+  "revid": 260306,
+  "effetti_en": [
+   {
+    "testo": "Spawns 15 random locusts.",
+    "partner": [],
+    "dettagli": []
+   }
+  ],
+  "sinergie_en": [
+   {
+    "testo": "Hive Mind: Doubles the damage dealt by locusts.",
+    "partner": [
+     "Hive Mind"
+    ],
+    "dettagli": []
+   }
+  ],
+  "hash": "6913da37a1"
+ },
+ {
+  "id": 95,
+  "nome_en": "Soul of the Forgotten",
+  "pagina": "Soul of the Forgotten",
+  "tipo": "pietra dell'anima",
+  "dlc": "repentance",
+  "descrizione_en": "Spawns The Forgotten as a temporary secondary character, controlled at the same time as Isaac. He dies with no consequences if his health run out, and disappears when Isaac leaves the room. The bone swing deals high damage, and reflects tears.",
+  "sblocco": {
+   "achievement_id": 632,
+   "achievement": "Soul of the Forgotten",
+   "requisito_en": "Defeat Hush and Boss Rush as Tainted Forgotten"
+  },
+  "revid": 274264,
+  "effetti_en": [
+   {
+    "testo": "Spawns The Forgotten as a temporary secondary character, controlled at the same time as Isaac. He dies with no consequences if his health run out, and disappears when Isaac leaves the room. The bone swing deals high damage, and reflects tears.",
+    "partner": [],
+    "dettagli": []
+   }
+  ],
+  "sinergie_en": [],
+  "hash": "af2a8db930"
+ },
+ {
+  "id": 96,
+  "nome_en": "Soul of Bethany",
+  "pagina": "Soul of Bethany",
+  "tipo": "pietra dell'anima",
+  "dlc": "repentance",
+  "descrizione_en": "Spawns 6 Book of Virtues wisps with random properties.",
+  "sblocco": {
+   "achievement_id": 633,
+   "achievement": "Soul of Bethany",
+   "requisito_en": "Defeat Hush and Boss Rush as Tainted Bethany"
+  },
+  "revid": 260308,
+  "effetti_en": [
+   {
+    "testo": "Spawns 6 blue wisps.",
+    "partner": [],
+    "dettagli": [
+     "Each wisp has its own 10% chance to instead be a random wisp."
+    ]
+   }
+  ],
+  "sinergie_en": [
+   {
+    "testo": "BFFS!: Doubles the base damage, contact damage, and damage scaling per floor of the wisps.",
+    "partner": [
+     "BFFS!"
+    ],
+    "dettagli": []
+   },
+   {
+    "testo": "Forgotten Lullaby: Doubles the wisps' fire rate.",
+    "partner": [
+     "Forgotten Lullaby"
+    ],
+    "dettagli": []
+   },
+   {
+    "testo": "Baby-Bender: Wisp shots become homing shots.",
+    "partner": [
+     "Baby-Bender"
+    ],
+    "dettagli": []
+   }
+  ],
+  "hash": "64419fde46"
+ },
+ {
+  "id": 97,
+  "nome_en": "Soul of Jacob and Esau",
+  "pagina": "Soul of Jacob and Esau",
+  "tipo": "pietra dell'anima",
+  "dlc": "repentance",
+  "descrizione_en": "Spawns Esau as a temporary secondary character, controlled at the same time as Isaac. He dies with no consequences if his health runs out, and disappears when Isaac leaves the room. Esau has random items equal to the number of items Isaac has, each based on the pools of the items Isaac's were obtained from.",
+  "sblocco": {
+   "achievement_id": 634,
+   "achievement": "Soul of Jacob and Esau",
+   "requisito_en": "Defeat Hush and Boss Rush as Tainted Jacob"
+  },
+  "revid": 274265,
+  "effetti_en": [
+   {
+    "testo": "Spawns Esau as a temporary secondary character, controlled at the same time as Isaac. He dies with no consequences if his health runs out, and disappears when Isaac leaves the room.",
+    "partner": [],
+    "dettagli": []
+   },
+   {
+    "testo": "Esau is given random items equal to the number of items Isaac has, each based on the pools of the items Isaac's were obtained from.",
+    "partner": [],
+    "dettagli": []
+   }
+  ],
+  "sinergie_en": [],
+  "hash": "cdbc0d13e1"
+ }
+]

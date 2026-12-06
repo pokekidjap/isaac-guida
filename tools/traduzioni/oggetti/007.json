@@ -1,0 +1,676 @@
+{
+ "o193": {
+  "nome_it": "CARNE!",
+  "effetto": "+1 contenitore di cuore rosso pieno e +0,3 danno. Cura anche un cuore rosso in più.",
+  "dettagli": [],
+  "sinergie": [],
+  "hash": "d6ad9ffd5b"
+ },
+ "o194": {
+  "nome_it": "Palla Magica 8",
+  "effetto": "+0,16 velocità del tiro. Quando la prendi compare una carta dei tarocchi casuale.",
+  "dettagli": [
+   "+15% di probabilità che compaia il primo Planetario (le copie in più non aggiungono altro)."
+  ],
+  "sinergie": [],
+  "hash": "2137ad67bd"
+ },
+ "o195": {
+  "nome_it": "Il Portamonete della Mamma",
+  "effetto": "Fa comparire 4 pillole casuali vicino a te.",
+  "dettagli": [
+   "Conta per la trasformazione Yes Mother?."
+  ],
+  "sinergie": [],
+  "hash": "df2a8d6fa0"
+ },
+ "o196": {
+  "nome_it": "Squeezy",
+  "effetto": "+0,4 lacrime. Fa comparire 2 cuori d'anima.",
+  "dettagli": [],
+  "sinergie": [],
+  "hash": "43e6e13f18"
+ },
+ "o197": {
+  "nome_it": "Succo di Gesù",
+  "effetto": "+0,5 danno e +1,5 gittata.",
+  "dettagli": [],
+  "sinergie": [],
+  "hash": "b3f94f6c34"
+ },
+ "o198": {
+  "nome_it": "Scatola",
+  "effetto": "Fa comparire vari raccoglibili: 1 moneta, 1 chiave, 1 bomba, 1 cuore, 1 carta o runa, 1 pillola e 1 trinket.",
+  "dettagli": [],
+  "sinergie": [],
+  "hash": "2c9c78ebe8"
+ },
+ "o199": {
+  "nome_it": "La Chiave della Mamma",
+  "effetto": "Ti dà 2 chiavi. I forzieri (tranne quelli rossi) che danno cuori, monete, bombe o chiavi ne danno il doppio.",
+  "dettagli": [
+   "Conta per la trasformazione Yes Mother?."
+  ],
+  "sinergie": [
+   {
+    "con": [
+     "Sharp Key"
+    ],
+    "testo": "Raddoppia i raccoglibili lasciati dai nemici."
+   }
+  ],
+  "hash": "4ba10988ad"
+ },
+ "o200": {
+  "nome_it": "L'Ombretto della Mamma",
+  "effetto": "Probabilità di sparare lacrime ammalianti, che rendono i nemici tuoi alleati per un po'.",
+  "dettagli": [
+   "Conta per la trasformazione Yes Mother?."
+  ],
+  "sinergie": [],
+  "hash": "8c7ac209b2"
+ },
+ "o201": {
+  "nome_it": "Sbarra di Ferro",
+  "effetto": "+0,3 danno. Probabilità di sparare lacrime che stordiscono: i nemici colpiti camminano a caso.",
+  "dettagli": [],
+  "sinergie": [
+   {
+    "con": [
+     "Notched Axe"
+    ],
+    "testo": "Raccogliendo Iron Bar ricarichi del tutto Notched Axe."
+   }
+  ],
+  "hash": "b5c37a8acc"
+ },
+ "o202": {
+  "nome_it": "Il Tocco di Mida",
+  "effetto": "I nemici che ti toccano vengono pietrificati e trasformati in oro per un po'; se li uccidi in quello stato lasciano 1-3 monete.",
+  "dettagli": [
+   "Con Keeper o Tainted Keeper lasciano invece 0-1 monete.",
+   "Al contatto i nemici subiscono 3,5 + 0,2 × le tue monete danni (massimo 23,30 con 99 monete), fino a due volte al secondo."
+  ],
+  "sinergie": [
+   {
+    "con": [
+     "Deep Pockets"
+    ],
+    "testo": "Il danno da contatto può arrivare a 203,3 con 999 monete."
+   },
+   {
+    "con": [
+     "E. Coli"
+    ],
+    "testo": "I nemici toccati diventano cacche d'oro."
+   },
+   {
+    "con": [
+     "The Poop"
+    ],
+    "testo": "Alta probabilità di creare una cacca d'oro."
+   }
+  ],
+  "hash": "93698e22bc"
+ },
+ "o203": {
+  "nome_it": "Humbleing Bundle",
+  "effetto": "Bombe, chiavi, monete e cuori rossi hanno il 50% di probabilità di comparire nella versione doppia.",
+  "dettagli": [],
+  "sinergie": [
+   {
+    "con": [
+     "Contract From Below"
+    ],
+    "testo": "I raccoglibili singoli hanno 2/3 di probabilità di raddoppiare, e poi diventano doppi."
+   }
+  ],
+  "hash": "0586e07c5c"
+ },
+ "o204": {
+  "nome_it": "Marsupio",
+  "effetto": "Quando subisci danno hai il 50% di probabilità di far cadere una moneta, una bomba, una chiave o un cuore rosso.",
+  "dettagli": [
+   "I quattro tipi hanno circa la stessa probabilità."
+  ],
+  "sinergie": [
+   {
+    "con": [
+     "Fanny Pack"
+    ],
+    "testo": "Più copie non aumentano né la quantità né la probabilità."
+   },
+   {
+    "con": [
+     "Blood Oath",
+     "Sharp Plug"
+    ],
+    "testo": "Ogni mezzo cuore perso con questi oggetti può far cadere un raccoglibile."
+   }
+  ],
+  "hash": "7c45877cd1"
+ },
+ "o205": {
+  "nome_it": "Spina Appuntita",
+  "effetto": "Quando il tuo oggetto attivo è scarico, puoi usarlo lo stesso: subisci danno e l'oggetto si ricarica del tutto.",
+  "dettagli": [
+   "Non funziona con gli oggetti attivi che non hanno cariche."
+  ],
+  "sinergie": [
+   {
+    "con": [
+     "Keeper"
+    ],
+    "testo": "Spende 1 cuore-moneta ogni 2 cariche (1 cuore-moneta per gli oggetti da 1 carica)."
+   },
+   {
+    "con": [
+     "Schoolbag"
+    ],
+    "testo": "Ricarica solo l'oggetto in uso."
+   },
+   {
+    "con": [
+     "Jacob's Ladder",
+     "120 Volt"
+    ],
+    "testo": "L'elettricità fa il 75% del tuo danno con uno dei due oggetti, il 100% con entrambi."
+   }
+  ],
+  "hash": "ad74d8854c"
+ },
+ "o206": {
+  "nome_it": "Ghigliottina",
+  "effetto": "La tua testa diventa un famiglio orbitante che blocca i proiettili e fa danno da contatto; spari ancora dalla testa. +1 danno e +0,5 cadenza.",
+  "dettagli": [
+   "La testa fa 7 danni per tick (56 al secondo)."
+  ],
+  "sblocco": "Sconfiggi Isaac con Judas.",
+  "sinergie": [
+   {
+    "con": [
+     "BFFS!"
+    ],
+    "testo": "Raddoppia il danno da contatto (la testa non si ingrandisce)."
+   },
+   {
+    "con": [
+     "Big Fan"
+    ],
+    "testo": "La testa gira più lentamente."
+   },
+   {
+    "con": [
+     "Guardian Angel"
+    ],
+    "testo": "Non fa girare più velocemente la testa."
+   }
+  ],
+  "hash": "d9766ad63a"
+ },
+ "o207": {
+  "nome_it": "Palla di Bende",
+  "effetto": "Un famiglio orbitante blocca i proiettili e fa 52,5 danni da contatto al secondo. Le copie successive lo potenziano.",
+  "dettagli": [
+   "Livello 2: spara lacrime ammalianti da 3,5 danni ogni 0,73 secondi.",
+   "Livello 3: diventa una Bandage Girl che insegue i nemici (12,5 danni al secondo) e spara lacrime ammalianti.",
+   "Livello 4: si ingrandisce e fa 25 danni al secondo. La quinta copia ricomincia dal livello 1."
+  ],
+  "sblocco": "Sconfiggi Mom.",
+  "sinergie": [
+   {
+    "con": [
+     "Book of Revelations"
+    ],
+    "testo": "I Cavalieri (Harbinger) non ancora sconfitti sostituiscono il boss del piano: più occasioni di trovare altre Palle di Bende."
+   },
+   {
+    "con": [
+     "Box of Friends",
+     "Monster Manual"
+    ],
+    "testo": "Le copie extra si uniscono alla prima e ne alzano il livello."
+   },
+   {
+    "con": [
+     "Potato Peeler"
+    ],
+    "testo": "Fa comparire una Ball of Bandages invece di un Cube of Meat."
+   }
+  ],
+  "hash": "7ec82eb6fe"
+ },
+ "o208": {
+  "nome_it": "Cintura da Campione",
+  "effetto": "+1 danno. +15% di probabilità che compaiano nemici campioni.",
+  "dettagli": [
+   "Senza altri modificatori la probabilità passa dal 5% al 20%."
+  ],
+  "sinergie": [],
+  "hash": "946ea2f553"
+ },
+ "o209": {
+  "nome_it": "Bombe Puzzolenti",
+  "effetto": "+5 bombe. Quando esplodono annebbiano lo schermo: tutti i nemici della stanza subiscono 10 danni e restano confusi per un attimo.",
+  "dettagli": [
+   "Conta per la trasformazione Oh Crap."
+  ],
+  "sinergie": [],
+  "hash": "1caadcdedd"
+ },
+ "o210": {
+  "nome_it": "Foglia Rosicchiata",
+  "effetto": "Se resti fermo per 1 secondo senza premere i tasti di movimento o di tiro, diventi una statua invulnerabile.",
+  "dettagli": [
+   "Usare bombe od oggetti attivi interrompe l'invulnerabilità."
+  ],
+  "sinergie": [
+   {
+    "con": [
+     "Daddy Longlegs"
+    ],
+    "testo": "Ripulisce la maggior parte delle stanze mentre sei una statua."
+   },
+   {
+    "con": [
+     "Mom's Knife"
+    ],
+    "testo": "Il coltello danneggia i nemici anche mentre sei una statua."
+   },
+   {
+    "con": [
+     "Sprinkler"
+    ],
+    "testo": "Continua a sparare mentre sei invulnerabile."
+   },
+   {
+    "con": [
+     "Damocles"
+    ],
+    "testo": "Se sei una statua quando cade la spada, sopravvivi."
+   },
+   {
+    "con": [
+     "E. Coli",
+     "Midas' Touch",
+     "Serpent's Kiss",
+     "The Virus"
+    ],
+    "testo": "I nemici che toccano la statua subiscono l'effetto senza farti danno."
+   }
+  ],
+  "hash": "6a976ad566"
+ },
+ "o211": {
+  "nome_it": "Bimbo Ragno",
+  "effetto": "Quando subisci danno compaiono 2-5 ragni blu alleati.",
+  "dettagli": [
+   "Conta per la trasformazione Spider Baby."
+  ],
+  "sinergie": [],
+  "hash": "d7634eb92b"
+ },
+ "o212": {
+  "nome_it": "Il Collare di Guppy",
+  "effetto": "Quando muori hai sempre il 50% di probabilità di risorgere.",
+  "dettagli": [
+   "Risorgi con mezzo cuore rosso, o mezzo cuore d'anima se non hai contenitori di cuore rosso.",
+   "Conta per la trasformazione Guppy."
+  ],
+  "sinergie": [],
+  "hash": "1a83292f84"
+ },
+ "o213": {
+  "nome_it": "Lente Persa",
+  "effetto": "Le tue lacrime hanno uno scudo che distrugge i proiettili nemici (la lacrima si distrugge con loro). −0,15 velocità del tiro.",
+  "dettagli": [],
+  "sinergie": [
+   {
+    "con": [
+     "Brimstone",
+     "Maw Of The Void",
+     "Technology",
+     "Technology 2"
+    ],
+    "testo": "Raggi, anelli e laser distruggono i proiettili, ma solo nei momenti in cui fanno danno."
+   },
+   {
+    "con": [
+     "Polyphemus"
+    ],
+    "testo": "Ogni proiettile nemico toglie 10 alla forza della lacrima, che prosegue se le resta forza."
+   },
+   {
+    "con": [
+     "Sinus Infection",
+     "Mucormycosis"
+    ],
+    "testo": "Le lacrime attaccate ai nemici bloccano i colpi senza distruggersi."
+   },
+   {
+    "con": [
+     "Mom's Knife"
+    ],
+    "testo": "Il coltello non distrugge i proiettili."
+   }
+  ],
+  "hash": "4494491138"
+ },
+ "o214": {
+  "nome_it": "Anemico",
+  "effetto": "Quando subisci danno lasci una scia rossa che danneggia i nemici finché non esci dalla stanza. +1,5 gittata.",
+  "dettagli": [
+   "La scia fa 2 danni per tick (6 al secondo)."
+  ],
+  "sinergie": [],
+  "hash": "b78081f121"
+ },
+ "o215": {
+  "nome_it": "Testa di Capra",
+  "effetto": "La probabilità della Stanza del Diavolo diventa 100%: la porta della Stanza del Diavolo o dell'Angelo compare ogni volta che è possibile e resta aperta.",
+  "dettagli": [],
+  "sinergie": [
+   {
+    "con": [
+     "Black Feather"
+    ],
+    "testo": "Ti dà un aumento di danno."
+   },
+   {
+    "con": [
+     "Duality"
+    ],
+    "testo": "Dopo ogni boss compaiono entrambe le porte, e quella scelta non sparisce mai."
+   },
+   {
+    "con": [
+     "Act of Contrition"
+    ],
+    "testo": "La probabilità si divide tra Stanza dell'Angelo e del Diavolo."
+   }
+  ],
+  "hash": "9296ac0e07"
+ },
+ "o216": {
+  "nome_it": "Vesti Cerimoniali",
+  "effetto": "Ti dà 3 cuori neri e +1 danno.",
+  "dettagli": [],
+  "sinergie": [
+   {
+    "con": [
+     "Black Feather"
+    ],
+    "testo": "Conta come oggetto malvagio e dà un aumento di danno."
+   }
+  ],
+  "hash": "a8abe412c1"
+ },
+ "o217": {
+  "nome_it": "La Parrucca della Mamma",
+  "effetto": "Sparando crei ragni blu alleati. Quando la prendi cura 1 cuore rosso.",
+  "dettagli": [
+   "Conta per la trasformazione Yes Mother?."
+  ],
+  "sinergie": [
+   {
+    "con": [
+     "Fish Tail",
+     "Hive Mind"
+    ],
+    "testo": "Raddoppia il numero massimo di ragni presenti insieme, fino a 10."
+   },
+   {
+    "con": [
+     "Epic Fetus",
+     "The Ludovico Technique",
+     "Marked"
+    ],
+    "testo": "Muovendo la lacrima o il mirino crei ragni molto in fretta."
+   }
+  ],
+  "hash": "1da9b174fc"
+ },
+ "o218": {
+  "nome_it": "Placenta",
+  "effetto": "+1 contenitore di cuore rosso pieno. Ogni volta che il timer di gioco segna un nuovo minuto hai il 50% di probabilità di recuperare mezzo cuore rosso.",
+  "dettagli": [
+   "Quando la prendi cura anche un cuore rosso in più."
+  ],
+  "sinergie": [
+   {
+    "con": [
+     "Gnawed Leaf"
+    ],
+    "testo": "Ti rigeneri mentre sei una statua invulnerabile, in qualsiasi stanza."
+   },
+   {
+    "con": [
+     "Blood Oath"
+    ],
+    "testo": "Con pazienza recuperi salute ogni piano aspettando nella stanza iniziale."
+   },
+   {
+    "con": [
+     "Sharp Plug",
+     "Habit"
+    ],
+    "testo": "Con pazienza puoi riusare all'infinito qualsiasi oggetto attivo."
+   }
+  ],
+  "hash": "7a6dcb2524"
+ },
+ "o219": {
+  "nome_it": "Vecchia Benda",
+  "effetto": "+1 contenitore di cuore rosso vuoto. Quando subisci danno, probabilità di far cadere un cuore rosso.",
+  "dettagli": [
+   "I personaggi che non possono avere contenitori rossi ricevono un normale aumento di salute."
+  ],
+  "sinergie": [
+   {
+    "con": [
+     "Blood Oath"
+    ],
+    "testo": "Ogni mezzo cuore tolto da Blood Oath può far cadere un cuore; migliora con la fortuna."
+   },
+   {
+    "con": [
+     "IV Bag"
+    ],
+    "testo": "Il danno di IV Bag può far comparire cuori, che ti permettono di usarlo ancora."
+   }
+  ],
+  "hash": "b940dec138"
+ },
+ "o220": {
+  "nome_it": "Bombe Tristi",
+  "effetto": "+5 bombe. Quando esplodono le bombe sparano 10 lacrime in tutte le direzioni, come Tammy's Head.",
+  "dettagli": [
+   "Le lacrime fanno 25 danni fissi più il tuo danno e hanno gli effetti delle tue lacrime."
+  ],
+  "sinergie": [
+   {
+    "con": [
+     "Brimstone"
+    ],
+    "testo": "Le bombe esplodono in raggi di Brimstone in tutte le direzioni."
+   },
+   {
+    "con": [
+     "Technology",
+     "Tech X"
+    ],
+    "testo": "Le bombe esplodono in laser in tutte le direzioni."
+   },
+   {
+    "con": [
+     "Mom's Knife"
+    ],
+    "testo": "Le bombe esplodono in coltelli che non tornano indietro."
+   },
+   {
+    "con": [
+     "Scatter Bombs"
+    ],
+    "testo": "Anche le mini bombe ottengono l'effetto, a danno pieno."
+   },
+   {
+    "con": [
+     "Dr. Fetus",
+     "Epic Fetus"
+    ],
+    "testo": "Bombe e missili possono esplodere in lacrime; la probabilità cresce con la fortuna (100% a 30)."
+   }
+  ],
+  "hash": "3ad8ebeaee"
+ },
+ "o221": {
+  "nome_it": "Mastice",
+  "effetto": "Le lacrime rimbalzano su muri, nemici e oggetti della stanza.",
+  "dettagli": [
+   "Sui nemici rimbalzano in direzione casuale; su muri e oggetti tornano dritte indietro.",
+   "Dopo un rimbalzo possono colpire di nuovo lo stesso nemico.",
+   "Rimbalzano anche sulle bombe senza spingerle: le bombe troll diventano più difficili da allontanare."
+  ],
+  "sblocco": "Sconfiggi Mom's Heart 2 volte.",
+  "sinergie": [
+   {
+    "con": [
+     "Brimstone"
+    ],
+    "testo": "Il raggio rimbalza sui muri, creando un secondo raggio a metà danno."
+   },
+   {
+    "con": [
+     "Technology",
+     "Technology 2",
+     "Tech.5"
+    ],
+    "testo": "Il laser rimbalza sui muri, creando un secondo raggio a metà danno."
+   },
+   {
+    "con": [
+     "Tech X"
+    ],
+    "testo": "Gli anelli laser rimbalzano sui muri."
+   },
+   {
+    "con": [
+     "A Lump of Coal"
+    ],
+    "testo": "Gli effetti si sommano: le lacrime che rimbalzano colpiscono altri nemici con più danno."
+   }
+  ],
+  "hash": "a91a3eb3b7"
+ },
+ "o222": {
+  "nome_it": "Antigravità",
+  "effetto": "Tenendo premuto il tiro le lacrime restano sospese in aria; quando lasci il tasto partono tutte nella direzione in cui le avevi sparate. +1,0 cadenza.",
+  "dettagli": [
+   "Se non lasci il tasto, partono da sole dopo 3 secondi."
+  ],
+  "sinergie": [
+   {
+    "con": [
+     "Proptosis"
+    ],
+    "testo": "Le lacrime non perdono dimensione né danno finché non partono."
+   },
+   {
+    "con": [
+     "Tech.5"
+    ],
+    "testo": "Crei sfere laser sospese che partono tutte insieme."
+   },
+   {
+    "con": [
+     "Technology Zero"
+    ],
+    "testo": "Le lacrime sospese sono collegate dall'elettricità e formano recinti elettrici."
+   },
+   {
+    "con": [
+     "Tiny Planet"
+    ],
+    "testo": "Le lacrime orbitano vicino a te e, rilasciate, si spostano al bordo dell'orbita."
+   }
+  ],
+  "hash": "ea5f9c97cd"
+ },
+ "o223": {
+  "nome_it": "Piromane",
+  "effetto": "+5 bombe. Le esplosioni ti curano mezzo cuore rosso invece di ferirti. Sei immune al danno dei fuochi.",
+  "dettagli": [
+   "Se non hai contenitori di cuore rosso o hai la salute piena, le esplosioni semplicemente non ti fanno danno.",
+   "I fuochi non ti curano; non sei protetto dai proiettili di fuoco né dal fuoco bianco di Downpour II."
+  ],
+  "sinergie": [
+   {
+    "con": [
+     "Dr. Fetus",
+     "Epic Fetus",
+     "Ipecac"
+    ],
+    "testo": "Le tue esplosioni ti curano: sei quasi invincibile."
+   },
+   {
+    "con": [
+     "Kamikaze!"
+    ],
+    "testo": "Una fonte infinita di esplosioni che ti curano."
+   },
+   {
+    "con": [
+     "Bomber Boy"
+    ],
+    "testo": "Ogni bomba ti cura più volte."
+   },
+   {
+    "con": [
+     "Curse of the Tower"
+    ],
+    "testo": "Quando vieni colpito, le bombe troll che riempiono la stanza ti curano."
+   }
+  ],
+  "hash": "b58c0a1169"
+ },
+ "o224": {
+  "nome_it": "Il Corpo del Grillo",
+  "effetto": "Quando una lacrima sparisce (cadendo a terra o colpendo qualcosa) si divide in 4 lacrime più piccole con metà del tuo danno. +0,5 cadenza, gittata ×0,8.",
+  "dettagli": [
+   "Le lacrime diventano leggermente più grandi (+0,1 dimensione)."
+  ],
+  "sinergie": [
+   {
+    "con": [
+     "The Parasite"
+    ],
+    "testo": "Otto lacrime divise invece di quattro."
+   },
+   {
+    "con": [
+     "Tiny Planet"
+    ],
+    "testo": "Le lacrime divise ti orbitano intorno invece di disperdersi."
+   },
+   {
+    "con": [
+     "Ipecac"
+    ],
+    "testo": "La lacrima si divide in quattro lacrime esplosive, che possono ancora ferirti."
+   },
+   {
+    "con": [
+     "Tough Love"
+    ],
+    "testo": "I denti si dividono in 4 denti più piccoli."
+   },
+   {
+    "con": [
+     "Lachryphagy"
+    ],
+    "testo": "Le lacrime nutrite si dividono in 12."
+   }
+  ],
+  "hash": "4d1181b392"
+ }
+}

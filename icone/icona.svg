@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="112" fill="#121214"/>
+  <!-- goccia generica (lacrima), disegnata per questa guida -->
+  <path d="M256 56c-60 90-120 154-120 226a120 120 0 0 0 240 0c0-72-60-136-120-226z" fill="#e0475b"/>
+  <path d="M200 280a52 52 0 0 0 42 62" stroke="#ffd2d8" stroke-width="18" stroke-linecap="round" fill="none" opacity=".75"/>
+  <text x="256" y="478" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="60" fill="#f2a43a">IT</text>
+</svg>

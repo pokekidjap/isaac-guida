@@ -1,0 +1,899 @@
+{
+ "o622": {
+  "nome_it": "Genesi",
+  "effetto": "Usandolo perdi tutti i tuoi oggetti e raccoglibili e finisci in una speciale Clean Bedroom; per ogni oggetto perso potrai sceglierne uno tra tre dello stesso pool.",
+  "dettagli": [
+   "Torni come all'inizio di una nuova partita: perdi statistiche, consumabili, trinket e oggetti, tranne quelli iniziali e quelli di missione.",
+   "Nella stanza ci sono un letto, due forzieri casuali, due sacchetti e un trinket casuale.",
+   "Si esce solo dal raggio di luce, che di solito porta al piano successivo."
+  ],
+  "sblocco": "Sconfiggi Ultra Greedier con Jacob and Esau.",
+  "sinergie": [
+   {
+    "con": [
+     "The Book of Belial"
+    ],
+    "testo": "Ottieni un Pentagram gratis che Genesis non toglie."
+   }
+  ],
+  "hash": "0a40b296fa"
+ },
+ "o623": {
+  "nome_it": "Chiave Affilata",
+  "effetto": "+5 chiavi. Usandola tieni una chiave sopra la testa; premendo sparo la lanci (consumandola) come proiettile perforante che danneggia i nemici e apre porte e forzieri chiusi a chiave.",
+  "dettagli": [
+   "Rompe anche la prima roccia che colpisce e i blocchi con serratura.",
+   "Fa 5 volte il tuo danno + 30.",
+   "I nemici uccisi dalla chiave possono lasciare il contenuto di un forziere."
+  ],
+  "sinergie": [
+   {
+    "con": [
+     "Angelic Prism"
+    ],
+    "testo": "La chiave si divide in 4: apri più porte o forzieri con una sola chiave."
+   },
+   {
+    "con": [
+     "Continuum"
+    ],
+    "testo": "La chiave lanciata può aprire più porte che attraversa."
+   },
+   {
+    "con": [
+     "Gilded Key"
+    ],
+    "testo": "I nemici lasciano solo contenuti di forzieri chiusi a chiave, comprese rune e Lil' Battery."
+   },
+   {
+    "con": [
+     "The Left Hand"
+    ],
+    "testo": "I nemici lasciano solo contenuti di forzieri rossi."
+   },
+   {
+    "con": [
+     "Mom's Key"
+    ],
+    "testo": "Raddoppia i raccoglibili lasciati dai nemici."
+   }
+  ],
+  "hash": "869f01fbc7"
+ },
+ "o624": {
+  "nome_it": "Bustina di Carte",
+  "effetto": "Lascia a terra 5 carte casuali.",
+  "dettagli": [],
+  "sinergie": [],
+  "hash": "586ae59eea"
+ },
+ "o625": {
+  "nome_it": "Mega Fungo",
+  "effetto": "Usandolo diventi gigante per 30 secondi (anche cambiando stanza o piano): danno ×4, +2 gittata, -1,9 cadenza, sei invulnerabile e schiacci nemici e ostacoli camminandoci sopra.",
+  "dettagli": [
+   "Distruggi anche blocchi di metallo e blocchi con serratura, e sfondi porte normali, muri delle Stanze Segrete e porte che richiedono bombe.",
+   "Conta per la trasformazione Fun Guy."
+  ],
+  "sblocco": "Ottieni tutti i segni di completamento in modalità Difficile con tutti i personaggi non Tainted.",
+  "sinergie": [
+   {
+    "con": [
+     "4.5 Volt"
+    ],
+    "testo": "Il danno a contatto lo ricarica, così puoi usarlo più volte nella stessa stanza."
+   },
+   {
+    "con": [
+     "Car Battery"
+    ],
+    "testo": "Dura il doppio: 60 secondi."
+   },
+   {
+    "con": [
+     "Rock Bottom"
+    ],
+    "testo": "Tieni l'enorme aumento di danno anche dopo la fine dell'effetto."
+   },
+   {
+    "con": [
+     "Serpent's Kiss"
+    ],
+    "testo": "I nemici uccisi a contatto lasciano spesso cuori."
+   }
+  ],
+  "hash": "51bd557bb7"
+ },
+ "o626": {
+  "nome_it": "Frammento di Coltello 1",
+  "effetto": "Ottieni un manico di coltello che ti segue. Unito a Knife Piece 2 forma un coltello che si lancia dove spari, facendo 25 danni e perforando i nemici.",
+  "dettagli": [
+   "Crea in Mines / Ashpit II una stanza dove trovare Knife Piece 2.",
+   "Lanciato contro la porta rossa alla fine di Mausoleum/Gehenna II la apre, ma si distrugge."
+  ],
+  "sinergie": [],
+  "hash": "d3db4cbde1"
+ },
+ "o627": {
+  "nome_it": "Frammento di Coltello 2",
+  "effetto": "Unito a Knife Piece 1 forma un coltello che si lancia dove spari, facendo 25 danni e perforando i nemici.",
+  "dettagli": [
+   "Lanciato contro la porta rossa alla fine di Mausoleum/Gehenna II la apre, ma si distrugge."
+  ],
+  "sinergie": [],
+  "hash": "81c503b4a8"
+ },
+ "o628": {
+  "nome_it": "Certificato di Morte",
+  "effetto": "Usandolo vai in una versione abbandonata e ingrandita di Home, con una copia di quasi tutti gli oggetti che hai sbloccato. Preso un oggetto, torni nella stanza dove l'hai usato.",
+  "dettagli": [
+   "Ci sono anche raccoglibili e forzieri: prenderli non ti fa uscire."
+  ],
+  "sblocco": "Ottieni tutti i segni di completamento in modalità Difficile con tutti i personaggi, Tainted compresi.",
+  "sinergie": [
+   {
+    "con": [
+     "? Card"
+    ],
+    "testo": "Ti dà l'effetto senza consumare il certificato."
+   },
+   {
+    "con": [
+     "Jacob and Esau"
+    ],
+    "testo": "Entrambi possono prendere un oggetto, se li prendono nello stesso momento."
+   },
+   {
+    "con": [
+     "Schoolbag"
+    ],
+    "testo": "Puoi tenere un altro oggetto attivo insieme al certificato."
+   },
+   {
+    "con": [
+     "Wild Card"
+    ],
+    "testo": "Usa Death Certificate se è stato l'ultimo oggetto o carta usato."
+   },
+   {
+    "con": [
+     "Metronome"
+    ],
+    "testo": "Può darti l'effetto anche se non è sbloccato."
+   }
+  ],
+  "hash": "f36a115b3e"
+ },
+ "o629": {
+  "nome_it": "Mosca Robot",
+  "effetto": "Ottieni un Pooter robotico orbitante che spara lacrime-scudo verso i proiettili nemici in arrivo, distruggendoli.",
+  "dettagli": [
+   "Le lacrime-scudo cercano i proiettili, non i nemici; se colpiscono un nemico fanno 3 danni.",
+   "Fa 1 danno a contatto per colpo (3 al secondo) e uccide all'istante le mosche deboli.",
+   "Conta per la trasformazione Beelzebub."
+  ],
+  "sinergie": [],
+  "hash": "b7244083bc"
+ },
+ "o631": {
+  "nome_it": "Mannaia",
+  "effetto": "Usandola dividi ogni nemico della stanza in due versioni più piccole, con circa il 40% di vita ciascuna.",
+  "dettagli": [
+   "I nemici normali si dividono fino a due volte, Champion e boss fino a tre; se non si possono dividere subiscono 25 danni.",
+   "I nemici che si dividono già da soli subiscono il danno necessario per dividersi.",
+   "I nemici a segmenti perdono metà dei segmenti; i Mr. Maw restano con la sola testa."
+  ],
+  "sblocco": "Sconfiggi Mother con Isaac.",
+  "sinergie": [
+   {
+    "con": [
+     "Lusty Blood"
+    ],
+    "testo": "Ogni metà uccisa dà un bonus di danno."
+   },
+   {
+    "con": [
+     "Sigil of Baphomet"
+    ],
+    "testo": "Con più nemici da uccidere lo scudo si attiva e si accumula più facilmente."
+   }
+  ],
+  "hash": "dd2bacac58"
+ },
+ "o632": {
+  "nome_it": "Amuleto Malvagio",
+  "effetto": "+2 fortuna. Sei immune a confusione, paura, bruciature, nubi tossiche (come quelle dei Gasbag) e all'alone dei proiettili di Dogma.",
+  "dettagli": [
+   "Puoi stare 1 secondo sulle scie nemiche prima di subire danno."
+  ],
+  "sinergie": [],
+  "hash": "9e7cec676f"
+ },
+ "o633": {
+  "nome_it": "Dogma",
+  "effetto": "Volo, +2 danno e velocità mai sotto 1,1. Se hai meno di sei cuori interi ne ottieni fino ad arrivare a sei. Nella stanza in cui lo prendi hai una protezione come Holy Mantle.",
+  "dettagli": [
+   "Prima riempie i contenitori rossi vuoti, poi aggiunge cuori d'anima.",
+   "Keeper e Tainted Keeper ricevono mosche blu invece dei cuori d'anima; Bethany riceve cariche d'anima.",
+   "In modalità Normale ti dà anche l'effetto di The Wafer: ogni danno ti toglie al massimo mezzo cuore.",
+   "Lo ottieni automaticamente dopo aver sconfitto Dogma."
+  ],
+  "sinergie": [],
+  "hash": "9ec38a8bc4"
+ },
+ "o634": {
+  "nome_it": "Purgatorio",
+  "effetto": "Nelle stanze con nemici compaiono crepe rosse nel pavimento; camminandoci sopra evochi un fantasma che vola verso il nemico più vicino ed esplode.",
+  "dettagli": [
+   "Il fantasma impiega un secondo ad apparire.",
+   "Fa il doppio del tuo danno per colpo, fino a 4 volte.",
+   "Le crepe continuano a comparire finché la stanza non è ripulita."
+  ],
+  "sblocco": "Completa la sfida Baptism by Fire (n. 38).",
+  "sinergie": [],
+  "hash": "c50f5fe84c"
+ },
+ "o635": {
+  "nome_it": "Punti di Sutura",
+  "effetto": "Finché lo tieni hai un famiglio che si muove dove spari. Usandolo ti scambi di posto con lui e resti invulnerabile per un attimo.",
+  "dettagli": [
+   "A contatto fa 1,5 danni per colpo (3,0 al secondo).",
+   "Se ti teletrasporti su un nemico gli fai 40 + 3 volte il tuo danno; se Stitches finisce su un nemico gli fa un colpo extra con il tuo danno.",
+   "Teletrasportandoti vicino a un fuoco lo spegni, anche se è blu."
+  ],
+  "sinergie": [
+   {
+    "con": [
+     "9 Volt"
+    ],
+    "testo": "Dimezza il tempo di ricarica."
+   },
+   {
+    "con": [
+     "BFFS!"
+    ],
+    "testo": "Al teletrasporto spari 8 lacrime dal punto di partenza."
+   },
+   {
+    "con": [
+     "Serpent's Kiss",
+     "The Virus"
+    ],
+    "testo": "Puoi avvelenare i nemici durante l'invulnerabilità dopo il teletrasporto."
+   },
+   {
+    "con": [
+     "Midas' Touch"
+    ],
+    "testo": "I nemici su cui ti teletrasporti diventano d'oro."
+   },
+   {
+    "con": [
+     "Panic Button"
+    ],
+    "testo": "Se Stitches è carico ti teletrasporti appena prima di essere colpito, annullando il danno."
+   }
+  ],
+  "hash": "77a64aeeaa"
+ },
+ "o636": {
+  "nome_it": "Tasto R",
+  "effetto": "Usandolo torni all'inizio della partita nel Capitolo 1, tenendo statistiche, oggetti, raccoglibili e trinket.",
+  "dettagli": [
+   "A differenza di un Victory Lap non ci sono effetti dopo un certo numero di usi e il timer non si azzera."
+  ],
+  "sinergie": [
+   {
+    "con": [
+     "? Card"
+    ],
+    "testo": "Usa R Key senza consumarlo, per ricominciare più volte."
+   }
+  ],
+  "hash": "731bda68b0"
+ },
+ "o637": {
+  "nome_it": "Gocce Stordenti",
+  "effetto": "Hai una probabilità di sparare lacrime rosse a forma di pugno con un contraccolpo enorme, che confondono i nemici per 2 secondi.",
+  "dettagli": [
+   "I nemici scagliati contro un muro, un ostacolo o un altro nemico subiscono danno in base al piano."
+  ],
+  "sinergie": [
+   {
+    "con": [
+     "Aquarius"
+    ],
+    "testo": "La scia di lacrime può respingere i nemici."
+   },
+   {
+    "con": [
+     "Brimstone"
+    ],
+    "testo": "I laser hanno un forte contraccolpo."
+   },
+   {
+    "con": [
+     "Jacob's Ladder"
+    ],
+    "testo": "Anche i nemici colpiti dalle scintille vengono respinti."
+   },
+   {
+    "con": [
+     "The Ludovico Technique"
+    ],
+    "testo": "La lacrima alterna tra normale e pugno."
+   },
+   {
+    "con": [
+     "Technology"
+    ],
+    "testo": "Il laser ha lo stesso contraccolpo delle lacrime."
+   }
+  ],
+  "hash": "a128825674"
+ },
+ "o638": {
+  "nome_it": "Gomma",
+  "effetto": "Usandola lanci una gomma: il primo nemico colpito viene cancellato e quel tipo di nemico non comparirà più per il resto della partita. Ai boss fa 15 danni e, se li uccide, li cancella.",
+  "dettagli": [
+   "Si ricarica solo entrando in un nuovo piano: le batterie e quasi tutti gli altri metodi non funzionano."
+  ],
+  "sinergie": [
+   {
+    "con": [
+     "Angelic Prism"
+    ],
+    "testo": "Lanciata attraverso il prisma si divide in quattro."
+   },
+   {
+    "con": [
+     "The Battery"
+    ],
+    "testo": "Se non la usi in un piano può tenere una carica extra."
+   },
+   {
+    "con": [
+     "Bethany",
+     "Tainted Bethany"
+    ],
+    "testo": "Le cariche d'anima e di sangue permettono più usi per piano."
+   },
+   {
+    "con": [
+     "Blood Puppy"
+    ],
+    "testo": "Cancellando la sua forma arrabbiata resta buono per sempre."
+   },
+   {
+    "con": [
+     "Tainted Lazarus"
+    ],
+    "testo": "I nemici cancellati restano cancellati anche quando cambi forma."
+   }
+  ],
+  "hash": "0e88526cd1"
+ },
+ "o639": {
+  "nome_it": "Cuore Schifoso",
+  "effetto": "Usandolo ottieni un cuore marcio.",
+  "dettagli": [
+   "Riempie un contenitore rosso o un cuore d'osso vuoto; se sono tutti pieni, ne sostituisce il contenuto.",
+   "Se non hai cuori rossi o d'osso, o sono già tutti marci, non fa nulla."
+  ],
+  "sblocco": "Sconfiggi Mother con Magdalene.",
+  "sinergie": [],
+  "hash": "d78619f66a"
+ },
+ "o640": {
+  "nome_it": "Urna delle Anime",
+  "effetto": "Usandola tiri fuori (o metti via) un'urna: tenendo premuto sparo emette un getto di fiamme blu. Si carica con le anime dei nemici uccisi.",
+  "dettagli": [
+   "Ogni fiamma fa 22,5-31,5 danni al secondo in base alla distanza percorsa, più un bonus per piano.",
+   "Le fiamme distruggono proiettili, cacche e altri fuochi, ma rimbalzano sulle rocce; usandola vieni spinto un po' indietro.",
+   "Ogni nemico ucciso dà una carica (i boss di più), fino a 20; ogni carica vale 15 fiamme in mezzo secondo."
+  ],
+  "sblocco": "Sconfiggi Satan con Bethany.",
+  "sinergie": [
+   {
+    "con": [
+     "Angelic Prism"
+    ],
+    "testo": "Le fiamme si dividono in quattro."
+   },
+   {
+    "con": [
+     "Bird's Eye",
+     "Ghost Pepper"
+    ],
+    "testo": "L'urna emette anche le loro fiamme."
+   },
+   {
+    "con": [
+     "Guppy",
+     "The Mulligan"
+    ],
+    "testo": "Le fiamme possono creare mosche blu."
+   },
+   {
+    "con": [
+     "Lead Pencil"
+    ],
+    "testo": "Ogni 15 fiamme spari una raffica di lacrime."
+   },
+   {
+    "con": [
+     "Tear Detonator"
+    ],
+    "testo": "Ogni fiamma si divide in sei lacrime."
+   }
+  ],
+  "hash": "b82032f81b"
+ },
+ "o641": {
+  "nome_it": "Akeldama",
+  "effetto": "Nelle stanze con nemici ti trascini dietro una scia di lacrime di sangue che esplodono a contatto con i nemici.",
+  "dettagli": [
+   "Ogni lacrima fa 3,5 danni, qualunque sia il tuo danno, ed è spettrale.",
+   "Le lacrime nascono a ritmo irregolare, da una ogni 0,1 secondi a una ogni secondo.",
+   "Ripulita la stanza, la scia resta ma non si rigenera."
+  ],
+  "sblocco": "Sconfiggi Mother con Judas.",
+  "sinergie": [
+   {
+    "con": [
+     "Angelic Prism"
+    ],
+    "testo": "Divide la scia in quattro catene colorate."
+   },
+   {
+    "con": [
+     "Dead Eye"
+    ],
+    "testo": "Le lacrime della scia contano per il bonus di danno."
+   },
+   {
+    "con": [
+     "Lodestone"
+    ],
+    "testo": "I nemici magnetizzati attirano le lacrime della scia."
+   },
+   {
+    "con": [
+     "Tear Detonator"
+    ],
+    "testo": "Fa esplodere le lacrime della scia in lacrime normali."
+   },
+   {
+    "con": [
+     "Technology Zero"
+    ],
+    "testo": "Le lacrime sparate creano un laser con la lacrima della scia più vicina a te."
+   }
+  ],
+  "hash": "f969b5ffac"
+ },
+ "o642": {
+  "nome_it": "Pelle di Zigrino",
+  "effetto": "Usandola crei un oggetto dal pool della stanza, ma perdi un contenitore di cuore (o un cuore d'osso, o due cuori d'anima) che diventa un cuore spezzato.",
+  "dettagli": [
+   "Se dopo averla usata non la tieni più, può sostituire gli oggetti futuri: 33% dopo un uso, 50% dopo due, 100% dopo tre.",
+   "Se c'è una Magic Skin su un piedistallo nel piano, la probabilità scende all'1% per uso.",
+   "Se i cuori spezzati riempiono tutta la vita muori; in quel caso (anche con una vita extra) la pelle sparisce e non sostituisce più gli oggetti."
+  ],
+  "sblocco": "Sconfiggi Mother con Jacob and Esau.",
+  "sinergie": [
+   {
+    "con": [
+     "Car Battery"
+    ],
+    "testo": "Crea 2 oggetti e aggiunge 2 cuori spezzati a ogni uso."
+   },
+   {
+    "con": [
+     "Damocles"
+    ],
+    "testo": "Ogni uso crea 2 oggetti invece di 1."
+   },
+   {
+    "con": [
+     "Esau Jr."
+    ],
+    "testo": "La vita di Esau Jr. è separata, quindi un personaggio può usarla senza costi per l'altro."
+   },
+   {
+    "con": [
+     "Schoolbag"
+    ],
+    "testo": "Tenendola nello spazio secondario eviti che ricompaia e puoi usare un altro oggetto attivo."
+   },
+   {
+    "con": [
+     "Spindown Dice"
+    ],
+    "testo": "Usando Spindown Dice 6 volte su Magic Skin la trasformi in R Key."
+   }
+  ],
+  "hash": "38c526cd0f"
+ },
+ "o643": {
+  "nome_it": "Rivelazione",
+  "effetto": "Volo. Sparando di continuo per 2,35 secondi, quando smetti lanci un potente laser sacro come quello degli Angeli.",
+  "dettagli": [
+   "Il laser fa il tuo danno per colpo (fino a 15 volte), puoi puntarlo in diagonale e dura circa 1,28 secondi.",
+   "Conta per la trasformazione Seraphim."
+  ],
+  "sblocco": "Sconfiggi Mother con Bethany.",
+  "sinergie": [
+   {
+    "con": [
+     "Angelic Prism"
+    ],
+    "testo": "Il laser si divide in quattro quando colpisce il prisma."
+   },
+   {
+    "con": [
+     "Brain Worm"
+    ],
+    "testo": "Il laser può piegarsi del tutto per colpire un nemico."
+   },
+   {
+    "con": [
+     "Eve's Mascara",
+     "Polyphemus"
+    ],
+    "testo": "Il laser usa il tuo danno ma non risente della cadenza, quindi fa molto più danno."
+   },
+   {
+    "con": [
+     "Proptosis"
+    ],
+    "testo": "Da vicino il raggio fa circa 2,47 volte il tuo danno."
+   },
+   {
+    "con": [
+     "Tiny Planet"
+    ],
+    "testo": "Il laser ti gira intorno una volta e poi va dritto."
+   }
+  ],
+  "hash": "cf2728e3d6"
+ },
+ "o644": {
+  "nome_it": "Premio di Consolazione",
+  "effetto": "Aumenta la tua statistica più bassa (+1,0 danno, +0,5 cadenza, +0,2 velocità o +2,5 gittata) e lascia a terra 3 penny, 1 bomba o 1 chiave, in base a ciò che hai di meno.",
+  "dettagli": [
+   "Bombe e chiavi valgono 3 monete; in caso di parità si sceglie a caso.",
+   "Con Bethany e Tainted Bethany può lasciare anche un cuore d'anima o due cuori rossi se hanno poche cariche."
+  ],
+  "sinergie": [],
+  "hash": "851b4e99e3"
+ },
+ "o645": {
+  "nome_it": "Tinytoma",
+  "effetto": "Ottieni un grosso famiglio orbitante simile a Teratoma che respinge i nemici, fa 3,5 danni a contatto una volta al secondo e blocca i proiettili.",
+  "dettagli": [
+   "Dopo 3 colpi bloccati o dati si divide in due più piccoli, che reggono 2 colpi e poi esplodono in 3 ragni blu.",
+   "5 secondi dopo la distruzione di entrambi, quello grande ricompare."
+  ],
+  "sblocco": "Sconfiggi Mother con Lazarus.",
+  "sinergie": [],
+  "hash": "44b4246b90"
+ },
+ "o646": {
+  "nome_it": "Bombe Brimstone",
+  "effetto": "+5 bombe. Esplodendo, le bombe sparano 4 raggi Brimstone nelle quattro direzioni.",
+  "dettagli": [
+   "Ogni raggio fa 8 danni per colpo, fino a 19 colpi; più raggi non colpiscono lo stesso nemico insieme.",
+   "I raggi non ti fanno danno."
+  ],
+  "sblocco": "Dopo aver rotto il carrello di Hornfel, uccidilo prima che scappi.",
+  "sinergie": [
+   {
+    "con": [
+     "BBF",
+     "Bob's Brain"
+    ],
+    "testo": "Sparano raggi ogni volta che esplodono."
+   },
+   {
+    "con": [
+     "Dr. Fetus",
+     "Epic Fetus"
+    ],
+    "testo": "Gli attacchi hanno una piccola probabilità di attivare l'effetto (100% con 30 di fortuna)."
+   },
+   {
+    "con": [
+     "Guppy",
+     "The Mulligan"
+    ],
+    "testo": "I raggi possono creare mosche blu."
+   },
+   {
+    "con": [
+     "Kamikaze!"
+    ],
+    "testo": "Kamikaze! spara raggi Brimstone nelle 4 direzioni."
+   },
+   {
+    "con": [
+     "Scatter Bombs"
+    ],
+    "testo": "Le esplosioni piccole creano raggi più sottili da 4,8 danni per colpo."
+   }
+  ],
+  "hash": "7820b2fcd6"
+ },
+ "o647": {
+  "nome_it": "4.5 Volt",
+  "effetto": "L'oggetto attivo non si ricarica più ripulendo le stanze, ma facendo danno ai nemici.",
+  "dettagli": [
+   "Conta anche il danno di nemici ammaliati, oggetti attivi, orbitali e famigli (mosche e ragni blu compresi).",
+   "Per una carica servono 40 + 20 × piano danni: 60 nel primo piano, 120 in Caves II, 180 in Womb I, 240 in Sheol.",
+   "Non puoi ottenere più cariche insieme, e il danno in eccesso sul nemico che muore non conta."
+  ],
+  "sinergie": [
+   {
+    "con": [
+     "Book of Shadows"
+    ],
+    "testo": "Con abbastanza danno puoi tenerlo attivo all'infinito."
+   },
+   {
+    "con": [
+     "Door Stop",
+     "Mercurius"
+    ],
+    "testo": "Cariche infinite uccidendo qualche nemico, uscendo e rientrando."
+   },
+   {
+    "con": [
+     "Jumper Cables"
+    ],
+    "testo": "Si aggiunge la carica ogni 15 uccisioni."
+   },
+   {
+    "con": [
+     "Old Capacitor"
+    ],
+    "testo": "Puoi prendere il trinket senza svantaggi."
+   },
+   {
+    "con": [
+     "Unicorn Stump",
+     "Sacrificial Dagger"
+    ],
+    "testo": "Contro molti boss si ricaricano prima che finisca l'invincibilità."
+   }
+  ],
+  "hash": "1c4cce597a"
+ },
+ "o649": {
+  "nome_it": "Prugnetta",
+  "effetto": "Ottieni una piccola Baby Plum che sfreccia in diagonale per la stanza sparando lacrime dietro di sé.",
+  "dettagli": [
+   "Fa 2 danni a contatto per colpo (6 al secondo) e, mentre si muove, spara 15 lacrime al secondo da 3 danni.",
+   "Va verso i nemici vicini; senza nemici ti orbita intorno.",
+   "Conta per la trasformazione Beelzebub."
+  ],
+  "sblocco": "Sconfiggi Baby Plum 10 volte.",
+  "sinergie": [
+   {
+    "con": [
+     "Baby-Bender"
+    ],
+    "testo": "Le sue lacrime diventano a ricerca: molto più danno."
+   },
+   {
+    "con": [
+     "BFFS!",
+     "Hive Mind"
+    ],
+    "testo": "Raddoppiano il danno a contatto e delle lacrime (non si sommano)."
+   }
+  ],
+  "hash": "0f23be0b64"
+ },
+ "o650": {
+  "nome_it": "Flauto Prugna",
+  "effetto": "Usandolo evochi Baby Plum, che combatte per te nella stanza per circa 10 secondi.",
+  "dettagli": [
+   "Fa 12 danni a contatto per colpo (24 al secondo), 3,5 per proiettile e 2 per colpo con la scia (20 al secondo).",
+   "Conta per la trasformazione Beelzebub."
+  ],
+  "sblocco": "Lascia scappare Baby Plum invece di sconfiggerla.",
+  "sinergie": [
+   {
+    "con": [
+     "Angelic Prism"
+    ],
+    "testo": "I proiettili di Baby Plum che attraversano il prisma si dividono in quattro."
+   },
+   {
+    "con": [
+     "BFFS!",
+     "Hive Mind"
+    ],
+    "testo": "Raddoppiano il danno a contatto (non quello dei proiettili) e la rendono più grande."
+   },
+   {
+    "con": [
+     "Car Battery"
+    ],
+    "testo": "Evoca due Baby Plum."
+   },
+   {
+    "con": [
+     "Lost Cork"
+    ],
+    "testo": "Agisce anche sulla pozza di sangue di Baby Plum."
+   },
+   {
+    "con": [
+     "Sacrificial Altar"
+    ],
+    "testo": "Puoi sacrificare Baby Plum gratis invece di un famiglio."
+   }
+  ],
+  "hash": "c432772660"
+ },
+ "o651": {
+  "nome_it": "Stella di Betlemme",
+  "effetto": "Ottieni una stella che viaggia lentamente verso la Stanza del Boss e poi resta al centro della stanza del boss. Stando nel suo alone hai danno ×1,2, cadenza ×2,5, lacrime a ricerca e il 50% di probabilità di ignorare il danno.",
+  "dettagli": [],
+  "sblocco": "Sconfiggi Delirium con Bethany.",
+  "sinergie": [
+   {
+    "con": [
+     "Blood Rights",
+     "IV Bag",
+     "Kamikaze!",
+     "Razor Blade"
+    ],
+    "testo": "L'alone può bloccare il danno, ma l'effetto dell'oggetto avviene comunque."
+   },
+   {
+    "con": [
+     "Rock Bottom"
+    ],
+    "testo": "Tieni gli aumenti di statistiche anche fuori dall'alone, ma non le lacrime a ricerca."
+   },
+   {
+    "con": [
+     "Sprinkler"
+    ],
+    "testo": "Anche le lacrime dell'irrigatore vengono potenziate, e ruota più veloce."
+   }
+  ],
+  "hash": "e0844cc64e"
+ },
+ "o652": {
+  "nome_it": "Bimbo Cubetto",
+  "effetto": "Ottieni un cubetto di ghiaccio che non si muove da solo ma scivola quando lo tocchi, lo colpisci o ci spari. Muovendosi rallenta e danneggia i nemici, e congela quelli che uccide.",
+  "dettagli": [
+   "Fa fino a 17,5 danni a seconda della velocità.",
+   "I nemici congelati scivolano come lui e si rompono in schegge che congelano altri nemici.",
+   "Blocca i proiettili nemici.",
+   "Conta per la trasformazione Conjoined."
+  ],
+  "sinergie": [
+   {
+    "con": [
+     "Mom's Bracelet"
+    ],
+    "testo": "Puoi sollevarlo e lanciarlo: scivola alla massima velocità."
+   },
+   {
+    "con": [
+     "BFFS!"
+    ],
+    "testo": "Più grande e danno doppio."
+   }
+  ],
+  "hash": "aa4a5086fa"
+ },
+ "o653": {
+  "nome_it": "Vade Retro",
+  "effetto": "Finché lo tieni, i nemici uccisi lasciano piccoli fantasmi rossi; usandolo li fai esplodere, danneggiando i nemici vicini e distruggendo i proiettili. Uccide subito i nemici fantasma con il 50% di vita o meno, boss compresi.",
+  "dettagli": [
+   "Il danno dipende dalla vita del nemico da cui è nato il fantasma e dal piano.",
+   "Le esplosioni non rompono ostacoli, non spostano raccoglibili e non ti fanno danno.",
+   "Anche tu lasci un fantasma se muori: esplodendo fa 200 danni."
+  ],
+  "sblocco": "Sconfiggi Ultra Greedier con Bethany.",
+  "sinergie": [
+   {
+    "con": [
+     "The Book of Belial"
+    ],
+    "testo": "Le anime cercano i nemici vicini ed esplodono a contatto, come Purgatory."
+   }
+  ],
+  "hash": "d8a6fb0498"
+ },
+ "o654": {
+  "nome_it": "Falsa Laurea",
+  "effetto": "Riconosci tutte le pillole, ottieni un cuore nero e lasci a terra una pillola. Le pillole buone diventano cattive, ma quelle cattive ti danno bonus.",
+  "dettagli": [
+   "+0,6 danno per ogni pillola che riduce una statistica e +1,2 per ogni pillola cavallo dello stesso tipo, anche prese prima.",
+   "Le altre pillole cattive lasciano un cuore nero."
+  ],
+  "sinergie": [
+   {
+    "con": [
+     "A Pony",
+     "White Pony"
+    ],
+    "testo": "Le pillole Speed Down diventano di fatto aumenti di danno."
+   },
+   {
+    "con": [
+     "Black Feather"
+    ],
+    "testo": "Conta come oggetto malvagio e ti dà danno extra."
+   },
+   {
+    "con": [
+     "Lucky Foot",
+     "PHD",
+     "Virgo"
+    ],
+    "testo": "Le pillole possono essere di nuovo buone o cattive; gli altri effetti di False PHD restano."
+   },
+   {
+    "con": [
+     "The Wafer"
+    ],
+    "testo": "Bad Trip ti toglie solo mezzo cuore e ti dà un cuore nero intero: ci guadagni."
+   },
+   {
+    "con": [
+     "Rock Bottom"
+    ],
+    "testo": "Le pillole che riducono le statistiche non le abbassano."
+   }
+  ],
+  "hash": "76aaa8dce0"
+ },
+ "o655": {
+  "nome_it": "Spin to Win",
+  "effetto": "Finché lo tieni hai una trottola orbitante che blocca i proiettili e fa 3,5 danni a contatto per colpo (35 al secondo). Usandolo, per 3 secondi hai +0,5 velocità, i famigli fanno più danno a contatto e gli orbitali girano molto più veloci.",
+  "dettagli": [
+   "Il danno a contatto dei famigli diventa 1,5 × danno + 6 (anche chi normalmente non ne fa riceve +6).",
+   "Anche mosche e ragni blu ne beneficiano e non spariscono mentre lo usi.",
+   "Puoi smettere quando vuoi e usarlo anche non del tutto carico."
+  ],
+  "sinergie": [
+   {
+    "con": [
+     "The Forgotten"
+    ],
+    "testo": "Giocando come The Soul, lo scheletro di The Forgotten fa danno a contatto."
+   },
+   {
+    "con": [
+     "Gnawed Leaf"
+    ],
+    "testo": "Si attiva anche mentre lo usi, se stai fermo."
+   },
+   {
+    "con": [
+     "Guardian Angel"
+    ],
+    "testo": "La velocità extra degli orbitali si somma."
+   },
+   {
+    "con": [
+     "RC Remote"
+    ],
+    "testo": "Usi il danno a contatto dei famigli senza avvicinarti ai nemici."
+   },
+   {
+    "con": [
+     "Taurus"
+    ],
+    "testo": "Se arrivi a velocità 2,0 attivi subito l'invincibilità di Taurus."
+   }
+  ],
+  "hash": "eb2a038c50"
+ }
+}

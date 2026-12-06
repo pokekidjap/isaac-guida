@@ -1,0 +1,641 @@
+{
+ "o225": {
+  "nome_it": "Gimpy",
+  "effetto": "Quando subisci danno, probabilità che compaia un cuore d'anima. I nemici uccisi possono lasciare mezzo cuore rosso.",
+  "dettagli": [
+   "La probabilità del mezzo cuore dipende dalla salute di base del nemico ucciso."
+  ],
+  "sinergie": [
+   {
+    "con": [
+     "Blood Oath"
+    ],
+    "testo": "Ogni mezzo cuore tolto da Blood Oath può far cadere un cuore d'anima; migliora con la fortuna."
+   },
+   {
+    "con": [
+     "Dark Bum"
+    ],
+    "testo": "Dark Bum raccoglie i mezzi cuori rossi lasciati dai nemici."
+   }
+  ],
+  "hash": "825971a162"
+ },
+ "o226": {
+  "nome_it": "Loto Nero",
+  "effetto": "+1 contenitore di cuore rosso pieno, 1 cuore d'anima e 1 cuore nero.",
+  "dettagli": [
+   "Cura anche un cuore rosso in più."
+  ],
+  "sinergie": [],
+  "hash": "95ec803ef9"
+ },
+ "o227": {
+  "nome_it": "Salvadanaio",
+  "effetto": "Ti dà 3 monete. Ogni volta che subisci danno compaiono 1 o 2 monete vicino a te.",
+  "dettagli": [],
+  "sinergie": [],
+  "hash": "5241006582"
+ },
+ "o228": {
+  "nome_it": "Il Profumo della Mamma",
+  "effetto": "Probabilità di sparare lacrime che spaventano i nemici. +0,5 cadenza.",
+  "dettagli": [
+   "Conta per la trasformazione Yes Mother?."
+  ],
+  "sinergie": [
+   {
+    "con": [
+     "Compound Fracture",
+     "Cricket's Body",
+     "Haemolacria",
+     "The Parasite"
+    ],
+    "testo": "Se la lacrima principale spaventa, lo fanno anche quelle che si dividono."
+   },
+   {
+    "con": [
+     "Finger!"
+    ],
+    "testo": "Anche Finger! può spaventare."
+   },
+   {
+    "con": [
+     "The Ludovico Technique"
+    ],
+    "testo": "La lacrima lampeggia di giallo e in quei momenti spaventa."
+   }
+  ],
+  "hash": "c4df5694dc"
+ },
+ "o229": {
+  "nome_it": "Il Polmone di Monstro",
+  "effetto": "Colpo a carica: a carica piena spari una raffica di 14 lacrime, come Monstro. Cadenza molto più bassa (÷4,3, circa ×0,23).",
+  "dettagli": [
+   "Puoi sparare solo a carica piena.",
+   "Ogni lacrima fa il 100% del tuo danno."
+  ],
+  "sinergie": [
+   {
+    "con": [
+     "Almond Milk",
+     "Soy Milk"
+    ],
+    "testo": "Spara da solo appena la carica è piena."
+   },
+   {
+    "con": [
+     "Ipecac"
+    ],
+    "testo": "Spari lacrime di Ipecac senza allungare il tempo di carica."
+   },
+   {
+    "con": [
+     "Technology"
+    ],
+    "testo": "Colpo a carica che spara 12 laser in un ventaglio di 30°, senza la riduzione della cadenza."
+   },
+   {
+    "con": [
+     "Tech X"
+    ],
+    "testo": "Spari 3-5 anelli in più in un ventaglio di 30°."
+   },
+   {
+    "con": [
+     "Monstro's Lung"
+    ],
+    "testo": "Ogni copia in più aggiunge 12 lacrime alla raffica."
+   }
+  ],
+  "hash": "77b86cabae"
+ },
+ "o230": {
+  "nome_it": "Abaddon",
+  "effetto": "+1,5 danno e +0,2 velocità. Tutti i tuoi contenitori di cuore rosso diventano cuori neri, più 2 cuori neri extra. Probabilità di lacrime che spaventano.",
+  "dettagli": [
+   "Svuota i cuori d'osso senza toglierli.",
+   "Conta per la trasformazione Leviathan."
+  ],
+  "sblocco": "Sconfiggi ??? con Azazel.",
+  "sinergie": [
+   {
+    "con": [
+     "Black Feather"
+    ],
+    "testo": "Ti dà un aumento di danno."
+   }
+  ],
+  "hash": "96a32396a4"
+ },
+ "o231": {
+  "nome_it": "Palla di Catrame",
+  "effetto": "Probabilità di sparare lacrime rallentanti, che rallentano i nemici e i loro proiettili. Camminando lasci una scia nera che rallenta i nemici.",
+  "dettagli": [],
+  "sinergie": [],
+  "hash": "0e3c3c265c"
+ },
+ "o232": {
+  "nome_it": "Cronometro",
+  "effetto": "+0,3 velocità. Tutti i nemici si muovono e attaccano all'80% della loro velocità.",
+  "dettagli": [
+   "Anche le tue lacrime e i proiettili nemici sono rallentati.",
+   "È diverso dallo stato \"rallentato\" e si somma ad esso."
+  ],
+  "sblocco": "Dona 999 monete alla Donation Machine.",
+  "sinergie": [],
+  "hash": "5d3ca5801b"
+ },
+ "o233": {
+  "nome_it": "Pianeta Minuscolo",
+  "effetto": "+6,5 gittata e lacrime spettrali. Le lacrime ti girano intorno a distanza fissa finché non cadono a terra.",
+  "dettagli": [
+   "Le lacrime orbitano vicino a te, un po' spostate verso la direzione di tiro; cambiando direzione le sposti tutte."
+  ],
+  "sinergie": [
+   {
+    "con": [
+     "20/20"
+    ],
+    "testo": "Ogni colpo spara due lacrime che orbitano in direzioni opposte."
+   },
+   {
+    "con": [
+     "Brimstone"
+    ],
+    "testo": "Il raggio si avvolge intorno a te e poi spara dritto."
+   },
+   {
+    "con": [
+     "Godhead"
+    ],
+    "testo": "Le lacrime con aura ti orbitano intorno formando una barriera che danneggia."
+   },
+   {
+    "con": [
+     "Rubber Cement"
+    ],
+    "testo": "Le lacrime rimbalzano sui nemici e continuano a orbitare senza distruggersi."
+   },
+   {
+    "con": [
+     "Loki's Horns"
+    ],
+    "testo": "Le lacrime extra seguono l'orbita: grande aumento delle lacrime sparate."
+   }
+  ],
+  "hash": "4342e8f8e4"
+ },
+ "o234": {
+  "nome_it": "Infestazione 2",
+  "effetto": "Ogni nemico ucciso fa comparire un ragno blu alleato.",
+  "dettagli": [
+   "Conta per la trasformazione Spider Baby."
+  ],
+  "sinergie": [],
+  "hash": "bbbfb70cc8"
+ },
+ "o236": {
+  "nome_it": "E. Coli",
+  "effetto": "I nemici che ti toccano si trasformano in cacca.",
+  "dettagli": [
+   "Tutte le cacche marroni (anche queste) hanno il 6,25% di probabilità di lasciare un cuore quando non lascerebbero nulla.",
+   "Conta per la trasformazione Oh Crap."
+  ],
+  "sinergie": [
+   {
+    "con": [
+     "Midas' Touch"
+    ],
+    "testo": "I nemici toccati diventano cacche d'oro."
+   },
+   {
+    "con": [
+     "Holy Mantle",
+     "Isaac's Heart"
+    ],
+    "testo": "L'effetto si applica senza subire danno da contatto."
+   },
+   {
+    "con": [
+     "Oh Crap"
+    ],
+    "testo": "Ti curi distruggendo le cacche nate dai nemici."
+   },
+   {
+    "con": [
+     "Brown Cap"
+    ],
+    "testo": "Le cacche create esplodono quando le distruggi."
+   }
+  ],
+  "hash": "0328a049ad"
+ },
+ "o237": {
+  "nome_it": "Il Tocco della Morte",
+  "effetto": "+1,5 danno, −0,3 lacrime. Le lacrime diventano grandi falci perforanti della Morte.",
+  "dettagli": [
+   "Le lacrime sono grandi il doppio."
+  ],
+  "sblocco": "Completa la sfida Waka Waka (n. 17).",
+  "sinergie": [],
+  "hash": "f663fce34d"
+ },
+ "o238": {
+  "nome_it": "Frammento di Chiave 1",
+  "effetto": "Insieme a Key Piece 2 apre il cancello dorato nella stanza iniziale di Chest e Dark Room, per affrontare Mega Satan.",
+  "dettagli": [
+   "Aumenta la probabilità di trovare una Stanza dell'Angelo.",
+   "2,5% di probabilità che i cuori rossi diventino cuori eterni (si somma con Key Piece 2)."
+  ],
+  "sblocco": "Completa il Capitolo 6.",
+  "sinergie": [],
+  "hash": "15dc3c017d"
+ },
+ "o239": {
+  "nome_it": "Frammento di Chiave 2",
+  "effetto": "Insieme a Key Piece 1 apre il cancello dorato nella stanza iniziale di Chest e Dark Room, per affrontare Mega Satan.",
+  "dettagli": [
+   "Aumenta la probabilità di trovare una Stanza dell'Angelo.",
+   "2,5% di probabilità che i cuori rossi diventino cuori eterni (si somma con Key Piece 1)."
+  ],
+  "sblocco": "Completa il Capitolo 6.",
+  "sinergie": [],
+  "hash": "b0f9d7400a"
+ },
+ "o240": {
+  "nome_it": "Cura Sperimentale",
+  "effetto": "Aumenta 4 statistiche casuali e ne diminuisce altre 2.",
+  "dettagli": [
+   "Valori fissi: ±1 salute, ±1 danno, ±0,5 cadenza, ±2,5 gittata (e simili per le altre statistiche).",
+   "Se una statistica è già al limite, non succede nulla.",
+   "Conta per la trasformazione Spun."
+  ],
+  "sblocco": "Sconfiggi Mom's Heart 7 volte.",
+  "sinergie": [],
+  "hash": "fcc1a3b9c6"
+ },
+ "o241": {
+  "nome_it": "Contratto dal Basso",
+  "effetto": "I premi di fine stanza raddoppiano, ma c'è circa 1/3 di probabilità di non ricevere nulla.",
+  "dettagli": [
+   "Con N copie compaiono N + 1 premi, con probabilità 0,666N / 2 di non ottenere niente."
+  ],
+  "sinergie": [
+   {
+    "con": [
+     "Diplopia"
+    ],
+    "testo": "Ogni contratto in più aggiunge un premio e riduce la probabilità di non ottenere nulla."
+   },
+   {
+    "con": [
+     "Deep Pockets"
+    ],
+    "testo": "Quando il premio sparisce compaiono 1-3 monete."
+   },
+   {
+    "con": [
+     "Guppy's Tail"
+    ],
+    "testo": "Più probabilità di ottenere due forzieri a fine stanza."
+   }
+  ],
+  "hash": "b63166d850"
+ },
+ "o242": {
+  "nome_it": "Infamia",
+  "effetto": "I proiettili nemici che ti colpiscono hanno il 50% di probabilità di essere bloccati.",
+  "dettagli": [
+   "Dopo un blocco Isaac lampeggia di blu, ma un altro proiettile può ancora ferirlo."
+  ],
+  "sinergie": [],
+  "hash": "a6720c4e21"
+ },
+ "o243": {
+  "nome_it": "Scudo della Trinità",
+  "effetto": "Hai uno scudo che blocca i proiettili nemici; resta rivolto nella direzione in cui hai sparato l'ultima volta.",
+  "dettagli": [],
+  "sinergie": [
+   {
+    "con": [
+     "Marked"
+    ],
+    "testo": "Lo scudo segue il mirino invece delle sole quattro direzioni."
+   }
+  ],
+  "hash": "816ee83eb1"
+ },
+ "o244": {
+  "nome_it": "Tech.5",
+  "effetto": "Oltre alle lacrime, ogni tanto spari un laser perforante con gittata illimitata (in media 2,5 volte al secondo).",
+  "dettagli": [
+   "Il laser ha 1/6 di probabilità di partire ogni 0,07 secondi circa.",
+   "Il laser può avere a caso effetti di altri oggetti (per esempio Mysterious Liquid o Rubber Cement), e il 5% delle volte l'effetto di Fruit Cake."
+  ],
+  "sblocco": "Completa la sfida The Host (n. 18).",
+  "sinergie": [],
+  "hash": "61205eef50"
+ },
+ "o246": {
+  "nome_it": "Mappa Blu",
+  "effetto": "Mostra sulla mappa la posizione delle Stanze Segrete e Super Segrete.",
+  "dettagli": [],
+  "sblocco": "Dona 10 monete alla Donation Machine.",
+  "sinergie": [
+   {
+    "con": [
+     "Book of Secrets"
+    ],
+    "testo": "È più facile ottenere la vista a raggi X, perché il libro non ripete un effetto di mappa che hai già."
+   },
+   {
+    "con": [
+     "Fragmented Card",
+     "Luna"
+    ],
+    "testo": "Vengono rivelate anche le stanze segrete extra."
+   }
+  ],
+  "hash": "4b7a3c247f"
+ },
+ "o247": {
+  "nome_it": "BFFS!",
+  "effetto": "I tuoi famigli diventano più grandi del 25% e quasi tutti più efficaci.",
+  "dettagli": [
+   "Raddoppia il danno dei famigli che sparano lacrime o fanno danno da contatto.",
+   "I famigli che lasciano raccoglibili li lasciano più spesso.",
+   "Alcuni famigli hanno effetti speciali."
+  ],
+  "sinergie": [
+   {
+    "con": [
+     "Incubus"
+    ],
+    "testo": "Le sue lacrime fanno 1,5× il tuo danno (2× con Lilith)."
+   },
+   {
+    "con": [
+     "Holy Water"
+    ],
+    "testo": "Raddoppia il danno e aggiunge una fiamma blu nel punto d'impatto."
+   },
+   {
+    "con": [
+     "Lost Soul"
+    ],
+    "testo": "Lost Soul ottiene l'effetto di Holy Mantle."
+   },
+   {
+    "con": [
+     "Juicy Sack"
+    ],
+    "testo": "Crea un ragno blu in più."
+   }
+  ],
+  "hash": "9990a90c0e"
+ },
+ "o248": {
+  "nome_it": "Mente Alveare",
+  "effetto": "Ragni blu, mosche blu e locuste diventano più grandi e fanno il doppio dei danni. I famigli mosca e ragno migliorano come con BFFS!.",
+  "dettagli": [
+   "Conta per le trasformazioni Beelzebub e Spider Baby."
+  ],
+  "sinergie": [
+   {
+    "con": [
+     "Guppy"
+    ],
+    "testo": "Raddoppia il danno di tutte le mosche blu."
+   },
+   {
+    "con": [
+     "Mom's Wig"
+    ],
+    "testo": "Il limite di ragni sale a 10."
+   },
+   {
+    "con": [
+     "Brown Nugget"
+    ],
+    "testo": "La torretta fa 7 danni invece di 3,5."
+   }
+  ],
+  "hash": "ef2dd5b7dd"
+ },
+ "o249": {
+  "nome_it": "Ci Sono Opzioni",
+  "effetto": "Dopo aver sconfitto un boss compaiono due oggetti: puoi prenderne solo uno, l'altro sparisce.",
+  "dettagli": [],
+  "sblocco": "Dona 50 monete alla Donation Machine.",
+  "sinergie": [
+   {
+    "con": [
+     "Book of Revelations"
+    ],
+    "testo": "Battuto il Cavaliere (Harbinger) compaiono un oggetto del boss e Ball of Bandages o Cube of Meat."
+   },
+   {
+    "con": [
+     "Crooked Penny",
+     "Diplopia"
+    ],
+    "testo": "Le copie ti permettono di prendere entrambi gli oggetti copiati."
+   },
+   {
+    "con": [
+     "Jacob and Esau"
+    ],
+    "testo": "Se sono allineati bene, i due fratelli prendono un oggetto ciascuno."
+   },
+   {
+    "con": [
+     "Satanic Bible"
+    ],
+    "testo": "Entrambi gli oggetti vengono dalla Stanza del Diavolo; se ne compra solo uno."
+   }
+  ],
+  "hash": "25323537cb"
+ },
+ "o250": {
+  "nome_it": "Bombe Prendi 2 Paghi 1",
+  "effetto": "Tutte le bombe normali diventano bombe doppie.",
+  "dettagli": [],
+  "sinergie": [],
+  "hash": "67c4b032c6"
+ },
+ "o251": {
+  "nome_it": "Mazzo Iniziale",
+  "effetto": "Puoi portare 2 carte (o rune o pietre dell'anima) insieme. Tutte le pillole diventano carte, rune o pietre dell'anima. Ti dà una carta casuale.",
+  "dettagli": [
+   "Anche le pillole già a terra si trasformano quando lo prendi.",
+   "Per scorrere le carte: Ctrl su PC, R2 su PlayStation, RT su Xbox, ZR su Switch."
+  ],
+  "sinergie": [],
+  "hash": "22f2997b3b"
+ },
+ "o253": {
+  "nome_it": "Crosta Magica",
+  "effetto": "+1 contenitore di cuore rosso pieno e +1 fortuna. Cura anche un cuore rosso in più.",
+  "dettagli": [],
+  "sinergie": [],
+  "hash": "eab3cc4181"
+ },
+ "o254": {
+  "nome_it": "Grumo di Sangue",
+  "effetto": "Le lacrime sparate dall'occhio sinistro hanno +1 danno fisso e +2,75 gittata.",
+  "dettagli": [],
+  "sinergie": [
+   {
+    "con": [
+     "Almond Milk",
+     "Soy Milk"
+    ],
+    "testo": "Il bonus non viene ridotto dal moltiplicatore: il danno al secondo aumenta molto."
+   },
+   {
+    "con": [
+     "Technology 2"
+    ],
+    "testo": "Tutte le lacrime partono dall'occhio sinistro e ricevono il bonus."
+   },
+   {
+    "con": [
+     "Monstro's Lung"
+    ],
+    "testo": "Il bonus si applica a ogni raffica."
+   },
+   {
+    "con": [
+     "Lead Pencil"
+    ],
+    "testo": "Le lacrime della raffica di Lead Pencil hanno sempre il bonus."
+   }
+  ],
+  "hash": "16679b28ca"
+ },
+ "o255": {
+  "nome_it": "Vite",
+  "effetto": "+0,5 lacrime e +0,2 velocità del tiro.",
+  "dettagli": [],
+  "sinergie": [],
+  "hash": "7bc9bc94bb"
+ },
+ "o256": {
+  "nome_it": "Bombe Incendiarie",
+  "effetto": "+5 bombe. Le bombe piazzate danneggiano i nemici al contatto e, esplodendo, lasciano un fuoco che dura 10 secondi.",
+  "dettagli": [
+   "Il fuoco blocca fino a 4 proiettili o colpisce fino a 4 volte (23 danni al primo colpo, poi meno) e non ti ferisce.",
+   "Le bombe fanno 16 danni da contatto.",
+   "Non subisci più danno da contatto dai fuochi fermi (i proiettili di fuoco ti feriscono ancora)."
+  ],
+  "sinergie": [
+   {
+    "con": [
+     "Doctor's Remote",
+     "Dr. Fetus",
+     "Epic Fetus"
+    ],
+    "testo": "Anche bombe e missili lasciano il fuoco."
+   },
+   {
+    "con": [
+     "Bomber Boy"
+    ],
+    "testo": "Le bombe lasciano nove fuochi a forma di croce."
+   },
+   {
+    "con": [
+     "Remote Detonator"
+    ],
+    "testo": "Puoi sfruttare al massimo il danno da contatto, soprattutto se un nemico resta bloccato su una bomba."
+   }
+  ],
+  "hash": "ef14bd474a"
+ },
+ "o257": {
+  "nome_it": "Mente di Fuoco",
+  "effetto": "Le lacrime incendiano i nemici. Hanno anche una probabilità di esplodere quando colpiscono un nemico, lasciando un fuoco.",
+  "dettagli": [
+   "L'esplosione fa il tuo danno, in aggiunta al colpo della lacrima.",
+   "Ogni fuoco colpisce fino a 4 volte: 23, 17,3, 11,5 e 11,5 danni.",
+   "Isaac illumina le zone buie, come con Curse of Darkness."
+  ],
+  "sinergie": [
+   {
+    "con": [
+     "Host Hat",
+     "Pyromaniac"
+    ],
+    "testo": "Diventi immune alle esplosioni delle tue lacrime."
+   },
+   {
+    "con": [
+     "Ipecac"
+    ],
+    "testo": "Ogni esplosione lascia un fuoco."
+   },
+   {
+    "con": [
+     "Dr. Fetus",
+     "Epic Fetus"
+    ],
+    "testo": "Bombe e missili lasciano un fuoco dopo l'esplosione."
+   },
+   {
+    "con": [
+     "Soy Milk"
+    ],
+    "testo": "Le esplosioni sono più piccole e ti raggiungono meno facilmente."
+   }
+  ],
+  "hash": "0345f4be32"
+ },
+ "o258": {
+  "nome_it": "Missing No.",
+  "effetto": "Quando lo prendi, e all'inizio di ogni piano, tutti i tuoi oggetti passivi e le tue statistiche vengono rimescolati a caso.",
+  "dettagli": [
+   "Le statistiche ricevono un modificatore casuale, ricalcolato a ogni piano.",
+   "Non tocca trinket, carte, pillole, oggetti attivi, The Polaroid / The Negative, Key Piece e Knife Piece."
+  ],
+  "sblocco": "Completa la Boss Rush con Lazarus.",
+  "sinergie": [
+   {
+    "con": [
+     "Butter!",
+     "Genesis"
+    ],
+    "testo": "Sono gli unici modi per liberarsi di Missing No."
+   },
+   {
+    "con": [
+     "Glowing Hourglass"
+    ],
+    "testo": "Tornando al piano precedente tieni gli oggetti rimescolati e puoi rimescolarli ancora."
+   }
+  ],
+  "hash": "46bc0fc54f"
+ },
+ "o259": {
+  "nome_it": "Materia Oscura",
+  "effetto": "+1 danno. Probabilità di sparare lacrime che spaventano i nemici, facendoli scappare da te.",
+  "dettagli": [],
+  "sinergie": [
+   {
+    "con": [
+     "Brimstone"
+    ],
+    "testo": "Il raggio spaventa i nemici più spesso grazie ai colpi rapidi."
+   },
+   {
+    "con": [
+     "Compound Fracture",
+     "Cricket's Body",
+     "The Parasite"
+    ],
+    "testo": "Se la lacrima principale spaventa, lo fanno anche quelle che si dividono."
+   }
+  ],
+  "hash": "3f07496369"
+ }
+}

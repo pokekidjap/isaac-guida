@@ -1,0 +1,256 @@
+{
+ "s31": {
+  "nome_it": "Backasswards",
+  "regole": "Isaac parte dallo scontro con Mega Satan con 8-10 oggetti casuali e circa 10 contenitori di cuore, e percorre i piani al contrario. A ogni piano risalito perdi un contenitore di cuore e l'oggetto più vecchio. Ogni piano inizia con il boss; poi devi trovare la stanza iniziale e salire col raggio di luce al piano «precedente», come nell'Ascent.",
+  "obiettivo": "Risalire fino al primo piano (Basement, Cellar o Burning Basement I)",
+  "dettagli": [
+   "L'inizio è molto difficile: oggetti casuali e subito Mega Satan. Se superi Mega Satan e Satan, il resto diventa molto più facile.",
+   "Non serve sconfiggere i boss per andare avanti: teletrasportarti fuori dalla stanza del boss rende la sfida molto più facile.",
+   "Non ci sono Stanze del Tesoro, ma i boss danno comunque un premio. The Lamb non compare nella Dark Room e dopo Mom si può prendere solo The Negative."
+  ],
+  "consigli": [
+   "Punta a sinergie forti con pochi oggetti; ricominciare per avere buoni oggetti va benissimo. Con almeno 10 contenitori, Pyromaniac insieme a lacrime esplosive (Ipecac, Dr. Fetus, Epic Fetus) ti fa curare all'infinito.",
+   "Basta un oggetto iniziale che dia una carta dei tarocchi (Magic 8 Ball, Starter Deck) per saltare Mega Satan: 0 - The Fool, IX - The Hermit e XVIII - The Moon ti teletrasportano. Anche un colpo di Mom's Hand ti porta alla stanza iniziale.",
+   "Attento ai patti col diavolo con poca salute, perché ogni piano ti toglie un contenitore. Dead Cat può chiudere la partita.",
+   "Gli oggetti che perdi per primi sono quelli raccolti per primi (l'ultimo a destra nella riga più bassa): se lì ci sono oggetti forti, conviene ricominciare.",
+   "Ehwaz e We Need To Go Deeper! creano uscite chiuse e non ti fanno saltare il piano; gli oggetti che agiscono nella stanza iniziale (Card Reading, The Stairway) non hanno effetto."
+  ],
+  "sblocco": "Sconfiggi Mega Satan e sblocca The Negative.",
+  "hash": "f397a57532",
+  "salute": "Circa 10 contenitori di cuore (il numero esatto dipende dagli oggetti casuali)"
+ },
+ "s32": {
+  "nome_it": "Aprils Fool",
+  "regole": "Niente oggetti iniziali speciali, ma è tutto un pesce d'aprile: la mappa mostra la tua posizione in una stanza a caso, oggetti e raccoglibili sembrano diversi da quello che sono, oggetti attivi, pillole, carte e rune hanno effetti casuali a ogni uso, ogni boss è The Bloat (anche al posto di Mom's Heart) e la salute non è quella che vedi. Ci sono Stanze del Tesoro e Negozi.",
+  "dettagli": [
+   "Come con Curse of the Blind, non sai cos'è un oggetto finché non lo prendi. I numeri di monete, bombe e chiavi invece sono corretti.",
+   "Gli effetti casuali possono essere pericolosi, per esempio Suicide King. Gli oggetti senza ricarica (How to Jump, IV Bag...) si possono usare di continuo per effetti casuali.",
+   "Si può arrivare a The Void, ma al posto di Delirium compare The Bloat e la sfida non si può completare."
+  ],
+  "consigli": [
+   "Per schivare The Bloat stai dietro di lui o in diagonale: i suoi laser vanno in basso e ai lati.",
+   "La casualità può anche aiutare: a volte le monete danno cuori d'anima, neri o d'oro. Counterfeit Penny aiuta ad accumulare monete.",
+   "La falsa posizione sulla mappa può rivelarti dove sono le Stanze Segrete (anche la Ultra Secret Room).",
+   "Le pillole mostrano il vero nome dopo l'uso e il narratore ne dice l'effetto: conviene attivarlo sempre nelle opzioni.",
+   "The Bloat ha meno vita degli altri boss avanzati; Marked e The Ludovico Technique rendono lo scontro molto più facile."
+  ],
+  "sblocco": "Sconfiggi Mom.",
+  "hash": "841801d991"
+ },
+ "s33": {
+  "nome_it": "Pokey Mans",
+  "regole": "Isaac parte con Friendly Ball e Mom's Eyeshadow. Ogni uso di Friendly Ball evoca un mostro amico casuale (non cattura i nemici) e quando il mostro muore Friendly Ball si ricarica subito. L'obiettivo è sconfiggere Isaac.",
+  "dettagli": [
+   "Alcuni mostri evocati possono ferirti in certe stanze; con tanti alleati è difficile vedere pericoli, nemici e perfino Isaac, e distinguere i colpi amici da quelli nemici."
+  ],
+  "consigli": [
+   "Con The Battery ottieni due cariche invece di una quando muore un mostro amico, così puoi sostituirli in fretta.",
+   "Sono utili soprattutto i mostri che ne generano altri (anch'essi amici), anche se questi non ricaricano Friendly Ball quando muoiono.",
+   "Non uscire da una stanza prima che Friendly Ball abbia evocato il mostro: perderesti la carica.",
+   "Le tue esplosioni non feriscono i mostri amici e le loro esplosioni rompono gli ostacoli."
+  ],
+  "sblocco": "Sconfiggi Mom's Heart 11 volte.",
+  "hash": "9aad6f7fec"
+ },
+ "s34": {
+  "nome_it": "Ultra Hard",
+  "regole": "Isaac parte con entrambi i pezzi della chiave (Key Piece 1 e 2) e deve sconfiggere Mega Satan passando dalla Dark Room. Tutti i nemici sono campioni quando possibile, gli scontri coi boss sono doppi quando possibile e non cadono cuori.",
+  "dettagli": [
+   "È considerata la sfida più difficile del gioco.",
+   "Con così tanti campioni quasi ogni colpo toglie un cuore intero, già prima del Womb: evitare i danni è ancora più importante."
+  ],
+  "consigli": [
+   "Abituati a stanze più lunghe (molti campioni hanno il doppio della vita) e gioca con calma.",
+   "Nei primi tre piani ci sono due Stanze del Tesoro: puoi ricominciare finché non trovi un buon oggetto nel primo piano.",
+   "Usa bombe e chiavi con molta attenzione. Le Challenge Room sono le stanze meno rischiose, perché lì i nemici non sono campioni.",
+   "I trinket sono molto utili: cercane uno o prova la macchina dell'indovino (Fortune Telling Machine).",
+   "Ricominciare finché non trovi una Libreria vicino all'inizio è una buona tattica: ha pochi oggetti cattivi e aiuta a ottenere la trasformazione Bookworm."
+  ],
+  "sblocco": "Sconfiggi Mega Satan e sblocca The Negative.",
+  "hash": "8d0c61c095"
+ },
+ "s35": {
+  "nome_it": "Pong",
+  "regole": "Isaac parte con Rubber Cement e Cupid's Arrow. Il danno è fisso a 100 e la cadenza a 0,2: puoi sparare una lacrima ogni 5 secondi. L'obiettivo è sconfiggere ??? nel Chest.",
+  "dettagli": [
+   "Con un danno così alto la sfida è abbastanza facile, ma ricorda la lunga pausa tra un tiro e l'altro.",
+   "Gli oggetti che aumentano danno o cadenza non cambiano le tue statistiche.",
+   "Anche sconfiggere Delirium completa la sfida."
+  ],
+  "consigli": [
+   "Grazie a Cupid's Arrow cerca di colpire più nemici possibile con un solo tiro: finché la lacrima è in aria non puoi spararne un'altra.",
+   "Prima di entrare nella stanza successiva aspetta che la lacrima sia sparita, altrimenti potresti non riuscire a sparare.",
+   "Non ti servono aumenti di danno: scegli velocità o salute.",
+   "La Boss Rush può dare ottimi oggetti, ma i boss non muoiono in un colpo: può convenire saltarla.",
+   "Il danno di mosche e ragni blu dipende dai tuoi oggetti e non da quello fisso; Shoop da Whoop! e Bob's Rotten Head sono molto forti."
+  ],
+  "sblocco": "Sconfiggi Isaac 5 volte.",
+  "hash": "694fe975d2"
+ },
+ "s36": {
+  "nome_it": "Scat Man",
+  "regole": "Isaac è bendato e combatte con i Dip amici e le Butt Bombs. Parte con The Poop, 9 Volt, Skatole, 3 Butt Bombs, BFFS!, Thunder Thighs, Dirty Mind e Mysterious Candy. Sbloccata dall'inizio.",
+  "dettagli": [
+   "I Dip possono essere feriti e uccisi da nemici, pericoli e anche dalle tue bombe. Le stanze con rocce chiodate sono molto pericolose, perché i Dip non le evitano."
+  ],
+  "consigli": [
+   "I Dip di Dirty Mind sono il tuo attacco principale: rompi più cacche che puoi per creare uno sciame, ma c'è un limite al loro numero.",
+   "Con Sharp Plug puoi usare The Poop di continuo per avere raccoglibili e Dip gratis.",
+   "Con BFFS! già in mano, i famigli aumentano molto il danno.",
+   "Le pillole sono rischiose: Bombs are Key può lasciarti senza bombe.",
+   "The Candle o Red Candle dal Negozio rendono la partita molto più facile, anche grazie a 9 Volt."
+  ],
+  "hash": "190cdd2257"
+ },
+ "s37": {
+  "nome_it": "Bloody Mary",
+  "regole": "Giochi con Bethany, che parte con Blood Bag, Blood Oath, Anemic, Child's Heart, The Book of Belial e 4 cariche d'anima. L'obiettivo è sconfiggere Satan.",
+  "dettagli": [
+   "Blood Oath consuma i cuori rossi all'inizio di ogni piano in cambio di danno: la partita è ad alto rischio."
+  ],
+  "consigli": [
+   "La Stanza del Diavolo ti dà presto oggetti d'attacco in cambio di contenitori che di solito sono comunque vuoti, ma poi niente più Stanze dell'Angelo.",
+   "La Stanza dell'Angelo ha molti oggetti difensivi, ma devi superare due piani interi senza farti colpire: è molto difficile.",
+   "Se c'è una Sacrifice Room, spendi lì tutti i cuori tranne uno: sfrutti la salute rossa e Blood Oath si attiva comunque al piano dopo.",
+   "I cuori d'osso vuoti ti proteggono per un colpo dal perdere le Stanze del Diavolo/Angelo, ma se inizi un piano con un cuore d'osso Blood Oath prende tutti i cuori rossi.",
+   "Fanny Pack dal Negozio e Book of Shadows dalla Libreria sono buoni ritrovamenti."
+  ],
+  "sblocco": "Sblocca Bethany, Blood Bag e It Lives!",
+  "hash": "b5f509dd1a"
+ },
+ "s38": {
+  "nome_it": "Baptism by Fire",
+  "regole": "Giochi con Bethany, bendata: attacchi solo con Urn of Souls, che si alimenta con le cariche d'anima (ne hai 4 all'inizio). Parte anche con Schoolbag, Guppy's Paw e Maggy's Faith. L'obiettivo è sconfiggere Isaac.",
+  "dettagli": [
+   "Urn of Souls si ricarica uccidendo nemici: devi guadagnare cariche più in fretta di quanto le consumi e accumularne una buona scorta (il limite dell'urna è 20).",
+   "Maggy's Faith ti dà un cuore eterno gratis a ogni piano: assorbe un colpo o, se finisci il piano senza danni, diventa un contenitore in più."
+  ],
+  "consigli": [
+   "Usa brevi raffiche controllate e cerca di uccidere almeno un nemico per raffica; raggruppa i nemici. Conta di fare qualche partita di prova.",
+   "Molti nemici e boss si sconfiggono da soli con esplosioni e pericoli: con Little Horn e Baby Plum basta aspettare.",
+   "Quando puoi usa le bombe contro i boss, per esempio nelle prime due fasi di Isaac, che sta fermo.",
+   "Senza Book of Virtues la Stanza dell'Angelo non è garantita: nella Stanza del Diavolo sono utili soprattutto famigli forti come Lil Brimstone o Rotten Baby.",
+   "Jar of Flies completa bene l'urna; Red Candle o The Candle dal Negozio sono un'arma di riserva."
+  ],
+  "sblocco": "Sconfiggi Satan giocando come Bethany, sconfiggi Mom's Heart 11 volte e sblocca Maggy's Faith (sconfiggi The Lamb con Magdalene).",
+  "hash": "448c2db6c9"
+ },
+ "s39": {
+  "nome_it": "Isaac's Awakening",
+  "regole": "Isaac parte con Spirit Sword, Trinity Shield e Mom's Bracelet. L'obiettivo è sconfiggere Mother.",
+  "dettagli": [
+   "C'è una Stanza del Tesoro in Downpour/Dross II, perché serve per il Knife Piece 1.",
+   "Entrare in Downpour, Mines e Mausoleum non richiede chiavi, bombe o cuori."
+  ],
+  "consigli": [
+   "Rotgut può chiudere la partita: la sua terza fase è difficilissima da raggiungere con la spada. Un famiglio o un'altra fonte di danno aiutano molto.",
+   "Lo scontro con Mother è lungo: impara i suoi attacchi. Usa bene lo scudo (inclinandolo blocchi i proiettili) e l'attacco caricato della spada.",
+   "L'invincibilità (per esempio Book of Shadows dalla Libreria) aiuta contro Mother.",
+   "Se apri un Crawl Space ed entri nella stanza I AM ERROR arrivi al piano di Hush: anche sconfiggere Hush completa la sfida (si può fare con Ehwaz).",
+   "Gli aumenti di dimensione allungano la spada; Chaos dà accesso a oggetti con buone sinergie, come Technology."
+  ],
+  "sblocco": "Sconfiggi Mother.",
+  "hash": "590880372f"
+ },
+ "s40": {
+  "nome_it": "Seeing Double",
+  "regole": "Giochi con Jacob ed Esau, che partono entrambi con 20/20; Esau ha anche X-Ray Vision. Tutti i nemici e i boss sono doppi. L'obiettivo è sconfiggere Mom's Heart.",
+  "dettagli": [
+   "Per il resto è una partita normale: la difficoltà sono i nemici doppi, che rendono alcune stanze difficili senza subire danni. Conviene conoscere già bene Jacob ed Esau.",
+   "Stoney, Death's Head e Mom non sono doppi; Mom's Heart / It Lives! sì."
+  ],
+  "consigli": [
+   "Gli oggetti che funzionano bene con 20/20, come Polyphemus, sono utilissimi.",
+   "Con X-Ray Vision le Stanze Segrete si vedono subito.",
+   "Le Librerie sono preziose: The Bible protegge un fratello e uccide all'istante Mom e Mom's Heart.",
+   "Eraser (nel Negozio) cancella per sempre i nemici comuni; Jacob's Ladder fa molto danno agli sciami.",
+   "Mappe (The Compass, The Mind) e teletrasporti (0 - The Fool, Teleport!, Telepills) aiutano a evitare rischi inutili."
+  ],
+  "sblocco": "Sconfiggi Mother.",
+  "hash": "a59b16b2f9"
+ },
+ "s41": {
+  "nome_it": "Pica Run",
+  "regole": "Isaac parte con Mom's Box, Marbles e Mom's Purse. Tutti gli oggetti sono sostituiti da trinket casuali e Marbles si attiva a ogni colpo (assorbe i trinket). L'obiettivo è sconfiggere Isaac.",
+  "dettagli": [
+   "Gli oggetti creati da Wish Bone e Bag Lunch non vengono trasformati in trinket; rimescolare i pochi piedistalli li trasforma in trinket."
+  ],
+  "consigli": [
+   "Trinket utili: Cancer (aumenta la cadenza), Curved Horn (aumenta il danno), Brain Worm (lacrime quasi a ricerca).",
+   "Crystal Key ricarica più spesso Mom's Box, che ti dà più trinket.",
+   "Isaac's Fork ti fa recuperare la salute persa quando assorbi i trinket; Mother's Kiss aggiunge due contenitori di cuore.",
+   "Number Magnet rende più frequenti le Stanze del Diavolo; Maggy's Faith dà un contenitore a ogni nuovo piano."
+  ],
+  "sblocco": "Sconfiggi Mom's Heart 11 volte e sblocca Marbles.",
+  "hash": "b1badd8b20"
+ },
+ "s42": {
+  "nome_it": "Hot Potato",
+  "regole": "Giochi con Tainted Forgotten, bendato: The Forgotten non spara ed esplode ogni 2,5 secondi (il timer riparte quando entri in una stanza o prendi un oggetto). L'esplosione può ferire anche The Soul. L'obiettivo è sconfiggere Satan.",
+  "dettagli": [
+   "Lanciando The Forgotten fai sempre 5 danni al contatto e 60 con l'esplosione, qualunque sia il tuo danno.",
+   "Short Fuse non rende le esplosioni più rapide né più forti. Non ci sono Stanze del Tesoro."
+  ],
+  "consigli": [
+   "Con il controller puoi regolare la distanza di lancio inclinando meno la levetta di tiro.",
+   "Con pazienza, ricomincia finché il mini-boss Lust non lascia The Virus: aumenta molto il danno al contatto. Mom's Heels è un'alternativa più debole.",
+   "Serpent's Kiss rende la sfida banale (veleno e cuori neri all'infinito); Gnawed Leaf è una vittoria sicura. Per trovarli servono Chaos o i Crawl Space.",
+   "Visita più Curse Room che puoi: Tainted Forgotten entra ed esce senza danni e lì trovi cuori d'anima e oggetti forti. Voodoo Head aiuta.",
+   "Fai esplodere i fuochi blu e viola per avere cuori d'anima; XII - The Hanged Man tiene fermo The Forgotten per una stanza."
+  ],
+  "sblocco": "Sblocca Tainted Forgotten.",
+  "hash": "9085e736d6"
+ },
+ "s43": {
+  "nome_it": "Cantripped!",
+  "regole": "Giochi con Tainted Cain, ma la Bag of Crafting contiene carte oggetto: carte e pillole sono sostituite da carte che danno un oggetto attivo casuale da usare una volta sola. All'inizio la borsa ne tiene 3. Al posto degli oggetti dei boss trovi Starter Deck, che aumenta di 1 il limite e dà 3 carte oggetto. L'obiettivo è sconfiggere Mom.",
+  "dettagli": [
+   "I patti col diavolo non costano contenitori: tolgono solo un cuore rosso, come con A Pound of Flesh.",
+   "Quasi tutte le stanze danno una carta oggetto quando le completi; nel Negozio gli oggetti diventano carte oggetto da 5 monete.",
+   "Puoi trovare più volte lo stesso oggetto e averne più copie nella borsa."
+  ],
+  "consigli": [
+   "Alcuni effetti restano dopo aver lasciato la stanza (Cube of Meat, Potato Peeler, Dataminer, D8, Monster Manual, Book of Virtues, Lemegeton): usarli bene cambia la partita.",
+   "Puoi ancora ottenere oggetti veri in altri modi, per esempio assorbendo trinket con Smelter o con le Stanze dei Dadi da 1 e da 6.",
+   "Tieni The Bible o Plan C per uccidere Mom all'istante.",
+   "Le carte oggetto si comportano come raccoglibili (Jera le duplica); Mama Mega! vale per tutte le stanze del piano.",
+   "Forget Me Now ti fa avere un altro Starter Deck; col trinket NO! le carte oggetto diventano Breakfast e riempi in fretta i contenitori."
+  ],
+  "sblocco": "Sblocca Tainted Cain.",
+  "hash": "5cd7c58479"
+ },
+ "s44": {
+  "nome_it": "Red Redemption",
+  "regole": "Giochi con Tainted Jacob, che parte con Dad's Key e Red Key. La stanza iniziale non ha porte: le altre stanze sono in gruppi separati da trovare con Red Key, che si può usare all'infinito ma dopo 20 usi nello stesso piano fa comparire Dark Esau (e poi un altro ogni 5 usi). L'obiettivo è sconfiggere Mother.",
+  "dettagli": [
+   "Ogni piano è come con Curse of the Labyrinth: un Negozio, due Stanze del Tesoro e due stanze del boss (il capitolo 4 ha solo la stanza di Mother). Le stanze possono venire da qualsiasi piano del capitolo.",
+   "Non ci sono Stanze Segrete. Le Sacrifice Room danno premi ma non portano alla Dark Room. I Knife Piece non servono per finire la sfida."
+  ],
+  "consigli": [
+   "Usa Red Key con criterio: traccia linee dritte di stanze rosse distanti almeno due stanze tra loro, per scoprire più stanze con meno usi.",
+   "È come il Blackjack: visita più stanze possibile senza superare il limite di usi prima che arrivi Dark Esau.",
+   "Le mappe (The Compass, Crystal Ball, Treasure Map) mostrano dove sono le stanze speciali e ti fanno risparmiare usi.",
+   "I teletrasporti casuali funzionano benissimo: non ti portano mai in una stanza rossa, quindi finisci quasi sempre in una stanza speciale o vicino.",
+   "Rimescolare il personaggio con D4, D100 o una Stanza dei Dadi è sicuro (Clicker invece no); Satanic Bible è un oggetto forte."
+  ],
+  "sblocco": "Sblocca Tainted Jacob.",
+  "hash": "3e2f2481ac"
+ },
+ "s45": {
+  "nome_it": "DELETE THIS",
+  "regole": "Isaac parte con TMTRAINER: tutti gli oggetti sono generati a caso combinando effetti di altri oggetti, con aspetto e testo casuali. Anche ambientazioni, ostacoli e musica sono casuali e nel Negozio i prezzi vanno da 1 a 99 monete. L'obiettivo è sconfiggere ???. Nell'elenco delle sfide compare senza nome, sotto le altre.",
+  "dettagli": [
+   "Puoi finire la sfida in anticipo se un oggetto fa comparire il trofeo finale, ma anche renderla impossibile (per esempio distruggendo il trofeo).",
+   "Possono comparire effetti di oggetti non ancora sbloccati. Puoi anche perdere TMTRAINER."
+  ],
+  "consigli": [
+   "Cerca un oggetto attivo con poca ricarica o utile, ma attento: alcuni attivi casuali ti feriscono.",
+   "Trinket, pillole, carte e rune non sono casuali: tieni trinket buoni (Curved Horn, Cancer) e carte forti come XIX - The Sun per i momenti difficili. Bombe e XIII - Death restano affidabili.",
+   "Quando hai una strategia che funziona smetti di prendere oggetti: alcuni effetti (come una copia di Damocles) possono chiudere la partita.",
+   "Cerca di finire in fretta: ogni oggetto raccolto può far bloccare il gioco.",
+   "Fai patti col diavolo solo con tanta salute: meglio aspettare una Stanza dell'Angelo."
+  ],
+  "sblocco": "Sblocca Tainted Eden.",
+  "hash": "8614727a04"
+ }
+}

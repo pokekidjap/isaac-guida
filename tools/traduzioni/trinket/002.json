@@ -1,0 +1,826 @@
+{
+ "t41": {
+  "nome_it": "Fiammifero",
+  "effetto": "Il premio di fine stanza diventa una bomba nel 10% dei casi.",
+  "dettagli": [
+   "Certi Chest, rocce colorate e macchine hanno il 33% di probabilità di lasciare anche una bomba."
+  ],
+  "sinergie": [
+   {
+    "con": [
+     "Tick"
+    ],
+    "testo": "Raccogliendo Match Stick ti liberi di Tick."
+   },
+   {
+    "con": [
+     "Golden Trinket",
+     "Mom's Box"
+    ],
+    "testo": "Con uno dei due la probabilità sul premio della stanza sale al 20%."
+   }
+  ],
+  "hash": "0881a056cd"
+ },
+ "t42": {
+  "nome_it": "Dito Fortunato",
+  "effetto": "+1 fortuna. Aumenta la probabilità di avere un premio di fine stanza.",
+  "dettagli": [
+   "Certi Chest, rocce colorate, macchine e mendicanti hanno il 33% di probabilità di lasciare un raccoglibile in più."
+  ],
+  "sblocco": "Fai saltare in aria 20 Shopkeeper.",
+  "sinergie": [
+   {
+    "con": [
+     "Golden Trinket",
+     "Mom's Box"
+    ],
+    "testo": "Con uno dei due +2 fortuna, con entrambi +3."
+   }
+  ],
+  "hash": "c73dfce32a"
+ },
+ "t43": {
+  "nome_it": "Teschio Maledetto",
+  "effetto": "Se dopo un colpo ti resta mezzo cuore o meno (di qualsiasi tipo), vieni teletrasportato subito in una stanza a caso.",
+  "dettagli": [
+   "I cuori d'osso vuoti non contano come vita."
+  ],
+  "sinergie": [
+   {
+    "con": [
+     "Golden Trinket",
+     "Mom's Box"
+    ],
+    "testo": "Con uno dei due ti teletrasporta in una stanza speciale a caso."
+   }
+  ],
+  "hash": "22253f346e"
+ },
+ "t44": {
+  "nome_it": "Tappo di Sicurezza",
+  "effetto": "Il premio di fine stanza diventa una pillola nel 10% dei casi.",
+  "dettagli": [
+   "Certi Chest, rocce colorate, macchine e mendicanti hanno il 33% di probabilità di lasciare anche una pillola."
+  ],
+  "sinergie": [
+   {
+    "con": [
+     "Golden Trinket",
+     "Mom's Box"
+    ],
+    "testo": "Con uno dei due la probabilità sul premio della stanza aumenta del 20%."
+   }
+  ],
+  "hash": "3cf91a0c26"
+ },
+ "t45": {
+  "nome_it": "Asso di Picche (trinket)",
+  "effetto": "Il premio di fine stanza diventa una carta dei tarocchi o da gioco nel 10% dei casi.",
+  "dettagli": [
+   "Certi Chest, rocce colorate, macchine e mendicanti hanno il 33% di probabilità di lasciare anche una carta o runa."
+  ],
+  "sinergie": [
+   {
+    "con": [
+     "Golden Trinket",
+     "Mom's Box"
+    ],
+    "testo": "Con uno dei due la probabilità sul premio della stanza aumenta del 20%."
+   }
+  ],
+  "hash": "157f29f407"
+ },
+ "t46": {
+  "nome_it": "La Forchetta di Isaac",
+  "effetto": "Quando ripulisci una stanza puoi recuperare mezzo cuore rosso.",
+  "dettagli": [],
+  "sinergie": [
+   {
+    "con": [
+     "Golden Trinket",
+     "Mom's Box"
+    ],
+    "testo": "Con uno dei due recuperi un cuore intero, con entrambi un cuore e mezzo."
+   }
+  ],
+  "hash": "2adc667cb7"
+ },
+ "t48": {
+  "nome_it": "Una Pagina Mancante",
+  "effetto": "Quando subisci danno puoi attivare l'effetto di The Necronomicon (40 danni a tutti i nemici della stanza). +40 danni a The Necronomicon e agli effetti simili, come i cuori neri.",
+  "dettagli": [
+   "Conta per la trasformazione Necromancer."
+  ],
+  "sinergie": [
+   {
+    "con": [
+     "Blood Rights",
+     "Dry Baby",
+     "The Negative",
+     "Heartbreak",
+     "XIII - Death",
+     "Black Rune"
+    ],
+    "testo": "Il bonus al danno vale anche per questi."
+   },
+   {
+    "con": [
+     "Golden Trinket",
+     "Mom's Box",
+     "Missing Page 2"
+    ],
+    "testo": "Ogni copia aggiunge +40 danni agli effetti tipo The Necronomicon."
+   }
+  ],
+  "hash": "82de5c5da3"
+ },
+ "t49": {
+  "nome_it": "Penny Insanguinato",
+  "effetto": "Raccogliendo monete puoi trovare mezzo cuore rosso; la probabilità dipende dal valore della moneta.",
+  "dettagli": [],
+  "sblocco": "Sconfiggi ??? con Samson.",
+  "sinergie": [
+   {
+    "con": [
+     "IV Bag"
+    ],
+    "testo": "Puoi creare a catena tantissime monete."
+   },
+   {
+    "con": [
+     "Golden Trinket",
+     "Mom's Box"
+    ],
+    "testo": "Aumentano le probabilità."
+   }
+  ],
+  "hash": "a9e78f4e46"
+ },
+ "t50": {
+  "nome_it": "Penny Bruciato",
+  "effetto": "Raccogliendo monete puoi trovare una bomba; la probabilità dipende dal valore della moneta.",
+  "dettagli": [
+   "Normalmente crea solo bombe semplici; con alcune sinergie anche bombe doppie."
+  ],
+  "sblocco": "Completa la sfida Beans! (n. 13).",
+  "sinergie": [
+   {
+    "con": [
+     "BOGO Bombs"
+    ],
+    "testo": "Tutte le bombe create diventano doppie."
+   },
+   {
+    "con": [
+     "Humbleing Bundle"
+    ],
+    "testo": "Le bombe create hanno il 50% di diventare doppie."
+   },
+   {
+    "con": [
+     "Tainted Keeper"
+    ],
+    "testo": "Funziona con le monete temporanee dei nemici: bombe infinite."
+   },
+   {
+    "con": [
+     "Golden Trinket",
+     "Mom's Box"
+    ],
+    "testo": "Aumentano le probabilità."
+   }
+  ],
+  "hash": "bfd254973b"
+ },
+ "t51": {
+  "nome_it": "Penny Schiacciato",
+  "effetto": "Raccogliendo monete puoi trovare una chiave; la probabilità dipende dal valore della moneta.",
+  "dettagli": [],
+  "sinergie": [
+   {
+    "con": [
+     "Humbleing Bundle"
+    ],
+    "testo": "Le chiavi create hanno il 50% di diventare mazzi di chiavi."
+   },
+   {
+    "con": [
+     "Tainted Keeper"
+    ],
+    "testo": "Funziona con le monete temporanee dei nemici: chiavi infinite."
+   },
+   {
+    "con": [
+     "Golden Trinket",
+     "Mom's Box"
+    ],
+    "testo": "Aumentano le probabilità."
+   }
+  ],
+  "hash": "46e79bb1f1"
+ },
+ "t52": {
+  "nome_it": "Penny Falso",
+  "effetto": "Raccogliendo una moneta, nel 50% dei casi vale 1 in più.",
+  "dettagli": [
+   "La probabilità dipende dal valore della moneta."
+  ],
+  "sblocco": "Gioca 100 volte a Shell Game o Hell Game.",
+  "sinergie": [],
+  "hash": "69a1540a10"
+ },
+ "t53": {
+  "nome_it": "Zecca",
+  "effetto": "Toglie il 15% della vita ai nemici che hanno almeno 60 punti vita. Entrando in una Stanza del Boss inesplorata recuperi un cuore rosso.",
+  "dettagli": [
+   "Una volta raccolta non puoi lasciarla né sostituirla con un altro trinket."
+  ],
+  "sinergie": [
+   {
+    "con": [
+     "Golden Trinket"
+    ],
+    "testo": "La versione dorata si può lasciare o sostituire liberamente."
+   },
+   {
+    "con": [
+     "Marbles",
+     "Smelter"
+    ],
+    "testo": "La assorbono, così puoi prendere un altro trinket."
+   },
+   {
+    "con": [
+     "Match Stick",
+     "A Lighter"
+    ],
+    "testo": "Raccogliendoli ti liberi di Tick."
+   },
+   {
+    "con": [
+     "Mom's Box"
+    ],
+    "testo": "Toglie il 30% della vita ai nemici."
+   }
+  ],
+  "hash": "9b63beb1b7"
+ },
+ "t54": {
+  "nome_it": "La Testa di Isaac",
+  "effetto": "Ottieni come famiglio la testa mozzata di Isaac, che spara lacrime perforanti da 3,5 danni.",
+  "dettagli": [
+   "Spara una volta ogni 3/4 di secondo."
+  ],
+  "sblocco": "Completa la Boss Rush con Isaac.",
+  "sinergie": [
+   {
+    "con": [
+     "Golden Trinket",
+     "Mom's Box"
+    ],
+    "testo": "Le lacrime fanno il tuo danno; con entrambi il tuo danno x 1,5."
+   },
+   {
+    "con": [
+     "Sacrificial Altar"
+    ],
+    "testo": "Sacrifica il famiglio: il trinket sparisce e ottieni un oggetto normalmente."
+   }
+  ],
+  "hash": "136740e3c1"
+ },
+ "t55": {
+  "nome_it": "La Fede di Maggy",
+  "effetto": "All'inizio di ogni piano ottieni un cuore eterno.",
+  "dettagli": [],
+  "sblocco": "Sconfiggi The Lamb con Magdalene.",
+  "sinergie": [
+   {
+    "con": [
+     "Golden Trinket",
+     "Mom's Box"
+    ],
+    "testo": "Ogni copia aggiunge un cuore eterno in più a ogni piano."
+   }
+  ],
+  "hash": "da93450196"
+ },
+ "t56": {
+  "nome_it": "La Lingua di Judas",
+  "effetto": "I patti col diavolo costano solo 1 contenitore di cuore.",
+  "dettagli": [
+   "Gli scambi che costano cuori d'anima costano comunque 3 cuori d'anima."
+  ],
+  "sblocco": "Sconfiggi Satan con Judas.",
+  "sinergie": [],
+  "hash": "9d97748e67"
+ },
+ "t57": {
+  "nome_it": "L'Anima di ???",
+  "effetto": "Ottieni un famiglio che fluttua a zig-zag per la stanza (come The Peeper) e spara lacrime spettrali e a ricerca da 3,5 danni.",
+  "dettagli": [
+   "Spara una volta ogni 3/4 di secondo."
+  ],
+  "sblocco": "Sconfiggi The Lamb con ???.",
+  "sinergie": [],
+  "hash": "ef4403d9cb"
+ },
+ "t58": {
+  "nome_it": "Il Ciuffo di Samson",
+  "effetto": "Ogni nemico ucciso ha 1/15 di probabilità di darti +0,5 danno per la stanza attuale.",
+  "dettagli": [
+   "Si attiva al massimo 10 volte per stanza.",
+   "La probabilità dipende dalla fortuna e arriva al 100% con 9,34 di fortuna."
+  ],
+  "sblocco": "Sconfiggi The Lamb con Samson.",
+  "sinergie": [
+   {
+    "con": [
+     "Lusty Blood"
+    ],
+    "testo": "Gli effetti si sommano: 1 danno per uccisione."
+   },
+   {
+    "con": [
+     "Rock Bottom"
+    ],
+    "testo": "Mantiene il bonus più alto tra una stanza e l'altra."
+   },
+   {
+    "con": [
+     "Golden Trinket",
+     "Mom's Box"
+    ],
+    "testo": "Con fortuna base, uno dei due porta la probabilità al 13%, entrambi al 25%."
+   }
+  ],
+  "hash": "4bf9e6dc1b"
+ },
+ "t59": {
+  "nome_it": "L'Occhio di Cain",
+  "effetto": "All'inizio di ogni piano hai il 25% di probabilità di ottenere l'effetto di The Compass per tutto il piano.",
+  "dettagli": [
+   "La probabilità aumenta con la fortuna."
+  ],
+  "sblocco": "Sconfiggi ??? con Cain.",
+  "sinergie": [
+   {
+    "con": [
+     "Book of Secrets"
+    ],
+    "testo": "Rende più facile ottenere la visione a raggi X, perché Book of Secrets non ripete un effetto mappa che hai già."
+   },
+   {
+    "con": [
+     "Glowing Hourglass"
+    ],
+    "testo": "Tornando al piano precedente e riscendendo puoi far scattare Cain's Eye se non si era attivato."
+   },
+   {
+    "con": [
+     "Golden Trinket",
+     "Mom's Box"
+    ],
+    "testo": "Con uno dei due la probabilità raddoppia, con entrambi triplica."
+   }
+  ],
+  "hash": "59dcda8a60"
+ },
+ "t60": {
+  "nome_it": "La Zampa d'Uccello di Eve",
+  "effetto": "Ogni nemico ucciso può creare un famiglio Dead Bird per la stanza attuale.",
+  "dettagli": [
+   "Dead Bird fa 4 danni al secondo.",
+   "La probabilità parte dal 5% con fortuna 0 e arriva al 100% con 7,6 di fortuna.",
+   "A differenza dell'oggetto, non serve subire danno per attivarlo."
+  ],
+  "sblocco": "Sconfiggi Isaac con Eve.",
+  "sinergie": [
+   {
+    "con": [
+     "Golden Trinket",
+     "Mom's Box"
+    ],
+    "testo": "Ogni copia aggiunge un altro 5% di probabilità."
+   }
+  ],
+  "hash": "c4b23beeb5"
+ },
+ "t61": {
+  "nome_it": "La Mano Sinistra",
+  "effetto": "Tutti i tipi di Chest diventano Red Chest.",
+  "dettagli": [],
+  "sblocco": "Sconfiggi Ultra Pride con qualsiasi personaggio, oppure ??? con Judas.",
+  "sinergie": [
+   {
+    "con": [
+     "Golden Trinket",
+     "Mom's Box"
+    ],
+    "testo": "I Red Chest lasciano un raccoglibile in più."
+   }
+  ],
+  "hash": "0df7f82e65"
+ },
+ "t62": {
+  "nome_it": "Sasso Lucente",
+  "effetto": "Le rocce colorate e quelle con un Crawl Space sotto lampeggiano di bianco quando entri e poi ogni 10 secondi.",
+  "dettagli": [],
+  "sinergie": [
+   {
+    "con": [
+     "Golden Trinket",
+     "Mom's Box"
+    ],
+    "testo": "Con uno dei due lampeggiano anche le porte delle Stanze Segrete; con entrambi il lampo è due volte più frequente."
+   }
+  ],
+  "hash": "5d0bb6f6fe"
+ },
+ "t63": {
+  "nome_it": "Forbici di Sicurezza",
+  "effetto": "Le bombe troll diventano bombe da raccogliere prima di esplodere.",
+  "dettagli": [
+   "Le Mega Troll Bomb diventano bombe doppie, quelle d'oro diventano Golden Bomb.",
+   "Le Giga Bomb lanciate da Bombgagger e Ultra War diventano Giga Bomb da raccogliere."
+  ],
+  "sinergie": [],
+  "hash": "8bdb3a0cc5"
+ },
+ "t64": {
+  "nome_it": "Verme Arcobaleno",
+  "effetto": "Le lacrime ottengono a turno l'effetto di un trinket verme, che cambia ogni 3 secondi.",
+  "dettagli": [
+   "L'ordine è sempre lo stesso, a ciclo: Pulse Worm, Ring Worm, Tape Worm, Whip Worm."
+  ],
+  "sinergie": [
+   {
+    "con": [
+     "Golden Trinket",
+     "Mom's Box"
+    ],
+    "testo": "Dorato raddoppia l'effetto di ogni verme, se possibile; con Mom's Box lo triplica."
+   },
+   {
+    "con": [
+     "Tractor Beam"
+    ],
+    "testo": "Le lacrime restano dentro il raggio: hai i bonus senza perdere precisione."
+   }
+  ],
+  "hash": "ef5192a5ba"
+ },
+ "t65": {
+  "nome_it": "Verme Solitario",
+  "effetto": "+3 gittata.",
+  "dettagli": [],
+  "sinergie": [
+   {
+    "con": [
+     "Golden Trinket",
+     "Mom's Box"
+    ],
+    "testo": "Con uno dei due +6 gittata, con entrambi +9."
+   }
+  ],
+  "hash": "94beb4d766"
+ },
+ "t66": {
+  "nome_it": "Verme Pigro",
+  "effetto": "-0,5 velocità del tiro, +0,5 danno fisso.",
+  "dettagli": [],
+  "sinergie": [
+   {
+    "con": [
+     "Godhead"
+    ],
+    "testo": "Le lacrime restano più a lungo vicino ai nemici: l'aura fa più danno."
+   },
+   {
+    "con": [
+     "Golden Trinket",
+     "Mom's Box"
+    ],
+    "testo": "Ogni copia toglie altri 0,5 di velocità del tiro."
+   },
+   {
+    "con": [
+     "Trisagion",
+     "Tech X"
+    ],
+    "testo": "Colpendo più volte lo stesso nemico, un tiro più lento aumenta molto il danno al secondo."
+   }
+  ],
+  "hash": "56adf1a920"
+ },
+ "t67": {
+  "nome_it": "Dado Crepato",
+  "effetto": "Quando subisci danno, nel 50% dei casi si attiva l'effetto di un dado a caso tra The D6, D8, D10, D12 e D20.",
+  "dettagli": [
+   "I 5 dadi hanno la stessa probabilità."
+  ],
+  "sblocco": "Sconfiggi Ultra Greed con ???.",
+  "sinergie": [
+   {
+    "con": [
+     "Golden Trinket",
+     "Mom's Box"
+    ],
+    "testo": "Con uno dei due la probabilità sale al 75%, con entrambi al 100%."
+   }
+  ],
+  "hash": "d82af54f83"
+ },
+ "t68": {
+  "nome_it": "Super Calamita",
+  "effetto": "Attira verso di te nemici e raccoglibili.",
+  "dettagli": [
+   "I raccoglibili passano sopra buche e rocce, ma non attraverso i blocchi a chiave.",
+   "I cuori rossi vengono attirati solo se puoi raccoglierli."
+  ],
+  "sinergie": [
+   {
+    "con": [
+     "Golden Trinket",
+     "Mom's Box"
+    ],
+    "testo": "Con uno dei due attira anche trinket e sacchetti; con entrambi anche i Chest."
+   }
+  ],
+  "hash": "9fb1c154ca"
+ },
+ "t69": {
+  "nome_it": "Polaroid Sbiadita",
+  "effetto": "Ogni tanto ti confondi con il pavimento e confondi per poco tutti i nemici della stanza. Apre la Strange Door al posto di The Polaroid o The Negative (e poi sparisce).",
+  "dettagli": [
+   "L'effetto può attivarsi al massimo ogni 10 secondi."
+  ],
+  "sinergie": [
+   {
+    "con": [
+     "Golden Trinket",
+     "Mom's Box"
+    ],
+    "testo": "Ogni copia allunga la confusione."
+   }
+  ],
+  "hash": "5245ef32cd"
+ },
+ "t70": {
+  "nome_it": "Pidocchio",
+  "effetto": "Ogni tanto crea un ragno blu; ne crea uno anche quando completi una stanza con nemici.",
+  "dettagli": [
+   "Funziona solo nelle stanze non ancora ripulite.",
+   "Dopo il primo ragno: 50% di probabilità di un altro dopo 30 secondi, e uno sicuro un minuto dopo."
+  ],
+  "sinergie": [
+   {
+    "con": [
+     "Golden Trinket",
+     "Mom's Box"
+    ],
+    "testo": "Ogni copia crea un ragno in più ogni volta."
+   }
+  ],
+  "hash": "a78639af1a"
+ },
+ "t71": {
+  "nome_it": "La Vescica di Bob",
+  "effetto": "Le tue bombe lasciano sotto di sé una scia verde che fa 23,3 danni per colpo ai nemici.",
+  "dettagli": [
+   "Conta per la trasformazione Bob."
+  ],
+  "sinergie": [
+   {
+    "con": [
+     "Golden Trinket",
+     "Mom's Box"
+    ],
+    "testo": "La scia è un po' più grande."
+   },
+   {
+    "con": [
+     "Dr. Fetus"
+    ],
+    "testo": "Anche le bombe di Dr. Fetus lasciano la scia."
+   },
+   {
+    "con": [
+     "Remote Detonator"
+    ],
+    "testo": "Le bombe continuano a lasciare scia finché non le fai esplodere."
+   },
+   {
+    "con": [
+     "Rocket in a Jar"
+    ],
+    "testo": "Anche i razzi lasciano la scia."
+   },
+   {
+    "con": [
+     "Scatter Bombs"
+    ],
+    "testo": "Anche le bombe piccole creano la scia."
+   }
+  ],
+  "hash": "9dddacfe2f"
+ },
+ "t72": {
+  "nome_it": "Pila da Orologio",
+  "effetto": "Più Lil' Battery: +6,67% come premio di fine stanza e +2% tra i raccoglibili casuali. Completando una stanza hai il 5% di ottenere una carica extra.",
+  "dettagli": [],
+  "sinergie": [
+   {
+    "con": [
+     "Golden Trinket",
+     "Mom's Box"
+    ],
+    "testo": "Ogni copia dà una carica in più quando scatta il 5%."
+   },
+   {
+    "con": [
+     "Jacob's Ladder"
+    ],
+    "testo": "Le scintille arrivano più lontano."
+   }
+  ],
+  "hash": "2270c7efdd"
+ },
+ "t73": {
+  "nome_it": "Detonatore",
+  "effetto": "Le bombe che esplodono hanno il 10% di probabilità di lasciare una bomba da raccogliere.",
+  "dettagli": [],
+  "sinergie": [
+   {
+    "con": [
+     "Golden Trinket",
+     "Mom's Box"
+    ],
+    "testo": "Con uno dei due la probabilità sale al 20%, con entrambi al 30%."
+   },
+   {
+    "con": [
+     "Anarchist Cookbook",
+     "XVI - The Tower"
+    ],
+    "testo": "Anche le bombe troll create possono lasciare bombe."
+   },
+   {
+    "con": [
+     "Ring Cap"
+    ],
+    "testo": "Anche la bomba extra può lasciare una bomba."
+   },
+   {
+    "con": [
+     "Scatter Bombs"
+    ],
+    "testo": "Anche le bombe piccole possono lasciare bombe."
+   }
+  ],
+  "hash": "ea8620c06e"
+ },
+ "t74": {
+  "nome_it": "Rilevatore di Travi",
+  "effetto": "Distruggendo una roccia hai una probabilità in più di 1 su 200 (0,5%) di trovare un Crawl Space.",
+  "dettagli": [],
+  "sblocco": "Completa la sfida BRAINS! (n. 27).",
+  "sinergie": [
+   {
+    "con": [
+     "Golden Trinket",
+     "Mom's Box"
+    ],
+    "testo": "La probabilità sale a 1 su 100 (1%)."
+   }
+  ],
+  "hash": "e9faec126b"
+ },
+ "t75": {
+  "nome_it": "Errore",
+  "effetto": "In ogni stanza ottieni l'effetto di un trinket casuale.",
+  "dettagli": [
+   "Il trinket prende l'aspetto, colorato di rosso, del trinket che sta copiando."
+  ],
+  "sinergie": [
+   {
+    "con": [
+     "Golden Trinket",
+     "Mom's Box"
+    ],
+    "testo": "Rafforzano l'effetto copiato, se possibile."
+   }
+  ],
+  "hash": "3e7f611cab"
+ },
+ "t76": {
+  "nome_it": "Fiche da Poker",
+  "effetto": "I Chest hanno il 50% di probabilità di dare raccoglibili extra e il 50% di contenere solo una Attack Fly. Se un Chest contiene un oggetto di qualità 0-2, viene rimescolato con +1 di qualità.",
+  "dettagli": [
+   "Non ha effetto in The Chest e nella Dark Room.",
+   "Un Mega Chest con raccoglibili può creare anche 1-2 Attack Fly.",
+   "Aumenta un po' le vincite di slot machine, Fortune Telling Machine, Crane Game, Shell Game e Restock Machine."
+  ],
+  "sblocco": "Completa la sfida I RULE! (n. 26).",
+  "sinergie": [
+   {
+    "con": [
+     "Golden Trinket",
+     "Mom's Box"
+    ],
+    "testo": "Con uno dei due le vincite al gioco raddoppiano, con entrambi triplicano."
+   },
+   {
+    "con": [
+     "Sharp Key"
+    ],
+    "testo": "I nemici uccisi dalle chiavi lasciano raccoglibili extra o una Attack Fly."
+   }
+  ],
+  "hash": "a587235c31"
+ },
+ "t77": {
+  "nome_it": "Vescica",
+  "effetto": "Le lacrime respingono di più i nemici.",
+  "dettagli": [],
+  "sinergie": [
+   {
+    "con": [
+     "Golden Trinket",
+     "Mom's Box"
+    ],
+    "testo": "Respingono ancora di più."
+   }
+  ],
+  "hash": "dbee6fb023"
+ },
+ "t78": {
+  "nome_it": "Lancetta dei Secondi",
+  "effetto": "Gli effetti di stato restano più a lungo sui nemici.",
+  "dettagli": [],
+  "sinergie": [
+   {
+    "con": [
+     "Golden Trinket",
+     "Mom's Box"
+    ],
+    "testo": "Durano ancora di più."
+   }
+  ],
+  "hash": "a8092da9b8"
+ },
+ "t79": {
+  "nome_it": "Endless Nameless",
+  "effetto": "Quando usi una pillola, carta o runa hai il 25% di probabilità di crearne una copia.",
+  "dettagli": [],
+  "sinergie": [
+   {
+    "con": [
+     "Gold Pill"
+    ],
+    "testo": "Può creare una nuova pillola d'oro a ogni uso."
+   },
+   {
+    "con": [
+     "Golden Trinket",
+     "Mom's Box"
+    ],
+    "testo": "Con uno dei due la probabilità sale al 33%, con entrambi al 50%."
+   }
+  ],
+  "hash": "94daa5e00b"
+ },
+ "t80": {
+  "nome_it": "Piuma Nera",
+  "effetto": "+0,5 danno per ogni oggetto o trinket 'malvagio' che possiedi (es. Abaddon, Black Candle, Black Lipstick, Ceremonial Robes).",
+  "dettagli": [],
+  "sblocco": "Sconfiggi Ultra Greed con Eve.",
+  "sinergie": [
+   {
+    "con": [
+     "Golden Trinket",
+     "Mom's Box"
+    ],
+    "testo": "Con uno dei due +1 danno per ognuno, con entrambi +1,5."
+   }
+  ],
+  "hash": "cb581256cc"
+ },
+ "t81": {
+  "nome_it": "Rabbia Cieca",
+  "effetto": "Raddoppia il tempo di invincibilità dopo che vieni colpito.",
+  "dettagli": [],
+  "sblocco": "Sconfiggi Hush con Samson.",
+  "sinergie": [
+   {
+    "con": [
+     "Golden Trinket",
+     "Mom's Box"
+    ],
+    "testo": "Ogni copia aggiunge 2 secondi di invincibilità."
+   }
+  ],
+  "hash": "3248303160"
+ }
+}

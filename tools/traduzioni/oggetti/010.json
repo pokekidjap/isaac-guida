@@ -1,0 +1,644 @@
+{
+ "o292": {
+  "nome_it": "Bibbia Satanica",
+  "effetto": "Attivo: ti dà un cuore nero. Dopo l'uso, il boss del piano lascia un patto col diavolo invece dell'oggetto del boss.",
+  "dettagli": [
+   "L'oggetto si paga con i cuori e, se lo prendi, di solito impedisce le Stanze dell'Angelo, come un normale patto col diavolo.",
+   "Non cambia The Polaroid, The Negative o Dad's Note.",
+   "Conta per la trasformazione Bookworm."
+  ],
+  "sblocco": "Sconfiggi Isaac con Azazel.",
+  "sinergie": [
+   {
+    "con": [
+     "Car Battery"
+    ],
+    "testo": "Ti dà due cuori neri."
+   },
+   {
+    "con": [
+     "Soul of the Lost",
+     "Coupon"
+    ],
+    "testo": "Puoi prendere il patto gratis."
+   },
+   {
+    "con": [
+     "There's Options"
+    ],
+    "testo": "Ti vengono offerti 2 patti, ma puoi prenderne solo uno."
+   }
+  ],
+  "hash": "c1e121235b"
+ },
+ "o293": {
+  "nome_it": "La Testa di Krampus",
+  "effetto": "Attivo: spara un potente raggio di Brimstone nelle quattro direzioni, come l'attacco di The Fallen e Krampus.",
+  "dettagli": [],
+  "sblocco": "Sconfiggi Krampus.",
+  "sinergie": [
+   {
+    "con": [
+     "Car Battery"
+    ],
+    "testo": "Raddoppia il danno dei raggi (non la durata)."
+   }
+  ],
+  "hash": "ad17be2ad6"
+ },
+ "o294": {
+  "nome_it": "Fagiolo Bianco",
+  "effetto": "Attivo: fai una scoreggia che respinge i nemici vicini e devia i proiettili.",
+  "dettagli": [
+   "I nemici spinti contro muri o ostacoli subiscono 10 + 2 × (piano − 1) danni."
+  ],
+  "sblocco": "Distruggi 100 cacche.",
+  "sinergie": [
+   {
+    "con": [
+     "Panic Button"
+    ],
+    "testo": "Si attiva quando subisci danno; se il colpo era un proiettile che può respingere, lo annulla."
+   },
+   {
+    "con": [
+     "Bird's Eye",
+     "Ghost Pepper"
+    ],
+    "testo": "A ogni uso spari una fiamma dietro di te."
+   }
+  ],
+  "hash": "e7a2787d08"
+ },
+ "o295": {
+  "nome_it": "Dita Magiche",
+  "effetto": "Attivo: spendi 1 moneta per danneggiare tutti i nemici della stanza (il doppio del tuo danno + 10).",
+  "dettagli": [],
+  "sinergie": [],
+  "hash": "bc5344dde7"
+ },
+ "o296": {
+  "nome_it": "Convertitore",
+  "effetto": "Attivo: trasforma un cuore d'anima o nero in un contenitore di cuore rosso pieno.",
+  "dettagli": [],
+  "sinergie": [
+   {
+    "con": [
+     "Book of Revelations",
+     "Satanic Bible"
+    ],
+    "testo": "Con Schoolbag puoi creare contenitori di cuore all'infinito."
+   },
+   {
+    "con": [
+     "Tainted Eden"
+    ],
+    "testo": "I contenitori ottenuti restano anche dopo il rimescolamento."
+   }
+  ],
+  "hash": "8b6c412a17"
+ },
+ "o297": {
+  "nome_it": "Il Vaso di Pandora",
+  "effetto": "Attivo: fa comparire raccoglibili od oggetti diversi a seconda del piano in cui lo usi, poi sparisce.",
+  "dettagli": [],
+  "sblocco": "Sconfiggi The Lamb con Lazarus.",
+  "sinergie": [
+   {
+    "con": [
+     "Strange Key"
+    ],
+    "testo": "Invece del normale effetto fa comparire sei oggetti; si consumano entrambi."
+   }
+  ],
+  "hash": "21faebbf2f"
+ },
+ "o298": {
+  "nome_it": "Moncherino d'Unicorno",
+  "effetto": "Attivo: per 6 secondi sei invulnerabile e hai +0,28 velocità, ma non puoi sparare.",
+  "dettagli": [],
+  "sinergie": [
+   {
+    "con": [
+     "Car Battery"
+    ],
+    "testo": "Raddoppia la durata dell'invulnerabilità."
+   },
+   {
+    "con": [
+     "4.5 Volt"
+    ],
+    "testo": "Con una fonte di danno attiva puoi restare invulnerabile finché ci sono nemici."
+   },
+   {
+    "con": [
+     "Mom's Knife"
+    ],
+    "testo": "Il coltello fa danno da contatto nella direzione in cui lo tenevi."
+   },
+   {
+    "con": [
+     "Aries",
+     "The Virus"
+    ],
+    "testo": "Lo puoi usare liberamente in quasi ogni stanza."
+   }
+  ],
+  "hash": "0c6a668a1c"
+ },
+ "o299": {
+  "nome_it": "Toro",
+  "effetto": "−0,3 velocità. Nelle stanze con nemici la tua velocità sale piano piano; arrivata a 2,0 ottieni per 5 secondi l'effetto di My Little Unicorn (invulnerabilità).",
+  "dettagli": [
+   "La velocità sale di +0,065 per tick; dopo l'effetto perdi il bonus di velocità di Taurus."
+  ],
+  "sinergie": [
+   {
+    "con": [
+     "Rock Bottom"
+    ],
+    "testo": "Tieni la velocità massima dopo averla raggiunta una volta."
+   },
+   {
+    "con": [
+     "Dark Arts"
+    ],
+    "testo": "Il +1,0 velocità temporaneo attiva Taurus prima."
+   },
+   {
+    "con": [
+     "Gnawed Leaf"
+    ],
+    "testo": "La velocità sale anche mentre sei una statua."
+   },
+   {
+    "con": [
+     "Serpent's Kiss",
+     "The Virus"
+    ],
+    "testo": "Avveleni i nemici oltre a danneggiarli al contatto."
+   }
+  ],
+  "hash": "3b23e592b3"
+ },
+ "o300": {
+  "nome_it": "Ariete",
+  "effetto": "+0,25 velocità. Correndo veloce contro i nemici fai 25 danni e non subisci danno da contatto.",
+  "dettagli": [
+   "Serve almeno 0,85 di velocità."
+  ],
+  "sinergie": [
+   {
+    "con": [
+     "Serpent's Kiss"
+    ],
+    "testo": "Avveleni i nemici senza farti colpire, raccogliendo molti cuori neri."
+   },
+   {
+    "con": [
+     "Tainted Forgotten"
+    ],
+    "testo": "Lanciare lo scheletro fa 80 danni al contatto."
+   }
+  ],
+  "hash": "959b11df6d"
+ },
+ "o301": {
+  "nome_it": "Cancro",
+  "effetto": "Ti dà 3 cuori d'anima. Dopo aver subito danno ottieni per la stanza l'effetto di The Wafer (danni ridotti).",
+  "dettagli": [],
+  "sinergie": [],
+  "hash": "fc703a03d0"
+ },
+ "o302": {
+  "nome_it": "Leone",
+  "effetto": "Distruggi gli ostacoli camminandoci contro. Isaac diventa più grande.",
+  "dettagli": [
+   "Conta per la trasformazione Stompy."
+  ],
+  "sinergie": [],
+  "hash": "a3efacc31b"
+ },
+ "o303": {
+  "nome_it": "Vergine",
+  "effetto": "Quando subisci danno, probabilità di attivare l'effetto di Book of Shadows: uno scudo che annulla ogni danno per 10 secondi. Tutte le pillole negative diventano positive.",
+  "dettagli": [
+   "La probabilità dipende dalla fortuna: 100% con 10 di fortuna.",
+   "Le pillole non vengono identificate."
+  ],
+  "sinergie": [
+   {
+    "con": [
+     "Celtic Cross",
+     "The Polaroid"
+    ],
+    "testo": "Possono attivarsi insieme, fino a 22 secondi di scudo."
+   }
+  ],
+  "hash": "91ffd67123"
+ },
+ "o304": {
+  "nome_it": "Bilancia",
+  "effetto": "Ti dà 6 monete, 6 bombe e 6 chiavi. Riequilibra di continuo danno, gittata, lacrime e velocità.",
+  "dettagli": [
+   "Il riequilibrio si ripete ogni volta che una statistica cambia, anche per effetti temporanei; non tocca fortuna e velocità del tiro."
+  ],
+  "sinergie": [
+   {
+    "con": [
+     "Soy Milk"
+    ],
+    "testo": "La cadenza conta molto nel calcolo: tutte le statistiche salgono molto."
+   },
+   {
+    "con": [
+     "Tape Worm"
+    ],
+    "testo": "La gittata conta molto nel calcolo: tutte le statistiche salgono molto."
+   },
+   {
+    "con": [
+     "Ipecac"
+    ],
+    "testo": "Puoi sparare rapidamente, con danno ridotto."
+   },
+   {
+    "con": [
+     "Rock Bottom"
+    ],
+    "testo": "Le statistiche restano bloccate al massimo raggiunto e poi vengono riequilibrate."
+   }
+  ],
+  "hash": "3c210aa84b"
+ },
+ "o305": {
+  "nome_it": "Scorpione",
+  "effetto": "Lacrime velenose, che fanno danno nel tempo.",
+  "dettagli": [
+   "Il veleno colpisce 2 volte, per un totale pari al doppio del tuo danno."
+  ],
+  "sinergie": [],
+  "hash": "b743e1b6e9"
+ },
+ "o306": {
+  "nome_it": "Sagittario",
+  "effetto": "+0,2 velocità e lacrime perforanti.",
+  "dettagli": [],
+  "sinergie": [
+   {
+    "con": [
+     "Lost Contact"
+    ],
+    "testo": "Le lacrime attraversano i proiettili nemici distruggendoli."
+   }
+  ],
+  "hash": "430988e16c"
+ },
+ "o307": {
+  "nome_it": "Capricorno",
+  "effetto": "+1 contenitore di cuore rosso, +0,5 danno, +0,1 velocità, +0,75 gittata e +0,5 cadenza. Ti dà 1 bomba, 1 moneta e 1 chiave.",
+  "dettagli": [],
+  "sinergie": [],
+  "hash": "b9ddd00b88"
+ },
+ "o308": {
+  "nome_it": "Acquario",
+  "effetto": "Camminando lasci una scia blu che danneggia i nemici: il 66% del tuo danno, 10 volte al secondo.",
+  "dettagli": [
+   "La scia ottiene la maggior parte degli effetti delle tue lacrime."
+  ],
+  "sinergie": [
+   {
+    "con": [
+     "Proptosis"
+    ],
+    "testo": "La scia fa 2× il tuo danno invece del 66%."
+   },
+   {
+    "con": [
+     "Ipecac"
+    ],
+    "testo": "La scia diventa verde e avvelena (senza esplodere)."
+   },
+   {
+    "con": [
+     "Lost Cork"
+    ],
+    "testo": "La scia è più grande del 50%."
+   }
+  ],
+  "hash": "772afc24bb"
+ },
+ "o309": {
+  "nome_it": "Pesci",
+  "effetto": "+0,5 cadenza. Le lacrime respingono di più i nemici e sono un po' più grandi.",
+  "dettagli": [
+   "Con le lacrime perforanti il respingimento è ridotto."
+  ],
+  "sinergie": [],
+  "hash": "754302c957"
+ },
+ "o310": {
+  "nome_it": "Il Mascara di Eve",
+  "effetto": "Moltiplicatore di danno ×2, ma −0,5 velocità del tiro e cadenza ×0,66.",
+  "dettagli": [],
+  "sblocco": "Completa la Boss Rush con Eve.",
+  "sinergie": [
+   {
+    "con": [
+     "Epic Fetus"
+    ],
+    "testo": "I missili non risentono della velocità del tiro: danno doppio quasi senza svantaggi."
+   },
+   {
+    "con": [
+     "Mom's Knife"
+    ],
+    "testo": "Il coltello non risente della velocità del tiro."
+   },
+   {
+    "con": [
+     "Tech X"
+    ],
+    "testo": "L'anello resta più a lungo sui nemici grazie alla velocità bassa."
+   }
+  ],
+  "hash": "ed1df6af32"
+ },
+ "o311": {
+  "nome_it": "L'Ombra di Judas",
+  "effetto": "Quando muori rinasci come Black Judas, con due cuori neri, nella stanza precedente.",
+  "dettagli": [],
+  "sblocco": "Completa la Boss Rush con Judas.",
+  "sinergie": [
+   {
+    "con": [
+     "Tainted Judas"
+    ],
+    "testo": "Rinasci come Tainted Judas invece di Black Judas."
+   }
+  ],
+  "hash": "c7d936b05d"
+ },
+ "o312": {
+  "nome_it": "Il Fiocco di Maggy",
+  "effetto": "+1 contenitore di cuore rosso e cura 1 cuore rosso in più. I cuori rossi curano il doppio.",
+  "dettagli": [
+   "Mezzo cuore cura un cuore intero, un cuore ne cura due, un cuore doppio ne cura quattro."
+  ],
+  "sblocco": "Completa la Boss Rush con Magdalene.",
+  "sinergie": [
+   {
+    "con": [
+     "Candy Heart"
+    ],
+    "testo": "Raddoppia gli aumenti di statistiche dai cuori raccolti."
+   },
+   {
+    "con": [
+     "Tainted Bethany"
+    ],
+    "testo": "Raddoppia le cariche di sangue ottenute dai cuori rossi."
+   }
+  ],
+  "hash": "3dc57d98c9"
+ },
+ "o313": {
+  "nome_it": "Manto Sacro",
+  "effetto": "In ogni stanza uno scudo annulla il primo danno che subisci da una fonte nemica.",
+  "dettagli": [
+   "Conta per la trasformazione Seraphim."
+  ],
+  "sinergie": [
+   {
+    "con": [
+     "Belly Jelly",
+     "Host Hat",
+     "Infamy",
+     "Metal Plate"
+    ],
+    "testo": "Il loro blocco dei proiettili viene prima: lo scudo si conserva."
+   },
+   {
+    "con": [
+     "Blanket",
+     "Holy Card",
+     "Wooden Cross"
+    ],
+    "testo": "Si sommano a Holy Mantle."
+   },
+   {
+    "con": [
+     "Isaac's Heart"
+    ],
+    "testo": "Lo scudo passa al cuore."
+   },
+   {
+    "con": [
+     "Tainted Lazarus"
+    ],
+    "testo": "Lo scudo si rigenera a ogni ondata."
+   }
+  ],
+  "hash": "0117d830b2"
+ },
+ "o314": {
+  "nome_it": "Cosce di Tuono",
+  "effetto": "+1 contenitore di cuore rosso e cura 1 cuore rosso in più. −0,4 velocità. Distruggi gli ostacoli camminandoci contro.",
+  "dettagli": [],
+  "sinergie": [],
+  "hash": "653e4d3305"
+ },
+ "o315": {
+  "nome_it": "Attrattore Strano",
+  "effetto": "Le tue lacrime (e le tue bombe) attirano come una calamita nemici, raccoglibili e trinket.",
+  "dettagli": [
+   "L'attrazione cresce mentre la lacrima viaggia ed è più forte quando atterra.",
+   "Alcuni nemici immobili non vengono spostati."
+  ],
+  "sinergie": [
+   {
+    "con": [
+     "Brimstone",
+     "Technology",
+     "Technology 2",
+     "Tech.5"
+    ],
+    "testo": "Il raggio attira i nemici e spesso li tiene dentro."
+   },
+   {
+    "con": [
+     "The Ludovico Technique"
+    ],
+    "testo": "Nemici e perfino molti boss vengono attirati dalla lacrima, che li danneggia di continuo."
+   },
+   {
+    "con": [
+     "Godhead"
+    ],
+    "testo": "I nemici vengono attirati nell'aura che danneggia."
+   },
+   {
+    "con": [
+     "Dr. Fetus"
+    ],
+    "testo": "I nemici vengono attirati verso le bombe."
+   }
+  ],
+  "hash": "fdd36b9142"
+ },
+ "o316": {
+  "nome_it": "Occhio Maledetto",
+  "effetto": "Lacrime a carica: a carica piena spari una raffica stretta di 5 lacrime. Se vieni colpito mentre stai caricando, vieni teletrasportato in un'altra stanza.",
+  "dettagli": [
+   "Sparando prima della carica piena le lacrime sono meno."
+  ],
+  "sinergie": [
+   {
+    "con": [
+     "Black Candle"
+    ],
+    "testo": "Elimina il teletrasporto."
+   },
+   {
+    "con": [
+     "Holy Mantle"
+    ],
+    "testo": "Perdere lo scudo mentre carichi non ti teletrasporta."
+   },
+   {
+    "con": [
+     "Technology"
+    ],
+    "testo": "Diventa un laser a carica rapida che spara più laser."
+   },
+   {
+    "con": [
+     "The Lost",
+     "Tainted Lost"
+    ],
+    "testo": "Muoiono in un colpo, quindi il teletrasporto non è un problema."
+   }
+  ],
+  "hash": "12f2cf48fd"
+ },
+ "o317": {
+  "nome_it": "Liquido Misterioso",
+  "effetto": "Le lacrime lasciano una piccola pozza che dura poco quando colpiscono un nemico o finisce la loro gittata.",
+  "dettagli": [
+   "La pozza fa 1 danno per tick (30 al secondo), fino a 25 danni; più pozze si sommano."
+  ],
+  "sinergie": [
+   {
+    "con": [
+     "Compound Fracture",
+     "Cricket's Body",
+     "The Parasite"
+    ],
+    "testo": "Ogni lacrima divisa lascia una pozza."
+   },
+   {
+    "con": [
+     "Flat Stone"
+    ],
+    "testo": "Ogni rimbalzo lascia una pozza."
+   },
+   {
+    "con": [
+     "Technology 2"
+    ],
+    "testo": "Il laser crea pozze molto rapidamente."
+   },
+   {
+    "con": [
+     "Trisagion"
+    ],
+    "testo": "I colpi lasciano lunghe scie di pozze che fanno molto danno."
+   }
+  ],
+  "hash": "949a21607c"
+ },
+ "o318": {
+  "nome_it": "Gemelli",
+  "effetto": "Un famiglio gemello (come Suture, il gemello piccolo di Gemini) insegue i nemici vicini a te: 3 danni per tick (circa 6,43 al secondo).",
+  "dettagli": [],
+  "sinergie": [],
+  "hash": "8f1a2bb512"
+ },
+ "o319": {
+  "nome_it": "L'Altro Occhio di Cain",
+  "effetto": "Ti segue un famiglio che copia le tue lacrime e i loro effetti (come Incubus) con il 25% di danno in meno, sparando a caso nelle quattro direzioni.",
+  "dettagli": [],
+  "sblocco": "Completa la Boss Rush con Cain.",
+  "sinergie": [],
+  "hash": "0e36bf2edc"
+ },
+ "o320": {
+  "nome_it": "L'Unico Amico di ???",
+  "effetto": "Una mosca che controlli con i tasti di tiro e che danneggia i nemici al contatto: 3,5 danni per tick, circa 15 al secondo.",
+  "dettagli": [
+   "Conta per la trasformazione Beelzebub."
+  ],
+  "sblocco": "Completa la Boss Rush con ???.",
+  "sinergie": [
+   {
+    "con": [
+     "BFFS!",
+     "Hive Mind"
+    ],
+    "testo": "Raddoppia il danno (i due effetti non si sommano)."
+   },
+   {
+    "con": [
+     "King Baby",
+     "RC Remote"
+    ],
+    "testo": "Nessun effetto."
+   }
+  ],
+  "hash": "8b56786171"
+ },
+ "o321": {
+  "nome_it": "Le Catene di Samson",
+  "effetto": "Una palla al piede ti segue trascinata: blocca i proiettili e fa 5 danni per tick (circa 10,7 al secondo).",
+  "dettagli": [
+   "Se la palla si muove abbastanza veloce distrugge gli ostacoli distruttibili."
+  ],
+  "sblocco": "Completa la Boss Rush con Samson.",
+  "sinergie": [
+   {
+    "con": [
+     "Tainted Forgotten"
+    ],
+    "testo": "La palla è legata a The Forgotten: i lanci fanno più danno e rompono gli ostacoli."
+   }
+  ],
+  "hash": "23b0f4ed66"
+ },
+ "o322": {
+  "nome_it": "Bimbo Mongo",
+  "effetto": "Ti segue un famiglio che spara alternando le lacrime degli altri tuoi famigli.",
+  "dettagli": [
+   "Senza altri famigli spara lacrime normali da 3,5 danni.",
+   "Spara alla cadenza base di Isaac, 2,73 lacrime al secondo.",
+   "Conta per la trasformazione Conjoined."
+  ],
+  "sinergie": [],
+  "hash": "5f6ecce3ab"
+ },
+ "o323": {
+  "nome_it": "Le Lacrime di Isaac",
+  "effetto": "Ogni lacrima che spari carica l'oggetto. Attivo: spari 8 lacrime intorno a te, con il tuo danno, gittata, velocità del tiro e quasi tutti gli effetti, più 5 danni fissi.",
+  "dettagli": [],
+  "sblocco": "Sconfiggi Isaac con Isaac.",
+  "sinergie": [
+   {
+    "con": [
+     "Car Battery"
+    ],
+    "testo": "Raddoppia il danno delle lacrime dell'oggetto."
+   }
+  ],
+  "hash": "a137fc8b91"
+ }
+}

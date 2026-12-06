@@ -1,0 +1,593 @@
+{
+ "c51": {
+  "nome_it": "Carta Santa",
+  "effetto": "Ottieni uno scudo (come Holy Mantle) che blocca il prossimo colpo.",
+  "dettagli": [],
+  "sblocco": "Sconfiggi Delirium con The Lost.",
+  "sinergie": [],
+  "hash": "98f3cef640"
+ },
+ "c52": {
+  "nome_it": "Crescita Enorme",
+  "effetto": "Per la stanza attuale diventi più grande (+60%), hai +7 danno e +3 gittata, e distruggi gli ostacoli camminandoci sopra.",
+  "dettagli": [
+   "L'area in cui puoi essere colpito non supera quella normale."
+  ],
+  "sblocco": "Diventa 3 volte più grande della dimensione iniziale (servono da 5 a 7 aumenti di taglia).",
+  "sinergie": [],
+  "hash": "ad5e7872ee"
+ },
+ "c53": {
+  "nome_it": "Antico Richiamo",
+  "effetto": "Crea 3 carte casuali.",
+  "dettagli": [],
+  "sblocco": "Usa carte e rune 20 volte.",
+  "sinergie": [],
+  "hash": "9dc8794b2a"
+ },
+ "c54": {
+  "nome_it": "Passo d'Epoca",
+  "effetto": "Per la stanza attuale i nemici sono rallentati, hai +0,50 velocità e -1,00 velocità del tiro.",
+  "dettagli": [],
+  "sblocco": "Possiedi sia Broken Watch sia Stop Watch.",
+  "sinergie": [],
+  "hash": "b9bad96819"
+ },
+ "c55": {
+  "nome_it": "Frammento di Runa",
+  "effetto": "Attiva l'effetto indebolito di una runa casuale.",
+  "dettagli": [
+   "Esempi: Algiz dà uno scudo di 3 secondi, Ansuz rivela la mappa fino a 3 stanze di distanza (compresa la Ultra Stanza Segreta), Dagaz dà mezzo cuore d'anima.",
+   "Compare solo se hai sbloccato meno di 6 rune diverse."
+  ],
+  "sinergie": [],
+  "hash": "422a3e9fb2"
+ },
+ "c56": {
+  "nome_it": "0 - Il Matto?",
+  "effetto": "Lasci a terra tutti i tuoi cuori, trinket e raccoglibili, restando con mezzo cuore.",
+  "dettagli": [
+   "I raccoglibili cadono nel taglio più grande possibile: es. ogni 25 monete diventano A Quarter, 99 bombe diventano Pyro, 99 chiavi diventano Skeleton Key.",
+   "Ogni 2 cuori rossi interi cadono come cuori doppi."
+  ],
+  "sblocco": "Sconfiggi Ultra Greedier con Tainted Lost.",
+  "sinergie": [
+   {
+    "con": [
+     "Deep Pockets"
+    ],
+    "testo": "Ogni 100 monete cadono come A Dollar."
+   },
+   {
+    "con": [
+     "Tarot Cloth"
+    ],
+    "testo": "Lasci a terra anche i 6 oggetti raccolti più di recente (non quelli di missione)."
+   }
+  ],
+  "hash": "b478b3b51e"
+ },
+ "c57": {
+  "nome_it": "I - Il Mago?",
+  "effetto": "Per un minuto hai un'aura blu che respinge con forza nemici e proiettili.",
+  "dettagli": [],
+  "sblocco": "Sconfiggi Ultra Greedier con Tainted Judas.",
+  "sinergie": [],
+  "hash": "5a6ca411a3"
+ },
+ "c58": {
+  "nome_it": "II - La Papessa?",
+  "effetto": "Per un minuto il piede di Mom continua a schiacciare la stanza mirando a te (come Broken Shovel).",
+  "dettagli": [],
+  "sblocco": "Sconfiggi Ultra Greedier con Tainted Lilith.",
+  "sinergie": [],
+  "hash": "160c1bf3c2"
+ },
+ "c59": {
+  "nome_it": "III - L'Imperatrice?",
+  "effetto": "Per un minuto hai 2 contenitori di cuore rosso temporanei, +1,5 cadenza e -0,1 velocità (e la pettinatura di Magdalene).",
+  "dettagli": [
+   "L'effetto non si somma con se stesso."
+  ],
+  "sblocco": "Sconfiggi Ultra Greedier con Tainted Eve.",
+  "sinergie": [
+   {
+    "con": [
+     "Tarot Cloth"
+    ],
+    "testo": "In tutto 3 contenitori temporanei."
+   }
+  ],
+  "hash": "85031a4edc"
+ },
+ "c60": {
+  "nome_it": "IV - L'Imperatore?",
+  "effetto": "Ti teletrasporta in una Stanza del Boss extra con un boss di due piani più avanti (mai un boss finale), che lascia un premio. Uscendo torni dove hai usato la carta.",
+  "dettagli": [],
+  "sblocco": "Sconfiggi Ultra Greedier con Tainted ???.",
+  "sinergie": [
+   {
+    "con": [
+     "Blanket"
+    ],
+    "testo": "Ottieni uno scudo entrando nella Stanza del Boss extra."
+   },
+   {
+    "con": [
+     "Hairpin"
+    ],
+    "testo": "L'oggetto attivo si ricarica la prima volta che entri nella Stanza del Boss extra."
+   },
+   {
+    "con": [
+     "There's Options"
+    ],
+    "testo": "Il premio è una scelta tra due oggetti."
+   },
+   {
+    "con": [
+     "Tick"
+    ],
+    "testo": "Recuperi un cuore rosso entrando nella Stanza del Boss extra."
+   }
+  ],
+  "hash": "7017248239"
+ },
+ "c61": {
+  "nome_it": "V - Il Papa?",
+  "effetto": "Lascia a terra 2 cuori d'osso.",
+  "dettagli": [],
+  "sblocco": "Sconfiggi Ultra Greedier con Tainted Bethany.",
+  "sinergie": [],
+  "hash": "0b340c812f"
+ },
+ "c62": {
+  "nome_it": "VI - Gli Amanti?",
+  "effetto": "Crea un oggetto casuale del pool della stanza, ma trasforma un contenitore di cuore rosso o due cuori d'anima in un cuore spezzato.",
+  "dettagli": [],
+  "sblocco": "Sconfiggi Ultra Greedier con Tainted Magdalene.",
+  "sinergie": [
+   {
+    "con": [
+     "Tarot Cloth"
+    ],
+    "testo": "Toglie 2 contenitori o 4 cuori d'anima, aggiunge 2 cuori spezzati e crea 2 oggetti."
+   }
+  ],
+  "hash": "843d6dbfaf"
+ },
+ "c63": {
+  "nome_it": "VII - Il Carro?",
+  "effetto": "Per 10 secondi diventi una statua invincibile con cadenza x4; non puoi muoverti, se non di poco, ma vieni ancora spinto dai colpi.",
+  "dettagli": [],
+  "sblocco": "Completa la sfida Hot Potato (n. 42).",
+  "sinergie": [
+   {
+    "con": [
+     "Rock Bottom"
+    ],
+    "testo": "Tieni il bonus alla cadenza anche dopo la fine dell'effetto."
+   }
+  ],
+  "hash": "b48e2b14ff"
+ },
+ "c64": {
+  "nome_it": "VIII - La Giustizia?",
+  "effetto": "Crea vicino a te da 2 a 4 Locked Chest.",
+  "dettagli": [],
+  "sblocco": "Completa la sfida Cantripped (n. 43).",
+  "sinergie": [
+   {
+    "con": [
+     "Tarot Cloth"
+    ],
+    "testo": "Crea da 4 a 14 Locked Chest."
+   }
+  ],
+  "hash": "3652bcbaf3"
+ },
+ "c65": {
+  "nome_it": "IX - L'Eremita?",
+  "effetto": "Vende tutto ciò che c'è nella stanza: oggetti, trinket e raccoglibili diventano monete. Se non c'è niente da vendere, lascia un penny.",
+  "dettagli": [
+   "Ogni oggetto vale 15 penny (anche quelli che nel Negozio costano di più, come R Key); raccoglibili e trinket valgono il loro prezzo normale."
+  ],
+  "sblocco": "Completa la sfida Red Redemption (n. 44).",
+  "sinergie": [
+   {
+    "con": [
+     "Tarot Cloth"
+    ],
+    "testo": "Un penny in più."
+   },
+   {
+    "con": [
+     "Moving Box"
+    ],
+    "testo": "Puoi portare più oggetti nella stessa stanza e venderli tutti insieme."
+   }
+  ],
+  "hash": "834e357cd2"
+ },
+ "c66": {
+  "nome_it": "X - La Ruota della Fortuna?",
+  "effetto": "Attiva l'effetto di una Dice Room casuale.",
+  "dettagli": [],
+  "sblocco": "Sconfiggi Ultra Greedier con Tainted Cain.",
+  "sinergie": [
+   {
+    "con": [
+     "Tarot Cloth"
+    ],
+    "testo": "Attiva un secondo effetto casuale."
+   }
+  ],
+  "hash": "70f78c9b58"
+ },
+ "c67": {
+  "nome_it": "XI - La Forza?",
+  "effetto": "Indebolisce tutti i nemici della stanza (anche i boss): sono un po' più lenti, subiscono danno doppio e ti tolgono al massimo mezzo cuore.",
+  "dettagli": [
+   "Dura fino a un minuto o finché non esci dalla stanza. La nebbia viola è solo un effetto visivo."
+  ],
+  "sblocco": "Sconfiggi Ultra Greedier con Tainted Samson.",
+  "sinergie": [],
+  "hash": "bd49eb9fbf"
+ },
+ "c68": {
+  "nome_it": "XII - L'Appeso?",
+  "effetto": "Per 30 secondi diventi come Keeper: tiro triplo, -0,1 velocità e cadenza x0,51. I nemici uccisi lasciano una moneta casuale.",
+  "dettagli": [],
+  "sblocco": "Sconfiggi Ultra Greedier con Tainted Keeper.",
+  "sinergie": [
+   {
+    "con": [
+     "Tarot Cloth"
+    ],
+    "testo": "L'effetto dura il doppio."
+   },
+   {
+    "con": [
+     "Nuh Uh!"
+    ],
+    "testo": "Dal capitolo 4 i nemici lasciano raccoglibili casuali invece delle monete."
+   }
+  ],
+  "hash": "12df96aaae"
+ },
+ "c69": {
+  "nome_it": "XIII - La Morte?",
+  "effetto": "Per ogni nemico già ucciso nella stanza crea un alleato d'osso: di solito un osso orbitante, a volte un Bony, Black Bony, Bone Fly, Revenant o Big Bony amico.",
+  "dettagli": [
+   "I Revenant sono molto più frequenti in Mausoleum, Gehenna, Sheol e Dark Room."
+  ],
+  "sblocco": "Sconfiggi Ultra Greedier con Tainted Forgotten.",
+  "sinergie": [],
+  "hash": "85cea1b351"
+ },
+ "c70": {
+  "nome_it": "XIV - La Temperanza?",
+  "effetto": "Ti costringe a mangiare di fila 5 pillole casuali della partita, che diventano identificate.",
+  "dettagli": [],
+  "sblocco": "Completa la sfida DELETE THIS (n. 45).",
+  "sinergie": [
+   {
+    "con": [
+     "Tarot Cloth"
+    ],
+    "testo": "Mangi 10 pillole."
+   }
+  ],
+  "hash": "6885cbb862"
+ },
+ "c71": {
+  "nome_it": "XV - Il Diavolo?",
+  "effetto": "Attiva l'effetto di The Bible (che può uccidere Mom): per 30 secondi voli e hai un famiglio Seraphim.",
+  "dettagli": [],
+  "sblocco": "Sconfiggi Ultra Greedier con Tainted Azazel.",
+  "sinergie": [],
+  "hash": "d194c49d00"
+ },
+ "c72": {
+  "nome_it": "XVI - La Torre?",
+  "effetto": "Crea 7 gruppi di rocce e altri ostacoli casuali, senza bloccare i passaggi tra le uscite.",
+  "dettagli": [
+   "Ogni roccia ha il 3% di probabilità di essere colorata: puoi trovarne anche più di una."
+  ],
+  "sblocco": "Sconfiggi Ultra Greedier con Tainted Apollyon.",
+  "sinergie": [
+   {
+    "con": [
+     "Tarot Cloth"
+    ],
+    "testo": "Crea 14 gruppi di rocce."
+   }
+  ],
+  "hash": "6184b80c07"
+ },
+ "c73": {
+  "nome_it": "XVII - Le Stelle?",
+  "effetto": "Toglie il tuo oggetto passivo più vecchio (esclusi quelli iniziali) e crea 2 oggetti casuali del pool della stanza. Senza oggetti non fa nulla.",
+  "dettagli": [],
+  "sblocco": "Sconfiggi Ultra Greedier con Tainted Isaac.",
+  "sinergie": [
+   {
+    "con": [
+     "Tarot Cloth"
+    ],
+    "testo": "Toglie 2 oggetti e ne crea 4."
+   }
+  ],
+  "hash": "95dba6ac23"
+ },
+ "c74": {
+  "nome_it": "XVIII - La Luna?",
+  "effetto": "Ti teletrasporta nella Ultra Stanza Segreta; la strada per tornare indietro è fatta di Red Room.",
+  "dettagli": [],
+  "sblocco": "Sconfiggi Ultra Greedier con Tainted Jacob.",
+  "sinergie": [],
+  "hash": "5986aae0be"
+ },
+ "c75": {
+  "nome_it": "XIX - Il Sole?",
+  "effetto": "Per tutto il piano ottieni Spirit of the Night e +1,5 danno, e i contenitori di cuore rosso diventano cuori d'osso; ma arriva una Curse of Darkness che non puoi togliere.",
+  "dettagli": [
+   "Alla fine dell'effetto i cuori tornano normali."
+  ],
+  "sblocco": "Sconfiggi Ultra Greedier con Tainted Jacob.",
+  "sinergie": [],
+  "hash": "f3c4e05a66"
+ },
+ "c76": {
+  "nome_it": "XX - Il Giudizio?",
+  "effetto": "Crea vicino a te una Restock Machine.",
+  "dettagli": [],
+  "sblocco": "Sconfiggi Ultra Greedier con Tainted Lazarus.",
+  "sinergie": [
+   {
+    "con": [
+     "Tarot Cloth"
+    ],
+    "testo": "Crea 2 Restock Machine."
+   }
+  ],
+  "hash": "df601e55cd"
+ },
+ "c77": {
+  "nome_it": "XXI - Il Mondo?",
+  "effetto": "Crea una botola che porta sempre in un Crawl Space.",
+  "dettagli": [],
+  "sblocco": "Sconfiggi Ultra Greedier con Tainted Eden.",
+  "sinergie": [],
+  "hash": "00d572bb59"
+ },
+ "c78": {
+  "nome_it": "Chiave Incrinata",
+  "effetto": "Funziona come un Red Key monouso: crea una nuova stanza accanto a un muro con il contorno rosso di una porta.",
+  "dettagli": [
+   "Di solito è una stanza normale, ma può essere una stanza speciale (Stanza del Diavolo, Stanza dell'Angelo, Negozio, Stanza del Tesoro…)."
+  ],
+  "sblocco": "Apri il baule di Mom nella Home.",
+  "sinergie": [],
+  "hash": "79738be913"
+ },
+ "c79": {
+  "nome_it": "Regina di Cuori",
+  "effetto": "Lascia a terra da 1 a 20 cuori rossi interi.",
+  "dettagli": [],
+  "sblocco": "Sconfiggi Mega Satan con Tainted Magdalene.",
+  "sinergie": [
+   {
+    "con": [
+     "Maggy's Bow"
+    ],
+    "testo": "Con la cura aumentata puoi ottenere fino a 40 cuori."
+   }
+  ],
+  "hash": "367b6b00a4"
+ },
+ "c80": {
+  "nome_it": "Carta Jolly",
+  "effetto": "Copia l'effetto dell'ultima pillola, carta, runa, pietra dell'anima o oggetto attivo che hai usato.",
+  "dettagli": [],
+  "sblocco": "Sconfiggi Mega Satan con Tainted Eden.",
+  "sinergie": [
+   {
+    "con": [
+     "Plan C"
+    ],
+    "testo": "Rinnova il conto alla rovescia di 3 secondi prima della morte, utile coi boss che muoiono lentamente."
+   }
+  ],
+  "hash": "63a063cf63"
+ },
+ "c81": {
+  "nome_it": "Pietra dell'Anima di Isaac",
+  "effetto": "Rimescola tutti gli oggetti della stanza, che poi alternano ogni secondo tra il nuovo e l'originale.",
+  "dettagli": [
+   "Usandone di più, ogni uso aggiunge un oggetto in più al ciclo."
+  ],
+  "sblocco": "Sconfiggi Hush e la Boss Rush con Tainted Isaac.",
+  "sinergie": [],
+  "hash": "cd6048f25b"
+ },
+ "c82": {
+  "nome_it": "Pietra dell'Anima di Magdalene",
+  "effetto": "Per la stanza attuale hai un'aura rossa: ogni nemico ucciso lascia mezzo cuore rosso che sparisce dopo 2 secondi.",
+  "dettagli": [],
+  "sblocco": "Sconfiggi Hush e la Boss Rush con Tainted Magdalene.",
+  "sinergie": [],
+  "hash": "bc0b104fa3"
+ },
+ "c83": {
+  "nome_it": "Pietra dell'Anima di Cain",
+  "effetto": "Apre tutte le porte della stanza e crea una Red Room su ogni muro possibile (quelli con il contorno rosso di una porta).",
+  "dettagli": [
+   "Distrugge anche lo specchio di Downpour / Dross II."
+  ],
+  "sblocco": "Sconfiggi Hush e la Boss Rush con Tainted Cain.",
+  "sinergie": [],
+  "hash": "0fd0fedbd7"
+ },
+ "c84": {
+  "nome_it": "Pietra dell'Anima di Judas",
+  "effetto": "Attiva Dark Arts per 3 secondi: più velocità, invulnerabilità e passi attraverso i nemici; alla fine danneggi tutto ciò che hai attraversato e ottieni danno temporaneo per ogni nemico e proiettile colpito.",
+  "dettagli": [],
+  "sblocco": "Sconfiggi Hush e la Boss Rush con Tainted Judas.",
+  "sinergie": [],
+  "hash": "538eabacaa"
+ },
+ "c85": {
+  "nome_it": "Pietra dell'Anima di ???",
+  "effetto": "Fai 8 scoregge velenose che lasciano una scia marrone, poi lasci di fila 7 Butt Bomb. Stando sulla scia hai +1,5 cadenza e +1 danno.",
+  "dettagli": [
+   "Le scoregge durano 2 secondi e la scia viene rilasciata per 1 secondo."
+  ],
+  "sblocco": "Sconfiggi Hush e la Boss Rush con Tainted ???.",
+  "sinergie": [],
+  "hash": "1a1731860e"
+ },
+ "c86": {
+  "nome_it": "Pietra dell'Anima di Eve",
+  "effetto": "14 famigli Dead Bird arrivano in volo e attaccano i nemici.",
+  "dettagli": [
+   "Durano 10 secondi, ma restano finché c'è un nemico vivo; spariscono se esci dalla stanza."
+  ],
+  "sblocco": "Sconfiggi Hush e la Boss Rush con Tainted Eve.",
+  "sinergie": [],
+  "hash": "3575cd5632"
+ },
+ "c87": {
+  "nome_it": "Pietra dell'Anima di Samson",
+  "effetto": "Per 10 secondi vai su tutte le furie: al posto delle lacrime usi una mascella come clava, con +0,4 velocità, più cadenza e +3 danno.",
+  "dettagli": [
+   "La clava funziona come quella di The Forgotten."
+  ],
+  "sblocco": "Sconfiggi Hush e la Boss Rush con Tainted Samson.",
+  "sinergie": [],
+  "hash": "8ba72196ee"
+ },
+ "c88": {
+  "nome_it": "Pietra dell'Anima di Azazel",
+  "effetto": "Attiva Mega Blast per 7,5 secondi.",
+  "dettagli": [],
+  "sblocco": "Sconfiggi Hush e la Boss Rush con Tainted Azazel.",
+  "sinergie": [],
+  "hash": "8a1d268d06"
+ },
+ "c89": {
+  "nome_it": "Pietra dell'Anima di Lazarus",
+  "effetto": "Muori e rinasci subito nella stessa stanza con mezzo cuore e 1,5 secondi di invincibilità. Si usa da sola quando subisci un colpo mortale: è una vita extra.",
+  "dettagli": [],
+  "sblocco": "Sconfiggi Hush e la Boss Rush con Tainted Lazarus.",
+  "sinergie": [
+   {
+    "con": [
+     "Plan C"
+    ],
+    "testo": "Puoi usare Plan C in sicurezza anche coi boss la cui morte dura più di 3 secondi."
+   }
+  ],
+  "hash": "c85387a298"
+ },
+ "c90": {
+  "nome_it": "Pietra dell'Anima di Eden",
+  "effetto": "Rimescola tutti i raccoglibili, trinket e oggetti della stanza; gli oggetti vengono da pool casuali, come con Chaos.",
+  "dettagli": [
+   "Raccoglibili e trinket vengono rimescolati come con il D20."
+  ],
+  "sblocco": "Sconfiggi Hush e la Boss Rush con Tainted Eden.",
+  "sinergie": [],
+  "hash": "798bbf2615"
+ },
+ "c91": {
+  "nome_it": "Pietra dell'Anima di The Lost",
+  "effetto": "Per la stanza attuale diventi un fantasma con le proprietà di The Lost, come toccando il fuoco bianco di Downpour II / Dross II.",
+  "dettagli": [],
+  "sblocco": "Sconfiggi Hush e la Boss Rush con Tainted Lost.",
+  "sinergie": [],
+  "hash": "07195639d8"
+ },
+ "c92": {
+  "nome_it": "Pietra dell'Anima di Lilith",
+  "effetto": "Ottieni un famiglio permanente dal pool del Baby Shop, anche uno che hai già.",
+  "dettagli": [
+   "I famigli unici si possono ottenere una volta sola."
+  ],
+  "sblocco": "Sconfiggi Hush e la Boss Rush con Tainted Lilith.",
+  "sinergie": [],
+  "hash": "75c7193be0"
+ },
+ "c93": {
+  "nome_it": "Pietra dell'Anima di Keeper",
+  "effetto": "Lascia a terra da 1 a 25 monete casuali.",
+  "dettagli": [
+   "Possono essere di qualsiasi tipo normale (Penny, Nickel, Dime, Lucky Penny, Sticky Nickel, Golden Penny); la fortuna non conta."
+  ],
+  "sblocco": "Sconfiggi Hush e la Boss Rush con Tainted Keeper.",
+  "sinergie": [],
+  "hash": "8b5c87167c"
+ },
+ "c94": {
+  "nome_it": "Pietra dell'Anima di Apollyon",
+  "effetto": "Crea 15 locuste casuali.",
+  "dettagli": [],
+  "sblocco": "Sconfiggi Hush e la Boss Rush con Tainted Apollyon.",
+  "sinergie": [
+   {
+    "con": [
+     "Hive Mind"
+    ],
+    "testo": "Raddoppia il danno delle locuste."
+   }
+  ],
+  "hash": "6913da37a1"
+ },
+ "c95": {
+  "nome_it": "Pietra dell'Anima di The Forgotten",
+  "effetto": "The Forgotten compare come secondo personaggio temporaneo, controllato insieme a te: la sua clava fa molto danno e respinge i proiettili.",
+  "dettagli": [
+   "Se perde tutta la vita muore senza conseguenze; sparisce quando esci dalla stanza."
+  ],
+  "sblocco": "Sconfiggi Hush e la Boss Rush con Tainted Forgotten.",
+  "sinergie": [],
+  "hash": "af2a8db930"
+ },
+ "c96": {
+  "nome_it": "Pietra dell'Anima di Bethany",
+  "effetto": "Crea 6 fuochi fatui blu di Book of Virtues; ognuno ha il 10% di probabilità di essere di un tipo casuale.",
+  "dettagli": [],
+  "sblocco": "Sconfiggi Hush e la Boss Rush con Tainted Bethany.",
+  "sinergie": [
+   {
+    "con": [
+     "BFFS!"
+    ],
+    "testo": "Raddoppia il danno dei fuochi fatui."
+   },
+   {
+    "con": [
+     "Forgotten Lullaby"
+    ],
+    "testo": "Raddoppia la cadenza dei fuochi fatui."
+   },
+   {
+    "con": [
+     "Baby-Bender"
+    ],
+    "testo": "I fuochi fatui sparano a ricerca."
+   }
+  ],
+  "hash": "64419fde46"
+ },
+ "c97": {
+  "nome_it": "Pietra dell'Anima di Jacob and Esau",
+  "effetto": "Esau compare come secondo personaggio temporaneo, controllato insieme a te, con tanti oggetti casuali quanti ne hai tu (dagli stessi pool).",
+  "dettagli": [
+   "Se perde tutta la vita muore senza conseguenze; sparisce quando esci dalla stanza."
+  ],
+  "sblocco": "Sconfiggi Hush e la Boss Rush con Tainted Jacob.",
+  "sinergie": [],
+  "hash": "cdbc0d13e1"
+ }
+}

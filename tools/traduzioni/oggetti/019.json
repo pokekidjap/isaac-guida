@@ -1,0 +1,748 @@
+{
+ "o588": {
+  "nome_it": "Sole",
+  "effetto": "Mostra la Stanza del Boss sulla mappa. Sconfitto quel boss attivi XIX - The Sun, ottieni +3 danno e +1 fortuna per il resto del piano, ricarichi l'oggetto attivo e togli le maledizioni (tranne Curse of the Labyrinth).",
+  "dettagli": [],
+  "sinergie": [],
+  "hash": "76a16a09c7"
+ },
+ "o589": {
+  "nome_it": "Luna",
+  "effetto": "Ogni piano ha una Stanza Segreta e una Super Stanza Segreta in più. Ogni Stanza Segreta scoperta ha un raggio di luce che, passandoci sotto, aumenta la cadenza per il piano e ti dà mezzo cuore d'anima.",
+  "dettagli": [
+   "Quando lo prendi e a ogni inizio piano ti rivela una Stanza Segreta casuale.",
+   "Il primo raggio dà +1 lacrime al secondo, i successivi +0,5; in tutto fino a +2,5 per piano, anche oltre il limite normale di 5.",
+   "Ti illumina un po', attenuando Curse of Darkness e le stanze buie di Mines/Ashpit."
+  ],
+  "sinergie": [
+   {
+    "con": [
+     "X-Ray Vision"
+    ],
+    "testo": "Apre gratis tutte le Stanze Segrete: bonus massimo a ogni piano."
+   },
+   {
+    "con": [
+     "Fragmented Card"
+    ],
+    "testo": "Gli effetti si sommano: tre Stanze Segrete, tutte con il raggio di luce."
+   },
+   {
+    "con": [
+     "XVIII - The Moon"
+    ],
+    "testo": "The Moon ti porta sempre a una Stanza Segreta non ancora esplorata."
+   }
+  ],
+  "hash": "ab58efe03d"
+ },
+ "o590": {
+  "nome_it": "Mercurio",
+  "effetto": "+0,4 velocità. Quasi tutte le porte restano aperte quando entri in una stanza, anche con i nemici, così puoi uscire quando vuoi.",
+  "dettagli": [],
+  "sinergie": [
+   {
+    "con": [
+     "4.5 Volt",
+     "Jumper Cables"
+    ],
+    "testo": "Ottieni cariche infinite uccidendo qualche nemico, uscendo e rientrando."
+   },
+   {
+    "con": [
+     "Camo Undies"
+    ],
+    "testo": "Grazie alla mimetizzazione attraversi le stanze più in fretta."
+   },
+   {
+    "con": [
+     "Charm of the Vampire",
+     "Leech"
+    ],
+    "testo": "Puoi curarti senza limiti."
+   },
+   {
+    "con": [
+     "Gimpy",
+     "Sharp Straw"
+    ],
+    "testo": "Puoi generare cuori senza limiti."
+   },
+   {
+    "con": [
+     "Head of the Keeper"
+    ],
+    "testo": "Con pazienza raccogli monete all'infinito."
+   }
+  ],
+  "hash": "fc2d3d2b53"
+ },
+ "o591": {
+  "nome_it": "Venere",
+  "effetto": "Ottieni un contenitore di cuore e recuperi 1 cuore rosso in più. I nemici vicini a te vengono ammaliati; l'effetto passa presto quando si allontanano.",
+  "dettagli": [],
+  "sinergie": [],
+  "hash": "8ac1295e88"
+ },
+ "o592": {
+  "nome_it": "Terra",
+  "effetto": "+1 danno. Le lacrime diventano sassi con più contraccolpo che possono distruggere gli ostacoli (anche muri delle Stanze Segrete, entrate di Mines/Ashpit e Bedroom, porte chiuse).",
+  "dettagli": [
+   "Il danno di ogni sasso varia a caso da ×0,5 a ×2 il tuo danno.",
+   "Puoi spingere le rocce nei buchi per coprirli, come con le bombe."
+  ],
+  "sinergie": [
+   {
+    "con": [
+     "Broken Padlock"
+    ],
+    "testo": "Puoi aprire le porte chiuse a chiave sparandoci."
+   },
+   {
+    "con": [
+     "Finger!"
+    ],
+    "testo": "Il dito distrugge le rocce."
+   },
+   {
+    "con": [
+     "The Ludovico Technique"
+    ],
+    "testo": "Il sasso controllabile distrugge le rocce."
+   },
+   {
+    "con": [
+     "Mom's Knife"
+    ],
+    "testo": "Il coltello a volte distrugge le rocce."
+   }
+  ],
+  "hash": "13d6c58447"
+ },
+ "o593": {
+  "nome_it": "Marte",
+  "effetto": "Premendo due volte una direzione fai uno scatto rapido: durante lo scatto sei invulnerabile e fai danno ai nemici.",
+  "dettagli": [
+   "Lo scatto fa 4 volte il tuo danno + 8.",
+   "Puoi angolarlo tenendo premuto un altro tasto.",
+   "Si ricarica in circa 3 secondi.",
+   "Non ti protegge dal danno che ti fai da solo (Blood Donation Machine, Devil Beggar ecc.)."
+  ],
+  "sinergie": [
+   {
+    "con": [
+     "Camo Undies"
+    ],
+    "testo": "Puoi fare danno senza rompere la confusione dei nemici."
+   },
+   {
+    "con": [
+     "Kamikaze!"
+    ],
+    "testo": "Durante lo scatto usi Kamikaze! senza subire danno."
+   },
+   {
+    "con": [
+     "A Pony",
+     "White Pony"
+    ],
+    "testo": "La ricarica scende a circa 1,5 secondi."
+   }
+  ],
+  "hash": "6d58ea0d64"
+ },
+ "o594": {
+  "nome_it": "Giove",
+  "effetto": "Ottieni due contenitori di cuore pieni, -0,3 velocità. Stando fermo ti carichi; muovendoti lasci nuvole di gas velenoso dietro di te.",
+  "dettagli": [
+   "Da fermo guadagni +0,25 velocità al secondo, fino a +0,5; muovendoti la perdi alla stessa velocità mentre lasci le nuvole.",
+   "Le nuvole fanno 0,5 volte il tuo danno per colpo (1,5 volte al secondo) e durano circa 2,5 secondi.",
+   "Sei immune al veleno dei nemici (Gasbag, funghi ecc.)."
+  ],
+  "sinergie": [
+   {
+    "con": [
+     "Camo Undies"
+    ],
+    "testo": "Le nuvole non rompono la mimetizzazione."
+   },
+   {
+    "con": [
+     "Dark Arts"
+    ],
+    "testo": "Funziona anche durante Dark Arts, per fare più danno mentre sei invulnerabile."
+   },
+   {
+    "con": [
+     "Gigante Bean"
+    ],
+    "testo": "Nuvole molto più grandi."
+   },
+   {
+    "con": [
+     "Tainted Forgotten"
+    ],
+    "testo": "Dà solo +0,20 velocità e 2 cuori d'anima, senza altri effetti."
+   }
+  ],
+  "hash": "74d6e215a8"
+ },
+ "o595": {
+  "nome_it": "Saturno",
+  "effetto": "Entrando in una stanza ottieni 7 lacrime che ti orbitano intorno per 13 secondi, poi cadono. I proiettili nemici possono restare catturati nell'orbita e diventare tuoi.",
+  "dettagli": [
+   "Le lacrime orbitanti copiano le tue, sono spettrali e fanno 1,5 volte il tuo danno + 5.",
+   "Si rinnovano anche rientrando in stanze già visitate.",
+   "I proiettili catturati fanno danno in base alla loro grandezza (3,5 quelli normali) e spariscono dopo poco o uscendo dalla stanza."
+  ],
+  "sinergie": [
+   {
+    "con": [
+     "A Lump of Coal"
+    ],
+    "testo": "Le lacrime crescono in dimensione e danno mentre orbitano."
+   },
+   {
+    "con": [
+     "Angelic Prism"
+    ],
+    "testo": "Prisma e lacrime condividono l'orbita: si dividono facilmente."
+   },
+   {
+    "con": [
+     "Cricket's Body"
+    ],
+    "testo": "Anche le lacrime divise ti orbitano intorno."
+   },
+   {
+    "con": [
+     "Dr. Fetus"
+    ],
+    "testo": "Le lacrime orbitanti diventano bombe che esplodono a contatto o dopo 13 secondi."
+   },
+   {
+    "con": [
+     "Godhead"
+    ],
+    "testo": "Le lacrime orbitanti hanno l'alone di Godhead, ma senza ricerca."
+   }
+  ],
+  "hash": "76653ac5c8"
+ },
+ "o596": {
+  "nome_it": "Urano",
+  "effetto": "Le lacrime diventano ghiaccioli: i nemici che uccidi si congelano in statue di ghiaccio (non i boss e i mini-boss).",
+  "dettagli": [
+   "Puoi calciare le statue: scivolano lasciando una scia che fa danno e, urtando qualcosa, si rompono in 10 ghiaccioli che rallentano i nemici per 4 secondi o li congelano se li uccidono.",
+   "I nemici congelati non attivano effetti alla morte (dividersi, sparare, esplodere…).",
+   "Le lacrime possono anche pietrificare i nemici."
+  ],
+  "sinergie": [
+   {
+    "con": [
+     "Athame",
+     "Maw Of The Void",
+     "Montezuma's Revenge",
+     "Revelation"
+    ],
+    "testo": "Il raggio congela i nemici che uccide."
+   },
+   {
+    "con": [
+     "Bob's Rotten Head"
+    ],
+    "testo": "I nemici uccisi dalla testa si congelano."
+   },
+   {
+    "con": [
+     "Brimstone",
+     "Jacob's Ladder",
+     "Tech.5",
+     "Technology",
+     "Technology 2",
+     "Tech X"
+    ],
+    "testo": "Il laser diventa bianco ghiaccio e congela i nemici che uccide."
+   },
+   {
+    "con": [
+     "Dr. Fetus",
+     "Epic Fetus"
+    ],
+    "testo": "Le bombe congelano i nemici che uccidono."
+   },
+   {
+    "con": [
+     "Suplex!"
+    ],
+    "testo": "Ti dà un altro modo per rompere le statue."
+   }
+  ],
+  "hash": "9b720d83d8"
+ },
+ "o597": {
+  "nome_it": "Nettuno",
+  "effetto": "Quando non spari, la bocca si riempie di lacrime fino a un massimo; tenendo premuto lo sparo le rilasci tutte rapidamente.",
+  "dettagli": [
+   "Più la barra è piena, più spari veloce e più in fretta si svuota.",
+   "Tempo di carica e numero massimo di lacrime dipendono dalla tua cadenza."
+  ],
+  "sinergie": [
+   {
+    "con": [
+     "Camo Undies"
+    ],
+    "testo": "La carica non rompe la mimetizzazione e la raffica iniziale è potenziata."
+   },
+   {
+    "con": [
+     "Chocolate Milk"
+    ],
+    "testo": "La carica di Neptunus sostituisce quella di Chocolate Milk: il danno dipende da quanto è carico Neptunus."
+   },
+   {
+    "con": [
+     "Kidney Stone"
+    ],
+    "testo": "Le raffiche si sommano, sparando moltissime lacrime."
+   }
+  ],
+  "hash": "f73136a8e2"
+ },
+ "o598": {
+  "nome_it": "Plutone",
+  "effetto": "+0,7 cadenza. Diventi molto piccolo: passi tra gli oggetti e alcuni proiettili nemici ti passano sopra.",
+  "dettagli": [],
+  "sinergie": [],
+  "hash": "597bdef831"
+ },
+ "o599": {
+  "nome_it": "Testa Voodoo",
+  "effetto": "Ogni piano ha una Stanza Maledetta in più, se possibile. Le Stanze Maledette hanno disposizioni e premi migliori e contengono sempre una moneta.",
+  "dettagli": [
+   "Non funziona nell'Ascent."
+  ],
+  "sinergie": [
+   {
+    "con": [
+     "Cursed Penny"
+    ],
+    "testo": "Puoi usare la moneta per teletrasportarti fuori dalla Stanza Maledetta senza subire il danno della porta."
+   }
+  ],
+  "hash": "d9e061f941"
+ },
+ "o600": {
+  "nome_it": "Collirio",
+  "effetto": "L'occhio sinistro spara il 40% più velocemente, quindi i due occhi sparano a ritmi diversi.",
+  "dettagli": [
+   "Il primo colpo dopo una pausa è sempre doppio."
+  ],
+  "sinergie": [
+   {
+    "con": [
+     "Blood Clot",
+     "Chemical Peel",
+     "The Peeper"
+    ],
+    "testo": "Il loro bonus va all'occhio sinistro, quindi rendono di più."
+   }
+  ],
+  "hash": "6056fe9759"
+ },
+ "o601": {
+  "nome_it": "Atto di Dolore",
+  "effetto": "+0,7 cadenza e un cuore eterno. Le Stanze dell'Angelo possono comparire anche dopo un patto col diavolo, e subire danno ai cuori rossi riduce meno la probabilità dei patti.",
+  "dettagli": [
+   "Danno durante il piano: perdi il 24% di probabilità invece del 64%.",
+   "Danno contro il boss: perdi il 44% invece del 99%."
+  ],
+  "sinergie": [
+   {
+    "con": [
+     "Goat Head"
+    ],
+    "testo": "La probabilità resta divisa tra Stanza dell'Angelo e del Diavolo invece di garantire la Stanza del Diavolo."
+   }
+  ],
+  "hash": "f6345d641b"
+ },
+ "o602": {
+  "nome_it": "Tessera Socio",
+  "effetto": "In ogni Negozio compare una botola verso un negozio sotterraneo che vende 2-5 articoli a prezzi più alti.",
+  "dettagli": [
+   "Può vendere: un trinket a 15 monete; un oggetto a 15-30 monete (da Stanza Segreta, Negozio, Stanza del Diavolo/Angelo o Stanza del Boss); una carta, runa o pietra dell'anima a 6-8 monete; un cuore nero o d'osso a 8 monete."
+  ],
+  "sblocco": "Spendi almeno 40 monete in un solo Negozio.",
+  "sinergie": [],
+  "hash": "08c911977d"
+ },
+ "o603": {
+  "nome_it": "Pacco Batterie",
+  "effetto": "Ricarica del tutto l'oggetto attivo e lascia a terra 2-4 batterie casuali.",
+  "dettagli": [],
+  "sinergie": [],
+  "hash": "d8e3ce42eb"
+ },
+ "o604": {
+  "nome_it": "Il Braccialetto della Mamma",
+  "effetto": "Usandolo sollevi l'ostacolo davanti a te (rocce, TNT, cacche, Dip amici, bombe…) e lo lanci: fa 40 danni e si rompe, lasciando ciò che conteneva.",
+  "dettagli": [
+   "Puoi portare gli ostacoli da una stanza all'altra.",
+   "Su un Host o Mobile Host gli togli il guscio e lo trasformi in Red Host o Flesh Mobile Host; poi puoi lanciare il guscio.",
+   "Puoi lanciare le tue bombe o le bombe troll.",
+   "Conta per la trasformazione Yes Mother?."
+  ],
+  "sinergie": [
+   {
+    "con": [
+     "Best Friend"
+    ],
+    "testo": "Puoi sollevare e lanciare l'esca esplosiva."
+   },
+   {
+    "con": [
+     "Cube Baby"
+    ],
+    "testo": "Puoi sollevarlo e lanciarlo."
+   },
+   {
+    "con": [
+     "Dirty Mind",
+     "Dingle Berry"
+    ],
+    "testo": "Puoi lanciare i Dip amici contro i nemici."
+   }
+  ],
+  "hash": "b32c411ed8"
+ },
+ "o605": {
+  "nome_it": "Lo Scavino",
+  "effetto": "Usandolo evochi The Peeper per la stanza attuale: lascia una scia rossa, blocca i proiettili e le lacrime dell'occhio destro fanno il 35% di danno in più.",
+  "dettagli": [
+   "The Peeper fa 12 danni a contatto per colpo (36 al secondo); la scia fa 2 danni per colpo (20 al secondo)."
+  ],
+  "sinergie": [
+   {
+    "con": [
+     "Car Battery"
+    ],
+    "testo": "Evoca 2 Peeper in direzioni diverse."
+   }
+  ],
+  "hash": "20687068d5"
+ },
+ "o606": {
+  "nome_it": "Squarcio Oculare",
+  "effetto": "Hai una probabilità di sparare lacrime che, dove cadono, aprono uno squarcio: per 2 secondi attira nemici, raccoglibili e proiettili e danneggia i nemici vicini.",
+  "dettagli": [
+   "Ogni secondo fa in tutto 3 volte il danno della lacrima; i proiettili nemici risucchiati danneggiano gli altri nemici.",
+   "Più danno hai, più lo squarcio è grande."
+  ],
+  "sinergie": [
+   {
+    "con": [
+     "Brimstone"
+    ],
+    "testo": "Possono aprirsi squarci dove il raggio colpisce rocce, muri o nemici."
+   },
+   {
+    "con": [
+     "The Parasite",
+     "Compound Fracture"
+    ],
+    "testo": "Si aprono anche molti squarci più piccoli."
+   },
+   {
+    "con": [
+     "The Ludovico Technique"
+    ],
+    "testo": "Ogni colpo può aprire uno squarcio un po' più grande."
+   },
+   {
+    "con": [
+     "Tech X",
+     "Technology",
+     "Technology 2"
+    ],
+    "testo": "Possono aprirsi squarci dove il laser colpisce rocce, muri o nemici."
+   },
+   {
+    "con": [
+     "Trisagion"
+    ],
+    "testo": "Può aprire una fila di squarci lungo il percorso."
+   }
+  ],
+  "hash": "c6c7c28f9e"
+ },
+ "o607": {
+  "nome_it": "Bimbo Bollito",
+  "effetto": "Ottieni un famiglio che, nelle stanze con nemici, spara a intervalli casuali raffiche caotiche di lacrime in tutte le direzioni; più è vicino a un nemico, più spara veloce.",
+  "dettagli": [
+   "Ogni lacrima fa 3,5 o 5,3 danni.",
+   "Conta per la trasformazione Conjoined."
+  ],
+  "sinergie": [],
+  "hash": "d3171c5f16"
+ },
+ "o608": {
+  "nome_it": "Bimbo Congelatore",
+  "effetto": "Ottieni un famiglio che spara ghiaccioli da 3,5 danni ogni 0,75 secondi: possono pietrificare i nemici e congelano quelli che uccidono.",
+  "dettagli": [
+   "I nemici congelati bloccano i proiettili e scivolano via se li tocchi.",
+   "Conta per la trasformazione Conjoined."
+  ],
+  "sinergie": [
+   {
+    "con": [
+     "Mongo Baby"
+    ],
+    "testo": "Copia le lacrime di Freezer Baby."
+   }
+  ],
+  "hash": "e10309b482"
+ },
+ "o609": {
+  "nome_it": "D6 Eterno",
+  "effetto": "Usandolo cambi ogni oggetto su piedistallo della stanza con altri dal pool della stanza; ognuno ha il 25% di probabilità di sparire invece.",
+  "dettagli": [],
+  "sblocco": "Sconfiggi Mother con ???.",
+  "sinergie": [],
+  "hash": "e302a96200"
+ },
+ "o610": {
+  "nome_it": "Gabbia per Uccelli",
+  "effetto": "Ottieni un grosso uccello che sta sulla tua testa. La prima volta che subisci danno in una stanza salta sul nemico più vicino, gli fa danno e crea un'onda di roccia; poi per il resto della stanza insegue i nemici come Dead Bird.",
+  "dettagli": [
+   "Atterrando fa 45 danni, l'onda di roccia 10, poi 3 danni a contatto per colpo mentre insegue."
+  ],
+  "sblocco": "Sconfiggi Mother con Eve.",
+  "sinergie": [
+   {
+    "con": [
+     "BFFS!"
+    ],
+    "testo": "Crea 4 onde di roccia a X e raddoppia il danno a contatto (non quello del salto e delle onde)."
+   },
+   {
+    "con": [
+     "Spin to Win"
+    ],
+    "testo": "Aumenta il danno dell'uccello mentre giri."
+   }
+  ],
+  "hash": "21741c40e9"
+ },
+ "o611": {
+  "nome_it": "Laringe",
+  "effetto": "Usandolo urli, danneggiando e respingendo i nemici vicini. Puoi usarlo anche non del tutto carico: più cariche ha, più l'urlo è forte e ampio.",
+  "dettagli": [
+   "L'urlo fa 20 danni + 28 per carica, distrugge proiettili, ostacoli, Shopkeeper, Beggar e macchine, e apre le porte bombardabili.",
+   "Seguono onde extra (metà delle cariche, arrotondata per eccesso) da 2,5 danni + 3,5 per carica.",
+   "Guadagna 1 carica ogni volta che subisci danno, oltre che nel modo normale."
+  ],
+  "sblocco": "Sconfiggi The Beast con Tainted Samson.",
+  "sinergie": [
+   {
+    "con": [
+     "Habit"
+    ],
+    "testo": "Le due cariche da danno si sommano: 2 cariche per colpo."
+   }
+  ],
+  "hash": "dbb15017e3"
+ },
+ "o612": {
+  "nome_it": "Anima Perduta",
+  "effetto": "Ottieni un fantasmino che ti segue da vicino: muore in un colpo e ricompare al piano successivo. Se arriva vivo al piano successivo ti premia con 3 cuori d'anima, 2 cuori eterni o un oggetto della Stanza del Tesoro o della Stanza dell'Angelo.",
+  "dettagli": [],
+  "sblocco": "Sconfiggi Mother con The Lost.",
+  "sinergie": [
+   {
+    "con": [
+     "BFFS!"
+    ],
+    "testo": "Ottiene uno scudo una volta per stanza, come Holy Mantle."
+   },
+   {
+    "con": [
+     "Forget Me Now",
+     "R Key"
+    ],
+    "testo": "Ricominciando piano o partita con Lost Soul vivo ottieni il premio."
+   }
+  ],
+  "hash": "1d9b8b252f"
+ },
+ "o614": {
+  "nome_it": "Bombe di Sangue",
+  "effetto": "Ottieni un contenitore di cuore pieno e recuperi 4 cuori rossi. Le bombe lasciano una pozza rossa che fa danno. Se non hai bombe puoi piazzarne una al costo di mezzo cuore.",
+  "dettagli": [
+   "La pozza fa 2 danni per colpo (20 al secondo) e dura 15 secondi.",
+   "Il mezzo cuore viene tolto prima dai cuori rossi."
+  ],
+  "sinergie": [],
+  "hash": "d0475f5780"
+ },
+ "o615": {
+  "nome_it": "Piccolo Dumpy",
+  "effetto": "Ottieni un Dumpy che ti segue: quando stai per subire danno scorreggia, respingendo nemici e proiettili vicini, poi si addormenta finché non lo raggiungi.",
+  "dettagli": [
+   "I nemici respinti contro muri o ostacoli subiscono danno.",
+   "Fa danno a contatto in base alla sua velocità (8,33 subito dopo la scorreggia).",
+   "Si risveglia anche entrando in una nuova stanza."
+  ],
+  "sinergie": [
+   {
+    "con": [
+     "BFFS!"
+    ],
+    "testo": "Il danno a contatto aumenta di molto."
+   },
+   {
+    "con": [
+     "Gigante Bean"
+    ],
+    "testo": "La scorreggia è molto più grande e fa 10 danni."
+   },
+   {
+    "con": [
+     "Box of Friends",
+     "The Twins"
+    ],
+    "testo": "Copiano Lil Dumpy, dandoti più protezioni."
+   },
+   {
+    "con": [
+     "Ventricle Razor"
+    ],
+    "testo": "Lil Dumpy vola da te velocemente invece di teletrasportarsi, facendo danno a tutto ciò che incontra."
+   }
+  ],
+  "hash": "3882a2c725"
+ },
+ "o616": {
+  "nome_it": "Occhio d'Uccello",
+  "effetto": "Hai una probabilità di sparare, insieme alle lacrime, fiamme che bloccano i proiettili nemici e fanno danno ai nemici che le toccano (come Red Candle).",
+  "dettagli": [
+   "Ogni fiamma blocca fino a 4 proiettili o fa 4 colpi di danno, e dura fino a 10 secondi.",
+   "Fa 4 volte il tuo danno da intatta, 3 volte dopo un colpo, 2 volte dopo.",
+   "Anche gli effetti di scorreggia creano una fiamma (The Poop, No. 2 ecc.)."
+  ],
+  "sinergie": [
+   {
+    "con": [
+     "Butter Bean",
+     "Wait What?",
+     "The Black Bean",
+     "Mega Bean"
+    ],
+    "testo": "Creano una fiamma quando si attivano."
+   },
+   {
+    "con": [
+     "Contagion"
+    ],
+    "testo": "Crea una fiamma dietro di te per ogni nemico che libera gas morendo."
+   },
+   {
+    "con": [
+     "Lil Dumpy"
+    ],
+    "testo": "Ogni volta che Lil Dumpy scorreggia, emetti anche tu una fiamma."
+   },
+   {
+    "con": [
+     "Monstro's Lung"
+    ],
+    "testo": "Con la raffica spari più fiamme."
+   },
+   {
+    "con": [
+     "Pupula Duplex"
+    ],
+    "testo": "Le fiamme diventano molto più grandi."
+   }
+  ],
+  "hash": "54b2004141"
+ },
+ "o617": {
+  "nome_it": "Calamita",
+  "effetto": "Hai una probabilità di sparare lacrime che magnetizzano i nemici colpiti: attirano nemici, raccoglibili (anche bombe accese) e tutti i proiettili, come le lacrime di Strange Attractor.",
+  "dettagli": [],
+  "sinergie": [
+   {
+    "con": [
+     "Pop!"
+    ],
+    "testo": "Magnetizzando un nemico, tutti i bulbi oculari volano verso di lui."
+   },
+   {
+    "con": [
+     "Rotten Tomato"
+    ],
+    "testo": "I nemici con entrambi gli effetti vengono subito circondati e uccisi dagli altri."
+   },
+   {
+    "con": [
+     "Tech X"
+    ],
+    "testo": "Gli anelli diventano grigi e applicano comunque l'effetto magnetico."
+   }
+  ],
+  "hash": "832fd4c1bc"
+ },
+ "o618": {
+  "nome_it": "Pomodoro Marcio",
+  "effetto": "Hai una probabilità di sparare lacrime rosse che trasformano i nemici in esche: rallentano e vengono attaccati dagli altri nemici finché muoiono o l'effetto passa.",
+  "dettagli": [],
+  "sinergie": [
+   {
+    "con": [
+     "Brimstone"
+    ],
+    "testo": "Anche il raggio può trasformare i nemici in esche."
+   },
+   {
+    "con": [
+     "Dr. Fetus"
+    ],
+    "testo": "Anche le bombe possono trasformare i nemici in esche."
+   },
+   {
+    "con": [
+     "Jacob's Ladder"
+    ],
+    "testo": "Anche gli archi elettrici possono trasformare i nemici in esche."
+   }
+  ],
+  "hash": "ed0f1f34fa"
+ },
+ "o619": {
+  "nome_it": "Diritto di Nascita",
+  "effetto": "Ottieni un'abilità diversa per ogni personaggio, che di solito potenzia i suoi punti forti o riduce i suoi difetti.",
+  "dettagli": [],
+  "sblocco": "Sconfiggi ??? con Jacob and Esau.",
+  "sinergie": [],
+  "hash": "7030ca776a"
+ },
+ "o621": {
+  "nome_it": "Stufato Rosso",
+  "effetto": "Quando lo prendi recuperi tutta la vita e ottieni +21,6 danno temporaneo, che scende a zero in tre minuti.",
+  "dettagli": [
+   "Il bonus cala sempre più in fretta col passare del tempo.",
+   "Finché è attivo ottieni un piccolo bonus di danno per ogni nemico ucciso, come Lusty Blood."
+  ],
+  "sblocco": "Sconfiggi Satan con Jacob and Esau.",
+  "sinergie": [
+   {
+    "con": [
+     "Rock Bottom"
+    ],
+    "testo": "Il bonus diventa permanente e può crescere ancora uccidendo nemici in fretta."
+   }
+  ],
+  "hash": "46a6773a37"
+ }
+}

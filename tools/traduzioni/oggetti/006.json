@@ -1,0 +1,502 @@
+{
+ "o160": {
+  "nome_it": "Squarcia il Cielo",
+  "effetto": "Attivo: fa scendere 5 fasci di luce in punti casuali della stanza, che fanno molto danno ai nemici che li toccano.",
+  "dettagli": [
+   "Ogni fascio dura 0,8 secondi e colpisce un'area a croce di 3×3 caselle.",
+   "Ogni fascio può colpire lo stesso nemico fino a 8 volte, con il tuo danno più 20 danni fissi a colpo.",
+   "I fasci hanno un'alta probabilità di cadere proprio sui nemici."
+  ],
+  "sinergie": [],
+  "hash": "ed8943a490"
+ },
+ "o161": {
+  "nome_it": "Ankh",
+  "effetto": "Quando muori rinasci come ??? nella stanza precedente, con 3 cuori d'anima.",
+  "dettagli": [],
+  "sinergie": [],
+  "hash": "633fe8d694"
+ },
+ "o162": {
+  "nome_it": "Croce Celtica",
+  "effetto": "Quando subisci danno, probabilità di attivare l'effetto di Book of Shadows: uno scudo che annulla ogni danno per 7 secondi.",
+  "dettagli": [],
+  "sblocco": "Sconfiggi ??? con Magdalene.",
+  "sinergie": [
+   {
+    "con": [
+     "The Polaroid",
+     "Virgo"
+    ],
+    "testo": "Possono attivarsi insieme, fino a 22 secondi di scudo."
+   }
+  ],
+  "hash": "9e9bc7fba6"
+ },
+ "o163": {
+  "nome_it": "Bimbo Fantasma",
+  "effetto": "Ti segue un famiglio che spara lacrime spettrali da 3,5 danni, 1,36 volte al secondo.",
+  "dettagli": [
+   "Conta per la trasformazione Conjoined."
+  ],
+  "sinergie": [
+   {
+    "con": [
+     "Mongo Baby"
+    ],
+    "testo": "Mongo Baby copia le lacrime di Ghost Baby."
+   }
+  ],
+  "hash": "3dec3bfbf6"
+ },
+ "o164": {
+  "nome_it": "La Candela",
+  "effetto": "Attivo: alzi la candela e, premendo un tasto di tiro, lanci una fiamma blu che danneggia tutto ciò che incontra e si spegne dopo circa 2 secondi.",
+  "dettagli": [
+   "Il danno scende col tempo: da 23 per tick a 11,5 per tick; al massimo una fiamma fa circa 160 danni, colpendo circa 6 volte al secondo.",
+   "La fiamma distrugge i proiettili nemici che tocca."
+  ],
+  "sblocco": "Dona 900 monete alla Donation Machine.",
+  "sinergie": [],
+  "hash": "274c46c2c8"
+ },
+ "o165": {
+  "nome_it": "Gatto a Nove Code",
+  "effetto": "+1 danno e +0,23 velocità del tiro.",
+  "dettagli": [],
+  "sinergie": [],
+  "hash": "f45f88e326"
+ },
+ "o166": {
+  "nome_it": "D20",
+  "effetto": "Attivo: rimescola tutti i raccoglibili, i forzieri e i trinket della stanza.",
+  "dettagli": [],
+  "sblocco": "Sconfiggi ??? con Isaac.",
+  "sinergie": [],
+  "hash": "146ad0c0a5"
+ },
+ "o167": {
+  "nome_it": "Bimbo Arlecchino",
+  "effetto": "Ti segue un famiglio che spara due lacrime a V da 4 danni ciascuna, 1,36 volte al secondo.",
+  "dettagli": [
+   "Conta per la trasformazione Conjoined."
+  ],
+  "sinergie": [
+   {
+    "con": [
+     "Mongo Baby"
+    ],
+    "testo": "Mongo Baby copia il doppio colpo a V."
+   }
+  ],
+  "hash": "acccee5888"
+ },
+ "o168": {
+  "nome_it": "Feto Epico",
+  "effetto": "Al posto delle lacrime controlli un mirino: dopo 1,5 secondi un missile cade dall'alto sul punto mirato e fa 20 volte il tuo danno.",
+  "dettagli": [
+   "La tua cadenza decide quanto presto puoi lanciare un nuovo missile dopo che il precedente è caduto."
+  ],
+  "sblocco": "Completa la sfida The Family Man (n. 19).",
+  "sinergie": [
+   {
+    "con": [
+     "Brimstone"
+    ],
+    "testo": "Ogni esplosione spara dieci raggi di sangue in tutte le direzioni."
+   },
+   {
+    "con": [
+     "Mom's Knife"
+    ],
+    "testo": "Ogni esplosione lancia un anello di dieci coltelli."
+   },
+   {
+    "con": [
+     "Host Hat",
+     "Pyromaniac"
+    ],
+    "testo": "Diventi immune ai tuoi missili."
+   },
+   {
+    "con": [
+     "Monstro's Lung"
+    ],
+    "testo": "2-4 mirini in più girano intorno a quello principale e su ciascuno cade un missile."
+   },
+   {
+    "con": [
+     "20/20",
+     "The Inner Eye",
+     "Mutant Spider"
+    ],
+    "testo": "Spari una raffica di missili pari al numero di lacrime."
+   }
+  ],
+  "hash": "80ee860f51"
+ },
+ "o169": {
+  "nome_it": "Polifemo",
+  "effetto": "Lacrime enormi con danno molto più alto (danno + 4) × 2, ma cadenza molto più bassa (lacrime al secondo ×0,42).",
+  "dettagli": [
+   "Se una lacrima uccide un nemico e le resta del danno, prosegue con il danno rimasto."
+  ],
+  "sinergie": [
+   {
+    "con": [
+     "The Inner Eye",
+     "Mutant Spider",
+     "C Section"
+    ],
+    "testo": "La cadenza non scende ancora, ma il bonus diventa un +5 danno fisso."
+   },
+   {
+    "con": [
+     "Rock Bottom"
+    ],
+    "testo": "Tieni la cadenza che avevi prima, insieme al grande aumento di danno."
+   },
+   {
+    "con": [
+     "20/20"
+    ],
+    "testo": "Il danno scende e la cadenza sale."
+   },
+   {
+    "con": [
+     "The Forgotten"
+    ],
+    "testo": "La clava diventa enorme: danno altissimo ma colpi molto lenti."
+   }
+  ],
+  "hash": "10483b76e6"
+ },
+ "o170": {
+  "nome_it": "Papà Gambalunga",
+  "effetto": "L'ombra di Daddy Long Legs ti segue e circa ogni 4 secondi pesta un nemico: 20 danni per tick, fino a 40 per pestone.",
+  "dettagli": [
+   "Colpisce prima i nemici con più salute; se sono tutti dello stesso tipo, il più vicino.",
+   "Conta per la trasformazione Spider Baby."
+  ],
+  "sinergie": [
+   {
+    "con": [
+     "BFFS!",
+     "Hive Mind"
+    ],
+    "testo": "Il piede diventa più grande e fa il doppio dei danni (i due effetti non si sommano)."
+   },
+   {
+    "con": [
+     "Box of Friends"
+    ],
+    "testo": "Aggiunge un altro piede per il resto della stanza."
+   },
+   {
+    "con": [
+     "Gnawed Leaf"
+    ],
+    "testo": "Resti invulnerabile mentre Daddy Longlegs ripulisce la stanza."
+   }
+  ],
+  "hash": "0d8cf054bf"
+ },
+ "o171": {
+  "nome_it": "Sedere di Ragno",
+  "effetto": "Attivo: 10 danni a tutti i nemici della stanza, che vengono rallentati per 4 secondi. I nemici uccisi così lasciano 1-3 ragni blu.",
+  "dettagli": [
+   "Conta per la trasformazione Spider Baby."
+  ],
+  "sinergie": [],
+  "hash": "33aa8a3d93"
+ },
+ "o172": {
+  "nome_it": "Pugnale Sacrificale",
+  "effetto": "Un pugnale ti orbita intorno, blocca i proiettili e fa molti danni al contatto: 15 danni ogni 2/15 di secondo (112,5 al secondo).",
+  "dettagli": [],
+  "sblocco": "Sconfiggi ??? con Eve.",
+  "sinergie": [],
+  "hash": "daf0e192ee"
+ },
+ "o173": {
+  "nome_it": "Mitra",
+  "effetto": "I cuori rossi generici che compaiono hanno il 33% di probabilità di diventare un cuore d'anima, nero o d'osso.",
+  "dettagli": [
+   "Conta per la trasformazione Seraphim."
+  ],
+  "sinergie": [
+   {
+    "con": [
+     "???",
+     "Tainted ???",
+     "Black Judas",
+     "Tainted Judas",
+     "Tainted Forgotten"
+    ],
+    "testo": "Meno cuori rossi inutili, che questi personaggi non possono raccogliere."
+   },
+   {
+    "con": [
+     "Eve",
+     "Whore of Babylon"
+    ],
+    "testo": "Meno cuori rossi inutili mentre cerchi di restare con poca salute rossa."
+   }
+  ],
+  "hash": "be6be61f03"
+ },
+ "o174": {
+  "nome_it": "Bimbo Arcobaleno",
+  "effetto": "Ti segue un famiglio che spara 1,36 volte al secondo lacrime con effetti casuali.",
+  "dettagli": [
+   "Tipi di colpo: lacrima di sangue corta (3 danni), lacrima rossa (6), doppio colpo a V (3,5 ciascuno), lacrima viola ammaliante (3,5).",
+   "Conta per la trasformazione Conjoined."
+  ],
+  "sinergie": [
+   {
+    "con": [
+     "Mongo Baby"
+    ],
+    "testo": "Mongo Baby copia le lacrime casuali."
+   }
+  ],
+  "hash": "0adb3643d4"
+ },
+ "o175": {
+  "nome_it": "La Chiave di Papà",
+  "effetto": "Attivo: apre quasi sempre tutte le porte della stanza, comprese quelle che richiedono una chiave, gli ingressi delle Stanze Segrete e la porta di Mega Satan.",
+  "dettagli": [],
+  "sblocco": "Raccogli entrambi i Key Pieces dagli Angeli nella stessa partita.",
+  "sinergie": [],
+  "hash": "5332c85912"
+ },
+ "o176": {
+  "nome_it": "Cellule Staminali",
+  "effetto": "+1 contenitore di cuore rosso pieno e +0,16 velocità del tiro. Cura anche un cuore in più.",
+  "dettagli": [],
+  "sinergie": [],
+  "hash": "0c7352c7e3"
+ },
+ "o177": {
+  "nome_it": "Slot Portatile",
+  "effetto": "Attivo: spendi 1 moneta e hai una probabilità di ottenere un raccoglibile casuale, come con una slot machine.",
+  "dettagli": [
+   "Quando non vinci nulla, Isaac fa la stessa reazione di una pillola negativa."
+  ],
+  "sinergie": [
+   {
+    "con": [
+     "IV Bag"
+    ],
+    "testo": "Alternandoli ottieni moltissimi raccoglibili partendo da poche monete o cuori."
+   },
+   {
+    "con": [
+     "Keeper"
+    ],
+    "testo": "Fa comparire monete con cui Keeper si cura."
+   },
+   {
+    "con": [
+     "Equality!"
+    ],
+    "testo": "Ti aiuta a spendere monete per pareggiare i raccoglibili."
+   }
+  ],
+  "hash": "6dd5e509ae"
+ },
+ "o178": {
+  "nome_it": "Acqua Santa",
+  "effetto": "Una bottiglia ti segue e si lancia nella direzione in cui spari. Colpendo un nemico fa 7 danni, si rompe e lascia una pozza blu che danneggia e pietrifica i nemici.",
+  "dettagli": [
+   "La bottiglia ricompare quando la pozza è sparita del tutto (non subito entrando in una nuova stanza)."
+  ],
+  "sinergie": [
+   {
+    "con": [
+     "BFFS!"
+    ],
+    "testo": "Raddoppia il danno iniziale e aggiunge una fiamma blu che blocca i proiettili."
+   },
+   {
+    "con": [
+     "Vasculitis"
+    ],
+    "testo": "I nemici uccisi dentro la pozza esplodono in lacrime pietrificanti."
+   }
+  ],
+  "hash": "28d7d0568a"
+ },
+ "o179": {
+  "nome_it": "Destino",
+  "effetto": "Ti fa volare e ti dà 1 cuore eterno.",
+  "dettagli": [],
+  "sblocco": "Sconfiggi ??? con ???.",
+  "sinergie": [],
+  "hash": "297e5cd8b8"
+ },
+ "o180": {
+  "nome_it": "Il Fagiolo Nero",
+  "effetto": "Quando subisci danno fai 5 scoregge di fila, che avvelenano e respingono nemici e proiettili e lasciano nubi velenose.",
+  "dettagli": [
+   "Ogni scoreggia fa 5 danni; il veleno fa il danno delle tue lacrime per 6 tick.",
+   "I proiettili deviati fanno 7 danni."
+  ],
+  "sinergie": [
+   {
+    "con": [
+     "Ghost Pepper",
+     "Bird's Eye"
+    ],
+    "testo": "Le scoregge sparano una fiamma dietro di te."
+   }
+  ],
+  "hash": "b14b56104b"
+ },
+ "o181": {
+  "nome_it": "Pony Bianco",
+  "effetto": "Ti fa volare e porta la tua velocità a 1,5 se è più bassa. Attivo: scatti nella direzione del pony, invulnerabile, lasciando dietro di te fasci di luce che danneggiano i nemici.",
+  "dettagli": [
+   "Lo scatto fa 4 volte il tuo danno più 28 danni fissi; i fasci di luce 4 volte il tuo danno più 10.",
+   "Puoi scattare attraverso le porte, evitando il danno delle porte della Stanza Maledetta."
+  ],
+  "sblocco": "Prendi 10 oggetti della Stanza dell'Angelo.",
+  "sinergie": [
+   {
+    "con": [
+     "Mars"
+    ],
+    "testo": "Usando White Pony dopo lo scatto di Mars, l'attesa scende a circa 1 secondo."
+   }
+  ],
+  "hash": "816bbe89fa"
+ },
+ "o183": {
+  "nome_it": "Stuzzicadenti",
+  "effetto": "+0,7 lacrime e +0,16 velocità del tiro.",
+  "dettagli": [
+   "Le lacrime diventano rosse."
+  ],
+  "sinergie": [],
+  "hash": "f9b4320c40"
+ },
+ "o184": {
+  "nome_it": "Santo Graal",
+  "effetto": "Ti fa volare e ti dà 1 contenitore di cuore rosso pieno. Cura anche un cuore rosso in più.",
+  "dettagli": [
+   "Conta per la trasformazione Seraphim."
+  ],
+  "sinergie": [],
+  "hash": "2b2cfa98d0"
+ },
+ "o185": {
+  "nome_it": "Colomba Morta",
+  "effetto": "Lacrime spettrali e volo.",
+  "dettagli": [
+   "Conta per la trasformazione Seraphim."
+  ],
+  "sinergie": [],
+  "hash": "a92b203489"
+ },
+ "o186": {
+  "nome_it": "Diritti di Sangue",
+  "effetto": "Attivo: ti toglie un cuore intero e infligge 40 danni a tutti i nemici della stanza (effetto di The Necronomicon).",
+  "dettagli": [
+   "Toglie prima i cuori rossi; se lo usi di nuovo nella stessa stanza ti toglie solo mezzo cuore rosso.",
+   "Il primo uso nel piano dà +0,48 cadenza per la stanza; gli usi successivi nel piano aggiungono +0,15 al bonus."
+  ],
+  "sblocco": "Sconfiggi Satan con Samson.",
+  "sinergie": [
+   {
+    "con": [
+     "A Missing Page",
+     "Missing Page 2"
+    ],
+    "testo": "+40 danni in più; gli effetti si sommano, anche con più copie."
+   },
+   {
+    "con": [
+     "The Book of Belial"
+    ],
+    "testo": "Aggiunge l'effetto di Razor Blade."
+   },
+   {
+    "con": [
+     "The Wafer"
+    ],
+    "testo": "Il danno che subisci scende a mezzo cuore."
+   },
+   {
+    "con": [
+     "Whore of Babylon"
+    ],
+    "testo": "Toglie prima i cuori rossi: aiuta ad attivare il bonus."
+   }
+  ],
+  "hash": "19b4b8f46f"
+ },
+ "o187": {
+  "nome_it": "La Palla di Pelo di Guppy",
+  "effetto": "Una palla di pelo ti segue, blocca i proiettili e la puoi far roteare come un mazzafrusto per colpire i nemici. Cresce uccidendo nemici.",
+  "dettagli": [
+   "Fa 5 danni per tick, +2 per ogni nemico ucciso, fino a 4 volte (massimo 13).",
+   "A ogni nuovo piano scende di livello.",
+   "Conta per la trasformazione Guppy."
+  ],
+  "sblocco": "Ottieni la trasformazione Guppy.",
+  "sinergie": [],
+  "hash": "f48ec1a8e4"
+ },
+ "o188": {
+  "nome_it": "Abele",
+  "effetto": "Un famiglio che si muove a specchio rispetto a te e spara sempre verso di te lacrime da 3,5 danni, una ogni mezzo secondo.",
+  "dettagli": [
+   "Conta per la trasformazione Conjoined."
+  ],
+  "sblocco": "Sconfiggi The Lamb con Cain.",
+  "sinergie": [
+   {
+    "con": [
+     "Cain",
+     "Tainted Cain"
+    ],
+    "testo": "Le lacrime di Abel diventano rosse e fanno 7,5 danni."
+   }
+  ],
+  "hash": "5b7d6346aa"
+ },
+ "o189": {
+  "nome_it": "Super Fan di SMB",
+  "effetto": "+1 contenitore di cuore rosso, +0,3 danno, +0,2 lacrime, +0,2 velocità e +2,5 gittata. Riempie tutti i cuori rossi.",
+  "dettagli": [],
+  "sblocco": "Completa la sfida It's in the Cards (n. 14).",
+  "sinergie": [],
+  "hash": "652d2513fd"
+ },
+ "o190": {
+  "nome_it": "Pyro",
+  "effetto": "Ti dà 99 bombe.",
+  "dettagli": [],
+  "sinergie": [],
+  "hash": "d24df6c9b1"
+ },
+ "o191": {
+  "nome_it": "Banconota da 3 Dollari",
+  "effetto": "Le tue lacrime ottengono effetti casuali presi da altri oggetti (per esempio 8 Inch Nails, 20/20, Apple!, Ball of Tar), che cambiano ogni 6 secondi.",
+  "dettagli": [
+   "Sembra scegliere due effetti alla volta.",
+   "Tra gli effetti possibili ci sono anche Magneto e Lucky Foot: con Lucky Foot attivo le pillole sono solo positive."
+  ],
+  "sinergie": [],
+  "hash": "5c37b25a57"
+ },
+ "o192": {
+  "nome_it": "Telepatia per Negati",
+  "effetto": "Attivo: per la stanza le tue lacrime sono a ricerca e hai +3 gittata.",
+  "dettagli": [
+   "Conta per la trasformazione Bookworm."
+  ],
+  "sinergie": [],
+  "hash": "1e7e036adb"
+ }
+}

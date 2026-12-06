@@ -1,0 +1,599 @@
+{
+ "o95": {
+  "nome_it": "Robo-Bimbo",
+  "effetto": "Ti segue un famiglio che spara laser di Technology spettrali da 3,5 danni, 1,36 volte al secondo.",
+  "dettagli": [
+   "Conta per la trasformazione Conjoined."
+  ],
+  "sinergie": [
+   {
+    "con": [
+     "Mongo Baby"
+    ],
+    "testo": "Mongo Baby copia i colpi di Robo-Baby."
+   }
+  ],
+  "hash": "df37d751ef"
+ },
+ "o96": {
+  "nome_it": "Piccolo C.H.A.D.",
+  "effetto": "Un famiglio che lascia mezzo cuore rosso ogni 3 stanze (il primo dopo 2 stanze).",
+  "dettagli": [],
+  "sblocco": "Sconfiggi C.H.A.D.",
+  "sinergie": [
+   {
+    "con": [
+     "BFFS!"
+    ],
+    "testo": "Lascia cuori con lo schema 2, 2, 3 stanze, che si ripete."
+   }
+  ],
+  "hash": "36862ce2cd"
+ },
+ "o97": {
+  "nome_it": "Il Libro del Peccato",
+  "effetto": "Attivo: fa comparire vicino a te un raccoglibile casuale: moneta, cuore, bomba, chiave, batteria, pillola o carta.",
+  "dettagli": [
+   "Conta per la trasformazione Bookworm."
+  ],
+  "sblocco": "Sconfiggi tutti e 7 i Peccati Capitali.",
+  "sinergie": [],
+  "hash": "2f1d4a660e"
+ },
+ "o98": {
+  "nome_it": "La Reliquia",
+  "effetto": "Ti segue una piccola croce blu che lascia un cuore d'anima ogni 7 o 8 stanze, alternando.",
+  "dettagli": [],
+  "sblocco": "Sconfiggi Isaac con Magdalene.",
+  "sinergie": [
+   {
+    "con": [
+     "BFFS!"
+    ],
+    "testo": "Serve una stanza in meno per ottenere il cuore d'anima."
+   }
+  ],
+  "hash": "c62558ca8c"
+ },
+ "o99": {
+  "nome_it": "Piccolo Gish",
+  "effetto": "Ti segue un famiglio che spara lacrime rallentanti da 3,5 danni, 1,36 volte al secondo.",
+  "dettagli": [],
+  "sblocco": "Sconfiggi Gish.",
+  "sinergie": [
+   {
+    "con": [
+     "Mongo Baby"
+    ],
+    "testo": "Mongo Baby copia le lacrime di Little Gish."
+   }
+  ],
+  "hash": "0bfea086e3"
+ },
+ "o100": {
+  "nome_it": "Piccolo Steven",
+  "effetto": "Ti segue un famiglio che spara lacrime a ricerca da 3,5 danni, 1,36 volte al secondo.",
+  "dettagli": [
+   "Conta per la trasformazione Conjoined."
+  ],
+  "sblocco": "Sconfiggi Steven.",
+  "sinergie": [
+   {
+    "con": [
+     "Mongo Baby"
+    ],
+    "testo": "Mongo Baby copia le lacrime di Little Steven."
+   }
+  ],
+  "hash": "79fe79fabe"
+ },
+ "o101": {
+  "nome_it": "L'Aureola",
+  "effetto": "+1 contenitore di cuore rosso pieno, +0,3 danno, +0,2 lacrime, +1,5 gittata e +0,3 velocità.",
+  "dettagli": [
+   "Cura anche un cuore rosso in più.",
+   "Conta per la trasformazione Seraphim."
+  ],
+  "sblocco": "Sconfiggi Mom, Mom's Heart o It Lives! usando The Bible o XV - The Devil.",
+  "sinergie": [],
+  "hash": "a46369f32c"
+ },
+ "o102": {
+  "nome_it": "Il Flacone di Pillole della Mamma",
+  "effetto": "Attivo: ti dà una pillola casuale.",
+  "dettagli": [
+   "Conta per la trasformazione Yes Mother?."
+  ],
+  "sinergie": [],
+  "hash": "66bf5c5015"
+ },
+ "o103": {
+  "nome_it": "Il Raffreddore",
+  "effetto": "Probabilità di sparare lacrime velenose, che fanno danno nel tempo.",
+  "dettagli": [
+   "Il veleno colpisce 2 volte, per un totale pari a 2× il tuo danno."
+  ],
+  "sinergie": [
+   {
+    "con": [
+     "Compound Fracture",
+     "Cricket's Body",
+     "Haemolacria",
+     "The Parasite"
+    ],
+    "testo": "Se la lacrima principale è velenosa, lo sono anche quelle che si dividono."
+   },
+   {
+    "con": [
+     "Dr. Fetus",
+     "Epic Fetus"
+    ],
+    "testo": "Le bombe e le esplosioni possono diventare velenose, come con Bob's Curse."
+   },
+   {
+    "con": [
+     "Finger!"
+    ],
+    "testo": "Anche Finger! può avvelenare."
+   },
+   {
+    "con": [
+     "The Ludovico Technique"
+    ],
+    "testo": "La lacrima lampeggia di verde e in quei momenti avvelena."
+   }
+  ],
+  "hash": "043eff3741"
+ },
+ "o104": {
+  "nome_it": "Il Parassita",
+  "effetto": "Quando una lacrima colpisce un nemico o un ostacolo si divide in due lacrime con metà danno e metà della gittata rimasta.",
+  "dettagli": [
+   "Funziona solo con lacrime da più di 1,0 danni: sotto questa soglia le lacrime spariscono e basta.",
+   "La divisione continua finché resta gittata e il danno delle nuove lacrime resta sopra 0,5."
+  ],
+  "sblocco": "Raccogli 2 oggetti legati alla morte nella stessa partita.",
+  "sinergie": [
+   {
+    "con": [
+     "Brimstone"
+    ],
+    "testo": "Dove il raggio incontra un nemico o un ostacolo partono due raggi perpendicolari a danno pieno."
+   },
+   {
+    "con": [
+     "Technology"
+    ],
+    "testo": "Il laser si divide in due raggi perpendicolari a danno pieno quando colpisce."
+   },
+   {
+    "con": [
+     "Mom's Knife"
+    ],
+    "testo": "Colpendo un nemico, il coltello si divide in due coltelli più piccoli e perpendicolari a danno pieno."
+   },
+   {
+    "con": [
+     "Tiny Planet"
+    ],
+    "testo": "Le lacrime divise continuano a orbitarti intorno."
+   },
+   {
+    "con": [
+     "Flat Stone"
+    ],
+    "testo": "A ogni rimbalzo delle lacrime nascono nuove lacrime divise."
+   }
+  ],
+  "hash": "a1f15db4d3"
+ },
+ "o106": {
+  "nome_it": "Mr. Mega",
+  "effetto": "+5 bombe. Le tue bombe sono più grandi, con esplosione più ampia e più danno (185 invece di 100).",
+  "dettagli": [
+   "Quando le bombe esplodono lo schermo trema."
+  ],
+  "sblocco": "Distruggi 10 rocce colorate (Tinted Rocks).",
+  "sinergie": [
+   {
+    "con": [
+     "Bob's Brain"
+    ],
+    "testo": "Il danno sale da 100 a 150."
+   },
+   {
+    "con": [
+     "Dr. Fetus"
+    ],
+    "testo": "Aggiunge 25 danni fissi alle esplosioni."
+   }
+  ],
+  "hash": "d47acb88f6"
+ },
+ "o107": {
+  "nome_it": "Le Forbici Zigzag",
+  "effetto": "Attivo: per la stanza la tua testa si stacca dal corpo e vola; la controlli tu, mentre il corpo insegue i nemici e li danneggia al contatto.",
+  "dettagli": [
+   "Il corpo fa 5,5 danni per tick, fino a 23,6 al secondo.",
+   "La velocità del corpo dipende dalla tua velocità."
+  ],
+  "sinergie": [
+   {
+    "con": [
+     "BFFS!"
+    ],
+    "testo": "Raddoppia il danno del corpo."
+   },
+   {
+    "con": [
+     "Car Battery"
+    ],
+    "testo": "Compaiono due corpi."
+   },
+   {
+    "con": [
+     "Tainted Forgotten"
+    ],
+    "testo": "Tainted Soul deve spostare solo la testa."
+   }
+  ],
+  "hash": "cc6ac7f7c2"
+ },
+ "o108": {
+  "nome_it": "L'Ostia",
+  "effetto": "La maggior parte dei danni che subisci viene ridotta a mezzo cuore.",
+  "dettagli": [],
+  "sinergie": [],
+  "hash": "521e91a36f"
+ },
+ "o109": {
+  "nome_it": "Il Denaro è Potere",
+  "effetto": "+0,04 danno per ogni moneta che hai, fino a +3,96 con 99 monete.",
+  "dettagli": [
+   "Oltre le 99 monete non ottieni altro bonus."
+  ],
+  "sinergie": [
+   {
+    "con": [
+     "Deep Pockets"
+    ],
+    "testo": "Il bonus massimo sale a +39,96 danno con 999 monete."
+   },
+   {
+    "con": [
+     "A Dollar"
+    ],
+    "testo": "Porta subito il bonus al massimo."
+   },
+   {
+    "con": [
+     "A Quarter"
+    ],
+    "testo": "+1 danno ogni 25 monete."
+   },
+   {
+    "con": [
+     "Greed's Gullet"
+    ],
+    "testo": "Ottieni sia salute sia danno."
+   }
+  ],
+  "hash": "4ee0d0f5c4"
+ },
+ "o110": {
+  "nome_it": "Le Lenti a Contatto della Mamma",
+  "effetto": "Probabilità di sparare lacrime pietrificanti. +1,5 gittata.",
+  "dettagli": [
+   "Conta per la trasformazione Yes Mother?."
+  ],
+  "sblocco": "Ottieni 3 oggetti della trasformazione Yes Mother? nella stessa partita.",
+  "sinergie": [
+   {
+    "con": [
+     "Compound Fracture",
+     "Cricket's Body",
+     "Haemolacria",
+     "The Parasite"
+    ],
+    "testo": "Se la lacrima principale pietrifica, lo fanno anche quelle che si dividono."
+   },
+   {
+    "con": [
+     "Finger!"
+    ],
+    "testo": "Anche Finger! può pietrificare."
+   }
+  ],
+  "hash": "5f9ed3146e"
+ },
+ "o111": {
+  "nome_it": "Il Fagiolo",
+  "effetto": "Attivo: fai una scoreggia che infligge 5 danni e avvelena per 6 tick i nemici vicini.",
+  "dettagli": [
+   "Il veleno fa il danno delle tue lacrime.",
+   "L'area è di 2 caselle in ogni direzione; la scoreggia respinge i nemici e devia i proiettili nemici."
+  ],
+  "sinergie": [
+   {
+    "con": [
+     "Car Battery"
+    ],
+    "testo": "Doppio danno; la durata del veleno resta uguale."
+   },
+   {
+    "con": [
+     "Gigante Bean"
+    ],
+    "testo": "La scoreggia fa 10 danni in più."
+   },
+   {
+    "con": [
+     "Bird's Eye",
+     "Ghost Pepper"
+    ],
+    "testo": "La scoreggia velenosa spara una fiamma dietro di te."
+   }
+  ],
+  "hash": "39694a4b7d"
+ },
+ "o112": {
+  "nome_it": "Angelo Custode",
+  "effetto": "Un famiglio orbitante blocca i proiettili nemici e fa 7 danni per tick al contatto (52,5 al secondo).",
+  "dettagli": [
+   "Fa girare più velocemente tutti i tuoi famigli orbitanti.",
+   "Conta per le trasformazioni Seraphim e Conjoined."
+  ],
+  "sblocco": "Sconfiggi Satan con Magdalene.",
+  "sinergie": [
+   {
+    "con": [
+     "Sacrificial Altar"
+    ],
+    "testo": "Sacrificandolo ottieni anche 2 cuori neri."
+   },
+   {
+    "con": [
+     "Spin to Win"
+    ],
+    "testo": "I due aumenti di velocità delle orbite si sommano."
+   }
+  ],
+  "hash": "edd9961b56"
+ },
+ "o113": {
+  "nome_it": "Bimbo Demone",
+  "effetto": "Ti segue un famiglio che spara da solo ai nemici vicini: 3 lacrime al secondo da 3,5 danni.",
+  "dettagli": [
+   "Conta per la trasformazione Conjoined."
+  ],
+  "sblocco": "Sconfiggi The Lamb con Azazel.",
+  "sinergie": [
+   {
+    "con": [
+     "Chocolate Milk"
+    ],
+    "testo": "Continua a sparare mentre carichi il colpo."
+   },
+   {
+    "con": [
+     "Box of Friends"
+    ],
+    "testo": "Se lo usi senza famigli, ottieni un Demon Baby per la stanza."
+   }
+  ],
+  "hash": "85bd052951"
+ },
+ "o115": {
+  "nome_it": "Tavola Ouija",
+  "effetto": "Lacrime spettrali: attraversano gli ostacoli (non i nemici). +0,5 lacrime.",
+  "dettagli": [],
+  "sinergie": [
+   {
+    "con": [
+     "The Parasite"
+    ],
+    "testo": "Le lacrime si dividono a ogni ostacolo che attraversano."
+   }
+  ],
+  "hash": "78d311e979"
+ },
+ "o116": {
+  "nome_it": "9 Volt",
+  "effetto": "Il tuo oggetto attivo si ricarica più in fretta: ogni volta che lo usi recupera subito 1 tacca.",
+  "dettagli": [
+   "La prima volta che lo raccogli ricarica del tutto l'oggetto attivo.",
+   "Gli oggetti da 1 tacca diventano a ricarica a tempo (15 secondi), che avanza solo se nella stanza ci sono nemici.",
+   "Gli oggetti già a ricarica a tempo ripartono da metà carica dopo l'uso."
+  ],
+  "sinergie": [
+   {
+    "con": [
+     "Keeper"
+    ],
+    "testo": "Con Wooden Nickel ottieni salute e monete all'infinito, finché nella stanza c'è un nemico."
+   },
+   {
+    "con": [
+     "Telekinesis"
+    ],
+    "testo": "Puoi riattivarlo appena finisce l'effetto precedente: è sempre attivo."
+   },
+   {
+    "con": [
+     "Jacob's Ladder"
+    ],
+    "testo": "Le scintille arrivano più lontano."
+   }
+  ],
+  "hash": "8269a373cd"
+ },
+ "o117": {
+  "nome_it": "Uccello Morto",
+  "effetto": "Quando subisci danno compare un uccello che insegue i nemici per il resto della stanza: 2 danni per tick (circa 4,3 al secondo).",
+  "dettagli": [
+   "Se ti resta mezzo cuore (di qualsiasi tipo), l'uccello rimane anche nelle stanze successive."
+  ],
+  "sinergie": [],
+  "hash": "5df43db987"
+ },
+ "o119": {
+  "nome_it": "Sacca di Sangue",
+  "effetto": "+1 contenitore di cuore rosso pieno, cura 5 cuori rossi e +0,3 velocità.",
+  "dettagli": [],
+  "sblocco": "Usa la macchina per donare il sangue (Blood Donation Machine) 30 volte.",
+  "sinergie": [],
+  "hash": "417cbc0cd0"
+ },
+ "o120": {
+  "nome_it": "Fungo Strano (Sottile)",
+  "effetto": "+1,7 cadenza e +0,3 velocità, ma −0,4 danno e moltiplicatore ×0,9 sui normali bonus di danno.",
+  "dettagli": [
+   "Le copie successive danno solo +0,7 cadenza.",
+   "Isaac diventa leggermente più piccolo.",
+   "Conta per la trasformazione Fun Guy."
+  ],
+  "sinergie": [],
+  "hash": "f12409feea"
+ },
+ "o121": {
+  "nome_it": "Fungo Strano (Grande)",
+  "effetto": "+1 contenitore di cuore rosso pieno, +1 danno, +1,5 gittata e −0,2 velocità.",
+  "dettagli": [
+   "La testa di Isaac diventa più grande: è solo estetico, ma se eri più piccolo del normale la tua area colpibile cresce un po'.",
+   "Conta per la trasformazione Fun Guy."
+  ],
+  "sinergie": [],
+  "hash": "ba5def5e0b"
+ },
+ "o122": {
+  "nome_it": "La Meretrice di Babilonia",
+  "effetto": "+1,5 danno e +0,3 velocità quando hai mezzo cuore rosso o meno.",
+  "dettagli": [],
+  "sinergie": [
+   {
+    "con": [
+     "Blood Rights",
+     "Razor Blade",
+     "IV Bag",
+     "Sumptorium"
+    ],
+    "testo": "Tolgono prima i cuori rossi: è più facile attivare il bonus."
+   },
+   {
+    "con": [
+     "Blood Oath"
+    ],
+    "testo": "Attiva il bonus all'inizio di ogni piano."
+   },
+   {
+    "con": [
+     "Guppy's Paw",
+     "Potato Peeler"
+    ],
+    "testo": "Togliendo contenitori di cuore rosso tieni il bonus attivo."
+   },
+   {
+    "con": [
+     "Crow Heart"
+    ],
+    "testo": "Toglie i cuori rossi lasciando intatti cuori d'anima e neri."
+   }
+  ],
+  "hash": "71cfc0ea12"
+ },
+ "o123": {
+  "nome_it": "Il Manuale dei Mostri",
+  "effetto": "Attivo: ti dà per il resto del piano un famiglio casuale preso da una lista.",
+  "dettagli": [
+   "La lista comprende molti famigli, per esempio Brother Bobby, Demon Baby, Sister Maggy e Guardian Angel.",
+   "I famigli ottenuti così non contano per le trasformazioni.",
+   "Conta per la trasformazione Bookworm."
+  ],
+  "sinergie": [],
+  "hash": "409a9aa6d1"
+ },
+ "o124": {
+  "nome_it": "I Rotoli del Mar Morto",
+  "effetto": "Attivo: attiva l'effetto di un oggetto attivo casuale preso da una lista (non tutti gli attivi sono compresi).",
+  "dettagli": [
+   "Nella lista ci sono, per esempio, The Hourglass, Monstro's Tooth, Teleport!, Yum Heart e The Necronomicon."
+  ],
+  "sinergie": [],
+  "hash": "7bb1df11dc"
+ },
+ "o125": {
+  "nome_it": "Bobby-Bomba",
+  "effetto": "+5 bombe. Le bombe sono a ricerca e si muovono lentamente verso il nemico più vicino.",
+  "dettagli": [],
+  "sinergie": [
+   {
+    "con": [
+     "Dr. Fetus"
+    ],
+    "testo": "Le bombe che spari sono a ricerca."
+   }
+  ],
+  "hash": "41d654cb8a"
+ },
+ "o126": {
+  "nome_it": "Lametta",
+  "effetto": "Attivo: ti toglie un cuore intero e ti dà +1,2 danno per la stanza.",
+  "dettagli": [
+   "Toglie prima i cuori rossi.",
+   "Se lo usi di nuovo nella stessa stanza ti toglie solo mezzo cuore."
+  ],
+  "sblocco": "Sconfiggi Satan con Eve.",
+  "sinergie": [
+   {
+    "con": [
+     "The Wafer"
+    ],
+    "testo": "Perdi mezzo cuore invece di uno intero."
+   },
+   {
+    "con": [
+     "Whore of Babylon",
+     "Dark Prince's Crown"
+    ],
+    "testo": "Abbassi la salute quando vuoi per attivare il bonus."
+   },
+   {
+    "con": [
+     "Old Bandage",
+     "Shard of Glass"
+    ],
+    "testo": "Usandolo puoi far cadere un cuore rosso."
+   },
+   {
+    "con": [
+     "The Book of Belial"
+    ],
+    "testo": "Aggiunge l'effetto di The Necronomicon."
+   }
+  ],
+  "hash": "afedda570f"
+ },
+ "o127": {
+  "nome_it": "Dimenticami Subito",
+  "effetto": "Attivo: rigenera completamente il piano attuale, con stanze e mappa nuove, e poi sparisce. Tieni oggetti e raccoglibili.",
+  "dettagli": [
+   "Ricominci il piano come se ci fossi appena entrato."
+  ],
+  "sblocco": "Sconfiggi Satan con ???.",
+  "sinergie": [
+   {
+    "con": [
+     "The Book of Belial"
+    ],
+    "testo": "+2 danno per tutto il nuovo piano."
+   },
+   {
+    "con": [
+     "Glowing Hourglass"
+    ],
+    "testo": "Glowing Hourglass si ricarica del tutto sul nuovo piano."
+   }
+  ],
+  "hash": "dd8c1fb686"
+ }
+}

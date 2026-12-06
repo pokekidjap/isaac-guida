@@ -1,0 +1,711 @@
+{
+ "c1": {
+  "nome_it": "0 - Il Matto",
+  "effetto": "Ti teletrasporta nella stanza iniziale del piano.",
+  "dettagli": [],
+  "sinergie": [],
+  "hash": "848b29c5f2"
+ },
+ "c2": {
+  "nome_it": "I - Il Mago",
+  "effetto": "Per la stanza attuale hai lacrime a ricerca e +3 gittata.",
+  "dettagli": [],
+  "sinergie": [
+   {
+    "con": [
+     "Tarot Cloth"
+    ],
+    "testo": "Ottieni anche l'effetto di The Book of Belial."
+   }
+  ],
+  "hash": "6b9a81bd87"
+ },
+ "c3": {
+  "nome_it": "II - La Papessa",
+  "effetto": "Il piede di Mom schiaccia il nemico con più vita, facendo 300 danni e distruggendo gli ostacoli intorno.",
+  "dettagli": [
+   "Se la usi in una stanza vuota o contro Mom, il piede schiaccia te (un cuore intero di danno): puoi spostarti per evitarlo."
+  ],
+  "sinergie": [
+   {
+    "con": [
+     "Tarot Cloth"
+    ],
+    "testo": "Poco dopo cade un secondo piede."
+   }
+  ],
+  "hash": "c48882fe38"
+ },
+ "c4": {
+  "nome_it": "III - L'Imperatrice",
+  "effetto": "Per la stanza attuale ottieni l'effetto di Whore of Babylon (+1,5 danno, +0,3 velocità), qualunque sia la tua vita.",
+  "dettagli": [],
+  "sinergie": [
+   {
+    "con": [
+     "Tarot Cloth"
+    ],
+    "testo": "Raddoppia il bonus alla velocità e quadruplica quello al danno."
+   },
+   {
+    "con": [
+     "Whore of Babylon"
+    ],
+    "testo": "Gli effetti si sommano."
+   }
+  ],
+  "hash": "95d5318f7c"
+ },
+ "c5": {
+  "nome_it": "IV - L'Imperatore",
+  "effetto": "Ti teletrasporta nella Stanza del Boss.",
+  "dettagli": [],
+  "sinergie": [
+   {
+    "con": [
+     "Tarot Cloth"
+    ],
+    "testo": "Se il boss non è ancora stato sconfitto, ottieni anche un cuore d'anima."
+   }
+  ],
+  "hash": "78700ed320"
+ },
+ "c6": {
+  "nome_it": "V - Il Papa",
+  "effetto": "Lascia a terra 2 cuori d'anima.",
+  "dettagli": [],
+  "sinergie": [],
+  "hash": "7c486b1678"
+ },
+ "c7": {
+  "nome_it": "VI - Gli Amanti",
+  "effetto": "Lascia a terra 2 cuori rossi interi.",
+  "dettagli": [],
+  "sinergie": [],
+  "hash": "1b410b95c1"
+ },
+ "c8": {
+  "nome_it": "VII - Il Carro",
+  "effetto": "Per 6 secondi sei invulnerabile e hai +0,28 velocità, ma non spari: fai danno ai nemici toccandoli.",
+  "dettagli": [],
+  "sinergie": [
+   {
+    "con": [
+     "Tarot Cloth"
+    ],
+    "testo": "L'effetto dura il doppio: 12 secondi."
+   }
+  ],
+  "hash": "dea20a2b54"
+ },
+ "c9": {
+  "nome_it": "VIII - La Giustizia",
+  "effetto": "Lascia a terra un cuore, una chiave, una bomba e una moneta di tipo casuale.",
+  "dettagli": [],
+  "sinergie": [
+   {
+    "con": [
+     "Tarot Cloth"
+    ],
+    "testo": "Due di ogni raccoglibile."
+   }
+  ],
+  "hash": "7fc7d533bc"
+ },
+ "c10": {
+  "nome_it": "IX - L'Eremita",
+  "effetto": "Ti teletrasporta nel Negozio.",
+  "dettagli": [],
+  "sinergie": [
+   {
+    "con": [
+     "Tarot Cloth"
+    ],
+    "testo": "Greed e Super Greed non compaiono nel Negozio."
+   }
+  ],
+  "hash": "01f142dd7a"
+ },
+ "c11": {
+  "nome_it": "X - La Ruota della Fortuna",
+  "effetto": "Crea vicino a te una slot machine (75%) o una Fortune Telling Machine (25%).",
+  "dettagli": [
+   "C'è anche l'1% di probabilità di creare un Crane Game."
+  ],
+  "sinergie": [
+   {
+    "con": [
+     "Tarot Cloth"
+    ],
+    "testo": "Crea 2 macchine."
+   }
+  ],
+  "hash": "00225e4bb9"
+ },
+ "c12": {
+  "nome_it": "XI - La Forza",
+  "effetto": "Per una stanza ottieni gli effetti di Magic Mushroom (senza la cura).",
+  "dettagli": [
+   "Il contenitore di cuore aggiunto non viene tolto se perderlo ti ucciderebbe."
+  ],
+  "sinergie": [
+   {
+    "con": [
+     "Tarot Cloth"
+    ],
+    "testo": "Raddoppia i bonus, ma il moltiplicatore di danno vale una volta sola."
+   }
+  ],
+  "hash": "c5139714cb"
+ },
+ "c13": {
+  "nome_it": "XII - L'Appeso",
+  "effetto": "Voli per tutta la stanza.",
+  "dettagli": [],
+  "sinergie": [],
+  "hash": "79b709f00c"
+ },
+ "c14": {
+  "nome_it": "XIII - La Morte",
+  "effetto": "Fa 40 danni a tutti i nemici della stanza (come The Necronomicon).",
+  "dettagli": [],
+  "sinergie": [
+   {
+    "con": [
+     "Tarot Cloth"
+    ],
+    "testo": "Fa 80 danni."
+   },
+   {
+    "con": [
+     "A Missing Page",
+     "Missing Page 2"
+    ],
+    "testo": "+40 danni per ogni copia."
+   }
+  ],
+  "hash": "fb8be98ecf"
+ },
+ "c15": {
+  "nome_it": "XIV - La Temperanza",
+  "effetto": "Crea vicino a te una Blood Donation Machine (in Greed Mode un Devil Beggar).",
+  "dettagli": [],
+  "sinergie": [
+   {
+    "con": [
+     "Tarot Cloth"
+    ],
+    "testo": "Crea 2 macchine."
+   }
+  ],
+  "hash": "b473f05e66"
+ },
+ "c16": {
+  "nome_it": "XV - Il Diavolo",
+  "effetto": "+2 danno per la stanza attuale (come The Book of Belial).",
+  "dettagli": [],
+  "sinergie": [
+   {
+    "con": [
+     "Tarot Cloth",
+     "The Book of Belial"
+    ],
+    "testo": "Gli effetti si sommano: ogni copia aggiunge +1 danno."
+   },
+   {
+    "con": [
+     "Blood of the Martyr"
+    ],
+    "testo": "Aggiunge anche un moltiplicatore temporaneo di danno x1,5."
+   }
+  ],
+  "hash": "3c639b1c23"
+ },
+ "c17": {
+  "nome_it": "XVI - La Torre",
+  "effetto": "Crea 6 bombe troll, di solito vicino al centro della stanza.",
+  "dettagli": [],
+  "sinergie": [
+   {
+    "con": [
+     "Tarot Cloth"
+    ],
+    "testo": "Crea 13 bombe troll."
+   },
+   {
+    "con": [
+     "Blasting Cap"
+    ],
+    "testo": "Ogni bomba troll ha il 10% di lasciare una bomba da raccogliere."
+   },
+   {
+    "con": [
+     "Remote Detonator"
+    ],
+    "testo": "Le bombe troll non esplodono finché non usi Remote Detonator."
+   }
+  ],
+  "hash": "b39a4a418c"
+ },
+ "c18": {
+  "nome_it": "XVII - Le Stelle",
+  "effetto": "Ti teletrasporta nella Stanza del Tesoro, o nel Planetario se ce n'è uno.",
+  "dettagli": [],
+  "sinergie": [
+   {
+    "con": [
+     "Tarot Cloth"
+    ],
+    "testo": "Se la Stanza del Tesoro era inesplorata, avrà due oggetti tra cui scegliere."
+   }
+  ],
+  "hash": "0ffb5e3e26"
+ },
+ "c19": {
+  "nome_it": "XVIII - La Luna",
+  "effetto": "Ti teletrasporta nella Stanza Segreta.",
+  "dettagli": [],
+  "sinergie": [],
+  "hash": "751183b6c2"
+ },
+ "c20": {
+  "nome_it": "XIX - Il Sole",
+  "effetto": "Ti cura del tutto, fa 100 danni a tutti i nemici della stanza e rivela la mappa del piano (tranne Super Stanza Segreta e Ultra Stanza Segreta).",
+  "dettagli": [
+   "Toglie la Curse of Darkness per il piano attuale."
+  ],
+  "sinergie": [
+   {
+    "con": [
+     "Tarot Cloth"
+    ],
+    "testo": "Fa 400 danni."
+   }
+  ],
+  "hash": "abc89c0763"
+ },
+ "c21": {
+  "nome_it": "XX - Il Giudizio",
+  "effetto": "Crea vicino a te un mendicante.",
+  "dettagli": [
+   "A volte è un Devil Beggar e raramente un Key Master, Bomb Bum, Battery Bum o Rotten Beggar."
+  ],
+  "sinergie": [
+   {
+    "con": [
+     "Tarot Cloth"
+    ],
+    "testo": "Crea due mendicanti, di qualsiasi tipo."
+   }
+  ],
+  "hash": "e9f5d6f36e"
+ },
+ "c22": {
+  "nome_it": "XXI - Il Mondo",
+  "effetto": "Rivela tutta la mappa del piano, tranne Super Stanza Segreta e Ultra Stanza Segreta.",
+  "dettagli": [],
+  "sinergie": [],
+  "hash": "966d332179"
+ },
+ "c23": {
+  "nome_it": "2 di Fiori",
+  "effetto": "Raddoppia le tue bombe; se non ne hai, te ne dà 2.",
+  "dettagli": [],
+  "sinergie": [],
+  "hash": "832f803008"
+ },
+ "c24": {
+  "nome_it": "2 di Quadri",
+  "effetto": "Raddoppia le tue monete; se non ne hai, te ne dà 2.",
+  "dettagli": [],
+  "sinergie": [
+   {
+    "con": [
+     "Deep Pockets"
+    ],
+    "testo": "Puoi accumulare enormi ricchezze, perché il limite sale a 999 monete."
+   },
+   {
+    "con": [
+     "Keeper",
+     "Tainted Keeper"
+    ],
+    "testo": "Dopo aver raddoppiato puoi ricaricare la vita a 1 moneta."
+   }
+  ],
+  "hash": "461c0c1035"
+ },
+ "c25": {
+  "nome_it": "2 di Picche",
+  "effetto": "Raddoppia le tue chiavi; se non ne hai, te ne dà 2.",
+  "dettagli": [],
+  "sinergie": [],
+  "hash": "a22d4c8c2a"
+ },
+ "c26": {
+  "nome_it": "2 di Cuori",
+  "effetto": "Raddoppia i tuoi cuori rossi; se hai solo contenitori vuoti, ti cura di un cuore rosso.",
+  "dettagli": [],
+  "sinergie": [
+   {
+    "con": [
+     "Tainted Bethany"
+    ],
+    "testo": "Raddoppia le sue cariche di sangue."
+   }
+  ],
+  "hash": "8123d9e20d"
+ },
+ "c27": {
+  "nome_it": "Asso di Fiori",
+  "effetto": "Trasforma in bombe tutti i raccoglibili, trinket e Chest della stanza, e anche i nemici che non sono boss.",
+  "dettagli": [],
+  "sblocco": "Vinci 3 partite di fila.",
+  "sinergie": [],
+  "hash": "5f512db09d"
+ },
+ "c28": {
+  "nome_it": "Asso di Quadri",
+  "effetto": "Trasforma in monete tutti i raccoglibili, trinket e Chest della stanza, e anche i nemici che non sono boss.",
+  "dettagli": [],
+  "sblocco": "Sconfiggi The Lamb in meno di 20 minuti.",
+  "sinergie": [],
+  "hash": "4cf2d811b0"
+ },
+ "c29": {
+  "nome_it": "Asso di Picche",
+  "effetto": "Trasforma in chiavi tutti i raccoglibili, trinket e Chest della stanza, e anche i nemici che non sono boss.",
+  "dettagli": [],
+  "sblocco": "Sconfiggi The Lamb senza raccogliere cuori, monete o bombe per tutta la partita.",
+  "sinergie": [],
+  "hash": "a794be399e"
+ },
+ "c30": {
+  "nome_it": "Asso di Cuori",
+  "effetto": "Trasforma in cuori tutti i raccoglibili, trinket e Chest della stanza, e anche i nemici che non sono boss.",
+  "dettagli": [],
+  "sblocco": "Completa un capitolo intero dopo il Basement (piani I e II) con solo mezzo cuore in totale (puoi usare The Lost).",
+  "sinergie": [],
+  "hash": "9fd3d06f60"
+ },
+ "c31": {
+  "nome_it": "Jolly",
+  "effetto": "Ti teletrasporta nella Stanza del Diavolo o nella Stanza dell'Angelo.",
+  "dettagli": [],
+  "sinergie": [
+   {
+    "con": [
+     "Eucharist"
+    ],
+    "testo": "Ti porta sempre in una Stanza dell'Angelo."
+   }
+  ],
+  "hash": "bfbd8be099"
+ },
+ "c32": {
+  "nome_it": "Hagalaz",
+  "effetto": "Distrugge tutti gli ostacoli distruttibili della stanza e uccide o toglie l'armatura a molti nemici di pietra o invulnerabili (Host, Stone Grimace, Knight ecc.).",
+  "dettagli": [
+   "Non ha effetto sui blocchi a chiave e sui TNT spostabili.",
+   "Host e Hard Host diventano Red Host, Mobile Host diventa Flesh Mobile Host, Knight diventa Brain."
+  ],
+  "sblocco": "Completa la sfida Pitch Black (n. 1).",
+  "sinergie": [],
+  "hash": "353c20fa95"
+ },
+ "c33": {
+  "nome_it": "Jera",
+  "effetto": "Duplica tutti i raccoglibili e i Chest della stanza.",
+  "dettagli": [
+   "Duplica anche i raccoglibili in vendita nel Negozio: le copie sono gratis.",
+   "Non copia altre rune Jera né i trinket."
+  ],
+  "sblocco": "Completa la sfida High Brow (n. 2).",
+  "sinergie": [
+   {
+    "con": [
+     "Wild Card"
+    ],
+    "testo": "Jera può duplicare la Wild Card: duplicazione infinita dei raccoglibili."
+   }
+  ],
+  "hash": "d4f4e13321"
+ },
+ "c34": {
+  "nome_it": "Ehwaz",
+  "effetto": "Crea una botola verso il piano successivo.",
+  "dettagli": [
+   "Usata su certe mattonelle decorate (es. erba o carta nel Basement) apre sicuramente un Crawl Space.",
+   "Non crea botole nell'ultimo piano di una sfida."
+  ],
+  "sblocco": "Completa la sfida Head Trauma (n. 3).",
+  "sinergie": [],
+  "hash": "c82a46e2ad"
+ },
+ "c35": {
+  "nome_it": "Dagaz",
+  "effetto": "Toglie tutte le maledizioni del piano attuale e ti dà un cuore d'anima.",
+  "dettagli": [
+   "Non toglie la Curse of the Labyrinth."
+  ],
+  "sblocco": "Completa la sfida Darkness Falls (n. 4).",
+  "sinergie": [],
+  "hash": "6099c089bc"
+ },
+ "c36": {
+  "nome_it": "Ansuz",
+  "effetto": "Rivela tutta la mappa, comprese Stanze Segrete e Super Segrete.",
+  "dettagli": [
+   "Non rivela la Ultra Stanza Segreta e non toglie la Curse of the Lost."
+  ],
+  "sblocco": "Completa la sfida The Tank (n. 5).",
+  "sinergie": [
+   {
+    "con": [
+     "Book of Secrets"
+    ],
+    "testo": "Ansuz conta come un effetto mappa: dopo è più facile ottenere la visione a raggi X."
+   }
+  ],
+  "hash": "7de4eece1a"
+ },
+ "c37": {
+  "nome_it": "Perthro",
+  "effetto": "Rimescola tutti gli oggetti della stanza (come The D6).",
+  "dettagli": [],
+  "sblocco": "Completa la sfida Solar System (n. 6).",
+  "sinergie": [],
+  "hash": "c160160aea"
+ },
+ "c38": {
+  "nome_it": "Berkano",
+  "effetto": "Per la stanza attuale ottieni 3 locuste normali di Abyss.",
+  "dettagli": [],
+  "sblocco": "Completa la sfida Purist (n. 20).",
+  "sinergie": [
+   {
+    "con": [
+     "BFFS!",
+     "Hive Mind"
+    ],
+    "testo": "Locuste più grandi e +25% di danno."
+   },
+   {
+    "con": [
+     "Extension Cord"
+    ],
+    "testo": "L'elettricità scorre tra te e le locuste."
+   },
+   {
+    "con": [
+     "Ipecac"
+    ],
+    "testo": "+2 danno alle locuste."
+   },
+   {
+    "con": [
+     "Sacrificial Altar"
+    ],
+    "testo": "Puoi sacrificare le locuste anche se non hai altri famigli."
+   }
+  ],
+  "hash": "a0423606d4"
+ },
+ "c39": {
+  "nome_it": "Algiz",
+  "effetto": "Ottieni uno scudo che dura 20 secondi.",
+  "dettagli": [],
+  "sblocco": "Completa la sfida Cat Got Your Tongue (n. 8).",
+  "sinergie": [
+   {
+    "con": [
+     "Book of Shadows"
+    ],
+    "testo": "Gli scudi si sommano."
+   }
+  ],
+  "hash": "1f05e92726"
+ },
+ "c40": {
+  "nome_it": "Runa Vuota",
+  "effetto": "Ottieni l'effetto di una runa casuale (non Rune Shard); hai il 25% di probabilità di trovare a terra un'altra Blank Rune.",
+  "dettagli": [],
+  "sblocco": "Completa la sfida The Guardian (n. 30).",
+  "sinergie": [],
+  "hash": "0ad506a721"
+ },
+ "c41": {
+  "nome_it": "Runa Nera",
+  "effetto": "Fa 40 danni a tutti i nemici della stanza, trasforma i raccoglibili in mosche e ragni blu e gli oggetti su piedistallo in aumenti casuali di statistiche.",
+  "dettagli": [],
+  "sblocco": "Sconfiggi Ultra Greedier con Apollyon.",
+  "sinergie": [
+   {
+    "con": [
+     "A Missing Page",
+     "Missing Page 2"
+    ],
+    "testo": "+40 danni per ogni copia."
+   }
+  ],
+  "hash": "1a362f6d6a"
+ },
+ "c42": {
+  "nome_it": "Carta del Caos",
+  "effetto": "Lanci la carta nella direzione in cui ti muovi: uccide all'istante tutto quello che incontra, apre le porte e rompe gli ostacoli.",
+  "dettagli": [
+   "Uccide anche boss finali come ??? ed entità di solito indistruttibili (Stone Grimace, Wall Hugger); non funziona solo su Delirium, The Beast, Mother's Shadow e Dark Esau.",
+   "Apre le porte come una bomba, ma non quelle chiuse a chiave né il portone di Dark Room e The Chest.",
+   "Spegne i fuochi, rompe le rocce e apre le Stanze Segrete."
+  ],
+  "sblocco": "Completa la sfida Demo Man (n. 9).",
+  "sinergie": [
+   {
+    "con": [
+     "Angelic Prism"
+    ],
+    "testo": "Passando nel prisma, la carta si moltiplica per quattro."
+   },
+   {
+    "con": [
+     "Blank Card"
+    ],
+    "testo": "Puoi riusare la carta più volte."
+   }
+  ],
+  "hash": "6b95a278f8"
+ },
+ "c43": {
+  "nome_it": "Carta di Credito",
+  "effetto": "Rende gratis tutto quello che nella stanza costa monete o vita: nel Negozio prendi tutto senza pagare, nella Stanza del Diavolo e nel Black Market senza perdere vita.",
+  "dettagli": [
+   "Prendere oggetti della Stanza del Diavolo così non impedisce alle Stanze dell'Angelo di comparire."
+  ],
+  "sblocco": "Completa la sfida Cursed! (n. 10).",
+  "sinergie": [],
+  "hash": "a81eb7cd2a"
+ },
+ "c44": {
+  "nome_it": "Carta delle Regole",
+  "effetto": "Mostra un messaggio criptico, come una Fortune Telling Machine; spesso dà indizi su boss, aree bonus e segreti.",
+  "dettagli": [
+   "I messaggi sono codici di 8 lettere (es. BRWN SNKE, CAMO K1DD, LABY RNTH)."
+  ],
+  "sblocco": "Completa la sfida Glass Cannon (n. 11).",
+  "sinergie": [],
+  "hash": "3be119ca95"
+ },
+ "c45": {
+  "nome_it": "A Card Against Humanity",
+  "effetto": "Riempie tutta la stanza di cacche.",
+  "dettagli": [
+   "Non è istantaneo: se esci prima che finisca, la stanza non si riempie."
+  ],
+  "sblocco": "Completa la sfida When Life Gives You Lemons (n. 12).",
+  "sinergie": [
+   {
+    "con": [
+     "Dirty Mind"
+    ],
+    "testo": "Ogni cacca distrutta crea 1-4 Dip amici."
+   },
+   {
+    "con": [
+     "Meconium"
+    ],
+    "testo": "Le cacche hanno il 33% di diventare nere."
+   },
+   {
+    "con": [
+     "Lil Larva"
+    ],
+    "testo": "Ogni cacca crea una mosca blu."
+   },
+   {
+    "con": [
+     "Midas' Touch"
+    ],
+    "testo": "Le cacche diventano spesso d'oro (11% con fortuna 0)."
+   },
+   {
+    "con": [
+     "Petrified Poop"
+    ],
+    "testo": "Raccoglibili al 50%: tantissimi premi nelle stanze grandi."
+   }
+  ],
+  "hash": "6e0021d246"
+ },
+ "c46": {
+  "nome_it": "Re Suicida",
+  "effetto": "Ti uccide e fa comparire intorno 10 consumabili e/o oggetti.",
+  "dettagli": [],
+  "sblocco": "Completa la sfida Suicide King (n. 7).",
+  "sinergie": [],
+  "hash": "90e482895c"
+ },
+ "c47": {
+  "nome_it": "Esci Gratis di Prigione",
+  "effetto": "Apre tutte le porte della stanza, come Dad's Key.",
+  "dettagli": [],
+  "sblocco": "Completa la sfida SPEED! (n. 22).",
+  "sinergie": [],
+  "hash": "ca0042e9ee"
+ },
+ "c48": {
+  "nome_it": "Carta ?",
+  "effetto": "Copia l'effetto del tuo oggetto attivo.",
+  "dettagli": [
+   "Gli oggetti monouso non spariscono: puoi usarli più volte."
+  ],
+  "sinergie": [
+   {
+    "con": [
+     "Alabaster Box"
+    ],
+    "testo": "Dà la ricompensa senza distruggere l'oggetto né consumare le cariche."
+   },
+   {
+    "con": [
+     "Blank Card"
+    ],
+    "testo": "Ti porta nella stanza I AM ERROR del piano, consumando entrambe le carte."
+   },
+   {
+    "con": [
+     "Diplopia"
+    ],
+    "testo": "Duplica oggetti e raccoglibili senza consumare Diplopia."
+   },
+   {
+    "con": [
+     "Eden's Soul"
+    ],
+    "testo": "Crea due oggetti senza consumare Eden's Soul né la sua carica."
+   },
+   {
+    "con": [
+     "Mystery Gift"
+    ],
+    "testo": "Ti dà un oggetto senza consumare Mystery Gift."
+   }
+  ],
+  "hash": "f38a90e9d5"
+ },
+ "c49": {
+  "nome_it": "Frammento di Dado",
+  "effetto": "Usa insieme gli effetti di The D6 e D20: rimescola tutti gli oggetti su piedistallo, i raccoglibili e i trinket della stanza.",
+  "dettagli": [],
+  "sinergie": [],
+  "hash": "40151f5ea4"
+ },
+ "c50": {
+  "nome_it": "Contatto di Emergenza",
+  "effetto": "Due mani di Mom cadono su due nemici a caso, facendo 40 danni.",
+  "dettagli": [
+   "I nemici con più di 40 punti vita e i boss restano bloccati per 5 secondi."
+  ],
+  "sinergie": [],
+  "hash": "52f8537838"
+ }
+}

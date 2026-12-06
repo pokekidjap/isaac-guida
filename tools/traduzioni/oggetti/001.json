@@ -1,0 +1,345 @@
+{
+ "o2": {
+  "nome_it": "L'Occhio Interiore",
+  "effetto": "Spari un ventaglio di tre lacrime alla volta, ma la cadenza scende (lacrime al secondo ×0,51).",
+  "dettagli": [],
+  "sinergie": [
+   {
+    "con": [
+     "20/20"
+    ],
+    "testo": "Toglie la penalità alla cadenza ma riduce il danno all'80%."
+   },
+   {
+    "con": [
+     "Polyphemus"
+    ],
+    "testo": "Il danno aumenta di +5 fisso invece del normale bonus di Polyphemus; la cadenza scende un po'."
+   },
+   {
+    "con": [
+     "Mutant Spider"
+    ],
+    "testo": "Spari 5 lacrime invece di 3, con una cadenza leggermente più bassa."
+   },
+   {
+    "con": [
+     "Cursed Eye"
+    ],
+    "testo": "A carica piena spari 3 file da 5 lacrime: 15 in tutto."
+   },
+   {
+    "con": [
+     "Mom's Knife"
+    ],
+    "testo": "Lanci 3 coltelli."
+   }
+  ],
+  "hash": "9467f3b58b"
+ },
+ "o3": {
+  "nome_it": "Piegacucchiai",
+  "effetto": "Le tue lacrime diventano a ricerca.",
+  "dettagli": [],
+  "sinergie": [
+   {
+    "con": [
+     "Brimstone",
+     "Technology",
+     "Technology 2",
+     "Tech X",
+     "Azazel",
+     "Tainted Azazel"
+    ],
+    "testo": "I raggi si curvano verso i nemici."
+   },
+   {
+    "con": [
+     "Dr. Fetus"
+    ],
+    "testo": "Le bombe scivolano verso i nemici."
+   },
+   {
+    "con": [
+     "Mom's Knife"
+    ],
+    "testo": "Il coltello curva verso i nemici."
+   },
+   {
+    "con": [
+     "Compound Fracture",
+     "Cricket's Body",
+     "The Parasite"
+    ],
+    "testo": "Anche le lacrime che si dividono sono a ricerca."
+   }
+  ],
+  "hash": "99ee0dc0a7"
+ },
+ "o4": {
+  "nome_it": "Testa di Grillo",
+  "effetto": "+0,5 danno e moltiplicatore di danno ×1,5.",
+  "dettagli": [],
+  "sinergie": [],
+  "hash": "22677da7f1"
+ },
+ "o5": {
+  "nome_it": "Il Mio Riflesso",
+  "effetto": "Le lacrime fanno un breve tragitto e poi tornano indietro verso di te, come un boomerang. Gittata ×2 +1,5, +1,5 danno, −1 fortuna, velocità del tiro ×1,6.",
+  "dettagli": [
+   "Le lacrime vengono sempre attirate verso Isaac: se ti sposti dopo aver sparato, tornano comunque da te.",
+   "La distanza prima del ritorno dipende dalla gittata."
+  ],
+  "sinergie": [],
+  "hash": "cce2d8f110"
+ },
+ "o6": {
+  "nome_it": "Numero Uno",
+  "effetto": "+1,5 lacrime, ma gittata molto ridotta (−1,5 e −20%, non sotto 4,00).",
+  "dettagli": [
+   "Le lacrime diventano gialle e partono dalla parte bassa del corpo."
+  ],
+  "sinergie": [
+   {
+    "con": [
+     "Brimstone",
+     "Tainted Azazel"
+    ],
+    "testo": "Il laser diventa giallo e si carica molto più in fretta, senza perdere gittata."
+   },
+   {
+    "con": [
+     "Technology"
+    ],
+    "testo": "Il laser diventa giallo e spara molto più velocemente, senza perdere gittata."
+   },
+   {
+    "con": [
+     "Tech X"
+    ],
+    "testo": "Il laser diventa giallo, si carica molto più in fretta e non perde gittata."
+   },
+   {
+    "con": [
+     "Epic Fetus"
+    ],
+    "testo": "Aumenta la cadenza senza ridurre la gittata."
+   },
+   {
+    "con": [
+     "Number One"
+    ],
+    "testo": "Una seconda copia dà altra cadenza senza ridurre ancora la gittata."
+   }
+  ],
+  "hash": "373c0be751"
+ },
+ "o7": {
+  "nome_it": "Sangue del Martire",
+  "effetto": "+1 danno. Le lacrime diventano rosse.",
+  "dettagli": [],
+  "sinergie": [
+   {
+    "con": [
+     "The Book of Belial",
+     "XV - The Devil"
+    ],
+    "testo": "Aggiunge un moltiplicatore di danno ×1,5."
+   }
+  ],
+  "hash": "9bce8504a5"
+ },
+ "o9": {
+  "nome_it": "Scatolo",
+  "effetto": "Molte mosche nemiche diventano innocue o meno pericolose, a seconda del tipo.",
+  "dettagli": [
+   "Attack Fly, Dart Fly, Ring Fly, Army Fly e Swarm diventano mosche normali neutrali.",
+   "Pooter, Super Pooter e Tainted Pooter non ti sparano più.",
+   "Level 2 Fly e Bulb rallentano e non fanno più danno da contatto.",
+   "Conta per le trasformazioni Beelzebub e Oh Crap."
+  ],
+  "sinergie": [],
+  "hash": "a881c52baf"
+ },
+ "o10": {
+  "nome_it": "Aureola di Mosche",
+  "effetto": "Ti girano intorno due Pretty Fly che bloccano i proiettili nemici.",
+  "dettagli": [
+   "Le Pretty Fly uccidono alcune mosche nemiche al contatto.",
+   "Non si possono superare tre mosche orbitanti: se ne hai già due o più l'oggetto rende meno.",
+   "Conta per la trasformazione Beelzebub."
+  ],
+  "sinergie": [],
+  "hash": "82d5dfdd4e"
+ },
+ "o11": {
+  "nome_it": "1up!",
+  "effetto": "Ti dà una vita extra: quando muori rinasci nella stanza precedente con la salute piena, poi l'oggetto sparisce.",
+  "dettagli": [
+   "Se non hai contenitori di cuore rossi rinasci con mezzo cuore d'anima.",
+   "Il fungo ti segue come un famiglio ma non fa nulla; sparisce quando usi la vita.",
+   "Conta per la trasformazione Fun Guy."
+  ],
+  "sinergie": [],
+  "hash": "326f86b855"
+ },
+ "o13": {
+  "nome_it": "Il Virus",
+  "effetto": "Avveleni i nemici che ti toccano. +0,2 velocità.",
+  "dettagli": [
+   "Oltre al veleno fai 12 danni da contatto per tick (24 al secondo).",
+   "Conta per la trasformazione Spun."
+  ],
+  "sinergie": [],
+  "hash": "5f99ae9787"
+ },
+ "o14": {
+  "nome_it": "Furia da Steroidi",
+  "effetto": "+0,3 velocità e +2,5 gittata.",
+  "dettagli": [
+   "Conta per la trasformazione Spun."
+  ],
+  "sinergie": [],
+  "hash": "86852ad404"
+ },
+ "o15": {
+  "nome_it": "<3",
+  "effetto": "+1 contenitore di cuore rosso e cura tutti i cuori rossi.",
+  "dettagli": [
+   "Non cambia cuori d'anima e cuori neri."
+  ],
+  "sinergie": [],
+  "hash": "5deb5da427"
+ },
+ "o16": {
+  "nome_it": "Fegato Crudo",
+  "effetto": "+2 contenitori di cuore rosso e cura completa.",
+  "dettagli": [],
+  "sinergie": [],
+  "hash": "ef9d3bbcc2"
+ },
+ "o17": {
+  "nome_it": "Chiave Scheletro",
+  "effetto": "Ti dà 99 chiavi.",
+  "dettagli": [],
+  "sinergie": [],
+  "hash": "1887637467"
+ },
+ "o18": {
+  "nome_it": "Un Dollaro",
+  "effetto": "Ti dà 100 monete.",
+  "dettagli": [
+   "Non si supera comunque il limite normale di 99."
+  ],
+  "sinergie": [],
+  "hash": "8e792e9f01"
+ },
+ "o19": {
+  "nome_it": "Boom!",
+  "effetto": "Ti dà 10 bombe.",
+  "dettagli": [],
+  "sinergie": [],
+  "hash": "98aafa0c22"
+ },
+ "o20": {
+  "nome_it": "Trascendenza",
+  "effetto": "Ti fa volare.",
+  "dettagli": [],
+  "sblocco": "Sconfiggi Mom's Heart 3 volte.",
+  "sinergie": [],
+  "hash": "401c3b1e1a"
+ },
+ "o21": {
+  "nome_it": "La Bussola",
+  "effetto": "Mostra sulla mappa posizione e tipo di tutte le stanze speciali, tranne le Stanze Segrete e Super Segrete.",
+  "dettagli": [],
+  "sinergie": [
+   {
+    "con": [
+     "Book of Secrets"
+    ],
+    "testo": "È più facile ottenere la vista a raggi X, perché il libro non ripete un effetto di mappa che hai già."
+   }
+  ],
+  "hash": "97b713428d"
+ },
+ "o22": {
+  "nome_it": "Pranzo",
+  "effetto": "+1 contenitore di cuore rosso e cura 1 cuore rosso in più.",
+  "dettagli": [],
+  "sinergie": [
+   {
+    "con": [
+     "Binge Eater"
+    ],
+    "testo": "Dà anche +0,5 lacrime e +2,5 gittata permanenti e +3,6 danno temporaneo, che si esaurisce col tempo."
+   }
+  ],
+  "hash": "d039e789ff"
+ },
+ "o23": {
+  "nome_it": "Cena",
+  "effetto": "+1 contenitore di cuore rosso e cura 1 cuore rosso in più.",
+  "dettagli": [],
+  "sinergie": [
+   {
+    "con": [
+     "Binge Eater"
+    ],
+    "testo": "Dà anche +0,5 lacrime e +0,2 velocità del tiro permanenti e +3,6 danno temporaneo, che si esaurisce col tempo."
+   }
+  ],
+  "hash": "c342c07e20"
+ },
+ "o24": {
+  "nome_it": "Dolce",
+  "effetto": "+1 contenitore di cuore rosso e cura 1 cuore rosso in più.",
+  "dettagli": [],
+  "sinergie": [
+   {
+    "con": [
+     "Binge Eater"
+    ],
+    "testo": "Dà anche +1,0 danno e +0,2 velocità del tiro permanenti e +3,6 danno temporaneo, che si esaurisce col tempo."
+   }
+  ],
+  "hash": "274b25e230"
+ },
+ "o26": {
+  "nome_it": "Carne Marcia",
+  "effetto": "+1 contenitore di cuore rosso e cura 1 cuore rosso in più.",
+  "dettagli": [],
+  "sinergie": [
+   {
+    "con": [
+     "Binge Eater"
+    ],
+    "testo": "Dà anche +1,0 danno e +2,5 gittata permanenti e +3,6 danno temporaneo, che si esaurisce col tempo."
+   }
+  ],
+  "hash": "95f3733557"
+ },
+ "o27": {
+  "nome_it": "Cucchiaio di Legno",
+  "effetto": "+0,3 velocità.",
+  "dettagli": [],
+  "sinergie": [],
+  "hash": "1e33aa9da2"
+ },
+ "o28": {
+  "nome_it": "La Cintura",
+  "effetto": "+0,3 velocità.",
+  "dettagli": [],
+  "sinergie": [],
+  "hash": "1e33aa9da2"
+ },
+ "o29": {
+  "nome_it": "Le Mutande della Mamma",
+  "effetto": "+2,5 gittata. Quando lo prendi compaiono 3-6 mosche blu.",
+  "dettagli": [
+   "Conta per la trasformazione Yes Mother?."
+  ],
+  "sinergie": [],
+  "hash": "7ed675eb0e"
+ }
+}

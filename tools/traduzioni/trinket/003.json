@@ -1,0 +1,812 @@
+{
+ "t82": {
+  "nome_it": "Ferro di Cavallo d'Oro",
+  "effetto": "+15% di probabilità che nei piani successivi la Stanza del Tesoro abbia due oggetti; puoi prenderne solo uno.",
+  "dettagli": [
+   "Prendendo uno dei due, l'altro sparisce."
+  ],
+  "sinergie": [
+   {
+    "con": [
+     "Broken Glasses"
+    ],
+    "testo": "Il secondo oggetto è sempre nascosto, se non sei nel percorso alternativo."
+   },
+   {
+    "con": [
+     "Golden Trinket",
+     "Mom's Box"
+    ],
+    "testo": "La probabilità sale al 30%."
+   }
+  ],
+  "hash": "5c420a3fdd"
+ },
+ "t83": {
+  "nome_it": "Chiave del Negozio",
+  "effetto": "Puoi aprire i Negozi senza usare chiavi.",
+  "dettagli": [],
+  "sblocco": "Dona 666 monete alla Greed Donation Machine.",
+  "sinergie": [
+   {
+    "con": [
+     "Golden Trinket",
+     "Mom's Box"
+    ],
+    "testo": "I Negozi non possono essere della qualità più bassa."
+   }
+  ],
+  "hash": "73ecfc0408"
+ },
+ "t84": {
+  "nome_it": "Costola di Greed",
+  "effetto": "Greed e Super Greed non compaiono più nei Negozi e nelle Stanze Segrete. I premi di fine stanza sono più spesso monete, a scapito dei cuori.",
+  "dettagli": [],
+  "sblocco": "Sconfiggi Ultra Greed con Keeper.",
+  "sinergie": [
+   {
+    "con": [
+     "Golden Trinket",
+     "Mom's Box"
+    ],
+    "testo": "Aumenta anche la probabilità di Double Penny, Nickel, Dime, Lucky Penny e Golden Penny."
+   }
+  ],
+  "hash": "b9339c127a"
+ },
+ "t85": {
+  "nome_it": "Karma",
+  "effetto": "Donare a Donation Machine, mendicanti e macchine simili può curarti di un cuore rosso intero, creare un mendicante, ridarti un penny o aumentare la fortuna.",
+  "dettagli": [
+   "Aumenta la probabilità che la Donation Machine ti dia fortuna e riduce quella che si inceppi.",
+   "Vale anche per Blood Donation Machine, Devil Beggar, Confessional e Hell Game.",
+   "Le Restock Machine possono aumentare la fortuna."
+  ],
+  "sblocco": "Sconfiggi The Lamb con Keeper.",
+  "sinergie": [
+   {
+    "con": [
+     "Golden Trinket",
+     "Mom's Box"
+    ],
+    "testo": "Ogni copia aumenta di +1 la fortuna data dalla Donation Machine, fino a +5."
+   }
+  ],
+  "hash": "f9b7878820"
+ },
+ "t86": {
+  "nome_it": "Piccola Larva",
+  "effetto": "Ogni cacca che distruggi crea una mosca blu.",
+  "dettagli": [],
+  "sinergie": [
+   {
+    "con": [
+     "Golden Trinket",
+     "Mom's Box"
+    ],
+    "testo": "Ogni copia aggiunge una mosca blu in più per cacca."
+   }
+  ],
+  "hash": "3fb9863a39"
+ },
+ "t87": {
+  "nome_it": "Il Medaglione della Mamma",
+  "effetto": "Ogni chiave usata (su porte, Locked Chest o blocchi) ti cura di mezzo cuore rosso. I mezzi cuori rossi a terra diventano cuori interi.",
+  "dettagli": [
+   "Anche i mezzi cuori già a terra migliorano quando rientri nella stanza."
+  ],
+  "sinergie": [
+   {
+    "con": [
+     "Humbleing Bundle"
+    ],
+    "testo": "I mezzi cuori diventano interi, che poi Humbleing Bundle può raddoppiare."
+   },
+   {
+    "con": [
+     "Hypercoagulation",
+     "Soul of Magdalene",
+     "Tainted Magdalene"
+    ],
+    "testo": "I mezzi cuori temporanei diventano cuori interi."
+   },
+   {
+    "con": [
+     "Birthright",
+     "Tainted Eve"
+    ],
+    "testo": "I grumi lasciano cuori interi invece di mezzi: due per uno all'infinito."
+   },
+   {
+    "con": [
+     "The Jar"
+    ],
+    "testo": "I mezzi cuori conservati diventano interi quando li fai cadere."
+   },
+   {
+    "con": [
+     "Golden Trinket",
+     "Mom's Box"
+    ],
+    "testo": "Con uno dei due ogni chiave cura un cuore intero, con entrambi un cuore e mezzo."
+   }
+  ],
+  "hash": "e7c6108261"
+ },
+ "t88": {
+  "nome_it": "NO!",
+  "effetto": "Finché lo tieni, da tutti i pool non escono oggetti attivi, quando possibile.",
+  "dettagli": [],
+  "sinergie": [
+   {
+    "con": [
+     "Golden Trinket",
+     "Mom's Box"
+    ],
+    "testo": "Anche gli oggetti di qualità 0 vengono rimescolati."
+   }
+  ],
+  "hash": "dcf9de1d50"
+ },
+ "t89": {
+  "nome_it": "Guinzaglio per Bambini",
+  "effetto": "I famigli ti stanno più vicini e hanno il 25% di danno e dimensione in più.",
+  "dettagli": [
+   "La dimensione non si somma con BFFS!, il danno sì: 2,25x in totale."
+  ],
+  "sinergie": [
+   {
+    "con": [
+     "Golden Trinket",
+     "Mom's Box"
+    ],
+    "testo": "Con uno dei due il danno dei famigli sale del 50%, con entrambi del 75%."
+   }
+  ],
+  "hash": "a54713403a"
+ },
+ "t90": {
+  "nome_it": "Cappello Marrone",
+  "effetto": "Le cacche distrutte esplodono, facendo 100 danni come una bomba ma con un raggio più piccolo.",
+  "dettagli": [],
+  "sinergie": [
+   {
+    "con": [
+     "Golden Trinket",
+     "Mom's Box"
+    ],
+    "testo": "Ogni copia aggiunge altri 100 danni all'esplosione."
+   }
+  ],
+  "hash": "bbbb3e6b12"
+ },
+ "t91": {
+  "nome_it": "Meconio",
+  "effetto": "Le cacche (anche quelle rosse) hanno il 33% di probabilità di diventare nere; distruggendo una cacca nera hai il 5% di trovare un cuore nero.",
+  "dettagli": [
+   "Le probabilità non dipendono dalla fortuna."
+  ],
+  "sblocco": "Sconfiggi Ultra Greedier con ???.",
+  "sinergie": [
+   {
+    "con": [
+     "D12"
+    ],
+    "testo": "Gli ostacoli trasformati in cacca diventano più spesso cacca nera."
+   },
+   {
+    "con": [
+     "A Card Against Humanity",
+     "Mysterious Candy",
+     "The Poop",
+     "Everything Jar"
+    ],
+    "testo": "Le cacche create possono essere nere."
+   },
+   {
+    "con": [
+     "Golden Trinket",
+     "Mom's Box"
+    ],
+    "testo": "Con uno dei due: 66% di cacca nera e 7% di cuore nero."
+   }
+  ],
+  "hash": "25cf3219c0"
+ },
+ "t92": {
+  "nome_it": "Corona Crepata",
+  "effetto": "Le statistiche sopra il valore base (velocità, gittata, velocità del tiro, danno, cadenza) ricevono un ulteriore +20% della parte in più.",
+  "dettagli": [
+   "Vale per i bonus di oggetti passivi, trinket assorbiti o nel secondo slot e bonus permanenti come quelli di Void."
+  ],
+  "sblocco": "Vinci 5 Daily Challenge di fila.",
+  "sinergie": [
+   {
+    "con": [
+     "Golden Trinket",
+     "Mom's Box"
+    ],
+    "testo": "Ogni copia aggiunge un altro +20%."
+   }
+  ],
+  "hash": "be7283b454"
+ },
+ "t93": {
+  "nome_it": "Pannolino Usato",
+  "effetto": "In ogni stanza hai il 33% di probabilità di ottenere l'effetto di Skatole. Entrando in una nuova stanza con nemici crei una mosca blu.",
+  "dettagli": [
+   "La probabilità è fissata per ogni stanza e non dipende dalla fortuna."
+  ],
+  "sinergie": [
+   {
+    "con": [
+     "Golden Trinket",
+     "Mom's Box"
+    ],
+    "testo": "Con uno dei due crei 2 mosche blu, con entrambi 3."
+   }
+  ],
+  "hash": "81ae34352e"
+ },
+ "t94": {
+  "nome_it": "Coda di Pesce",
+  "effetto": "Molti oggetti e trinket che creano mosche blu o locuste ne creano il doppio.",
+  "dettagli": [
+   "Funziona per esempio con Guppy, Fish Head, Jar of Flies, Infestation, Lil Larva, Rotten Penny, The Swarm, le locuste e Rotten Heart."
+  ],
+  "sinergie": [
+   {
+    "con": [
+     "Compost"
+    ],
+    "testo": "Ogni uso dà il doppio delle mosche: ogni mosca viene triplicata."
+   },
+   {
+    "con": [
+     "Parasitoid"
+    ],
+    "testo": "Le mosche duplicate compaiono sul nemico e fanno subito danno."
+   },
+   {
+    "con": [
+     "Keeper",
+     "Tainted Keeper"
+    ],
+    "testo": "Le mosche blu create dai cuori raddoppiano."
+   },
+   {
+    "con": [
+     "Golden Trinket",
+     "Mom's Box"
+    ],
+    "testo": "Con uno dei due, 20% di probabilità di triplicare le mosche create."
+   }
+  ],
+  "hash": "0bd24cab6d"
+ },
+ "t95": {
+  "nome_it": "Dente Nero",
+  "effetto": "Puoi sparare un dente nero che fa il doppio del danno e avvelena i nemici.",
+  "dettagli": [
+   "La probabilità dipende dalla fortuna."
+  ],
+  "sinergie": [],
+  "hash": "f7dff79382"
+ },
+ "t96": {
+  "nome_it": "Verme Ouroboros",
+  "effetto": "Le lacrime viaggiano a grande spirale. Lacrime spettrali, +1,5 gittata e +0,4 cadenza.",
+  "dettagli": [
+   "Probabilità di lacrime a ricerca legata alla fortuna: 100% con 9 di fortuna.",
+   "Le lacrime a ricerca non si distinguono e seguono comunque la spirale."
+  ],
+  "sinergie": [
+   {
+    "con": [
+     "Golden Trinket",
+     "Mom's Box"
+    ],
+    "testo": "Con uno dei due la spirale è più grande e i bonus raddoppiano."
+   },
+   {
+    "con": [
+     "Aquarius"
+    ],
+    "testo": "La scia può essere a ricerca."
+   },
+   {
+    "con": [
+     "Tractor Beam"
+    ],
+    "testo": "Le lacrime vanno dritte, ignorando la spirale."
+   }
+  ],
+  "hash": "4dbc560b2a"
+ },
+ "t97": {
+  "nome_it": "Tonsilla",
+  "effetto": "Dopo 6-12 colpi subiti ottieni una tonsilla come famiglio, che blocca i proiettili nemici. Succede due volte, poi il trinket sparisce.",
+  "dettagli": [
+   "Il famiglio non fa danno ai nemici."
+  ],
+  "sinergie": [
+   {
+    "con": [
+     "Golden Trinket",
+     "Mom's Box"
+    ],
+    "testo": "Con uno dei due puoi ottenere una terza tonsilla, con entrambi una quarta."
+   }
+  ],
+  "hash": "a10ee130ce"
+ },
+ "t98": {
+  "nome_it": "Caccola",
+  "effetto": "10% di probabilità di sparare una caccola che si attacca al primo nemico e gli fa ogni secondo danno pari alla tua lacrima. Le caccole sono a ricerca nel 50% dei casi.",
+  "dettagli": [],
+  "sinergie": [
+   {
+    "con": [
+     "Brimstone",
+     "The Ludovico Technique",
+     "Tech X",
+     "Trisagion"
+    ],
+    "testo": "Ogni colpo può attaccare una caccola separata al nemico."
+   },
+   {
+    "con": [
+     "Golden Trinket",
+     "Mom's Box"
+    ],
+    "testo": "Con uno dei due: 20% di caccole e 75% a ricerca."
+   },
+   {
+    "con": [
+     "Lost Contact"
+    ],
+    "testo": "Le caccole attaccate ai nemici bloccano i proiettili senza rompersi."
+   },
+   {
+    "con": [
+     "Sinus Infection"
+    ],
+    "testo": "Anche le caccole di Sinus Infection sono a ricerca nel 50% dei casi."
+   },
+   {
+    "con": [
+     "Technology Zero"
+    ],
+    "testo": "L'elettricità collega le caccole, facendo moltissimo danno."
+   }
+  ],
+  "hash": "83b0d92e2d"
+ },
+ "t99": {
+  "nome_it": "Palla Rimbalzina",
+  "effetto": "10% di probabilità di sparare lacrime che rimbalzano su nemici e ostacoli.",
+  "dettagli": [],
+  "sinergie": [
+   {
+    "con": [
+     "Golden Trinket",
+     "Mom's Box"
+    ],
+    "testo": "Con fortuna base, uno dei due porta la probabilità al 20%, entrambi al 33%."
+   }
+  ],
+  "hash": "943441ff52"
+ },
+ "t100": {
+  "nome_it": "Lampadina Vivace",
+  "effetto": "Finché l'oggetto attivo è carico del tutto: +0,25 velocità, +0,75 gittata, +0,20 cadenza e +0,10 velocità del tiro.",
+  "dettagli": [],
+  "sinergie": [
+   {
+    "con": [
+     "Golden Trinket",
+     "Mom's Box"
+    ],
+    "testo": "Con uno dei due i bonus raddoppiano, con entrambi triplicano."
+   }
+  ],
+  "hash": "ba86f614e2"
+ },
+ "t101": {
+  "nome_it": "Lampadina Fioca",
+  "effetto": "Finché l'oggetto attivo è del tutto scarico: +0,50 velocità, +1,50 gittata, +0,50 cadenza e +0,30 velocità del tiro.",
+  "dettagli": [],
+  "sinergie": [
+   {
+    "con": [
+     "4.5 Volt"
+    ],
+    "testo": "Resta attiva finché l'oggetto ha meno di una tacca di carica."
+   },
+   {
+    "con": [
+     "Alabaster Box"
+    ],
+    "testo": "Resta attiva all'infinito finché non raccogli cuori d'anima."
+   },
+   {
+    "con": [
+     "Bethany",
+     "Tainted Bethany"
+    ],
+    "testo": "Resta attiva anche con le cariche d'anima o di sangue."
+   },
+   {
+    "con": [
+     "Golden Trinket",
+     "Mom's Box"
+    ],
+    "testo": "Con uno dei due i bonus raddoppiano, con entrambi triplicano."
+   },
+   {
+    "con": [
+     "Old Capacitor"
+    ],
+    "testo": "Finché l'oggetto usa cariche, resta attiva all'infinito."
+   }
+  ],
+  "hash": "9dace73410"
+ },
+ "t102": {
+  "nome_it": "Carta Frammentata",
+  "effetto": "Ogni piano generato mentre la tieni ha una Stanza Segreta in più.",
+  "dettagli": [],
+  "sinergie": [
+   {
+    "con": [
+     "Golden Trinket",
+     "Mom's Box"
+    ],
+    "testo": "Una delle Stanze Segrete è segnata sulla mappa; con entrambi lo sono tutte e due."
+   }
+  ],
+  "hash": "45703ca275"
+ },
+ "t103": {
+  "nome_it": "Uguaglianza!",
+  "effetto": "+2,0 cadenza finché hai lo stesso numero di monete, bombe e chiavi (es. 10, 10 e 10).",
+  "dettagli": [],
+  "sinergie": [
+   {
+    "con": [
+     "Golden Trinket",
+     "Mom's Box"
+    ],
+    "testo": "Ogni copia aggiunge +2,0 cadenza."
+   },
+   {
+    "con": [
+     "Portable Slot"
+    ],
+    "testo": "Ti aiuta a spendere monete e trovare bombe e chiavi, pareggiando i numeri."
+   }
+  ],
+  "hash": "9c1672ef65"
+ },
+ "t104": {
+  "nome_it": "Ossicino dei Desideri",
+  "effetto": "Quando subisci danno hai il 5% di probabilità che il trinket sparisca e crei un oggetto casuale dal pool della stanza.",
+  "dettagli": [],
+  "sinergie": [],
+  "hash": "5d6077b3d3"
+ },
+ "t105": {
+  "nome_it": "Pranzo al Sacco",
+  "effetto": "Quando subisci danno hai il 5% di probabilità che il trinket sparisca e crei l'oggetto Lunch.",
+  "dettagli": [],
+  "sinergie": [],
+  "hash": "14379bbf3d"
+ },
+ "t106": {
+  "nome_it": "Tappo Perduto",
+  "effetto": "Le scie create da te, dai tuoi famigli e dai nemici amici sono più grandi.",
+  "dettagli": [],
+  "sinergie": [
+   {
+    "con": [
+     "Golden Trinket",
+     "Mom's Box"
+    ],
+    "testo": "Ogni copia le allarga ancora; da 4 copie in su tornano normali."
+   }
+  ],
+  "hash": "77d3b969d5"
+ },
+ "t107": {
+  "nome_it": "Cuore di Corvo",
+  "effetto": "Perdi i cuori rossi prima dei cuori d'anima, neri e marci.",
+  "dettagli": [
+   "Con i cuori d'osso, perdi prima i cuori rossi dentro i cuori d'osso.",
+   "Finiti i cuori rossi perdi quelli d'anima e neri, e i cuori d'osso possono rompersi."
+  ],
+  "sblocco": "Sconfiggi Ultra Greedier con Eve.",
+  "sinergie": [
+   {
+    "con": [
+     "Golden Trinket",
+     "Mom's Box"
+    ],
+    "testo": "25% di probabilità che il danno non riduca la probabilità della Stanza del Diavolo; con entrambi 50%."
+   }
+  ],
+  "hash": "c00cde89fc"
+ },
+ "t108": {
+  "nome_it": "Noce",
+  "effetto": "Se vieni colpito da un'esplosione hai il 33% di probabilità che il trinket sparisca e crei un penny, un cuore rosso, una chiave e un altro trinket.",
+  "dettagli": [
+   "I raccoglibili possono essere di qualsiasi variante normale."
+  ],
+  "sinergie": [
+   {
+    "con": [
+     "Golden Trinket",
+     "Mom's Box"
+    ],
+    "testo": "Con uno dei due crea 2 di ogni raccoglibile, con entrambi 3."
+   },
+   {
+    "con": [
+     "Bomber Boy"
+    ],
+    "testo": "Le 9 esplosioni insieme lo attivano quasi sicuramente."
+   },
+   {
+    "con": [
+     "Holy Mantle"
+    ],
+    "testo": "Le esplosioni che colpiscono lo scudo contano comunque."
+   },
+   {
+    "con": [
+     "Host Hat",
+     "Pyromaniac"
+    ],
+    "testo": "Sei immune alle esplosioni: ottieni l'effetto senza rischi."
+   }
+  ],
+  "hash": "dbe0dbf4ce"
+ },
+ "t109": {
+  "nome_it": "Nastro Adesivo",
+  "effetto": "I famigli legati ai tuoi movimenti (orbitanti, che sparano o che ti imitano) restano fermi nella stessa posizione rispetto a te.",
+  "dettagli": [],
+  "sinergie": [],
+  "hash": "95226704c2"
+ },
+ "t110": {
+  "nome_it": "Dollaro d'Argento",
+  "effetto": "I Negozi compaiono anche in Womb, Utero, Scarred Womb e Corpse.",
+  "dettagli": [],
+  "sblocco": "Sconfiggi Delirium con Cain.",
+  "sinergie": [
+   {
+    "con": [
+     "Golden Trinket",
+     "Mom's Box"
+    ],
+    "testo": "Il Negozio è di qualità superiore."
+   }
+  ],
+  "hash": "720526e5c1"
+ },
+ "t111": {
+  "nome_it": "Corona Insanguinata",
+  "effetto": "Le Stanze del Tesoro compaiono anche in Womb, Utero, Scarred Womb e Corpse.",
+  "dettagli": [],
+  "sblocco": "Sconfiggi Delirium con Samson.",
+  "sinergie": [
+   {
+    "con": [
+     "Golden Trinket",
+     "Mom's Box"
+    ],
+    "testo": "Le Stanze del Tesoro del Womb danno una scelta tra oggetti, come More Options."
+   }
+  ],
+  "hash": "2e5640a850"
+ },
+ "t112": {
+  "nome_it": "Paga per Vincere",
+  "effetto": "Nelle Stanze del Tesoro compare sempre una Restock Machine.",
+  "dettagli": [],
+  "sinergie": [
+   {
+    "con": [
+     "Golden Trinket",
+     "Mom's Box"
+    ],
+    "testo": "La probabilità che la macchina esploda dopo 4 usi diventa 1 / (1 + numero di copie)."
+   },
+   {
+    "con": [
+     "Bag of Crafting"
+    ],
+    "testo": "Se non sei Tainted Cain puoi creare più oggetti nella Stanza del Tesoro."
+   },
+   {
+    "con": [
+     "More Options"
+    ],
+    "testo": "Le Stanze del Tesoro hanno sempre due oggetti tra cui scegliere, più la Restock Machine."
+   }
+  ],
+  "hash": "30b6138728"
+ },
+ "t113": {
+  "nome_it": "Locusta della Guerra",
+  "effetto": "Entrando per la prima volta in una stanza con nemici crei una locusta rossa che esplode sui nemici: fa il doppio del danno delle lacrime nell'impatto e 60 danni con l'esplosione.",
+  "dettagli": [],
+  "sblocco": "Sconfiggi Isaac con Apollyon.",
+  "sinergie": [
+   {
+    "con": [
+     "Golden Trinket",
+     "Mom's Box"
+    ],
+    "testo": "Ogni copia crea una locusta in più."
+   },
+   {
+    "con": [
+     "Bomber Boy"
+    ],
+    "testo": "Esplosioni più piccole in più, a croce."
+   },
+   {
+    "con": [
+     "Glitter Bombs"
+    ],
+    "testo": "Le esplosioni possono creare raccoglibili o trinket."
+   },
+   {
+    "con": [
+     "Hive Mind"
+    ],
+    "testo": "Impatto raddoppiato ed esplosione da 85 danni."
+   },
+   {
+    "con": [
+     "Sad Bombs"
+    ],
+    "testo": "L'esplosione spara un anello di 10 lacrime."
+   }
+  ],
+  "hash": "25b6d1aa20"
+ },
+ "t114": {
+  "nome_it": "Locusta della Pestilenza",
+  "effetto": "Entrando in una stanza con nemici crei una locusta verde che fa il doppio del tuo danno e avvelena i nemici (il veleno fa il doppio del tuo danno nel tempo).",
+  "dettagli": [],
+  "sblocco": "Sconfiggi Satan con Apollyon.",
+  "sinergie": [
+   {
+    "con": [
+     "Golden Trinket",
+     "Mom's Box"
+    ],
+    "testo": "Ogni copia crea una locusta in più."
+   }
+  ],
+  "hash": "1b0aa53788"
+ },
+ "t115": {
+  "nome_it": "Locusta della Carestia",
+  "effetto": "Entrando in una stanza con nemici crei una locusta gialla che fa il doppio del tuo danno e rallenta i nemici.",
+  "dettagli": [],
+  "sblocco": "Sconfiggi ??? con Apollyon.",
+  "sinergie": [
+   {
+    "con": [
+     "Golden Trinket",
+     "Mom's Box"
+    ],
+    "testo": "Ogni copia crea una locusta in più."
+   }
+  ],
+  "hash": "6182197999"
+ },
+ "t116": {
+  "nome_it": "Locusta della Morte",
+  "effetto": "Entrando in una stanza con nemici crei una locusta nera che fa il quadruplo del tuo danno (due colpi da doppio danno).",
+  "dettagli": [],
+  "sblocco": "Sconfiggi The Lamb con Apollyon.",
+  "sinergie": [
+   {
+    "con": [
+     "Golden Trinket",
+     "Mom's Box"
+    ],
+    "testo": "Ogni copia crea una locusta in più."
+   }
+  ],
+  "hash": "32b44be62b"
+ },
+ "t117": {
+  "nome_it": "Locusta della Conquista",
+  "effetto": "Entrando in una stanza con nemici crei 1-4 locuste bianche che fanno il doppio del tuo danno.",
+  "dettagli": [],
+  "sblocco": "Completa la Boss Rush con Apollyon.",
+  "sinergie": [
+   {
+    "con": [
+     "Golden Trinket",
+     "Mom's Box"
+    ],
+    "testo": "Con uno dei due crei 2-5 locuste, con entrambi 3-7."
+   }
+  ],
+  "hash": "7e16d73401"
+ },
+ "t118": {
+  "nome_it": "Ala di Pipistrello",
+  "effetto": "Uccidendo un nemico hai il 5% di probabilità di volare per il resto della stanza.",
+  "dettagli": [],
+  "sblocco": "Sconfiggi Ultra Greedier con Azazel.",
+  "sinergie": [],
+  "hash": "7cd236d2d1"
+ },
+ "t119": {
+  "nome_it": "Cellula Staminale",
+  "effetto": "Passando al piano successivo recuperi il 50% dei cuori rossi e d'osso vuoti (arrotondato per difetto), almeno mezzo cuore.",
+  "dettagli": [],
+  "sblocco": "Sconfiggi Ultra Greedier con Samson.",
+  "sinergie": [
+   {
+    "con": [
+     "Glowing Hourglass"
+    ],
+    "testo": "Tornando al piano precedente tieni la vita recuperata e ne ottieni altra riscendendo."
+   },
+   {
+    "con": [
+     "Tainted Magdalene"
+    ],
+    "testo": "Le cure rosse sono raddoppiate: torna a vita piena."
+   }
+  ],
+  "hash": "4ad3f7c8b9"
+ },
+ "t120": {
+  "nome_it": "Forcina",
+  "effetto": "Entrando in una Stanza del Boss inesplorata il tuo oggetto attivo si ricarica del tutto.",
+  "dettagli": [
+   "Funziona solo la prima volta che entri nella Stanza del Boss."
+  ],
+  "sblocco": "Ricaricati con le Lil' Battery 20 volte.",
+  "sinergie": [
+   {
+    "con": [
+     "Golden Trinket",
+     "Mom's Box"
+    ],
+    "testo": "L'oggetto attivo viene sovraccaricato."
+   },
+   {
+    "con": [
+     "Jacob's Ladder"
+    ],
+    "testo": "Le scintille arrivano più lontano."
+   },
+   {
+    "con": [
+     "IV - The Emperor?"
+    ],
+    "testo": "L'oggetto attivo si ricarica la prima volta che vieni portato nella Stanza del Boss extra."
+   }
+  ],
+  "hash": "a74cc1a9be"
+ },
+ "t121": {
+  "nome_it": "Croce di Legno",
+  "effetto": "Una volta per piano ottieni uno scudo che annulla un colpo.",
+  "dettagli": [],
+  "sblocco": "Dormi in un letto.",
+  "sinergie": [],
+  "hash": "e5a26f8b19"
+ }
+}

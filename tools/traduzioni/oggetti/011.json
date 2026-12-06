@@ -1,0 +1,576 @@
+{
+ "o324": {
+  "nome_it": "Indefinito",
+  "effetto": "Attivo: ti teletrasporta nella Stanza del Tesoro, nella Stanza Segreta, nella Stanza Super Segreta o in I AM ERROR (stessa probabilità per ciascuna).",
+  "dettagli": [
+   "C'è anche l'1% di probabilità di finire in un Black Market."
+  ],
+  "sblocco": "Completa la Boss Rush con Eden.",
+  "sinergie": [],
+  "hash": "c1c3f735b1"
+ },
+ "o325": {
+  "nome_it": "Forbici",
+  "effetto": "Attivo: per la stanza la tua testa si stacca e diventa un famiglio fermo che spara da solo; continui a controllare il corpo, che spara anche lui.",
+  "dettagli": [],
+  "sblocco": "Muori 100 volte.",
+  "sinergie": [
+   {
+    "con": [
+     "Epic Fetus",
+     "Marked"
+    ],
+    "testo": "La fontana di sangue del corpo mira verso il mirino."
+   }
+  ],
+  "hash": "6543865968"
+ },
+ "o326": {
+  "nome_it": "Soffio di Vita",
+  "effetto": "Attivo: tenendo premuto il tasto la barra di carica si svuota; quando arriva a zero diventi invulnerabile finché tieni premuto.",
+  "dettagli": [
+   "Se tieni premuto più di un secondo dopo lo zero, subisci danno ogni secondo; se lasci prima dello zero perdi tutta la carica.",
+   "Da invulnerabile fai 3,5 danni da contatto e i nemici che ti toccano vengono colpiti da fasci di luce (15 danni).",
+   "Se blocchi un colpo proprio nel momento in cui parte l'invulnerabilità, crei un fascio di luce nelle 4 direzioni (12 danni per tick).",
+   "Si ricarica da solo, ma si riusa solo a carica piena."
+  ],
+  "sinergie": [
+   {
+    "con": [
+     "The Battery"
+    ],
+    "testo": "Aggiunge una carica extra: lo puoi usare due volte di fila."
+   },
+   {
+    "con": [
+     "Void"
+    ],
+    "testo": "Usando Void ottieni subito l'invulnerabilità."
+   }
+  ],
+  "hash": "096bee4e6a"
+ },
+ "o327": {
+  "nome_it": "La Polaroid",
+  "effetto": "Se dopo un colpo ti resta mezzo cuore rosso o nessuno, si attiva l'effetto di Book of Shadows: uno scudo che annulla ogni danno per 5 secondi.",
+  "dettagli": [
+   "Ti permette di entrare in Chest toccando il forziere dopo aver battuto Isaac nella Cathedral.",
+   "Apre la Strange Door in Depths II verso Mausoleum/Gehenna II; in quel caso la Polaroid si consuma."
+  ],
+  "sblocco": "Sconfiggi Isaac 5 volte.",
+  "sinergie": [],
+  "hash": "8cf574318e"
+ },
+ "o328": {
+  "nome_it": "Il Negativo",
+  "effetto": "+1 danno. Se dopo un colpo ti resta mezzo cuore rosso o nessuno, si attiva l'effetto di The Necronomicon: danno a tutti i nemici della stanza.",
+  "dettagli": [
+   "Ti permette di entrare nella Dark Room toccando il forziere dopo aver battuto Satan nello Sheol.",
+   "Apre la Strange Door in Depths II verso Mausoleum/Gehenna II; in quel caso il Negativo si consuma."
+  ],
+  "sblocco": "Sconfiggi Satan 5 volte.",
+  "sinergie": [
+   {
+    "con": [
+     "A Missing Page",
+     "Missing Page 2"
+    ],
+    "testo": "+40 danni in più; gli effetti si sommano."
+   }
+  ],
+  "hash": "86a78c48bb"
+ },
+ "o329": {
+  "nome_it": "La Tecnica Ludovico",
+  "effetto": "Invece di sparare controlli una sola lacrima fluttuante che passa sopra gli ostacoli e fa danno continuo restando sopra un nemico. +0,2 velocità del tiro.",
+  "dettagli": [],
+  "sinergie": [
+   {
+    "con": [
+     "Brimstone"
+    ],
+    "testo": "La lacrima diventa un grande anello di raggio."
+   },
+   {
+    "con": [
+     "Technology"
+    ],
+    "testo": "La lacrima diventa un grande anello laser, simile a Tech X."
+   },
+   {
+    "con": [
+     "Strange Attractor"
+    ],
+    "testo": "Nemici, oggetti e perfino molti boss vengono attirati dalla lacrima, che li danneggia restando lontana da te."
+   },
+   {
+    "con": [
+     "Lost Contact"
+    ],
+    "testo": "La lacrima blocca i proiettili nemici senza sparire."
+   },
+   {
+    "con": [
+     "20/20",
+     "The Inner Eye",
+     "Mutant Spider"
+    ],
+    "testo": "Lacrime più piccole orbitano intorno a quella principale."
+   }
+  ],
+  "hash": "382ce4d6c0"
+ },
+ "o330": {
+  "nome_it": "Latte di Soia",
+  "effetto": "Lacrime piccolissime ma rapidissime: cadenza ×5,5 e danno ×0,2.",
+  "dettagli": [
+   "Le lacrime sono più piccole e respingono molto meno i nemici."
+  ],
+  "sinergie": [
+   {
+    "con": [
+     "Brimstone",
+     "Azazel"
+    ],
+    "testo": "Dopo la carica il raggio si spara in modo continuo e lo puoi girare mentre spari."
+   },
+   {
+    "con": [
+     "Blood Clot",
+     "Chemical Peel"
+    ],
+    "testo": "I loro bonus di danno non vengono ridotti."
+   },
+   {
+    "con": [
+     "Monstro's Lung"
+    ],
+    "testo": "Raffiche continue senza bisogno di caricare."
+   },
+   {
+    "con": [
+     "Tech X"
+    ],
+    "testo": "Carica e spara da solo anelli carichi al massimo."
+   },
+   {
+    "con": [
+     "Godhead"
+    ],
+    "testo": "Il danno dell'aura non viene ridotto."
+   }
+  ],
+  "hash": "592a8b70d4"
+ },
+ "o332": {
+  "nome_it": "Gli Stracci di Lazarus",
+  "effetto": "Quando muori risorgi nella stessa stanza come Lazarus Risen, con un contenitore di cuore rosso in meno (minimo 1), l'effetto di Anemic e +0,5 danno permanente.",
+  "dettagli": [
+   "Al piano successivo torni Lazarus, con la sua vita extra."
+  ],
+  "sblocco": "Sconfiggi Isaac con Lazarus.",
+  "sinergie": [
+   {
+    "con": [
+     "Tainted Lazarus"
+    ],
+    "testo": "Rinasci come Tainted Lazarus (o la sua forma morta) invece che come Lazarus Risen."
+   }
+  ],
+  "hash": "25d398289b"
+ },
+ "o333": {
+  "nome_it": "La Mente",
+  "effetto": "Riunisce gli effetti di Blue Map, Treasure Map e The Compass: rivela la mappa e tutte le stanze speciali, comprese le Stanze Segrete e Super Segrete.",
+  "dettagli": [
+   "L'effetto resta anche se poi lasci cadere l'oggetto con Butter! o con Tainted Isaac."
+  ],
+  "sblocco": "Sconfiggi Satan con The Lost.",
+  "sinergie": [
+   {
+    "con": [
+     "Book of Secrets"
+    ],
+    "testo": "Ti dà subito X-Ray Vision per il piano."
+   }
+  ],
+  "hash": "3e6e3ade95"
+ },
+ "o334": {
+  "nome_it": "Il Corpo",
+  "effetto": "+3 contenitori di cuore rosso pieni.",
+  "dettagli": [],
+  "sblocco": "Sconfiggi ??? con The Lost.",
+  "sinergie": [],
+  "hash": "c6df8af458"
+ },
+ "o335": {
+  "nome_it": "L'Anima",
+  "effetto": "Ti dà 2 cuori d'anima. Hai un'aura blu pulsante che respinge nemici e proiettili.",
+  "dettagli": [
+   "La forza della spinta cambia a caso.",
+   "I nemici a terra la superano più facilmente di quelli volanti e dei proiettili."
+  ],
+  "sblocco": "Sconfiggi The Lamb con The Lost.",
+  "sinergie": [],
+  "hash": "10dd492557"
+ },
+ "o336": {
+  "nome_it": "Cipolla Morta",
+  "effetto": "Lacrime perforanti e spettrali. −1,5 gittata e −0,4 velocità del tiro; le lacrime sono più grandi (senza più danno).",
+  "dettagli": [],
+  "sinergie": [
+   {
+    "con": [
+     "Lost Contact"
+    ],
+    "testo": "Le lacrime distruggono i proiettili nemici senza distruggersi."
+   },
+   {
+    "con": [
+     "Incubus"
+    ],
+    "testo": "Incubus ottiene lacrime perforanti senza i malus."
+   }
+  ],
+  "hash": "5eb5fba40b"
+ },
+ "o337": {
+  "nome_it": "Orologio Rotto",
+  "effetto": "Ogni 4 stanze nuove, i nemici e i loro attacchi vanno a metà velocità; ma c'è circa il 13% di probabilità che invece accelerino del 40%.",
+  "dettagli": [
+   "L'effetto finisce uscendo dalla stanza e non torna rientrando."
+  ],
+  "sinergie": [],
+  "hash": "25f1f3d6b0"
+ },
+ "o338": {
+  "nome_it": "Il Boomerang",
+  "effetto": "Attivo: lanci un boomerang che torna indietro. Riporta i raccoglibili che colpisce e fa ai nemici il doppio del tuo danno, pietrificandoli per circa 2 secondi.",
+  "dettagli": [
+   "Attraversa i nemici, ma colpisce ciascuno una sola volta per lancio."
+  ],
+  "sinergie": [],
+  "hash": "4e28677b86"
+ },
+ "o339": {
+  "nome_it": "Spilla da Balia",
+  "effetto": "Ti dà 1 cuore nero, +2,5 gittata e +0,16 velocità del tiro.",
+  "dettagli": [],
+  "sinergie": [
+   {
+    "con": [
+     "Black Feather"
+    ],
+    "testo": "Ti dà un aumento di danno."
+   }
+  ],
+  "hash": "92b0d73188"
+ },
+ "o340": {
+  "nome_it": "Pillola di Caffeina",
+  "effetto": "+0,3 velocità. Isaac diventa più piccolo e più difficile da colpire. Ti dà una pillola casuale.",
+  "dettagli": [
+   "Se avevi già un consumabile, cade a terra."
+  ],
+  "sinergie": [],
+  "hash": "0e6c7278de"
+ },
+ "o341": {
+  "nome_it": "Foto Strappata",
+  "effetto": "+0,7 lacrime e +0,16 velocità del tiro.",
+  "dettagli": [],
+  "sinergie": [],
+  "hash": "4581a69da5"
+ },
+ "o342": {
+  "nome_it": "Cappello Blu",
+  "effetto": "+1 contenitore di cuore rosso pieno e cura 1 cuore rosso in più. +0,7 lacrime, −0,16 velocità del tiro.",
+  "dettagli": [
+   "Conta per la trasformazione Fun Guy."
+  ],
+  "sinergie": [],
+  "hash": "ad943f4d85"
+ },
+ "o343": {
+  "nome_it": "Chiave di Casa",
+  "effetto": "Ti dà 1 cuore d'anima e +1 fortuna. Fa comparire 2 chiavi.",
+  "dettagli": [],
+  "sinergie": [],
+  "hash": "1584e2ffb5"
+ },
+ "o344": {
+  "nome_it": "Bustina di Fiammiferi",
+  "effetto": "Ti dà un cuore nero e fa comparire 3 bombe vicino a te.",
+  "dettagli": [
+   "Le bombe possono essere di qualsiasi tipo, anche troll e mega troll.",
+   "Fuori dalla modalità Greed fa comparire anche il trinket Match Stick, se non l'hai ancora trovato."
+  ],
+  "sinergie": [
+   {
+    "con": [
+     "Black Feather"
+    ],
+    "testo": "Ti dà un aumento di danno."
+   }
+  ],
+  "hash": "4d8bfb6a7f"
+ },
+ "o345": {
+  "nome_it": "Olio Sintetico",
+  "effetto": "+1 danno e +2,5 gittata.",
+  "dettagli": [
+   "Conta per la trasformazione Spun."
+  ],
+  "sinergie": [],
+  "hash": "b9cb2ebd54"
+ },
+ "o346": {
+  "nome_it": "Uno Spuntino",
+  "effetto": "+1 contenitore di cuore rosso pieno. Cura anche un cuore rosso in più.",
+  "dettagli": [],
+  "sinergie": [
+   {
+    "con": [
+     "Binge Eater"
+    ],
+    "testo": "Dà anche +0,2 velocità del tiro, +1,0 fortuna e −0,03 velocità permanenti e +3,6 danno temporaneo."
+   }
+  ],
+  "hash": "5f1d55db54"
+ },
+ "o348": {
+  "nome_it": "Placebo",
+  "effetto": "Attivo: copia l'effetto della pillola che hai in mano. Il tempo di ricarica dipende dalla pillola.",
+  "dettagli": [],
+  "sinergie": [],
+  "hash": "c2e82ae290"
+ },
+ "o349": {
+  "nome_it": "Nichelino di Legno",
+  "effetto": "Attivo: circa il 60% di probabilità di far cadere una moneta (penny, nickel o dime).",
+  "dettagli": [
+   "Probabilità esatte: 52% penny, 6% nickel, 2% dime, 40% niente."
+  ],
+  "sblocco": "Dona 33 monete alla Greed Donation Machine.",
+  "sinergie": [
+   {
+    "con": [
+     "9 Volt"
+    ],
+    "testo": "Monete all'infinito nelle stanze con nemici."
+   },
+   {
+    "con": [
+     "Car Battery"
+    ],
+    "testo": "Due tentativi indipendenti a ogni uso."
+   }
+  ],
+  "hash": "06b9f16d53"
+ },
+ "o350": {
+  "nome_it": "Shock Tossico",
+  "effetto": "Entrando in una stanza tutti i nemici vengono avvelenati. I nemici uccisi lasciano una piccola pozza verde che dura poco.",
+  "dettagli": [
+   "La pozza fa 1 danno per tick (30 al secondo)."
+  ],
+  "sinergie": [
+   {
+    "con": [
+     "Second Hand"
+    ],
+    "testo": "Il veleno dura di più: 6 colpi sui nemici normali, 4 sui boss."
+   }
+  ],
+  "hash": "36c2ced550"
+ },
+ "o351": {
+  "nome_it": "Mega Fagiolo",
+  "effetto": "Attivo: pietrifica tutti i nemici della stanza per circa 1,5 secondi. Fa 5 danni e avvelena i nemici vicini, e crea un'esplosione di Mama Mega! da 100 danni.",
+  "dettagli": [
+   "Il veleno fa il tuo danno per 6 tick.",
+   "La scoreggia devia i proiettili nemici."
+  ],
+  "sinergie": [
+   {
+    "con": [
+     "Car Battery"
+    ],
+    "testo": "Doppio danno; gli effetti di stato durano uguale."
+   },
+   {
+    "con": [
+     "Bird's Eye",
+     "Ghost Pepper"
+    ],
+    "testo": "A ogni uso spari una fiamma dietro di te."
+   }
+  ],
+  "hash": "e0708bb3e2"
+ },
+ "o352": {
+  "nome_it": "Cannone di Vetro",
+  "effetto": "Attivo: spari una grande lacrima perforante che passa sopra gli ostacoli e fa 10 volte il tuo danno più 10.",
+  "dettagli": [
+   "Se subisci danno mentre lo tieni, diventa Broken Glass Cannon e perdi altri 2 cuori; per la stanza ottieni +1,5 gittata e una scia rossa come con Anemic.",
+   "Il danno extra non può ucciderti (resti a mezzo cuore), ma conta per la probabilità della Stanza del Diavolo/Angelo.",
+   "I danni che ti infliggi da solo (macchine per il sangue, stanze del sacrificio) non lo rompono."
+  ],
+  "sinergie": [
+   {
+    "con": [
+     "Compound Fracture",
+     "Cricket's Body",
+     "The Parasite"
+    ],
+    "testo": "La lacrima si divide."
+   },
+   {
+    "con": [
+     "Godhead"
+    ],
+    "testo": "La lacrima ha un'aura enorme che riempie quasi la stanza."
+   },
+   {
+    "con": [
+     "Multidimensional Baby"
+    ],
+    "testo": "La lacrima viene raddoppiata."
+   },
+   {
+    "con": [
+     "Lost Contact"
+    ],
+    "testo": "La lacrima blocca i proiettili nemici."
+   }
+  ],
+  "hash": "263091bac7"
+ },
+ "o353": {
+  "nome_it": "Bomber Boy",
+  "effetto": "+5 bombe. Le bombe esplodono a forma di grande croce, con due esplosioni in più in ogni direzione.",
+  "dettagli": [
+   "Ogni esplosione fa il 75% del danno normale (75 danni).",
+   "Vale anche per le bombe troll create da te."
+  ],
+  "sinergie": [
+   {
+    "con": [
+     "Pyromaniac"
+    ],
+    "testo": "Ogni bomba ti cura più volte."
+   },
+   {
+    "con": [
+     "Dr. Fetus",
+     "Epic Fetus",
+     "Doctor's Remote"
+    ],
+    "testo": "Anche le bombe sparate e i missili esplodono a croce."
+   },
+   {
+    "con": [
+     "Hot Bombs"
+    ],
+    "testo": "Ogni esplosione extra lascia un fuoco."
+   },
+   {
+    "con": [
+     "Mr. Mega"
+    ],
+    "testo": "Tutte le esplosioni sono più forti e più ampie."
+   }
+  ],
+  "hash": "2ca30e3ee2"
+ },
+ "o354": {
+  "nome_it": "Popcorn Caramellati",
+  "effetto": "+1 contenitore di cuore rosso pieno e cura 1 cuore rosso in più. Fa comparire un trinket casuale.",
+  "dettagli": [],
+  "sinergie": [],
+  "hash": "7eed866f1b"
+ },
+ "o355": {
+  "nome_it": "Le Perle della Mamma",
+  "effetto": "+2,5 gittata e +1 fortuna. Ti dà un cuore d'anima.",
+  "dettagli": [
+   "Conta per la trasformazione Yes Mother?."
+  ],
+  "sinergie": [],
+  "hash": "d3241fe36f"
+ },
+ "o356": {
+  "nome_it": "Batteria d'Auto",
+  "effetto": "Gli oggetti attivi compatibili hanno l'effetto raddoppiato o potenziato a ogni uso.",
+  "dettagli": [],
+  "sinergie": [
+   {
+    "con": [
+     "Blank Card"
+    ],
+    "testo": "Usa la carta due volte."
+   },
+   {
+    "con": [
+     "Isaac's Tears"
+    ],
+    "testo": "Raddoppia il danno delle lacrime dell'oggetto."
+   },
+   {
+    "con": [
+     "D10"
+    ],
+    "testo": "Indebolisce i nemici due volte."
+   },
+   {
+    "con": [
+     "Sulfur"
+    ],
+    "testo": "Conta come doppio Brimstone: più danno e moltiplicatore ×1,2 per la stanza."
+   },
+   {
+    "con": [
+     "Void"
+    ],
+    "testo": "Il potenziamento vale per tutti gli attivi assorbiti."
+   }
+  ],
+  "hash": "c6611e2d4e"
+ },
+ "o357": {
+  "nome_it": "Scatola di Amici",
+  "effetto": "Attivo: per la stanza aggiunge una copia di ciascun tuo famiglio. Se non ne hai, compare un Demon Baby per la stanza.",
+  "dettagli": [],
+  "sblocco": "Sconfiggi Ultra Greed con Lilith.",
+  "sinergie": [
+   {
+    "con": [
+     "Ball of Bandages",
+     "Cube of Meat"
+    ],
+    "testo": "Le potenzia per la stanza: utile per sbloccare Super Meat Boy e Bandage Girl."
+   },
+   {
+    "con": [
+     "Car Battery"
+    ],
+    "testo": "Aggiunge due copie di ogni famiglio."
+   },
+   {
+    "con": [
+     "Incubus",
+     "Twisted Pair"
+    ],
+    "testo": "Crea altre copie, con gli stessi effetti delle tue lacrime."
+   },
+   {
+    "con": [
+     "Charged Baby"
+    ],
+    "testo": "Può ricaricarla a metà stanza per crearne altri."
+   }
+  ],
+  "hash": "50f21cc2b7"
+ }
+}

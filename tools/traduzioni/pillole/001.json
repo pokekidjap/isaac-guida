@@ -1,0 +1,431 @@
+{
+ "p0": {
+  "nome_it": "Gas Cattivo",
+  "effetto": "Fai una scoreggia che fa 5 danni e avvelena i nemici intorno a te.",
+  "dettagli": [],
+  "sinergie": [],
+  "cavallo": "Il veleno colpisce tutti i nemici della stanza.",
+  "hash": "7188813cc6"
+ },
+ "p1": {
+  "nome_it": "Brutto Viaggio",
+  "effetto": "Ti toglie un cuore intero. Se hai un solo cuore o meno, diventa una pillola Full Health.",
+  "dettagli": [
+   "Non conta come danno per la Stanza del Diavolo / Stanza dell'Angelo né per il punteggio."
+  ],
+  "sinergie": [],
+  "cavallo": "Toglie due cuori; se non sopravviveresti, diventa Full Health.",
+  "hash": "8090a1e514"
+ },
+ "p2": {
+  "nome_it": "Palle d'Acciaio",
+  "effetto": "Ottieni due cuori d'anima.",
+  "dettagli": [],
+  "sinergie": [],
+  "cavallo": "Ottieni quattro cuori d'anima.",
+  "hash": "eb1457df8d"
+ },
+ "p3": {
+  "nome_it": "Le Bombe Sono Chiavi",
+  "effetto": "Scambia il numero di bombe e chiavi (e anche gli effetti di Golden Bomb e Golden Key).",
+  "dettagli": [],
+  "sinergie": [],
+  "cavallo": "Nello scambio bombe e chiavi aumentano del 50%.",
+  "hash": "43d8fcda94"
+ },
+ "p4": {
+  "nome_it": "Diarrea Esplosiva",
+  "effetto": "Per cinque secondi lasci dietro di te una bomba accesa ogni secondo.",
+  "dettagli": [],
+  "sinergie": [],
+  "cavallo": "Più bombe, con gli effetti di Mr. Mega e Bobby-Bomb.",
+  "hash": "0339229306"
+ },
+ "p5": {
+  "nome_it": "Salute Piena",
+  "effetto": "Riempie tutti i contenitori di cuore rosso vuoti.",
+  "dettagli": [],
+  "sinergie": [],
+  "cavallo": "Ti cura del tutto e ti dà 3 cuori d'anima.",
+  "hash": "fce9cec935"
+ },
+ "p6": {
+  "nome_it": "Salute Giù",
+  "effetto": "Toglie un contenitore di cuore rosso. Se ne hai uno o nessuno, funziona come Health Up.",
+  "dettagli": [
+   "I personaggi senza contenitori rossi perdono un cuore."
+  ],
+  "sinergie": [],
+  "cavallo": "Toglie due contenitori; con 0 o 1 diventa Health Up, con esattamente 2 (e nient'altro) li toglie e ti dà mezzo cuore d'anima.",
+  "hash": "24471cc841"
+ },
+ "p7": {
+  "nome_it": "Salute Su",
+  "effetto": "Aggiunge un contenitore di cuore rosso vuoto.",
+  "dettagli": [],
+  "sinergie": [],
+  "cavallo": "Aggiunge due contenitori vuoti.",
+  "hash": "aa18c3f7fe"
+ },
+ "p8": {
+  "nome_it": "Ho Trovato delle Pillole",
+  "effetto": "Cambia l'aspetto della faccia di Isaac. Solo estetica.",
+  "dettagli": [],
+  "sinergie": [],
+  "cavallo": "Isaac resta per sempre con un'espressione esagerata da cavallo.",
+  "hash": "b1a68679a8"
+ },
+ "p9": {
+  "nome_it": "Pubertà",
+  "effetto": "Ti spuntano quattro capelli in testa e brufoli in faccia, per tutta la partita. Solo estetica.",
+  "dettagli": [
+   "Con tre pillole Puberty ottieni la trasformazione Adult: un contenitore di cuore rosso e voce più profonda (una volta sola)."
+  ],
+  "sinergie": [],
+  "cavallo": "Ti crescono capelli folti su tutta la testa e perfino sulla faccia.",
+  "hash": "940ae404c8"
+ },
+ "p10": {
+  "nome_it": "Mosca Carina",
+  "effetto": "Ottieni una mosca orbitante (massimo 3) che blocca i proiettili e danneggia i nemici-mosca che tocca.",
+  "dettagli": [],
+  "sinergie": [],
+  "cavallo": "Ottieni un Big Fan, senza limite; non conta per la trasformazione Beelzebub.",
+  "hash": "800470af3d"
+ },
+ "p11": {
+  "nome_it": "Gittata Giù",
+  "effetto": "-1,00 gittata.",
+  "dettagli": [],
+  "sinergie": [],
+  "cavallo": "-2,00 gittata.",
+  "hash": "862fa89015"
+ },
+ "p12": {
+  "nome_it": "Gittata Su",
+  "effetto": "+1,25 gittata.",
+  "dettagli": [],
+  "sinergie": [],
+  "cavallo": "+2,50 gittata.",
+  "hash": "522eaabbee"
+ },
+ "p13": {
+  "nome_it": "Velocità Giù",
+  "effetto": "-0,12 velocità.",
+  "dettagli": [],
+  "sinergie": [],
+  "cavallo": "-0,24 velocità.",
+  "hash": "affb4a1ea6"
+ },
+ "p14": {
+  "nome_it": "Velocità Su",
+  "effetto": "+0,15 velocità.",
+  "dettagli": [],
+  "sinergie": [],
+  "cavallo": "+0,30 velocità.",
+  "hash": "27f94645c4"
+ },
+ "p15": {
+  "nome_it": "Cadenza Giù",
+  "effetto": "-0,28 cadenza.",
+  "dettagli": [],
+  "sinergie": [],
+  "cavallo": "-0,56 cadenza.",
+  "hash": "67c7d3fb25"
+ },
+ "p16": {
+  "nome_it": "Cadenza Su",
+  "effetto": "+0,35 cadenza.",
+  "dettagli": [],
+  "sinergie": [],
+  "cavallo": "+0,70 cadenza.",
+  "hash": "ab258285be"
+ },
+ "p17": {
+  "nome_it": "Fortuna Giù",
+  "effetto": "-1 fortuna.",
+  "dettagli": [],
+  "sinergie": [],
+  "cavallo": "-2 fortuna.",
+  "hash": "7a5e4fb15d"
+ },
+ "p18": {
+  "nome_it": "Fortuna Su",
+  "effetto": "+1 fortuna.",
+  "dettagli": [],
+  "sinergie": [],
+  "cavallo": "+2 fortuna.",
+  "hash": "bc89550c51"
+ },
+ "p19": {
+  "nome_it": "Telepillole",
+  "effetto": "Ti teletrasporta in una stanza a caso; c'è una piccola probabilità di finire nella stanza I AM ERROR e una piccolissima nel Black Market.",
+  "dettagli": [
+   "Usata nella versione a specchio di Downpour/Dross II può portarti in una Ultra Stanza Segreta."
+  ],
+  "sinergie": [],
+  "cavallo": "Ti porta sempre in una stanza speciale.",
+  "hash": "e3a09da099"
+ },
+ "p20": {
+  "nome_it": "Energia 48 Ore",
+  "effetto": "Lascia a terra una o due Lil' Battery e ricarica del tutto l'oggetto attivo.",
+  "dettagli": [],
+  "sinergie": [],
+  "cavallo": "Crea 3-4 batterie.",
+  "hash": "969924142e"
+ },
+ "p21": {
+  "nome_it": "Ematemesi",
+  "effetto": "Ti lascia con un solo cuore rosso, poi crea 1-4 cuori rossi a terra. Non conta come danno.",
+  "dettagli": [
+   "Svuota anche i cuori d'osso. Senza contenitori rossi non perdi vita ma i cuori compaiono comunque.",
+   "In una Super Stanza Segreta con cuori neri o eterni crea quei cuori; con Keeper crea penny."
+  ],
+  "sinergie": [],
+  "cavallo": "Crea 4-7 cuori.",
+  "hash": "7e45807487"
+ },
+ "p22": {
+  "nome_it": "Paralisi",
+  "effetto": "Per 2 secondi non puoi muoverti né sparare.",
+  "dettagli": [],
+  "sinergie": [],
+  "cavallo": "L'effetto dura 4 secondi.",
+  "hash": "f5844bc9c9"
+ },
+ "p23": {
+  "nome_it": "Vedo all'Infinito!",
+  "effetto": "Apre tutti gli ingressi delle Stanze Segrete e Super Segrete del piano.",
+  "dettagli": [],
+  "sinergie": [],
+  "cavallo": "Rivela anche tutta la mappa, come The Mind.",
+  "hash": "cc8469f571"
+ },
+ "p24": {
+  "nome_it": "Feromoni",
+  "effetto": "Ammalia per poco tempo tutti i nemici della stanza.",
+  "dettagli": [],
+  "sinergie": [],
+  "cavallo": "L'effetto è permanente: i nemici diventano amici.",
+  "hash": "224cc6de9a"
+ },
+ "p25": {
+  "nome_it": "Amnesia",
+  "effetto": "Per il resto del piano la mappa diventa un '?', come con la Curse of the Lost.",
+  "dettagli": [
+   "Black Candle annulla l'effetto, ma non quello di altre pillole Amnesia prese dopo."
+  ],
+  "sinergie": [],
+  "cavallo": "Tutte le pillole già identificate tornano sconosciute.",
+  "hash": "6fd49192bb"
+ },
+ "p26": {
+  "nome_it": "Festa al Limone",
+  "effetto": "Crea intorno a te una grande pozza gialla (come Lemon Mishap) che fa 22 danni per colpo (66 al secondo) ai nemici.",
+  "dettagli": [],
+  "sinergie": [],
+  "cavallo": "La pozza è più grande: usata al centro copre quasi tutta la stanza.",
+  "hash": "5e7eaea28d"
+ },
+ "p27": {
+  "nome_it": "Sei un Mago?",
+  "effetto": "Per 30 secondi spari in diagonale verso l'esterno: mirare è molto più difficile. L'effetto continua cambiando stanza.",
+  "dettagli": [],
+  "sinergie": [],
+  "cavallo": "L'effetto dura 60 secondi.",
+  "hash": "ce3b1c18fd"
+ },
+ "p28": {
+  "nome_it": "Percs!",
+  "effetto": "Per la stanza attuale ogni colpo ti toglie solo mezzo cuore, qualunque sia la fonte (come The Wafer).",
+  "dettagli": [],
+  "sblocco": "Completa la sfida PAY TO PLAY (n. 24).",
+  "sinergie": [],
+  "cavallo": "Ti cura anche del tutto.",
+  "hash": "dae9dd49bf"
+ },
+ "p29": {
+  "nome_it": "Dipendente!",
+  "effetto": "Per la stanza attuale ogni colpo ti toglie un cuore intero, qualunque sia la fonte.",
+  "dettagli": [],
+  "sblocco": "Completa la sfida PAY TO PLAY (n. 24).",
+  "sinergie": [],
+  "cavallo": "Ti dà anche un cuore spezzato.",
+  "hash": "b6ff843905"
+ },
+ "p30": {
+  "nome_it": "Re-Lax",
+  "effetto": "Per qualche secondo lasci cacche dove passi: più sei veloce, più caselle copri.",
+  "dettagli": [],
+  "sblocco": "Completa la sfida Have a Heart (n. 25).",
+  "sinergie": [],
+  "cavallo": "L'effetto dura molto di più.",
+  "hash": "865e2f2995"
+ },
+ "p31": {
+  "nome_it": "???",
+  "effetto": "Ti dà la Curse of the Maze per il resto del piano; si somma alle altre maledizioni.",
+  "dettagli": [
+   "Ha lo stesso nome delle pillole non identificate: conviene ricordarne il colore per non prenderla di nuovo.",
+   "Black Candle annulla l'effetto, ma non quello di altre pillole ??? prese dopo."
+  ],
+  "sblocco": "Completa la sfida Have a Heart (n. 25).",
+  "sinergie": [],
+  "cavallo": "Ti dà la Curse of the Maze e un'altra maledizione.",
+  "hash": "517e8d4dfe"
+ },
+ "p32": {
+  "nome_it": "Una Ti Fa Più Grande",
+  "effetto": "Diventi più grande e la voce si abbassa. L'area in cui vieni colpito non cambia, ma la clava di The Forgotten si ingrandisce.",
+  "dettagli": [
+   "Conta per la trasformazione Stompy."
+  ],
+  "sinergie": [],
+  "cavallo": "Cresci di due taglie.",
+  "hash": "c60d212fb0"
+ },
+ "p33": {
+  "nome_it": "Una Ti Fa Piccolo",
+  "effetto": "Diventi più piccolo e la voce si alza. Anche l'area in cui vieni colpito si riduce: da molto piccolo puoi passare sotto certi proiettili.",
+  "dettagli": [],
+  "sinergie": [],
+  "cavallo": "Rimpicciolisci di due taglie.",
+  "hash": "1eef70ebf3"
+ },
+ "p34": {
+  "nome_it": "Infestato!",
+  "effetto": "Distrugge tutte le cacche della stanza e crea un ragno blu sotto di te e su ogni cacca distrutta.",
+  "dettagli": [],
+  "sinergie": [],
+  "cavallo": "Il doppio dei ragni.",
+  "hash": "a9bcdf27c3"
+ },
+ "p35": {
+  "nome_it": "Infestato?",
+  "effetto": "Crea un ragno blu per ogni nemico della stanza; se non ci sono nemici, 1-3 ragni blu.",
+  "dettagli": [],
+  "sinergie": [],
+  "cavallo": "Il doppio dei ragni.",
+  "hash": "4e1e473b67"
+ },
+ "p36": {
+  "nome_it": "Super Pillola!",
+  "effetto": "Per poco tempo sei invulnerabile, i nemici hanno paura, fai danno toccandoli e ogni nemico ucciso può curarti di mezzo cuore rosso (come The Gamekid).",
+  "dettagli": [],
+  "sinergie": [],
+  "cavallo": "Ottieni anche Huge Growth (+7 danno e +3 gittata), che resta anche dopo.",
+  "hash": "20ee7eb7f2"
+ },
+ "p37": {
+  "nome_it": "Visione Retrò",
+  "effetto": "Per 30 secondi lo schermo diventa pixelato e con colori sbiaditi.",
+  "dettagli": [],
+  "sinergie": [],
+  "cavallo": "L'effetto dura 90 secondi.",
+  "hash": "49a2d92b9b"
+ },
+ "p38": {
+  "nome_it": "Amici Fino alla Fine!",
+  "effetto": "Crea tre mosche blu.",
+  "dettagli": [],
+  "sinergie": [],
+  "cavallo": "Crea 12 mosche blu.",
+  "hash": "f3d3e8d5e7"
+ },
+ "p39": {
+  "nome_it": "X-Lax",
+  "effetto": "Crea sotto di te una pozza marrone scivolosa.",
+  "dettagli": [],
+  "sinergie": [],
+  "cavallo": "La pozza dura molto di più.",
+  "hash": "c71e476b1c"
+ },
+ "p40": {
+  "nome_it": "Qualcosa Non Va...",
+  "effetto": "Crea sotto di te una pozza nera che rallenta i nemici.",
+  "dettagli": [],
+  "sinergie": [],
+  "cavallo": "La pozza dura molto di più.",
+  "hash": "d7e24811a9"
+ },
+ "p41": {
+  "nome_it": "Ho Sonno...",
+  "effetto": "Per la stanza attuale rallenta tutti i nemici, te e la musica (come Stop Watch) e dà lentezza a ogni nemico.",
+  "dettagli": [],
+  "sinergie": [],
+  "cavallo": "L'effetto vale per tutto il piano.",
+  "hash": "75393a7851"
+ },
+ "p42": {
+  "nome_it": "Sono Eccitato!!!",
+  "effetto": "Per la stanza attuale accelera tutti i nemici, te e la musica; l'effetto si ripete altre tre volte.",
+  "dettagli": [],
+  "sinergie": [],
+  "cavallo": "L'effetto vale per tutto il piano.",
+  "hash": "4beea37325"
+ },
+ "p43": {
+  "nome_it": "Glu!",
+  "effetto": "Distrugge i trinket che tieni e te ne dà gli effetti per sempre.",
+  "dettagli": [],
+  "sblocco": "Completa una Victory Lap sconfiggendo The Lamb.",
+  "sinergie": [],
+  "cavallo": "Il trinket inghiottito diventa dorato.",
+  "hash": "d1c5512373"
+ },
+ "p44": {
+  "nome_it": "Horf!",
+  "effetto": "Spari una lacrima esplosiva con effetto Ipecac che fa sempre 200 danni.",
+  "dettagli": [],
+  "sblocco": "Partecipa a 31 Daily Challenge.",
+  "sinergie": [],
+  "cavallo": "Spari 6 lacrime Horf! da 150-400 danni l'una: in media 1650 danni se colpiscono tutte.",
+  "hash": "393e6a330c"
+ },
+ "p45": {
+  "nome_it": "Mi Sembra di Camminare sul Sole!",
+  "effetto": "Per 6 secondi (o finché resti nella stanza) sei veloce e invincibile, come con Unicorn Stump.",
+  "dettagli": [],
+  "sblocco": "Completa tutte le voci del Bestiario.",
+  "sinergie": [],
+  "cavallo": "L'effetto diventa quello di The Gamekid.",
+  "hash": "5c017d47d0"
+ },
+ "p46": {
+  "nome_it": "Vurp!",
+  "effetto": "Crea l'ultima pillola che hai usato; se non ne hai usate altre o l'ultima era Vurp!, crea un'altra Vurp!.",
+  "dettagli": [],
+  "sblocco": "Ottieni 50 oggetti in una partita.",
+  "sinergie": [],
+  "cavallo": "Se l'ultima pillola era normale, la crea in versione cavallo.",
+  "hash": "5a72c799aa"
+ },
+ "p47": {
+  "nome_it": "Velocità del Tiro Giù",
+  "effetto": "-0,15 velocità del tiro.",
+  "dettagli": [],
+  "sinergie": [],
+  "cavallo": "-0,30 velocità del tiro.",
+  "hash": "a872553e9c"
+ },
+ "p48": {
+  "nome_it": "Velocità del Tiro Su",
+  "effetto": "+0,15 velocità del tiro.",
+  "dettagli": [],
+  "sinergie": [],
+  "cavallo": "+0,30 velocità del tiro.",
+  "hash": "85a3c33179"
+ },
+ "p49": {
+  "nome_it": "Pillola Sperimentale",
+  "effetto": "Aumenta una statistica a caso e ne diminuisce un'altra, con la stessa forza delle pillole normali.",
+  "dettagli": [
+   "Con Lucky Foot, PHD o Virgo non diminuisce nulla; con False PHD non aumenta nulla.",
+   "Con False PHD insieme a un oggetto che migliora le pillole: un aumento, una diminuzione e più danno."
+  ],
+  "sinergie": [],
+  "cavallo": "I due effetti sono doppi.",
+  "hash": "ede9dae09e"
+ }
+}

@@ -1,0 +1,244 @@
+{
+ "g1": {
+  "nome_it": "Isaac",
+  "effetto": "Il personaggio base, con statistiche nella media. È l'unico disponibile fin dall'inizio.",
+  "dettagli": [
+   "Parti con 3 contenitori di cuore rossi e 1 bomba.",
+   "Dopo aver sconfitto Isaac giocando come ???, parti anche con The D6.",
+   "The D6 è preziosissimo per lui: ti permette di vedere molti più oggetti."
+  ],
+  "birthright": "Tutti i nuovi piedistalli alternano due oggetti tra cui scegliere. Gli oggetti già visti non cambiano.",
+  "hash": "66e88f589b"
+ },
+ "g2": {
+  "nome_it": "Magdalene",
+  "effetto": "Ha tanta salute e parte con Yum Heart, ma è lenta.",
+  "dettagli": [
+   "Parti con 4 contenitori di cuore rossi e Yum Heart.",
+   "Dopo aver completato la sfida April's Fool parti anche con una pillola Full Health. Full Health e Health Up sono sempre tra le pillole della partita.",
+   "Con tanti cuori rossi puoi permetterti più patti nella Stanza del Diavolo e più sacrifici (macchine per donare il sangue, Sacrifice Room, oggetti come Bloody Lust).",
+   "In co-op Yum Heart cura anche gli altri giocatori di mezzo cuore rosso.",
+   "Il suo punto debole è la velocità bassa: dai priorità agli oggetti che la aumentano."
+  ],
+  "birthright": "Aggiunge 1 contenitore di cuore rosso pieno e alza il limite massimo di cuori a 18.",
+  "sblocco": "Abbi 7 o più contenitori di cuore rossi nello stesso momento.",
+  "hash": "1ba88286cc"
+ },
+ "g3": {
+  "nome_it": "Cain",
+  "effetto": "Parte con Lucky Foot, che aumenta la fortuna: più ricompense dalle stanze e dalle macchine, ma ha poca salute.",
+  "dettagli": [
+   "Parti con 2 contenitori di cuore rossi, 1 chiave e Lucky Foot. Dopo aver donato 68 monete alla Greed Donation Machine parti anche con Paper Clip.",
+   "Lucky Foot trasforma le pillole negative in positive: le pillole diventano sempre utili.",
+   "Sbloccare Paper Clip è una priorità, così puoi spendere le chiavi altrove.",
+   "Con poca salute iniziale, le Stanze dell'Angelo gli convengono più dei patti col Diavolo.",
+   "Spara solo dall'occhio destro: mirare è più facile e puoi colpire sporgendoti dagli angoli."
+  ],
+  "birthright": "+1 fortuna. Quasi ogni piano (tranne ???, Chest, Dark Room, The Void e Home) ha un'altissima probabilità di avere una sala giochi (Arcade) migliorata con più macchine, anche se non hai 5 monete. In modalità Greed le sale giochi non compaiono comunque.",
+  "sblocco": "Abbi 55 monete nello stesso momento.",
+  "hash": "9da78d2155"
+ },
+ "g4": {
+  "nome_it": "Judas",
+  "effetto": "Ha un forte moltiplicatore di danno (×1,35) e The Book of Belial, ma un solo cuore.",
+  "dettagli": [
+   "Parti con 1 contenitore di cuore rosso, 3 monete e The Book of Belial.",
+   "Il bonus di danno di The Book of Belial è molto forte: tienilo finché non hai abbastanza danno da altre fonti.",
+   "Con così poca salute, dai priorità agli aumenti di salute. I patti col Diavolo sono rischiosi o impossibili da pagare.",
+   "Dead Cat praticamente non ha svantaggi se lo trovi presto. Gli oggetti che si attivano con poca salute (Scapular, Monkey Paw, Glyph of Balance, Whore of Babylon) si attivano facilmente."
+  ],
+  "birthright": "The Book of Belial diventa un oggetto passivo che puoi tenere sotto un altro oggetto attivo, come Book of Virtues; se non ce l'hai, lo ricevi. Il bonus di danno dipende dalle cariche dell'oggetto attivo sopra.",
+  "sblocco": "Sconfiggi Satan.",
+  "hash": "0ce7ec49a0"
+ },
+ "g5": {
+  "nome_it": "??? (Blue Baby)",
+  "effetto": "Ha solo cuori d'anima: non può avere contenitori di cuore rossi. Parte con The Poop.",
+  "dettagli": [
+   "Parti con 3 cuori d'anima e The Poop. Gli oggetti che danno contenitori di cuore rossi ti danno invece la stessa quantità di cuori d'anima.",
+   "Ha l'effetto di Lil Larva innato: distruggere una cacca fa comparire mosche blu. Puoi piazzare più cacche con The Poop e romperle tutte insieme prima di una stanza difficile.",
+   "I patti col Diavolo e gli oggetti del Black Market gli costano l'equivalente in cuori d'anima.",
+   "Non avendo cuori rossi, ha sempre la Stanza del Diavolo o la Stanza dell'Angelo garantita.",
+   "Dormire in un letto gli dà 3 cuori d'anima.",
+   "Ankh e Broken Ankh resuscitano qualsiasi personaggio come ???, anche se non l'hai ancora sbloccato."
+  ],
+  "birthright": "Raddoppia i cuori d'anima ottenuti dagli oggetti che aumentano la salute.",
+  "sblocco": "Sconfiggi Mom's Heart 10 volte.",
+  "hash": "9b26e0b4f4"
+ },
+ "g6": {
+  "nome_it": "Eve",
+  "effetto": "Diventa più forte quando ha poca salute: Whore of Babylon e Dead Bird si attivano già con un cuore rosso.",
+  "dettagli": [
+   "Parti con 2 contenitori di cuore rossi, Whore of Babylon e Dead Bird. Dopo aver donato 439 monete alla Greed Donation Machine parti anche con Razor Blade.",
+   "Il suo moltiplicatore di danno ×0,75 diventa ×1,00 quando hai un solo cuore rosso.",
+   "Sacrificare salute (Devil Beggar, macchine per donare il sangue) e le Stanze Maledette sono buoni modi per attivare Whore of Babylon.",
+   "Razor Blade, una volta sbloccato, attiva facilmente Whore of Babylon senza ridurre la probabilità della Stanza del Diavolo.",
+   "Ha il 16,25% (invece del 10%) di probabilità che un cuore a terra sia sostituito da un cuore d'anima."
+  ],
+  "birthright": "Whore of Babylon è attivo con qualsiasi salute e Dead Bird è attivo anche senza subire danni.",
+  "sblocco": "Non raccogliere cuori per 2 piani di fila.",
+  "sblocchi_extra": {
+   "157": "Sconfiggi Mom's Heart 11 volte e sconfiggi ??? giocando come Eve."
+  },
+  "hash": "e747115d64"
+ },
+ "g7": {
+  "nome_it": "Samson",
+  "effetto": "Con Bloody Lust il suo danno cresce ogni volta che viene colpito, fino a un massimo di +6,0.",
+  "dettagli": [
+   "Parti con 3 contenitori di cuore rossi e Bloody Lust. Dopo aver completato la sfida Ultra Hard parti anche con Child's Heart.",
+   "Il danno sale di +0,5 al primo colpo e di +0,2 in più a ogni colpo successivo, fino a +1,5 al sesto: il massimo totale è +6,0.",
+   "Come Eve, gli convengono i sacrifici di salute (Devil Beggar, Sacrifice Room, macchine per donare il sangue). Le Stanze dell'Angelo valgono più delle Stanze del Diavolo.",
+   "Se muori e rinasci come un altro personaggio (Lazarus' Rags, Ankh...), il nuovo personaggio eredita Bloody Lust."
+  ],
+  "birthright": "Bloody Lust può dare altri 4 aumenti di danno da +0,2, per un nuovo massimo totale di +14,0.",
+  "sblocco": "Completa 2 piani di fila senza subire danni (i danni che ti fai da solo non contano).",
+  "hash": "8efa8655c1"
+ },
+ "g8": {
+  "nome_it": "Azazel",
+  "effetto": "Vola e spara un raggio di Brimstone corto ma potentissimo. Parte con cuori neri.",
+  "dettagli": [
+   "Parti con 3 cuori neri, 0 - The Fool, il volo e una versione a corto raggio di Brimstone che colpisce 9 volte in un secondo. Può comunque ottenere contenitori di cuore rossi.",
+   "Il suo punto debole è la gittata cortissima; in cambio ha volo, velocità alta e raffiche di danno fortissime.",
+   "Grazie al volo subisce danni solo uscendo da una Stanza Maledetta, raggiunge i raccoglibili oltre ostacoli e buche ed evita meglio i nemici.",
+   "La carica del suo Brimstone si conserva tra una stanza e l'altra."
+  ],
+  "birthright": "Il raggio di Brimstone di Azazel diventa molto più largo, come Mega Blast, con un'area di collisione 2× più grande. Il danno non cambia.",
+  "sblocco": "Fai 3 patti col Diavolo nella stessa partita.",
+  "hash": "10b45eaec6"
+ },
+ "g9": {
+  "nome_it": "Lazarus",
+  "effetto": "Una volta per piano, quando muore resuscita come Lazarus Risen, con statistiche migliori.",
+  "dettagli": [
+   "Parti con 3 contenitori di cuore rossi e una pillola non identificata. Dopo aver completato la sfida Backasswards parti anche con Anemic.",
+   "Lazarus Risen ha statistiche più forti e un bonus permanente di +0,5 danno, e il suo effetto Anemic è sempre attivo.",
+   "Morire a ogni piano per avere Lazarus Risen è allettante, ma ti lascia poca salute per i patti col Diavolo: le Stanze dell'Angelo possono convenire di più.",
+   "Anemic dà +1,5 gittata, che compensa la sua gittata bassa.",
+   "La sua vita extra si attiva per terza tra gli effetti di resurrezione."
+  ],
+  "birthright": "Nessun effetto diretto: si attiva quando Lazarus muore e diventa Lazarus Risen.",
+  "sblocco": "Abbi 4 o più cuori d'anima nello stesso momento.",
+  "sblocchi_extra": {
+   "404": "Sconfiggi Mom's Heart o It Lives! in modalità Difficile giocando come Lazarus, senza morire mai."
+  },
+  "hash": "2a42932e79"
+ },
+ "g10": {
+  "nome_it": "Eden",
+  "effetto": "Ogni partita è diversa: aspetto, statistiche, oggetto attivo, oggetto passivo e raccoglibili iniziali sono casuali.",
+  "dettagli": [
+   "Per giocare con Eden spendi un Eden Token. Ne guadagni uno ogni volta che sconfiggi Mom's Heart, It Lives!, Ultra Greed o The Beast (ma non Mom's Heart o It Lives! in The Void).",
+   "Le statistiche sono centrate su quelle di Isaac e variano entro un certo intervallo. La salute è un mix di contenitori di cuore rossi e cuori d'anima.",
+   "Ricominciare la partita (tenendo premuto R) consuma un altro Eden Token.",
+   "Alcuni oggetti non possono essere iniziali per Eden, tra cui Knife Piece 1, Knife Piece 2, Dogma, Dad's Note, Recall e Hold."
+  ],
+  "birthright": "Crea 3 oggetti casuali da pool casuali: puoi prenderne solo uno. Ignora la rarità e può creare oggetti già presi in questa partita.",
+  "sblocco": "Completa il capitolo 4 (Womb).",
+  "hash": "1d051c53db"
+ },
+ "g11": {
+  "nome_it": "The Lost",
+  "effetto": "Non ha salute: muore al primo colpo. In cambio vola, ha lacrime spettrali e prende i patti col Diavolo gratis.",
+  "dettagli": [
+   "Parti con 1 moneta, volo, lacrime spettrali ed Eternal D6 (anche se non l'hai sbloccato). Dopo aver donato 879 monete alla Greed Donation Machine ha anche l'effetto di Holy Mantle, innato e non rimescolabile.",
+   "I patti col Diavolo e gli oggetti del Black Market sono gratis, ma sono una scelta: prenderne uno fa sparire gli altri.",
+   "I patti, anche gratis, contano come patti col Diavolo e impediscono le Stanze dell'Angelo.",
+   "IV Bag e le macchine per donare il sangue lo uccidono subito, anche con Holy Mantle.",
+   "Quando Holy Mantle si rompe hai solo un secondo di invulnerabilità."
+  ],
+  "birthright": "Impedisce la comparsa degli oggetti inutili per The Lost (quelli che danno solo salute, volo o lacrime spettrali, o che si attivano quando subisci danni): vengono rimescolati automaticamente.",
+  "sblocco": "Muori in una Sacrifice Room mentre hai Missing Poster.",
+  "hash": "771509b889"
+ },
+ "g12": {
+  "nome_it": "Lilith",
+  "effetto": "È bendata e non spara: combatte con il famiglio Incubus, che copia le sue lacrime. Il suo punto forte sono i famigli.",
+  "dettagli": [
+   "Parti con 1 contenitore di cuore rosso, 2 cuori neri, Box of Friends (non mostrato nella scelta del personaggio), Incubus e Cambion Conception.",
+   "Il suo Incubus fa il 100% del suo danno (75% con gli altri personaggi) e non si può rimescolare. Se trovi un altro Incubus ne ottieni un secondo.",
+   "Box of Friends moltiplica i famigli: le batterie (9 Volt, Car Battery, 4.5 Volt) e oggetti come BFFS! sono utilissimi, quindi soldi e Negozi valgono di più.",
+   "Ricorda che Incubus la segue con un leggero ritardo quando spari.",
+   "Se muori e rinasci come un altro personaggio (Ankh, Lazarus' Rags, Judas' Shadow), perdi la benda e l'Incubus innato."
+  ],
+  "birthright": "La maggior parte dei famigli che la seguono, compreso l'Incubus innato, si mette sempre davanti a Lilith, impilata, rivolta nella direzione in cui spari.",
+  "sblocco": "Sconfiggi Ultra Greed giocando come Azazel.",
+  "hash": "282ddbba74"
+ },
+ "g13": {
+  "nome_it": "Keeper",
+  "effetto": "Usa le monete come salute: ha cuori-moneta che si ricaricano raccogliendo monete. Spara un tiro triplo.",
+  "dettagli": [
+   "Parti con 2 cuori-moneta (3 dopo aver sconfitto Hush con lui), 1 bomba e un tiro triplo simile a The Inner Eye.",
+   "Con Keeper sblocchi altri oggetti iniziali: Wooden Nickel sconfiggendo Isaac, Store Key sconfiggendo Satan, 1 moneta sconfiggendo Hush.",
+   "Ogni colpo toglie un cuore-moneta intero; ogni moneta raccolta cura un cuore al costo di quella moneta.",
+   "I patti col Diavolo si pagano in monete: 15 monete per quelli da 1 cuore e 30 per quelli da 2.",
+   "Può avere al massimo 3 cuori-moneta (Greed's Gullet, Birthright e Mother's Kiss superano il limite).",
+   "All'inizio è uno dei personaggi più deboli; dopo aver sbloccato Wooden Nickel diventa ad alto rischio e alto guadagno. Puoi ottenere i suoi sblocchi in modalità Normale prima di provare la Difficile."
+  ],
+  "birthright": "Aggiunge un cuore-moneta e alza il limite massimo di cuori-moneta a 4.",
+  "sblocco": "Dona 1000 monete alla Greed Donation Machine.",
+  "hash": "d32d4265a1"
+ },
+ "g14": {
+  "nome_it": "Apollyon",
+  "effetto": "Con Void assorbe gli oggetti e ne trasforma gli oggetti passivi in statistiche: ogni oggetto, anche brutto, lo rende più forte.",
+  "dettagli": [
+   "Parti con 2 contenitori di cuore rossi e Void.",
+   "Puoi assorbire anche gli oggetti di missione. Assorbire Key Piece 1 e Key Piece 2 non li toglie dalla partita.",
+   "The Battery, Sharp Plug e Charged Baby ti permettono di usare Void due volte di fila.",
+   "Una Biblioteca è molto forte per lui: con Void ottieni gli effetti attivi di tanti libri in una volta.",
+   "Usare Void in una Boss Rush o in una Challenge Room conta come prendere l'oggetto e fa partire le ondate."
+  ],
+  "birthright": "Usare Void ha il 10% di probabilità di far ricomparire un oggetto passivo distrutto in precedenza (tenendo i bonus alle statistiche). Non ha effetto se non hai Void.",
+  "sblocco": "Sconfiggi Mega Satan.",
+  "hash": "40cb692d68"
+ },
+ "g15": {
+  "nome_it": "The Forgotten",
+  "effetto": "Non spara lacrime: combatte con una clava d'osso, da agitare in mischia o da lanciare. Può scambiarsi con The Soul, un fantasma che vola e spara.",
+  "dettagli": [
+   "Parti con 2 cuori d'osso. I contenitori di cuore diventano cuori d'osso, mentre i cuori d'anima e neri vanno a The Soul (che parte con 1 cuore d'anima).",
+   "La clava fa 3× il suo danno quando la agiti e 1,5× quando la lanci: di solito conviene il corpo a corpo.",
+   "Con il tasto di scambio controlli The Soul, che spara lacrime spettrali e vola, ma resta incatenata al corpo. Se muore uno dei due la partita finisce.",
+   "Ognuna delle due forme può avere al massimo 6 cuori.",
+   "Il colpo in mischia raccoglie i raccoglibili e apre i forzieri (non i Bomb Chest)."
+  ],
+  "birthright": "The Soul si libera dalla catena: può andare in altre stanze lasciando indietro The Forgotten, e tornando al corpo si teletrasporta da lui.",
+  "sblocco": "Dopo aver sconfitto The Lamb almeno una volta: sconfiggi il boss del primo piano entro 1 minuto e fai esplodere una bomba nella stanza iniziale per trovare Broken Shovel 1. Tienilo e completa la Boss Rush per ottenere Mom's Shovel. Poi nella Dark Room usa Mom's Shovel sulla zolla di terra nella stanza con la tomba.",
+  "hash": "82bb2b74e7"
+ },
+ "g16": {
+  "nome_it": "Bethany",
+  "effetto": "Non usa cuori d'anima e neri come salute: diventano cariche d'anima per usare l'oggetto attivo. Parte con Book of Virtues.",
+  "dettagli": [
+   "Parti con 3 contenitori di cuore rossi, 4 cariche d'anima e Book of Virtues.",
+   "Ogni mezzo cuore d'anima o nero raccolto diventa una carica d'anima. Una carica d'anima sostituisce una tacca di carica mancante dell'oggetto attivo.",
+   "Grazie a Book of Virtues la sua prima stanza dei patti è sempre una Stanza dell'Angelo.",
+   "Senza cuori d'anima come scudo, i patti sono più difficili da ottenere: tieni tanti fuochi fatui di Book of Virtues intorno a te per non subire danni.",
+   "Book of Virtues non è innato: può esserti tolto, ma lo tieni se diventi un altro personaggio."
+  ],
+  "birthright": "Usare un oggetto con le cariche d'anima è gratis il 50% delle volte.",
+  "sblocco": "Sconfiggi Mom's Heart o It Lives! in modalità Difficile giocando come Lazarus, senza morire mai.",
+  "sblocchi_extra": {
+   "509": "Sconfiggi Satan giocando come Bethany, sconfiggi Mom's Heart 11 volte e sblocca Maggy's Faith."
+  },
+  "hash": "4ba692ec30"
+ },
+ "g17": {
+  "nome_it": "Jacob and Esau",
+  "effetto": "Due fratelli controllati insieme, con statistiche, oggetti e salute separati. Se uno dei due muore, muoiono entrambi.",
+  "dettagli": [
+   "Si muovono insieme e condividono monete, bombe e chiavi. Tenendo premuto il tasto \"lascia\" Esau resta fermo e muovi solo Jacob.",
+   "Ognuno ha il suo oggetto attivo, trinket e carta/pillola. Gli oggetti presi valgono solo per chi li raccoglie.",
+   "Posizionandoli bene puoi prendere due oggetti nelle stanze in cui di solito se ne può prendere uno solo.",
+   "Piazzando una bomba ne mettono una ciascuno, ma ne consumi una sola.",
+   "Gli sblocchi ottenuti con loro (per esempio Birthright) sono molto utili: conviene ottenerli presto."
+  ],
+  "birthright": "Chi raccoglie Birthright ottiene una copia degli ultimi tre oggetti passivi dell'altro.",
+  "sblocco": "Sconfiggi Mother.",
+  "hash": "77765e936c"
+ }
+}

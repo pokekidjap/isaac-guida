@@ -1,0 +1,516 @@
+{
+ "o30": {
+  "nome_it": "I Tacchi della Mamma",
+  "effetto": "+2,5 gittata. I nemici che ti toccano subiscono 12 danni per tick (24 al secondo).",
+  "dettagli": [
+   "Conta per la trasformazione Yes Mother?."
+  ],
+  "sinergie": [],
+  "hash": "5c8c2a8bee"
+ },
+ "o31": {
+  "nome_it": "Il Rossetto della Mamma",
+  "effetto": "+3,75 gittata. Quando lo prendi compare un cuore rosso casuale.",
+  "dettagli": [
+   "Conta per la trasformazione Yes Mother?."
+  ],
+  "sinergie": [],
+  "hash": "6131f2f84b"
+ },
+ "o32": {
+  "nome_it": "Gruccia di Ferro",
+  "effetto": "+0,7 lacrime.",
+  "dettagli": [],
+  "sblocco": "Sconfiggi Mom's Heart 4 volte.",
+  "sinergie": [],
+  "hash": "871404fd5e"
+ },
+ "o33": {
+  "nome_it": "La Bibbia",
+  "effetto": "Attivo: voli per la stanza attuale. Uccide all'istante Mom, Mom's Heart e It Lives!, ma se la usi contro Satan muori tu.",
+  "dettagli": [
+   "Uccide all'istante anche le varianti di Mausoleum e Gehenna di questi boss.",
+   "Conta per le trasformazioni Seraphim e Bookworm."
+  ],
+  "sinergie": [],
+  "hash": "2274479078"
+ },
+ "o35": {
+  "nome_it": "Il Necronomicon",
+  "effetto": "Attivo: infligge 40 danni a tutti i nemici della stanza.",
+  "dettagli": [
+   "Conta per le trasformazioni Bookworm e Necromancer."
+  ],
+  "sblocco": "Usa la carta XIII - Death 4 volte.",
+  "sinergie": [
+   {
+    "con": [
+     "A Missing Page",
+     "Missing Page 2"
+    ],
+    "testo": "+40 danni in più; gli effetti si sommano tra loro e con più copie."
+   }
+  ],
+  "hash": "a05d3b25f5"
+ },
+ "o36": {
+  "nome_it": "La Cacca",
+  "effetto": "Attivo: crea un mucchio di cacca dove ti trovi e respinge i nemici vicini. La cacca può lasciare raccoglibili come quella normale.",
+  "dettagli": [
+   "Respinge anche raccoglibili e proiettili nemici.",
+   "Conta per la trasformazione Oh Crap."
+  ],
+  "sinergie": [
+   {
+    "con": [
+     "Hallowed Ground"
+    ],
+    "testo": "Crea sempre una cacca bianca."
+   },
+   {
+    "con": [
+     "Midas' Touch"
+    ],
+    "testo": "Può creare una cacca d'oro."
+   },
+   {
+    "con": [
+     "Meconium"
+    ],
+    "testo": "Può creare una cacca nera."
+   },
+   {
+    "con": [
+     "9 Volt"
+    ],
+    "testo": "In una stanza non ancora ripulita puoi creare cacca di continuo."
+   }
+  ],
+  "hash": "de444f1d1a"
+ },
+ "o37": {
+  "nome_it": "Signor Boom",
+  "effetto": "Attivo: piazza una bomba grande come quelle di Mr. Mega, da 185 danni.",
+  "dettagli": [
+   "Funziona come una bomba di Mr. Mega ed è compatibile con tutti i modificatori delle bombe."
+  ],
+  "sinergie": [
+   {
+    "con": [
+     "Remote Detonator"
+    ],
+    "testo": "Puoi far esplodere la bomba a comando."
+   }
+  ],
+  "hash": "b594c0e61f"
+ },
+ "o38": {
+  "nome_it": "La Testa di Tammy",
+  "effetto": "Attivo: spari 10 lacrime in cerchio intorno a te, ciascuna con il tuo danno +25 e con gli effetti delle tue lacrime.",
+  "dettagli": [
+   "Le lacrime mantengono gittata, velocità del tiro ed effetti speciali (per esempio il veleno)."
+  ],
+  "sinergie": [
+   {
+    "con": [
+     "Brimstone",
+     "Azazel"
+    ],
+    "testo": "Spari laser di Brimstone in tutte le direzioni."
+   },
+   {
+    "con": [
+     "Car Battery"
+    ],
+    "testo": "Spari 20 lacrime in cerchio."
+   }
+  ],
+  "hash": "b91e6c0d37"
+ },
+ "o39": {
+  "nome_it": "Il Reggiseno della Mamma",
+  "effetto": "Attivo: pietrifica tutti i nemici della stanza per 4 secondi.",
+  "dettagli": [
+   "Conta per la trasformazione Yes Mother?."
+  ],
+  "sinergie": [],
+  "hash": "7c38f11471"
+ },
+ "o40": {
+  "nome_it": "Kamikaze!",
+  "effetto": "Attivo: crea un'esplosione dove ti trovi, che danneggia te e i nemici vicini e distrugge gli ostacoli.",
+  "dettagli": [
+   "Ti toglie mezzo cuore (un cuore intero dal Capitolo 4 in poi).",
+   "L'esplosione è come quella di una bomba di Mr. Mega: 185 danni in un'area ampia."
+  ],
+  "sinergie": [
+   {
+    "con": [
+     "Host Hat"
+    ],
+    "testo": "Usi illimitati senza conseguenze."
+   },
+   {
+    "con": [
+     "Pyromaniac"
+    ],
+    "testo": "Usi illimitati e in più ti cura."
+   },
+   {
+    "con": [
+     "Dark Arts"
+    ],
+    "testo": "Puoi usarlo gratis mentre Dark Arts è attivo."
+   },
+   {
+    "con": [
+     "Nancy Bombs"
+    ],
+    "testo": "A ogni uso ottiene un effetto casuale delle bombe."
+   },
+   {
+    "con": [
+     "The Book of Belial"
+    ],
+    "testo": "Attiva anche l'effetto di The Necronomicon."
+   }
+  ],
+  "hash": "1b4fa6dd1e"
+ },
+ "o41": {
+  "nome_it": "L'Assorbente della Mamma",
+  "effetto": "Attivo: spaventa tutti i nemici della stanza per 4 secondi e crea una mosca blu.",
+  "dettagli": [
+   "Conta per la trasformazione Yes Mother?."
+  ],
+  "sinergie": [],
+  "hash": "05d8dc6dff"
+ },
+ "o42": {
+  "nome_it": "La Testa Marcia di Bob",
+  "effetto": "Attivo: sollevi una bomba velenosa che puoi lanciare in una delle quattro direzioni; esplode all'impatto.",
+  "dettagli": [
+   "Vola per 9,5 caselle prima di cadere ed esplodere.",
+   "L'esplosione fa 185 danni + il tuo danno e lascia una nube velenosa (5 danni); il veleno fa 3 volte il tuo danno nel tempo.",
+   "Conta per la trasformazione Bob."
+  ],
+  "sinergie": [],
+  "hash": "87e13772aa"
+ },
+ "o44": {
+  "nome_it": "Teletrasporto!",
+  "effetto": "Attivo: ti teletrasporta in una stanza casuale del piano.",
+  "dettagli": [
+   "Non porta mai nelle stanze I AM ERROR."
+  ],
+  "sinergie": [],
+  "hash": "595ee8cfdd"
+ },
+ "o46": {
+  "nome_it": "Zampa Fortunata",
+  "effetto": "+1 fortuna. Migliora le probabilità di vari eventi casuali e trasforma tutte le pillole negative in positive, senza identificarle.",
+  "dettagli": [
+   "Più probabilità di vincere a Shell Game, Hell Game, slot machine, macchina della fortuna e confessionale.",
+   "Più probabilità di premio alla fine delle stanze (indipendente dalla fortuna).",
+   "Più probabilità di premio dai mendicanti e dai Devil Beggar dopo il primo premio; non vale per Key Master, Bomb Bum, Battery Bum e Rotten Beggar.",
+   "Le pillole neutre (come quelle di PHD) non cambiano."
+  ],
+  "sinergie": [],
+  "hash": "0ed11a5b9d"
+ },
+ "o47": {
+  "nome_it": "Il Telecomando del Dottore",
+  "effetto": "Attivo: compare un mirino che sposti con i tasti di tiro; dopo circa 2 secondi un missile cade sul bersaglio ed esplode.",
+  "dettagli": [
+   "Il missile fa 20 volte il tuo danno, come Epic Fetus."
+  ],
+  "sinergie": [
+   {
+    "con": [
+     "Epic Fetus"
+    ],
+    "testo": "Condivide molte sinergie e interazioni con Epic Fetus."
+   },
+   {
+    "con": [
+     "Car Battery"
+    ],
+    "testo": "Cade un secondo missile dopo il primo."
+   }
+  ],
+  "hash": "85835e1092"
+ },
+ "o48": {
+  "nome_it": "La Freccia di Cupido",
+  "effetto": "Lacrime perforanti: attraversano i nemici (ma non gli ostacoli) invece di rompersi.",
+  "dettagli": [],
+  "sinergie": [],
+  "hash": "72e2ceead0"
+ },
+ "o49": {
+  "nome_it": "Shoop da Whoop!",
+  "effetto": "Attivo: il colpo successivo è un grosso laser, simile a Brimstone, che fa il doppio del tuo danno.",
+  "dettagli": [
+   "Il laser colpisce fino a 12 volte e applica gli effetti di stato.",
+   "Se stai già sparando, parte subito in quella direzione."
+  ],
+  "sinergie": [
+   {
+    "con": [
+     "Ipecac"
+    ],
+    "testo": "Il +40 danno di Ipecac si somma direttamente al raggio: danno enorme."
+   },
+   {
+    "con": [
+     "Hemoptysis"
+    ],
+    "testo": "I nemici colpiti dallo starnuto subiscono il raggio con danno ×2 e +3."
+   },
+   {
+    "con": [
+     "9 Volt"
+    ],
+    "testo": "Puoi usarlo una volta in ogni stanza."
+   },
+   {
+    "con": [
+     "4.5 Volt"
+    ],
+    "testo": "Puoi ricaricarlo e usarlo più volte nella stessa stanza."
+   }
+  ],
+  "hash": "bea13c8add"
+ },
+ "o50": {
+  "nome_it": "Steven",
+  "effetto": "+1 danno.",
+  "dettagli": [],
+  "sinergie": [],
+  "hash": "e5ef0d24ab"
+ },
+ "o51": {
+  "nome_it": "Pentagramma",
+  "effetto": "+1 danno e +10% di probabilità che si apra la porta della Stanza del Diavolo/Angelo.",
+  "dettagli": [
+   "Con due o più Pentagrammi la probabilità sale al 15%.",
+   "Conta per la trasformazione Leviathan."
+  ],
+  "sinergie": [],
+  "hash": "6d7df7308f"
+ },
+ "o52": {
+  "nome_it": "Dott. Feto",
+  "effetto": "Le lacrime sono sostituite da bombe che esplodono circa un secondo dopo lo sparo e sfruttano tutti i potenziamenti delle bombe.",
+  "dettagli": [
+   "All'inizio ogni bomba fa 10 volte il tuo danno.",
+   "Cadenza di tiro divisa per 2,5.",
+   "Le bombe non si respingono a vicenda."
+  ],
+  "sblocco": "Sconfiggi Mom's Heart 9 volte.",
+  "sinergie": [
+   {
+    "con": [
+     "Pyromaniac"
+    ],
+    "testo": "Le esplosioni ti curano: sei praticamente invincibile finché hai almeno un contenitore di cuore rosso."
+   },
+   {
+    "con": [
+     "Ipecac"
+    ],
+    "testo": "Le bombe diventano velenose (Bob's Curse) e non ti danneggiano."
+   },
+   {
+    "con": [
+     "Remote Detonator"
+    ],
+    "testo": "Puoi far esplodere le bombe a comando."
+   },
+   {
+    "con": [
+     "Mr. Mega"
+    ],
+    "testo": "+25 danni fissi alle esplosioni."
+   },
+   {
+    "con": [
+     "Scatter Bombs"
+    ],
+    "testo": "Ogni bomba si divide in 4-5 bombette che fanno metà danno."
+   }
+  ],
+  "hash": "0b55654d8e"
+ },
+ "o53": {
+  "nome_it": "Magneto",
+  "effetto": "Attira verso di te i raccoglibili (cuori, monete, chiavi, bombe…).",
+  "dettagli": [
+   "I raccoglibili passano sopra buche e rocce, ma non attraverso i blocchi chiave.",
+   "I cuori rossi e le Lil' Battery vengono attirati solo se puoi raccoglierli.",
+   "I forzieri a circa 2 caselle si aprono da soli; quelli con le punte senza farti male."
+  ],
+  "sinergie": [],
+  "hash": "dfc18920f6"
+ },
+ "o54": {
+  "nome_it": "Mappa del Tesoro",
+  "effetto": "Mostra la mappa di ogni piano, ma non indica le stanze speciali e non rivela le Stanze Segrete e Super Segrete.",
+  "dettagli": [],
+  "sinergie": [
+   {
+    "con": [
+     "Book of Secrets"
+    ],
+    "testo": "È più facile ottenere la vista a raggi X, perché il libro non ripete un effetto di mappa che hai già."
+   }
+  ],
+  "hash": "614ccf699f"
+ },
+ "o55": {
+  "nome_it": "L'Occhio della Mamma",
+  "effetto": "Hai una probabilità di sparare una lacrima anche dalla nuca.",
+  "dettagli": [
+   "Conta per la trasformazione Yes Mother?."
+  ],
+  "sinergie": [
+   {
+    "con": [
+     "Mom's Knife"
+    ],
+    "testo": "Un secondo coltello resta sempre dietro di te e fa danno da contatto."
+   },
+   {
+    "con": [
+     "Loki's Horns"
+    ],
+    "testo": "Quando si attiverebbe l'Occhio della Mamma, si attiva invece Loki's Horns."
+   },
+   {
+    "con": [
+     "Eye of the Occult"
+    ],
+    "testo": "Le lacrime della nuca seguono la direzione in cui spari."
+   }
+  ],
+  "hash": "8a72fd8e45"
+ },
+ "o56": {
+  "nome_it": "Incidente al Limone",
+  "effetto": "Attivo: crea una pozza gialla che danneggia i nemici che la attraversano (8 danni per tick, 24 al secondo).",
+  "dettagli": [
+   "La pozza resta finché non esci dalla stanza."
+  ],
+  "sinergie": [
+   {
+    "con": [
+     "Lost Cork"
+    ],
+    "testo": "Raddoppia la dimensione della pozza."
+   }
+  ],
+  "hash": "09ac4107e1"
+ },
+ "o57": {
+  "nome_it": "Ammirazione a Distanza",
+  "effetto": "Una mosca rossa ti gira intorno e fa 5 danni per tick (75 al secondo) ai nemici che tocca.",
+  "dettagli": [
+   "Gira più lontano dei normali orbitali, ma più vicino di Forever Alone.",
+   "Conta per la trasformazione Beelzebub."
+  ],
+  "sinergie": [],
+  "hash": "55f596ab55"
+ },
+ "o58": {
+  "nome_it": "Libro delle Ombre",
+  "effetto": "Attivo: crea uno scudo che annulla ogni tipo di danno per 10 secondi.",
+  "dettagli": [
+   "Conta per la trasformazione Bookworm."
+  ],
+  "sinergie": [
+   {
+    "con": [
+     "Car Battery"
+    ],
+    "testo": "Raddoppia la durata dell'invulnerabilità."
+   },
+   {
+    "con": [
+     "4.5 Volt"
+    ],
+    "testo": "Facendo abbastanza danni puoi tenere lo scudo attivo all'infinito."
+   },
+   {
+    "con": [
+     "Cube of Meat"
+    ],
+    "testo": "Con lo scudo attivo puoi correre contro i nemici e fare tantissimi danni."
+   }
+  ],
+  "hash": "11c9ab7763"
+ },
+ "o60": {
+  "nome_it": "La Scala",
+  "effetto": "Puoi attraversare le buche larghe una casella: compare da sola una scala tra le due parti.",
+  "dettagli": [
+   "I nemici non possono camminare sulla scala.",
+   "Con Jacob ed Esau entrambi ci camminano sopra, ma solo chi ha l'oggetto la crea."
+  ],
+  "sinergie": [],
+  "hash": "75cb219cab"
+ },
+ "o62": {
+  "nome_it": "Amuleto del Vampiro",
+  "effetto": "Ti cura mezzo cuore rosso ogni 13 nemici uccisi. +0,3 danno.",
+  "dettagli": [],
+  "sinergie": [],
+  "hash": "51b5c212ac"
+ },
+ "o63": {
+  "nome_it": "La Batteria",
+  "effetto": "Gli oggetti attivi si possono sovraccaricare, tenendo un uso extra in riserva.",
+  "dettagli": [
+   "La carica extra appare in giallo sopra la barra normale."
+  ],
+  "sinergie": [
+   {
+    "con": [
+     "AAA Battery"
+    ],
+    "testo": "Se alla fine della stanza l'attivo ha almeno una carica piena, ne guadagna due."
+   },
+   {
+    "con": [
+     "Jacob's Ladder",
+     "120 Volt"
+    ],
+    "testo": "Le scintille generano più archi elettrici."
+   },
+   {
+    "con": [
+     "Notched Axe"
+    ],
+    "testo": "La carica avanzata passa al piano successivo."
+   }
+  ],
+  "hash": "1c1315e2f1"
+ },
+ "o64": {
+  "nome_it": "Saldi su Steam",
+  "effetto": "Dimezza i prezzi di tutto ciò che si compra.",
+  "dettagli": [
+   "Prezzi dispari arrotondati per difetto (gli oggetti da 15 costano 7).",
+   "Quasi tutti i raccoglibili costano 3 (anche i Grab Bag), i cuori rossi 2.",
+   "I negozi non hanno più gli sconti naturali."
+  ],
+  "sinergie": [
+   {
+    "con": [
+     "Adoption Papers"
+    ],
+    "testo": "I due sconti si sommano: i famigli costano 5 monete."
+   }
+  ],
+  "hash": "5fdf22fda7"
+ }
+}

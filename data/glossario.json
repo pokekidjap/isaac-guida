@@ -1,0 +1,81 @@
+{
+ "_nota": "Termini usati in tutta la guida. Le chiavi sono i nomi inglesi della wiki/del gioco.",
+ "dlc": {
+  "rebirth": "Rebirth",
+  "afterbirth": "Afterbirth",
+  "afterbirth+": "Afterbirth+",
+  "repentance": "Repentance",
+  "repentance+": "Repentance+"
+ },
+ "tipo": {
+  "passivo": "Passivo",
+  "attivo": "Attivo",
+  "trinket": "Trinket",
+  "carta": "Carta",
+  "carta speciale": "Carta speciale",
+  "runa": "Runa",
+  "pietra dell'anima": "Pietra dell'anima (Soul Stone)",
+  "altro consumabile": "Altro consumabile",
+  "pillola": "Pillola"
+ },
+ "polarita": {
+  "positiva": "Effetto positivo",
+  "negativa": "Effetto negativo",
+  "neutra": "Effetto neutro"
+ },
+ "qualita": {
+  "0": "Qualità 0 – scarsa",
+  "1": "Qualità 1 – modesta",
+  "2": "Qualità 2 – buona",
+  "3": "Qualità 3 – ottima",
+  "4": "Qualità 4 – eccezionale"
+ },
+ "pool": {
+  "Treasure Room": "Stanza del Tesoro",
+  "Shop": "Negozio",
+  "Boss": "Stanza del Boss",
+  "Devil Room": "Stanza del Diavolo",
+  "Angel Room": "Stanza dell'Angelo",
+  "Secret Room": "Stanza Segreta",
+  "Ultra Secret Room": "Ultra Stanza Segreta",
+  "Library": "Biblioteca",
+  "Curse Room": "Stanza Maledetta",
+  "Planetarium": "Planetario",
+  "Crane Game": "Macchinetta con la gru (Crane Game)",
+  "Baby Shop": "Negozio dei Bebè (Baby Shop)",
+  "Beggar": "Mendicante",
+  "Devil Beggar": "Mendicante Diabolico",
+  "Key Master": "Mastro delle Chiavi (Key Master)",
+  "Bomb Bum": "Barbone delle Bombe (Bomb Bum)",
+  "Battery Bum": "Barbone delle Batterie (Battery Bum)",
+  "Rotten Beggar": "Mendicante Marcio",
+  "Shell Game": "Gioco delle Tre Campanelle (Shell Game)",
+  "Golden Chest": "Forziere Dorato",
+  "Red Chest": "Forziere Rosso",
+  "Wooden Chest": "Forziere di Legno",
+  "Old Chest": "Forziere Vecchio",
+  "Mom's Chest": "Forziere della Mamma"
+ },
+ "termini": {
+  "tears": "lacrime (cadenza di tiro)",
+  "fire rate": "cadenza di tiro",
+  "damage": "danno",
+  "range": "gittata",
+  "speed": "velocità",
+  "shot speed": "velocità del tiro",
+  "luck": "fortuna",
+  "homing": "a ricerca",
+  "spectral": "spettrali (attraversano gli ostacoli)",
+  "piercing": "perforanti",
+  "familiar": "famiglio",
+  "pickup": "raccoglibile",
+  "pedestal": "piedistallo",
+  "Red Heart Container": "contenitore di cuore rosso",
+  "Soul Heart": "cuore d'anima",
+  "Black Heart": "cuore nero",
+  "Completion Mark": "segno di completamento",
+  "Hard mode": "modalità Difficile",
+  "Greed mode": "modalità Greed",
+  "transformation": "trasformazione"
+ }
+}

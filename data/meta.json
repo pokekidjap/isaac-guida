@@ -1,0 +1,55 @@
+{
+ "versione_dati": "2026-12-06",
+ "scaricato_dalla_wiki": "2026-12-06 10:49 UTC",
+ "versione_gioco": "Repentance+",
+ "conteggi": {
+  "oggetti": {
+   "tradotti": 719,
+   "totale_wiki": 719
+  },
+  "trinket": {
+   "tradotti": 188,
+   "totale_wiki": 188
+  },
+  "carte": {
+   "tradotti": 97,
+   "totale_wiki": 97
+  },
+  "pillole": {
+   "tradotti": 50,
+   "totale_wiki": 50
+  },
+  "personaggi": {
+   "tradotti": 34,
+   "totale_wiki": 34
+  },
+  "sfide": {
+   "tradotti": 45,
+   "totale_wiki": 45
+  },
+  "obiettivi": {
+   "tradotti": 641,
+   "totale_wiki": 641
+  }
+ },
+ "segni": {
+  "cuore_mamma_difficile": "Mom's Heart (Difficile)",
+  "isaac": "Isaac",
+  "satan": "Satan",
+  "bluebaby": "???",
+  "lamb": "The Lamb",
+  "boss_rush": "Boss Rush",
+  "hush": "Hush",
+  "mega_satan": "Mega Satan",
+  "delirium": "Delirium",
+  "ultra_greed": "Ultra Greed",
+  "ultra_greedier": "Ultra Greedier",
+  "mother": "Mother",
+  "beast": "The Beast",
+  "tutti_difficile": "Tutti in Difficile",
+  "armadio": "Armadio di Home",
+  "quartetto": "Isaac, ???, Satan e The Lamb",
+  "hush_bossrush": "Hush e Boss Rush"
+ },
+ "licenza_dati": "CC BY-SA 4.0"
+}

@@ -1,0 +1,3 @@
+# tieni i file con a capo stile Linux anche su Windows (la versione in sw.js non cambia a caso)
+* text=auto eol=lf
+*.png binary

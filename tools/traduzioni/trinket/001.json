@@ -1,0 +1,790 @@
+{
+ "t1": {
+  "nome_it": "Penny Inghiottito",
+  "effetto": "Quando subisci danno lasci cadere una moneta di qualsiasi tipo.",
+  "dettagli": [
+   "Con Keeper e Tainted Keeper crea 0-1 monete."
+  ],
+  "sblocco": "Completa la sfida Slow Roll (n. 15).",
+  "sinergie": [
+   {
+    "con": [
+     "Golden Trinket",
+     "Mom's Box"
+    ],
+    "testo": "Ogni copia crea una moneta in più quando vieni colpito, fino a 5 monete."
+   }
+  ],
+  "hash": "39df138981"
+ },
+ "t2": {
+  "nome_it": "Cacca Pietrificata",
+  "effetto": "Distruggendo una cacca hai il 50% di probabilità di trovare un raccoglibile.",
+  "dettagli": [],
+  "sinergie": [
+   {
+    "con": [
+     "E. Coli"
+    ],
+    "testo": "Anche le cacche create dai nemici possono lasciare raccoglibili."
+   },
+   {
+    "con": [
+     "Golden Trinket",
+     "Mom's Box"
+    ],
+    "testo": "Con uno dei due la probabilità sale al 60%; ogni copia la aumenta ancora."
+   },
+   {
+    "con": [
+     "A Card Against Humanity"
+    ],
+    "testo": "Molto efficace insieme."
+   }
+  ],
+  "hash": "81eaea073f"
+ },
+ "t3": {
+  "nome_it": "Batteria AAA",
+  "effetto": "Riduce di una tacca la ricarica degli oggetti attivi: se dopo una stanza mancherebbe una sola tacca, l'oggetto si ricarica del tutto.",
+  "dettagli": [],
+  "sinergie": [
+   {
+    "con": [
+     "Golden Trinket",
+     "Mom's Box"
+    ],
+    "testo": "Gli oggetti attivi richiedono una carica in meno, fino a 3 cariche in meno."
+   },
+   {
+    "con": [
+     "9 Volt"
+    ],
+    "testo": "Se l'oggetto attivo richiede almeno tre cariche, dà una carica in più."
+   },
+   {
+    "con": [
+     "Jacob's Ladder",
+     "120 Volt"
+    ],
+    "testo": "Aumenta il numero di archi elettrici."
+   },
+   {
+    "con": [
+     "Schoolbag"
+    ],
+    "testo": "Funziona sull'oggetto principale, ma dà una carica in più anche al secondo."
+   }
+  ],
+  "hash": "41436da45f"
+ },
+ "t4": {
+  "nome_it": "Telecomando Rotto",
+  "effetto": "Ogni volta che usi un oggetto attivo si attiva anche l'effetto di Teleport!.",
+  "dettagli": [],
+  "sinergie": [
+   {
+    "con": [
+     "Golden Trinket",
+     "Mom's Box"
+    ],
+    "testo": "Si attiva invece l'effetto di Teleport 2.0."
+   }
+  ],
+  "hash": "5056d28c5d"
+ },
+ "t5": {
+  "nome_it": "Cuore Viola",
+  "effetto": "Raddoppia la probabilità di incontrare nemici campioni e aumenta quella dei boss campioni.",
+  "dettagli": [
+   "I nemici campioni lasciano bottino speciale o doppio nel 50% dei casi."
+  ],
+  "sinergie": [
+   {
+    "con": [
+     "Golden Trinket",
+     "Mom's Box"
+    ],
+    "testo": "Ogni copia aumenta il moltiplicatore di 2 (es. 6x con 3 copie, 20x con 10 copie)."
+   }
+  ],
+  "hash": "00f56017f5"
+ },
+ "t6": {
+  "nome_it": "Calamita Rotta",
+  "effetto": "Attira verso di te tutte le monete, ma ignora gli altri raccoglibili.",
+  "dettagli": [
+   "Funziona anche con le monete che spariscono di Tainted Keeper."
+  ],
+  "sinergie": [
+   {
+    "con": [
+     "Golden Trinket",
+     "Mom's Box"
+    ],
+    "testo": "Attira anche chiavi e bombe, e i cuori se puoi raccoglierli."
+   }
+  ],
+  "hash": "37cad4bc60"
+ },
+ "t7": {
+  "nome_it": "Grano del Rosario",
+  "effetto": "Al posto delle Stanze del Diavolo compaiono sempre Stanze dell'Angelo.",
+  "dettagli": [
+   "La probabilità di trovare The Bible sale al 45% nella Biblioteca e al 13% nel Negozio."
+  ],
+  "sinergie": [
+   {
+    "con": [
+     "Golden Trinket",
+     "Mom's Box"
+    ],
+    "testo": "Gli oggetti futuri di tutti i pool possono essere sostituiti da un Rosary."
+   }
+  ],
+  "hash": "755c54d7b4"
+ },
+ "t8": {
+  "nome_it": "Cartuccia",
+  "effetto": "Quando subisci danno hai circa il 5% di probabilità di attivare l'effetto di The Gamekid.",
+  "dettagli": [],
+  "sinergie": [
+   {
+    "con": [
+     "Golden Trinket",
+     "Mom's Box"
+    ],
+    "testo": "Ogni copia aggiunge un altro 5% di probabilità."
+   }
+  ],
+  "hash": "d031bef032"
+ },
+ "t9": {
+  "nome_it": "Verme Pulsante",
+  "effetto": "Le lacrime pulsano di dimensione mentre viaggiano (da 1x a 1,6x): cambia l'area colpita, non il danno.",
+  "dettagli": [],
+  "sinergie": [
+   {
+    "con": [
+     "Golden Trinket",
+     "Mom's Box"
+    ],
+    "testo": "Ogni copia moltiplica la dimensione massima delle lacrime."
+   },
+   {
+    "con": [
+     "Godhead"
+    ],
+    "testo": "Anche l'aura che fa danno pulsa con la lacrima."
+   }
+  ],
+  "hash": "12a75a70d6"
+ },
+ "t10": {
+  "nome_it": "Verme Ondulato",
+  "effetto": "Le lacrime viaggiano a onda. +0,4 cadenza e lacrime spettrali.",
+  "dettagli": [],
+  "sinergie": [
+   {
+    "con": [
+     "Soy Milk"
+    ],
+    "testo": "Le lacrime viaggiano a doppia elica."
+   },
+   {
+    "con": [
+     "Tractor Beam"
+    ],
+    "testo": "Il percorso resta dentro il raggio: mantieni la precisione."
+   },
+   {
+    "con": [
+     "Golden Trinket",
+     "Mom's Box"
+    ],
+    "testo": "Oltre ad altre statistiche, ogni copia rende l'onda più ampia."
+   },
+   {
+    "con": [
+     "Tech X"
+    ],
+    "testo": "Gli anelli prendono la forma di una stella, con un'area un po' più grande."
+   }
+  ],
+  "hash": "2bc151b223"
+ },
+ "t11": {
+  "nome_it": "Verme ad Anello",
+  "effetto": "Le lacrime viaggiano a spirale molto veloce. +0,4 cadenza e lacrime spettrali.",
+  "dettagli": [],
+  "sinergie": [
+   {
+    "con": [
+     "Golden Trinket",
+     "Mom's Box"
+    ],
+    "testo": "Oltre ad altre statistiche, ogni copia allarga la spirale."
+   }
+  ],
+  "hash": "9692bb106f"
+ },
+ "t12": {
+  "nome_it": "Verme Piatto",
+  "effetto": "Le lacrime diventano più larghe del 50% e respingono un po' di più i nemici.",
+  "dettagli": [],
+  "sinergie": [
+   {
+    "con": [
+     "Golden Trinket",
+     "Mom's Box"
+    ],
+    "testo": "Ogni copia allarga ancora le lacrime."
+   }
+  ],
+  "hash": "af497810ad"
+ },
+ "t13": {
+  "nome_it": "Buono del Negozio",
+  "effetto": "Finché lo tieni, tutto nel Negozio è gratis; dopo il primo acquisto il trinket sparisce.",
+  "dettagli": [
+   "Vale solo per gli acquisti con monete nel Negozio."
+  ],
+  "sblocco": "Sconfiggi ??? con Lazarus.",
+  "sinergie": [
+   {
+    "con": [
+     "Golden Trinket"
+    ],
+    "testo": "Non sparisce subito: a ogni acquisto ha il 25% di diventare un buono normale."
+   }
+  ],
+  "hash": "b7e4cb2af0"
+ },
+ "t14": {
+  "nome_it": "Callo",
+  "effetto": "Non subisci danno da scie e punte del pavimento.",
+  "dettagli": [],
+  "sinergie": [
+   {
+    "con": [
+     "Golden Trinket",
+     "Mom's Box"
+    ],
+    "testo": "Le punte della Sacrifice Room ti tolgono solo mezzo cuore."
+   }
+  ],
+  "hash": "420a6d742f"
+ },
+ "t15": {
+  "nome_it": "Sasso Fortunato",
+  "effetto": "Le rocce distrutte hanno il 33% di probabilità di lasciare un penny.",
+  "dettagli": [],
+  "sblocco": "Distruggi 100 rocce.",
+  "sinergie": [
+   {
+    "con": [
+     "Golden Trinket",
+     "Mom's Box"
+    ],
+    "testo": "Con uno dei due lasciano 2 penny, con entrambi 3 penny."
+   }
+  ],
+  "hash": "cd4a786634"
+ },
+ "t16": {
+  "nome_it": "L'Unghia della Mamma",
+  "effetto": "Ogni 20 secondi il piede di Mom schiaccia un punto a caso della stanza, facendo 300 danni.",
+  "dettagli": [
+   "Se lasci cadere il trinket durante un combattimento, il piede schiaccia quel punto.",
+   "Il piede ferisce anche te per un cuore intero."
+  ],
+  "sinergie": [],
+  "hash": "753ba993c5"
+ },
+ "t17": {
+  "nome_it": "Rossetto Nero",
+  "effetto": "Aumenta del 10% la probabilità di trovare cuori neri.",
+  "dettagli": [],
+  "sblocco": "Sconfiggi The Lamb con Eve.",
+  "sinergie": [
+   {
+    "con": [
+     "Golden Trinket",
+     "Mom's Box"
+    ],
+    "testo": "Con uno dei due la probabilità sale del 20%, con entrambi del 33%."
+   },
+   {
+    "con": [
+     "Black Feather"
+    ],
+    "testo": "Black Feather dà un bonus al danno anche per questo trinket."
+   }
+  ],
+  "hash": "0cfd397172"
+ },
+ "t18": {
+  "nome_it": "Opuscolo Biblico",
+  "effetto": "Aumenta del 3% la probabilità di trovare cuori eterni.",
+  "dettagli": [],
+  "sinergie": [
+   {
+    "con": [
+     "Golden Trinket",
+     "Mom's Box"
+    ],
+    "testo": "Ogni copia aggiunge un altro 3%."
+   }
+  ],
+  "hash": "b3508b53dc"
+ },
+ "t19": {
+  "nome_it": "Graffetta",
+  "effetto": "Apri i Locked Chest senza usare chiavi.",
+  "dettagli": [
+   "Porte chiuse a chiave, blocchi a chiave e Mega Chest richiedono comunque le chiavi."
+  ],
+  "sinergie": [
+   {
+    "con": [
+     "Golden Trinket",
+     "Mom's Box"
+    ],
+    "testo": "Apre anche i blocchi a chiave; con entrambi anche le porte chiuse a chiave."
+   },
+   {
+    "con": [
+     "Pay To Play"
+    ],
+    "testo": "I Golden Chest non costano più una moneta."
+   }
+  ],
+  "hash": "906ed2f0b1"
+ },
+ "t20": {
+  "nome_it": "Zampa di Scimmia",
+  "effetto": "Se dopo un colpo ti resta mezzo cuore o meno, lascia cadere un cuore nero. Funziona al massimo tre volte, poi sparisce.",
+  "dettagli": [
+   "Le dita alzate della zampa mostrano quanti usi restano."
+  ],
+  "sinergie": [],
+  "hash": "4bc9ca4761"
+ },
+ "t21": {
+  "nome_it": "Foglio Misterioso",
+  "effetto": "Imita a caso l'effetto di A Missing Page, Missing Poster, The Negative o The Polaroid, anche se non li hai sbloccati.",
+  "dettagli": [
+   "Non c'è modo di sapere quale effetto sta imitando."
+  ],
+  "sblocco": "Sconfiggi ??? con Eden.",
+  "sinergie": [
+   {
+    "con": [
+     "Golden Trinket",
+     "Mom's Box"
+    ],
+    "testo": "Attiva insieme A Missing Page e Missing Poster, oppure The Negative e The Polaroid."
+   }
+  ],
+  "hash": "4a87973f3e"
+ },
+ "t22": {
+  "nome_it": "La Coda del Demone",
+  "effetto": "L'80% dei cuori lasciati a terra diventa chiavi; i cuori rimasti diventano cuori neri, se possibile.",
+  "dettagli": [
+   "Alcune stanze hanno tipi di cuore fissi (come certe Super Stanze Segrete)."
+  ],
+  "sblocco": "Sconfiggi Satan con Azazel.",
+  "sinergie": [
+   {
+    "con": [
+     "Golden Trinket",
+     "Mom's Box"
+    ],
+    "testo": "I fuochi blu e viola lasciano cuori neri invece di cuori d'anima."
+   },
+   {
+    "con": [
+     "Black Feather"
+    ],
+    "testo": "Black Feather dà un bonus al danno anche per questo trinket."
+   },
+   {
+    "con": [
+     "Child's Heart"
+    ],
+    "testo": "Più cuori casuali, che possono diventare cuori neri."
+   }
+  ],
+  "hash": "c6a6579327"
+ },
+ "t23": {
+  "nome_it": "Manifesto Scomparso",
+  "effetto": "Se muori in una Sacrifice Room con questo trinket, rinasci come The Lost e sblocchi il personaggio. Ogni piano ha 1/3 di probabilità di rivelare la Super Stanza Segreta.",
+  "dettagli": [
+   "Se The Lost è già sbloccato, ti fa rinascere come The Lost ovunque tu muoia, poi sparisce."
+  ],
+  "sblocco": "Sconfiggi The Lamb con Isaac.",
+  "sinergie": [
+   {
+    "con": [
+     "Golden Trinket",
+     "Mom's Box"
+    ],
+    "testo": "Con uno dei due la probabilità di rivelare la Super Stanza Segreta sale a 2/3."
+   },
+   {
+    "con": [
+     "Marbles",
+     "Smelter"
+    ],
+    "testo": "Funziona anche dopo essere stato assorbito, ma sparisce comunque quando si attiva."
+   }
+  ],
+  "hash": "9f0b26899e"
+ },
+ "t24": {
+  "nome_it": "Penny del Sedere",
+  "effetto": "Quando raccogli una moneta fai una scoreggia che respinge nemici e proiettili vicini. Le cacche hanno un 20% in più di probabilità di lasciare una moneta.",
+  "dettagli": [],
+  "sinergie": [
+   {
+    "con": [
+     "Golden Trinket",
+     "Mom's Box"
+    ],
+    "testo": "Le cacche distrutte lasciano monete il 30% più spesso."
+   },
+   {
+    "con": [
+     "Dirty Mind"
+    ],
+    "testo": "Raccogliendo monete puoi creare un Dip."
+   },
+   {
+    "con": [
+     "Gigante Bean"
+    ],
+    "testo": "La scoreggia diventa enorme."
+   },
+   {
+    "con": [
+     "Ghost Pepper",
+     "Bird's Eye"
+    ],
+    "testo": "Raccogliendo monete scoreggi fiamme."
+   },
+   {
+    "con": [
+     "The Poop",
+     "Mysterious Candy"
+    ],
+    "testo": "Puoi accumulare monete lentamente nel tempo."
+   }
+  ],
+  "hash": "b01083f0eb"
+ },
+ "t25": {
+  "nome_it": "Caramella Misteriosa",
+  "effetto": "Ogni 30 secondi puoi fare una scoreggia o una cacca. Le scoregge fanno 6 danni e spazzano via i proiettili.",
+  "dettagli": [],
+  "sinergie": [
+   {
+    "con": [
+     "Golden Trinket"
+    ],
+    "testo": "Le cacche sono d'oro: meno cuori, ma monete più in fretta."
+   },
+   {
+    "con": [
+     "Brown Cap"
+    ],
+    "testo": "Bombe praticamente infinite."
+   },
+   {
+    "con": [
+     "Butt Penny",
+     "Petrified Poop"
+    ],
+    "testo": "Le cacche lasciano più raccoglibili."
+   },
+   {
+    "con": [
+     "Gigante Bean"
+    ],
+    "testo": "Le scoregge coprono un'area enorme e fanno 10 danni."
+   },
+   {
+    "con": [
+     "Meconium"
+    ],
+    "testo": "Le cacche possono essere nere."
+   }
+  ],
+  "hash": "b5fc0a3b24"
+ },
+ "t26": {
+  "nome_it": "Verme Uncino",
+  "effetto": "Le lacrime si spostano a scatti da sinistra a destra. +0,4 cadenza, +1,5 gittata e lacrime spettrali.",
+  "dettagli": [
+   "La gittata effettiva è un po' più bassa."
+  ],
+  "sinergie": [
+   {
+    "con": [
+     "Golden Trinket",
+     "Mom's Box"
+    ],
+    "testo": "Oltre ad altre statistiche, gli scatti diventano più ampi."
+   }
+  ],
+  "hash": "edb48c63db"
+ },
+ "t27": {
+  "nome_it": "Verme Frusta",
+  "effetto": "+0,5 velocità del tiro.",
+  "dettagli": [],
+  "sinergie": [
+   {
+    "con": [
+     "Golden Trinket",
+     "Mom's Box"
+    ],
+    "testo": "Ogni copia aggiunge +0,5 velocità del tiro."
+   }
+  ],
+  "hash": "8714deac79"
+ },
+ "t28": {
+  "nome_it": "Ankh Spezzato",
+  "effetto": "Quando muori hai il 22,22% di probabilità di rinascere come ??? nella stanza precedente. Può succedere più volte nella stessa partita.",
+  "dettagli": [],
+  "sblocco": "Sconfiggi Satan con Lazarus.",
+  "sinergie": [
+   {
+    "con": [
+     "Golden Trinket",
+     "Mom's Box"
+    ],
+    "testo": "Con uno dei due la probabilità sale al 33%, con entrambi al 50%."
+   },
+   {
+    "con": [
+     "Tainted ???"
+    ],
+    "testo": "Rinasci come Tainted ??? invece di ???."
+   }
+  ],
+  "hash": "8245bc6c6d"
+ },
+ "t29": {
+  "nome_it": "Testa di Pesce",
+  "effetto": "Ogni volta che subisci danno crei 1-2 mosche blu.",
+  "dettagli": [],
+  "sinergie": [
+   {
+    "con": [
+     "Golden Trinket",
+     "Mom's Box"
+    ],
+    "testo": "Con uno dei due crei 2-4 mosche blu, con entrambi 3-6."
+   }
+  ],
+  "hash": "9eb90e6b6a"
+ },
+ "t30": {
+  "nome_it": "Occhio Rosa",
+  "effetto": "10% di probabilità di sparare una lacrima velenosa, che fa danno nel tempo.",
+  "dettagli": [],
+  "sinergie": [
+   {
+    "con": [
+     "Golden Trinket",
+     "Mom's Box"
+    ],
+    "testo": "Con fortuna base, uno dei due porta la probabilità al 20%, entrambi al 33%."
+   }
+  ],
+  "hash": "5817ee62f2"
+ },
+ "t31": {
+  "nome_it": "Puntina",
+  "effetto": "10% di probabilità di sparare una lacrima perforante e spettrale.",
+  "dettagli": [],
+  "sinergie": [
+   {
+    "con": [
+     "Golden Trinket",
+     "Mom's Box"
+    ],
+    "testo": "Con fortuna base, uno dei due porta la probabilità al 20%, entrambi al 33%."
+   }
+  ],
+  "hash": "ea00824f7b"
+ },
+ "t32": {
+  "nome_it": "Cappello della Libertà",
+  "effetto": "Entrando in una stanza puoi ottenere per quella stanza un oggetto fungo casuale.",
+  "dettagli": [
+   "Funghi possibili: Mini Mush, Odd Mushroom (Large), Odd Mushroom (Thin), The Compass, Blue Cap, God's Flesh, Magic Mushroom."
+  ],
+  "sinergie": [
+   {
+    "con": [
+     "Golden Trinket",
+     "Mom's Box"
+    ],
+    "testo": "Una copia porta la probabilità al 50%, altre copie al 100%."
+   }
+  ],
+  "hash": "8978fcb4ee"
+ },
+ "t33": {
+  "nome_it": "Cordone Ombelicale",
+  "effetto": "Se entri in una stanza con mezzo cuore rosso o meno, ottieni il famiglio Little Steven finché non recuperi vita. Quando subisci danno puoi ottenere un famiglio Gemini per la stanza.",
+  "dettagli": [
+   "I personaggi che non possono avere cuori rossi hanno sempre Little Steven.",
+   "La probabilità di Gemini dipende dalla fortuna e l'effetto si somma."
+  ],
+  "sinergie": [
+   {
+    "con": [
+     "Golden Trinket",
+     "Mom's Box"
+    ],
+    "testo": "Con uno dei due Little Steven arriva già con un cuore rosso o meno."
+   }
+  ],
+  "hash": "697a6c70d5"
+ },
+ "t34": {
+  "nome_it": "Il Cuore del Bambino",
+  "effetto": "Il premio di fine stanza diventa un cuore casuale nel 10% dei casi.",
+  "dettagli": [
+   "Certi Chest, rocce colorate, macchine e mendicanti hanno il 33% di probabilità di lasciare anche un cuore casuale."
+  ],
+  "sinergie": [
+   {
+    "con": [
+     "Golden Trinket",
+     "Mom's Box"
+    ],
+    "testo": "Con uno dei due la probabilità sul premio della stanza sale al 20%."
+   },
+   {
+    "con": [
+     "Daemon's Tail"
+    ],
+    "testo": "I cuori casuali diventano cuori neri."
+   },
+   {
+    "con": [
+     "Mom's Pearl"
+    ],
+    "testo": "I cuori casuali diventano più spesso cuori d'anima, neri o d'osso."
+   }
+  ],
+  "hash": "21880d9406"
+ },
+ "t35": {
+  "nome_it": "Corno Ricurvo",
+  "effetto": "+2 danno fisso.",
+  "dettagli": [],
+  "sblocco": "Sconfiggi The Lamb con Judas.",
+  "sinergie": [
+   {
+    "con": [
+     "Golden Trinket",
+     "Mom's Box"
+    ],
+    "testo": "Con uno dei due +4 danno, con entrambi +6."
+   }
+  ],
+  "hash": "8c4a543874"
+ },
+ "t36": {
+  "nome_it": "Chiave Arrugginita",
+  "effetto": "Il premio di fine stanza diventa una chiave nel 10% dei casi.",
+  "dettagli": [
+   "Certi Chest, rocce colorate, macchine e mendicanti hanno il 33% di probabilità di lasciare anche una chiave."
+  ],
+  "sinergie": [
+   {
+    "con": [
+     "Golden Trinket",
+     "Mom's Box"
+    ],
+    "testo": "Con uno dei due la probabilità sul premio della stanza sale al 20%."
+   }
+  ],
+  "hash": "27ab7eea25"
+ },
+ "t37": {
+  "nome_it": "Zoccolo di Capra",
+  "effetto": "+0,15 velocità.",
+  "dettagli": [],
+  "sinergie": [
+   {
+    "con": [
+     "Golden Trinket",
+     "Mom's Box"
+    ],
+    "testo": "Con uno dei due +0,3 velocità, con entrambi +0,45."
+   }
+  ],
+  "hash": "993f13adbe"
+ },
+ "t38": {
+  "nome_it": "La Perla della Mamma",
+  "effetto": "I cuori casuali hanno il 10% di probabilità di diventare cuori d'anima, neri o d'osso.",
+  "dettagli": [],
+  "sinergie": [
+   {
+    "con": [
+     "Golden Trinket",
+     "Mom's Box"
+    ],
+    "testo": "La probabilità sale al 20%."
+   },
+   {
+    "con": [
+     "Child's Heart"
+    ],
+    "testo": "Più cuori casuali, che possono diventare cuori d'anima, neri o d'osso."
+   }
+  ],
+  "hash": "79e6fc5832"
+ },
+ "t39": {
+  "nome_it": "Tumore",
+  "effetto": "+1,0 cadenza.",
+  "dettagli": [],
+  "sinergie": [
+   {
+    "con": [
+     "Golden Trinket",
+     "Mom's Box"
+    ],
+    "testo": "Con uno dei due +2,0 cadenza, con entrambi +3,0."
+   }
+  ],
+  "hash": "d31de0e326"
+ },
+ "t40": {
+  "nome_it": "Toppa Rossa",
+  "effetto": "Quando subisci danno puoi ottenere +1,8 danno per la stanza attuale.",
+  "dettagli": [
+   "La probabilità dipende dalla fortuna."
+  ],
+  "sinergie": [
+   {
+    "con": [
+     "Golden Trinket",
+     "Mom's Box"
+    ],
+    "testo": "Con fortuna base, uno dei due porta la probabilità al 33%, entrambi al 50%."
+   }
+  ],
+  "hash": "2aa7ade9d4"
+ }
+}

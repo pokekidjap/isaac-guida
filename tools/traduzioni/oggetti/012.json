@@ -1,0 +1,637 @@
+{
+ "o358": {
+  "nome_it": "Il Mago",
+  "effetto": "Lacrime spettrali. Spari da entrambi gli occhi insieme, in diagonale verso l'esterno, come con la pillola R U a Wizard?.",
+  "dettagli": [],
+  "sinergie": [
+   {
+    "con": [
+     "20/20"
+    ],
+    "testo": "Spari 2 lacrime in ciascuna diagonale."
+   },
+   {
+    "con": [
+     "Mutant Spider"
+    ],
+    "testo": "Spari 3 lacrime in ciascuna diagonale."
+   },
+   {
+    "con": [
+     "Technology Zero"
+    ],
+    "testo": "L'elettricità collega le due lacrime e danneggia i nemici in mezzo."
+   },
+   {
+    "con": [
+     "Tractor Beam"
+    ],
+    "testo": "Entrambe le lacrime seguono il raggio: colpisci più facilmente."
+   },
+   {
+    "con": [
+     "Spirit Sword"
+    ],
+    "testo": "Raggi e colpi di spada partono in avanti invece che in diagonale."
+   }
+  ],
+  "hash": "215b07de8a"
+ },
+ "o359": {
+  "nome_it": "Chiodi da 8 Pollici",
+  "effetto": "+1,5 danno. Le lacrime diventano chiodi che respingono di più i nemici.",
+  "dettagli": [],
+  "sinergie": [
+   {
+    "con": [
+     "Dr. Fetus",
+     "Epic Fetus",
+     "Ipecac"
+    ],
+    "testo": "Anche le esplosioni respingono di più."
+   },
+   {
+    "con": [
+     "Brimstone",
+     "Technology",
+     "Tech X",
+     "Mom's Knife"
+    ],
+    "testo": "Ottengono il respingimento; con Tech X tiene i nemici dentro l'anello più a lungo."
+   }
+  ],
+  "hash": "cd72c63e0f"
+ },
+ "o361": {
+  "nome_it": "La Ricompensa del Fato",
+  "effetto": "Una testa blu ti segue e spara lacrime con il tuo stesso danno e gli stessi effetti, ma a metà della cadenza normale dei famigli (0,68 al secondo).",
+  "dettagli": [
+   "La gittata delle sue lacrime dipende solo dalla velocità di caduta: aumentare altezza o velocità del tiro può ridurla."
+  ],
+  "sblocco": "Sconfiggi Hush con ???.",
+  "sinergie": [
+   {
+    "con": [
+     "Ipecac"
+    ],
+    "testo": "Spara lacrime esplosive, senza cambiare cadenza."
+   },
+   {
+    "con": [
+     "Haemolacria"
+    ],
+    "testo": "Spara lacrime che esplodono in lacrime più piccole."
+   },
+   {
+    "con": [
+     "Flat Stone"
+    ],
+    "testo": "Le lacrime vanno molto lontano e poi rimbalzano una volta."
+   }
+  ],
+  "hash": "f45abccf8a"
+ },
+ "o362": {
+  "nome_it": "Piccolo Forziere",
+  "effetto": "Un forziere famiglio: dopo ogni stanza ripulita ha il 25% di probabilità di lasciare un raccoglibile e il 10% di lasciare un trinket.",
+  "dettagli": [
+   "Raccoglibili possibili: cuori rossi, monete, bombe, chiavi e altri."
+  ],
+  "sblocco": "Sconfiggi Ultra Greed con Isaac.",
+  "sinergie": [
+   {
+    "con": [
+     "BFFS!"
+    ],
+    "testo": "Le probabilità salgono al 31,25% (raccoglibile) e al 12,5% (trinket)."
+   }
+  ],
+  "hash": "f0a4b1ce06"
+ },
+ "o363": {
+  "nome_it": "Protettore Giurato",
+  "effetto": "Un famiglio orbitante attira e blocca i proiettili nemici e fa 7 danni per tick (52,5 al secondo) al contatto.",
+  "dettagli": [
+   "Dopo aver bloccato 10 proiettili in una stanza può lasciare un cuore eterno (una volta per stanza; uscendo e rientrando si riattiva).",
+   "Conta per la trasformazione Conjoined."
+  ],
+  "sblocco": "Sconfiggi Hush con The Lost.",
+  "sinergie": [
+   {
+    "con": [
+     "Sacrificial Altar"
+    ],
+    "testo": "Sacrificandolo ottieni anche 2 cuori neri."
+   }
+  ],
+  "hash": "8ef1772621"
+ },
+ "o364": {
+  "nome_it": "Friend Zone",
+  "effetto": "Una mosca bianca ti orbita intorno lentamente e fa 3 danni per tick (45 al secondo) al contatto.",
+  "dettagli": [
+   "Conta per la trasformazione Beelzebub."
+  ],
+  "sinergie": [],
+  "hash": "378804c59c"
+ },
+ "o365": {
+  "nome_it": "Mosca Smarrita",
+  "effetto": "Una mosca va dritta finché non tocca un muro o un ostacolo, poi ci gira intorno. I nemici vicini attaccano lei invece di te.",
+  "dettagli": [
+   "Fa 7 danni da contatto ogni 7 tick (30 al secondo).",
+   "Se l'ostacolo viene distrutto, riparte nella stessa direzione.",
+   "Conta per la trasformazione Beelzebub."
+  ],
+  "sinergie": [],
+  "hash": "ba4b249f21"
+ },
+ "o366": {
+  "nome_it": "Bombe a Grappolo",
+  "effetto": "+5 bombe. Dopo l'esplosione le bombe si dividono in 4-5 bombe piccole.",
+  "dettagli": [
+   "Le bombe piccole fanno metà danno, hanno un raggio minore ed esplodono appena toccano terra; mantengono quasi tutti gli effetti delle tue bombe."
+  ],
+  "sinergie": [],
+  "hash": "319b6cc5f6"
+ },
+ "o367": {
+  "nome_it": "Bombe Appiccicose",
+  "effetto": "+5 bombe. Le bombe si attaccano ai nemici e lasciano una pozza bianca che rallenta.",
+  "dettagli": [
+   "Se una bomba uccide un nemico compaiono 2-5 ragni blu; se lo danneggia, 1-2 ragni o mosche blu.",
+   "Conta per la trasformazione Spider Baby."
+  ],
+  "sinergie": [
+   {
+    "con": [
+     "Bomber Boy"
+    ],
+    "testo": "La pozza diventa molto più grande."
+   },
+   {
+    "con": [
+     "Bob's Rotten Head"
+    ],
+    "testo": "Non si attacca più ai nemici."
+   }
+  ],
+  "hash": "6ae730ee9f"
+ },
+ "o368": {
+  "nome_it": "Epifora",
+  "effetto": "Sparando sempre nella stessa direzione la cadenza sale gradualmente, fino al doppio dopo 6 secondi. La precisione cala man mano.",
+  "dettagli": [
+   "Il bonus si azzera se smetti di sparare o cambi direzione."
+  ],
+  "sinergie": [
+   {
+    "con": [
+     "Rock Bottom"
+    ],
+    "testo": "Non perdi mai il bonus, anche smettendo di sparare."
+   },
+   {
+    "con": [
+     "Tractor Beam"
+    ],
+    "testo": "La cadenza sale lo stesso, ma le lacrime restano sulla linea senza perdere precisione."
+   },
+   {
+    "con": [
+     "Cursed Eye"
+    ],
+    "testo": "A carica piena di Epiphora la raffica arriva a dieci lacrime."
+   },
+   {
+    "con": [
+     "Continuum",
+     "Rubber Cement",
+     "Loki's Horns",
+     "Mom's Eye"
+    ],
+    "testo": "Riducono il bisogno di cambiare direzione."
+   }
+  ],
+  "hash": "36fe5a7218"
+ },
+ "o369": {
+  "nome_it": "Continuum",
+  "effetto": "Lacrime spettrali e +3 gittata. Le lacrime che escono dallo schermo rientrano dal muro opposto.",
+  "dettagli": [],
+  "sinergie": [
+   {
+    "con": [
+     "Azazel",
+     "Brimstone",
+     "Tainted Azazel",
+     "Technology"
+    ],
+    "testo": "Il raggio continua dietro di te e può colpire due volte."
+   },
+   {
+    "con": [
+     "A Lump of Coal"
+    ],
+    "testo": "Le lacrime continuano a guadagnare danno passando dai muri."
+   },
+   {
+    "con": [
+     "Mom's Knife"
+    ],
+    "testo": "Il coltello rientra dal muro opposto e poi torna da te."
+   },
+   {
+    "con": [
+     "Tech X"
+    ],
+    "testo": "Gli anelli attraversano i muri."
+   }
+  ],
+  "hash": "5b66d91c3b"
+ },
+ "o370": {
+  "nome_it": "Mr. Dolly",
+  "effetto": "+0,7 lacrime e +2,5 gittata. Fa comparire 3 cuori a caso tra rossi, d'anima e neri.",
+  "dettagli": [
+   "Ogni tipo di cuore ha la stessa probabilità."
+  ],
+  "sinergie": [],
+  "hash": "b4d94a445d"
+ },
+ "o371": {
+  "nome_it": "Maledizione della Torre",
+  "effetto": "Quando subisci danno compaiono sei bombe troll nella stanza, come con XVI - The Tower.",
+  "dettagli": [],
+  "sinergie": [
+   {
+    "con": [
+     "Pyromaniac"
+    ],
+    "testo": "Le bombe troll ti curano invece di ferirti."
+   },
+   {
+    "con": [
+     "Remote Detonator"
+    ],
+    "testo": "Le bombe troll non esplodono finché non usi il detonatore."
+   },
+   {
+    "con": [
+     "Safety Scissors"
+    ],
+    "testo": "Le bombe troll diventano bombe da raccogliere."
+   },
+   {
+    "con": [
+     "Glitter Bombs"
+    ],
+    "testo": "Ogni bomba troll può lasciare un raccoglibile o un trinket."
+   }
+  ],
+  "hash": "9154f2f962"
+ },
+ "o372": {
+  "nome_it": "Bimbo Carico",
+  "effetto": "Una batteria famiglio che, nelle stanze con nemici, ogni 30 secondi fa una cosa a caso: lascia una Lil' Battery, aggiunge una carica al tuo attivo, pietrifica tutti i nemici per 1,3 secondi o niente.",
+  "dettagli": [
+   "Batterie e cariche al massimo 2 volte per stanza."
+  ],
+  "sinergie": [
+   {
+    "con": [
+     "BFFS!"
+    ],
+    "testo": "Lascia batterie più spesso."
+   }
+  ],
+  "hash": "31099d139d"
+ },
+ "o373": {
+  "nome_it": "Occhio Morto",
+  "effetto": "Ogni lacrima che va a segno aumenta il tuo danno: +0,25× a colpo, fino a 2× dopo 4 colpi di fila.",
+  "dettagli": [
+   "Se una lacrima manca (muro o pavimento) il bonus può azzerarsi.",
+   "Più cresce il bonus, più le lacrime diventano rosse e grandi."
+  ],
+  "sinergie": [
+   {
+    "con": [
+     "The Ludovico Technique"
+    ],
+    "testo": "La lacrima non tocca mai terra: il bonus arriva al massimo e non si perde."
+   },
+   {
+    "con": [
+     "Tiny Planet"
+    ],
+    "testo": "Le lacrime non colpiscono i muri e restano in aria più a lungo."
+   },
+   {
+    "con": [
+     "Spirit Sword"
+    ],
+    "testo": "Ogni colpo di spada aumenta il danno fino a 2×."
+   }
+  ],
+  "hash": "71f2561585"
+ },
+ "o374": {
+  "nome_it": "Luce Sacra",
+  "effetto": "Probabilità di sparare una lacrima blu luminosa che, colpendo un nemico, fa scendere un fascio di luce: 3× il tuo danno ai nemici vicini.",
+  "dettagli": [
+   "Conta per la trasformazione Seraphim."
+  ],
+  "sinergie": [
+   {
+    "con": [
+     "C Section"
+    ],
+    "testo": "I colpi luminosi fanno scendere fasci di luce rapidissimi."
+   },
+   {
+    "con": [
+     "The Ludovico Technique"
+    ],
+    "testo": "La lacrima a volte si illumina e fa scendere il fascio."
+   },
+   {
+    "con": [
+     "Compound Fracture",
+     "Cricket's Body",
+     "The Parasite"
+    ],
+    "testo": "Le lacrime di Holy Light si dividono in lacrime con lo stesso effetto."
+   }
+  ],
+  "hash": "f131a53bee"
+ },
+ "o375": {
+  "nome_it": "Cappello dell'Host",
+  "effetto": "I proiettili nemici che ti colpiscono hanno il 20% di probabilità di essere bloccati; quando succede spari 3 proiettili con il tuo danno e i tuoi effetti. Sei immune alle esplosioni e ai proiettili che cadono dall'alto.",
+  "dettagli": [],
+  "sinergie": [
+   {
+    "con": [
+     "Dr. Fetus",
+     "Epic Fetus",
+     "Ipecac"
+    ],
+    "testo": "Diventi immune ai tuoi esplosivi."
+   }
+  ],
+  "hash": "37c2611a33"
+ },
+ "o376": {
+  "nome_it": "Rifornimento",
+  "effetto": "Quando compri qualcosa nel Negozio, al suo posto compare subito un nuovo articolo in vendita.",
+  "dettagli": [
+   "Fuori dalla modalità Greed il prezzo sale a ogni acquisto: +2 monete per acquisto sugli oggetti, +1 sugli altri articoli (massimo 99).",
+   "Gli oggetti nuovi vengono dal pool del Negozio."
+  ],
+  "sinergie": [
+   {
+    "con": [
+     "Chaos"
+    ],
+    "testo": "I nuovi oggetti vengono da pool casuali: puoi trovare oggetti rari."
+   },
+   {
+    "con": [
+     "Member Card"
+    ],
+    "testo": "Si riforniscono anche gli articoli del negozio segreto."
+   },
+   {
+    "con": [
+     "A Pound of Flesh"
+    ],
+    "testo": "Gli articoli riforniti si pagano sempre con i cuori."
+   }
+  ],
+  "hash": "1be526f566"
+ },
+ "o377": {
+  "nome_it": "Sacco Scoppiato",
+  "effetto": "Molti nemici ragno non ti attaccano più e non ti fanno danno da contatto.",
+  "dettagli": [
+   "Alcuni possono ancora ferirti in altri modi; i Coal Spider fanno ancora danno da contatto.",
+   "Conta per la trasformazione Spider Baby."
+  ],
+  "sinergie": [],
+  "hash": "caf6c5201f"
+ },
+ "o378": {
+  "nome_it": "Numero 2",
+  "effetto": "Tenendo premuto un tasto di tiro per 2,35 secondi lasci gratis una bomba di Butt Bombs, che danneggia e confonde tutti i nemici.",
+  "dettagli": [
+   "Una bomba per ciclo: per lasciarne un'altra devi smettere di sparare e ricominciare.",
+   "Conta per la trasformazione Oh Crap."
+  ],
+  "sinergie": [],
+  "hash": "27ce14417a"
+ },
+ "o379": {
+  "nome_it": "Pupula Duplex",
+  "effetto": "Lacrime spettrali, larghe e ad arco (molto più grandi).",
+  "dettagli": [],
+  "sinergie": [
+   {
+    "con": [
+     "Godhead"
+    ],
+    "testo": "L'aura che danneggia diventa molto più grande."
+   }
+  ],
+  "hash": "796eaf72da"
+ },
+ "o380": {
+  "nome_it": "Paga per Giocare",
+  "effetto": "+5 monete. Porte chiuse, forzieri chiusi e blocchi con lucchetto si aprono con una moneta invece che con una chiave.",
+  "dettagli": [
+   "Vale anche per ciò che richiederebbe 2 chiavi."
+  ],
+  "sinergie": [],
+  "hash": "2549481d4f"
+ },
+ "o381": {
+  "nome_it": "La Benedizione di Eden",
+  "effetto": "+0,7 lacrime. All'inizio della partita successiva ottieni un oggetto casuale.",
+  "dettagli": [],
+  "sblocco": "Sconfiggi Hush con Eden.",
+  "sinergie": [],
+  "hash": "f299856ff8"
+ },
+ "o382": {
+  "nome_it": "Palla Amica",
+  "effetto": "Attivo: lancia una palla che cattura all'istante un nemico (non boss). Al lancio successivo lo libera come alleato.",
+  "dettagli": [
+   "Passando sopra la palla dopo la cattura la ricarichi subito.",
+   "L'alleato ti segue tra stanze e piani finché non muore; non serve ucciderlo per ripulire la stanza.",
+   "Se la palla non cattura nulla, sparisce dopo un paio di secondi."
+  ],
+  "sinergie": [
+   {
+    "con": [
+     "The Battery"
+    ],
+    "testo": "Raccogliendola ottieni doppia carica: puoi liberare un nemico e catturarne subito un altro."
+   },
+   {
+    "con": [
+     "Blood Puppy"
+    ],
+    "testo": "Doma subito un Blood Puppy arrabbiato."
+   }
+  ],
+  "hash": "1772289e66"
+ },
+ "o383": {
+  "nome_it": "Detonatore di Lacrime",
+  "effetto": "Attivo: ogni lacrima che hai in aria si divide in 6 lacrime in tutte le direzioni, con lo stesso danno e velocità.",
+  "dettagli": [
+   "Gli effetti legati alla fortuna (come Tough Love o Holy Light) si calcolano per ogni nuova lacrima."
+  ],
+  "sinergie": [
+   {
+    "con": [
+     "Anti-Gravity"
+    ],
+    "testo": "Tutte le lacrime sospese si moltiplicano: un'enorme quantità di lacrime."
+   },
+   {
+    "con": [
+     "Car Battery"
+    ],
+    "testo": "Divide due volte: 36 lacrime per ogni lacrima in aria."
+   },
+   {
+    "con": [
+     "Ipecac"
+    ],
+    "testo": "Ogni lacrima si divide in 6 lacrime esplosive (pericoloso senza Host Hat o Pyromaniac)."
+   },
+   {
+    "con": [
+     "Tiny Planet"
+    ],
+    "testo": "Le lacrime divise orbitano intorno al punto d'origine."
+   }
+  ],
+  "hash": "18adf7752d"
+ },
+ "o384": {
+  "nome_it": "Piccolo Gurdy",
+  "effetto": "Un famiglio che si carica mentre spari e, lanciato, rimbalza per la stanza su muri e nemici.",
+  "dettagli": [
+   "Fa un danno fisso che dipende dalla carica: circa 5 al minimo, circa 20 al massimo."
+  ],
+  "sinergie": [],
+  "hash": "c7d86e69ec"
+ },
+ "o385": {
+  "nome_it": "Bumbo",
+  "effetto": "Un famiglio mendicante che raccoglie le monete vicine e sale di livello: al 2 ottiene un corpo, al 3 spara, al 4 insegue i nemici con danno da contatto.",
+  "dettagli": [
+   "Dal livello 4 continua a raccogliere monete e può lasciare raccoglibili, trinket, forzieri od oggetti del pool della stanza."
+  ],
+  "sinergie": [
+   {
+    "con": [
+     "BFFS!"
+    ],
+    "testo": "Raddoppia il danno da contatto e dei colpi."
+   }
+  ],
+  "hash": "6bbb1b6a0f"
+ },
+ "o386": {
+  "nome_it": "D12",
+  "effetto": "Attivo: trasforma gli ostacoli della stanza in altri ostacoli casuali.",
+  "dettagli": [
+   "Possono uscire rocce, rocce colorate, ragnatele, blocchi di metallo, botole, Crawl Space, TNT, cacche bianche e altro.",
+   "Alcuni ostacoli (cacche, spuntoni, fuochi, TNT, ragnatele) si trasformano solo tra loro."
+  ],
+  "sblocco": "Sconfiggi Hush con Cain.",
+  "sinergie": [],
+  "hash": "bfcdaf0997"
+ },
+ "o387": {
+  "nome_it": "Turibolo",
+  "effetto": "Un famiglio crea un'aura circolare che rallenta nemici e proiettili nemici al suo interno (e per poco dopo che ne escono).",
+  "dettagli": [],
+  "sblocco": "Sconfiggi Ultra Greed con Magdalene.",
+  "sinergie": [
+   {
+    "con": [
+     "Bot Fly",
+     "Psy Fly"
+    ],
+    "testo": "Con i proiettili rallentati li fermano più facilmente."
+   },
+   {
+    "con": [
+     "The Soul"
+    ],
+    "testo": "Nemici e colpi rallentati vengono respinti più facilmente."
+   }
+  ],
+  "hash": "695ceb1fc7"
+ },
+ "o388": {
+  "nome_it": "Barbone delle Chiavi",
+  "effetto": "Un famiglio che raccoglie le chiavi e in cambio lascia forzieri casuali.",
+  "dettagli": [
+   "Quasi sempre forzieri normali, rossi o chiusi a chiave.",
+   "Conta per la trasformazione Super Bum."
+  ],
+  "sblocco": "Sconfiggi Ultra Greed con Lazarus.",
+  "sinergie": [
+   {
+    "con": [
+     "BFFS!"
+    ],
+    "testo": "Lascia forzieri più spesso."
+   },
+   {
+    "con": [
+     "King Baby",
+     "RC Remote"
+    ],
+    "testo": "Nessun effetto."
+   }
+  ],
+  "hash": "9b117021d4"
+ },
+ "o389": {
+  "nome_it": "Sacca di Rune",
+  "effetto": "Un famiglio che lascia una runa casuale ogni 7 o 8 stanze, alternando.",
+  "dettagli": [],
+  "sblocco": "Sconfiggi Isaac con Lilith.",
+  "sinergie": [
+   {
+    "con": [
+     "BFFS!"
+    ],
+    "testo": "Lascia una runa ogni 4-5 stanze."
+   }
+  ],
+  "hash": "028ca3b874"
+ },
+ "o390": {
+  "nome_it": "Serafino",
+  "effetto": "Ti segue un angelo che spara lacrime a ricerca da 10 danni (al 75% della velocità del tiro), come Sacred Heart.",
+  "dettagli": [
+   "Conta per le trasformazioni Conjoined e Seraphim."
+  ],
+  "sinergie": [
+   {
+    "con": [
+     "Sacrificial Altar"
+    ],
+    "testo": "Sacrificandolo ottieni anche 2 cuori neri."
+   }
+  ],
+  "hash": "1b2270349d"
+ }
+}

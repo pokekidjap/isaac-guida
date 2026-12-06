@@ -1,0 +1,640 @@
+{
+ "t162": {
+  "nome_it": "Il Moncherino di Azazel",
+  "effetto": "Ripulendo una stanza hai il 33% di probabilità di trasformarti in Azazel: tieni cuori e oggetti, ma spari un Brimstone corto, hai danno x1,5, più velocità e voli.",
+  "dettagli": [
+   "Dura finché non ripulisci un'altra stanza e ne esci; può continuare nel piano successivo.",
+   "La velocità extra è la differenza tra la velocità base del tuo personaggio e quella di Azazel."
+  ],
+  "sblocco": "Sconfiggi Mother con Tainted Azazel.",
+  "sinergie": [
+   {
+    "con": [
+     "Golden Trinket",
+     "Mom's Box"
+    ],
+    "testo": "Una copia porta la probabilità al 50%, altre copie la aumentano ancora."
+   },
+   {
+    "con": [
+     "Rock Bottom"
+    ],
+    "testo": "Tieni il moltiplicatore di danno e la velocità anche dopo la fine dell'effetto."
+   }
+  ],
+  "hash": "89e7ecdd2f"
+ },
+ "t163": {
+  "nome_it": "Caccola di Sedere",
+  "effetto": "Ripulendo una stanza (o a ogni nuova ondata in Greed Mode) crei un Dip amico casuale. I Dip nemici diventano amici, come con Dirty Mind.",
+  "dettagli": [
+   "I Dip hanno le varianti delle cacche: d'oro (lasciano monete), rossi (più danno), arcobaleno (diventano un cuore), bianchi (più resistenti)."
+  ],
+  "sblocco": "Sconfiggi Isaac, ???, Satan e The Lamb con Tainted ???.",
+  "sinergie": [
+   {
+    "con": [
+     "Golden Trinket",
+     "Mom's Box"
+    ],
+    "testo": "Ogni copia aggiunge un Dip in più."
+   }
+  ],
+  "hash": "b1d77cf9b0"
+ },
+ "t164": {
+  "nome_it": "Fungo ad Anello",
+  "effetto": "Ogni volta che piazzi una bomba ne compare un'altra gratis accanto.",
+  "dettagli": [
+   "Consumi comunque una sola bomba."
+  ],
+  "sblocco": "Sconfiggi Mother con Tainted ???.",
+  "sinergie": [
+   {
+    "con": [
+     "Golden Trinket",
+     "Mom's Box"
+    ],
+    "testo": "Ogni copia aggiunge una bomba in più."
+   },
+   {
+    "con": [
+     "Blasting Cap"
+    ],
+    "testo": "Anche la bomba extra può lasciare una bomba da raccogliere."
+   },
+   {
+    "con": [
+     "Nancy Bombs"
+    ],
+    "testo": "Ogni bomba riceve un effetto casuale diverso."
+   },
+   {
+    "con": [
+     "Rocket in a Jar"
+    ],
+    "testo": "Spari due razzi insieme."
+   }
+  ],
+  "hash": "ce8b5eeaa2"
+ },
+ "t165": {
+  "nome_it": "Nuh Uh!",
+  "effetto": "Dal capitolo 4 in poi monete e chiavi vengono sostituite da raccoglibili casuali più utili.",
+  "dettagli": [
+   "Una moneta sostituita ha anche il 20% di probabilità di diventare una mosca."
+  ],
+  "sblocco": "Sconfiggi Isaac, ???, Satan e The Lamb con Tainted Eden.",
+  "sinergie": [
+   {
+    "con": [
+     "Golden Trinket",
+     "Mom's Box"
+    ],
+    "testo": "Ogni copia dà +10% di probabilità di raccoglibili doppi."
+   },
+   {
+    "con": [
+     "Head of the Keeper"
+    ],
+    "testo": "Le sue monete diventano raccoglibili casuali."
+   },
+   {
+    "con": [
+     "Midas' Touch",
+     "Eye of Greed"
+    ],
+    "testo": "I nemici trasformati in oro lasciano 1-4 raccoglibili casuali."
+   },
+   {
+    "con": [
+     "Soul of the Keeper"
+    ],
+    "testo": "Crea 0-25 raccoglibili casuali."
+   },
+   {
+    "con": [
+     "IV Bag",
+     "Piggy Bank",
+     "Swallowed Penny"
+    ],
+    "testo": "Trasformi la vita in raccoglibili casuali."
+   }
+  ],
+  "hash": "c040ee4fa6"
+ },
+ "t166": {
+  "nome_it": "Argilla da Modellare",
+  "effetto": "Entrando in una stanza hai il 50% di probabilità di ottenere l'effetto di un oggetto passivo casuale del pool di quella stanza.",
+  "dettagli": [
+   "Il trinket prende l'aspetto dell'oggetto che imita."
+  ],
+  "sblocco": "Sconfiggi Mother con Tainted Eden.",
+  "sinergie": [
+   {
+    "con": [
+     "Golden Trinket",
+     "Mom's Box"
+    ],
+    "testo": "La probabilità sale al 100%; altre copie non cambiano nulla."
+   },
+   {
+    "con": [
+     "Chaos"
+    ],
+    "testo": "Può imitare oggetti di qualsiasi pool."
+   },
+   {
+    "con": [
+     "Rock Bottom"
+    ],
+    "testo": "Le statistiche migliori dell'oggetto imitato restano per sempre."
+   },
+   {
+    "con": [
+     "Sacred Orb"
+    ],
+    "testo": "Vale anche per gli oggetti temporanei."
+   }
+  ],
+  "hash": "3d50b0dee6"
+ },
+ "t167": {
+  "nome_it": "Osso Levigato",
+  "effetto": "Ripulendo una stanza hai il 25% di probabilità di creare un Bony amico (nel 25% dei casi un Black Bony).",
+  "dettagli": [],
+  "sblocco": "Sconfiggi Isaac, ???, Satan e The Lamb con Tainted Forgotten.",
+  "sinergie": [
+   {
+    "con": [
+     "Golden Trinket",
+     "Mom's Box"
+    ],
+    "testo": "Le copie aumentano la probabilità: 33%, poi 50%, poi 100% con 4 copie."
+   }
+  ],
+  "hash": "fa1e50c39a"
+ },
+ "t168": {
+  "nome_it": "Cuore Cavo",
+  "effetto": "A ogni nuovo piano ottieni un cuore d'osso vuoto.",
+  "dettagli": [
+   "Se hai già 12 contenitori, il cuore d'osso sostituisce il cuore d'anima più a destra (se c'è)."
+  ],
+  "sblocco": "Sconfiggi Mother con Tainted Forgotten.",
+  "sinergie": [
+   {
+    "con": [
+     "Brittle Bones"
+    ],
+    "testo": "Puoi sacrificare un cuore d'osso a ogni piano per più cadenza."
+   },
+   {
+    "con": [
+     "Golden Trinket",
+     "Mom's Box"
+    ],
+    "testo": "Ottieni 2 cuori d'osso invece di uno."
+   }
+  ],
+  "hash": "fab92b53ab"
+ },
+ "t169": {
+  "nome_it": "Disegno del Bambino",
+  "effetto": "Finché lo tieni conta come uno dei tre oggetti necessari per la trasformazione Guppy.",
+  "dettagli": [
+   "Se lo lasci perdi l'effetto, e anche la trasformazione se ti restano solo 2 oggetti Guppy."
+  ],
+  "sblocco": "Sconfiggi Isaac, ???, Satan e The Lamb con Tainted Lost.",
+  "sinergie": [],
+  "hash": "a05be95342"
+ },
+ "t170": {
+  "nome_it": "Chiave di Cristallo",
+  "effetto": "Quando ripulisci una stanza puoi aprire una Red Room vicina.",
+  "dettagli": [
+   "Funziona anche dentro una Red Room, ma con probabilità più bassa."
+  ],
+  "sblocco": "Sconfiggi Mother con Tainted Lost.",
+  "sinergie": [],
+  "hash": "55ea125eb9"
+ },
+ "t171": {
+  "nome_it": "L'Affare di Keeper",
+  "effetto": "I patti col diavolo, il Black Market e gli oggetti di A Pound of Flesh hanno il 50% di probabilità di costare monete invece di vita.",
+  "dettagli": [
+   "1 contenitore di cuore diventa 15 monete, 2 contenitori diventano 30 monete."
+  ],
+  "sblocco": "Sconfiggi Isaac, ???, Satan e The Lamb con Tainted Keeper.",
+  "sinergie": [
+   {
+    "con": [
+     "Golden Trinket",
+     "Mom's Box"
+    ],
+    "testo": "I patti costano sempre monete; con entrambi sono più spesso in saldo."
+   }
+  ],
+  "hash": "328edb5e79"
+ },
+ "t172": {
+  "nome_it": "Penny Maledetto",
+  "effetto": "Raccogliendo una moneta vieni teletrasportato in una stanza a caso; il tipo di moneta influenza la destinazione.",
+  "dettagli": [
+   "Penny: 50% verso una stanza con nemici inesplorata.",
+   "Double Penny: 50% verso Dice Room, Vault, Clean Bedroom o Dirty Bedroom.",
+   "Nickel: 50% verso Stanza del Tesoro, Negozio, Biblioteca, Arcade, Challenge Room o Boss Challenge Room.",
+   "Dime: 25% verso Stanza dell'Angelo o Stanza del Diavolo, scelta a caso."
+  ],
+  "sblocco": "Sconfiggi Mother con Tainted Keeper.",
+  "sinergie": [
+   {
+    "con": [
+     "Golden Trinket",
+     "Mom's Box"
+    ],
+    "testo": "Più probabilità di finire in una stanza speciale."
+   }
+  ],
+  "hash": "a22c0eae6b"
+ },
+ "t173": {
+  "nome_it": "La Tua Anima",
+  "effetto": "Puoi pagare un patto col diavolo con questo trinket invece che con la vita; poi sparisce.",
+  "dettagli": [
+   "Funziona anche nel Black Market e ovunque si scambino contenitori di cuore per un oggetto."
+  ],
+  "sblocco": "Sconfiggi Isaac, ???, Satan e The Lamb con Tainted Judas.",
+  "sinergie": [],
+  "hash": "f90166570a"
+ },
+ "t174": {
+  "nome_it": "Calamita dei Numeri",
+  "effetto": "+10% di probabilità della Stanza del Diavolo, Krampus non compare e la Stanza del Diavolo ha una disposizione speciale.",
+  "dettagli": [
+   "Ci sono 12 disposizioni speciali (7 in Greed Mode), con 0-3 oggetti della Stanza del Diavolo (di solito 2-3), 1-3 cuori neri e alcuni nemici di Sheol."
+  ],
+  "sblocco": "Sconfiggi Mother con Tainted Judas.",
+  "sinergie": [],
+  "hash": "ed79285fc2"
+ },
+ "t175": {
+  "nome_it": "Chiave Strana",
+  "effetto": "Apre il passaggio verso ??? (e Hush) indipendentemente dalla durata della partita.",
+  "dettagli": [
+   "Usando Pandora's Box mentre la tieni, al posto del solito effetto compaiono 6 oggetti casuali da vari pool; Pandora's Box e la chiave vengono consumati."
+  ],
+  "sblocco": "Sconfiggi Isaac, ???, Satan e The Lamb con Tainted Eve.",
+  "sinergie": [
+   {
+    "con": [
+     "Golden Trinket",
+     "Mom's Box"
+    ],
+    "testo": "Ogni copia dà +2 oggetti con Pandora's Box e apre tutti i Chest e le porte chiuse in ???."
+   }
+  ],
+  "hash": "367a0b78de"
+ },
+ "t176": {
+  "nome_it": "Piccolo Grumo",
+  "effetto": "Ottieni un famiglio-grumo che copia i tuoi movimenti e attacchi, ma fa solo il 35% del tuo danno.",
+  "dettagli": [
+   "Il grumo muore dopo 3 colpi.",
+   "Se non hai un grumo di questo trinket, ne compare uno nuovo entrando in una stanza."
+  ],
+  "sblocco": "Sconfiggi Mother con Tainted Eve.",
+  "sinergie": [
+   {
+    "con": [
+     "Golden Trinket",
+     "Mom's Box"
+    ],
+    "testo": "Ottieni un grumo in più, che ricompare anche lui."
+   },
+   {
+    "con": [
+     "BFFS!"
+    ],
+    "testo": "Il danno sale al 70% del tuo."
+   },
+   {
+    "con": [
+     "Found Soul"
+    ],
+    "testo": "Anche il fantasma ha il suo Lil Clot."
+   },
+   {
+    "con": [
+     "The Ludovico Technique"
+    ],
+    "testo": "La lacrima del grumo fluttua come la tua."
+   },
+   {
+    "con": [
+     "Tractor Beam"
+    ],
+    "testo": "Le lacrime del grumo seguono il raggio."
+   }
+  ],
+  "hash": "aa5d044216"
+ },
+ "t177": {
+  "nome_it": "Tatuaggio Temporaneo",
+  "effetto": "Ripulendo una Challenge Room ottieni un Chest; ripulendo una Boss Challenge Room ottieni un oggetto del boss in più.",
+  "dettagli": [],
+  "sblocco": "Sconfiggi Isaac, ???, Satan e The Lamb con Tainted Samson.",
+  "sinergie": [],
+  "hash": "6941d21e89"
+ },
+ "t178": {
+  "nome_it": "M80 Inghiottito",
+  "effetto": "Quando subisci danno hai il 50% di probabilità di esplodere come con Kamikaze!, facendo 185 danni.",
+  "dettagli": [
+   "L'esplosione usa quasi tutti i tuoi effetti delle bombe e non ti ferisce (sei ancora invulnerabile)."
+  ],
+  "sblocco": "Sconfiggi Mother con Tainted Samson.",
+  "sinergie": [
+   {
+    "con": [
+     "Golden Trinket",
+     "Mom's Box"
+    ],
+    "testo": "La probabilità di esplodere sale al 100%."
+   },
+   {
+    "con": [
+     "Pyromaniac"
+    ],
+    "testo": "Ogni esplosione ti cura di mezzo cuore rosso."
+   }
+  ],
+  "hash": "a522e22b62"
+ },
+ "t179": {
+  "nome_it": "Telecomando RC",
+  "effetto": "I famigli non ti seguono più: si muovono con i tuoi stessi comandi.",
+  "dettagli": [
+   "Tenendo premuto il tasto per lasciare oggetti ti muovi lasciando fermi i famigli, come Jacob and Esau."
+  ],
+  "sblocco": "Sconfiggi Isaac, ???, Satan e The Lamb con Tainted Jacob.",
+  "sinergie": [
+   {
+    "con": [
+     "Golden Trinket",
+     "Mom's Box"
+    ],
+    "testo": "I famigli fanno danno a contatto: 2 per colpo (circa 8,6 al secondo)."
+   },
+   {
+    "con": [
+     "King Baby"
+    ],
+    "testo": "I famigli non restano fermi mentre spari, ma mirano comunque da soli."
+   },
+   {
+    "con": [
+     "Lilith"
+    ],
+    "testo": "Puoi mettere Incubus sopra Lilith, eliminandone lo svantaggio."
+   },
+   {
+    "con": [
+     "Tainted Forgotten"
+    ],
+    "testo": "I famigli si muovono con Tainted Soul invece di seguire Tainted Forgotten."
+   }
+  ],
+  "hash": "255a2603ed"
+ },
+ "t180": {
+  "nome_it": "Anima Ritrovata",
+  "effetto": "Ottieni un famiglio fantasma che copia esattamente i tuoi movimenti (come Jacob and Esau), vola e spara lacrime spettrali con metà del tuo danno.",
+  "dettagli": [
+   "Usa le tue statistiche, i tuoi effetti delle lacrime e i tuoi trinket.",
+   "Tenendo premuto il tasto per lasciare oggetti resta fermo.",
+   "Muore al primo colpo e ricompare al piano successivo.",
+   "Molti oggetti funzionano anche per il fantasma (es. Holy Mantle, Lil Clot, Ring Cap, Salvation)."
+  ],
+  "sblocco": "Sconfiggi Mother con Tainted Jacob.",
+  "sinergie": [],
+  "hash": "c8755a28e9"
+ },
+ "t181": {
+  "nome_it": "Espansione",
+  "effetto": "Quando usi un oggetto attivo si attiva anche l'effetto di un altro oggetto attivo casuale da 1 o 2 cariche.",
+  "dettagli": [
+   "Con oggetti a ricarica nel tempo o a uso infinito funziona una volta per stanza."
+  ],
+  "sblocco": "Sconfiggi Isaac, ???, Satan e The Lamb con Tainted Bethany.",
+  "sinergie": [
+   {
+    "con": [
+     "Golden Trinket",
+     "Mom's Box"
+    ],
+    "testo": "Si attiva un altro effetto casuale in più."
+   }
+  ],
+  "hash": "e48517449e"
+ },
+ "t182": {
+  "nome_it": "L'Essenza di Beth",
+  "effetto": "Entrando in una Stanza dell'Angelo (o nel negozio di The Stairway) ottieni 5 fuochi fatui blu. Donare ai mendicanti può crearne altri.",
+  "dettagli": [],
+  "sblocco": "Sconfiggi Mother con Tainted Bethany.",
+  "sinergie": [
+   {
+    "con": [
+     "Golden Trinket",
+     "Mom's Box"
+    ],
+    "testo": "I fuochi fatui hanno il 50% di essere speciali; con entrambi il 100%."
+   }
+  ],
+  "hash": "aca8b45b33"
+ },
+ "t183": {
+  "nome_it": "I Gemelli",
+  "effetto": "Entrando in una nuova stanza hai il 50% di probabilità di duplicare uno dei tuoi famigli. Se non ne hai, ottieni Brother Bobby o Sister Maggy.",
+  "dettagli": [],
+  "sblocco": "Sconfiggi Isaac, ???, Satan e The Lamb con Tainted Lilith.",
+  "sinergie": [
+   {
+    "con": [
+     "Golden Trinket",
+     "Mom's Box"
+    ],
+    "testo": "Ogni copia dà un altro 50% di duplicare un altro famiglio."
+   },
+   {
+    "con": [
+     "Sacrificial Altar"
+    ],
+    "testo": "Puoi sacrificare il famiglio duplicato (o Brother Bobby / Sister Maggy)."
+   }
+  ],
+  "hash": "13798b6e04"
+ },
+ "t184": {
+  "nome_it": "Documenti d'Adozione",
+  "effetto": "Negozi e Black Market vendono famigli (dal pool del Baby Shop) invece degli oggetti soliti, scontati a 10 monete.",
+  "dettagli": [
+   "Se lasci il trinket, costano 15 monete."
+  ],
+  "sblocco": "Sconfiggi Mother con Tainted Lilith.",
+  "sinergie": [
+   {
+    "con": [
+     "Golden Trinket",
+     "Mom's Box"
+    ],
+    "testo": "I famigli sono sempre in saldo; con entrambi il Negozio può vendere Soul of Lilith."
+   },
+   {
+    "con": [
+     "Steam Sale"
+    ],
+    "testo": "Gli sconti si sommano: famigli a 5 monete."
+   }
+  ],
+  "hash": "4b3dafc689"
+ },
+ "t185": {
+  "nome_it": "Zampa di Grillo",
+  "effetto": "Uccidendo un nemico hai 1/6 di probabilità di creare una locusta casuale.",
+  "dettagli": [
+   "Fino a 4 locuste bianche da un solo nemico. Non dipende dalla fortuna."
+  ],
+  "sblocco": "Sconfiggi Isaac, ???, Satan e The Lamb con Tainted Apollyon.",
+  "sinergie": [
+   {
+    "con": [
+     "Golden Trinket",
+     "Mom's Box"
+    ],
+    "testo": "La probabilità sale a 1/3."
+   },
+   {
+    "con": [
+     "Brimstone Bombs"
+    ],
+    "testo": "Le locuste rosse sparano quattro raggi Brimstone a croce."
+   },
+   {
+    "con": [
+     "Glitter Bombs"
+    ],
+    "testo": "Le esplosioni delle locuste rosse possono creare raccoglibili o trinket."
+   },
+   {
+    "con": [
+     "Hive Mind"
+    ],
+    "testo": "Locuste più grandi e danno doppio."
+   }
+  ],
+  "hash": "1c7749fe45"
+ },
+ "t186": {
+  "nome_it": "Il Migliore Amico di Apollyon",
+  "effetto": "Ottieni una locusta d'attacco come quelle di Abyss, che vola in avanti mentre spari e fa 1,5 volte il tuo danno a contatto.",
+  "dettagli": [
+   "Conta come una locusta di qualità 3."
+  ],
+  "sblocco": "Sconfiggi Mother con Tainted Apollyon.",
+  "sinergie": [
+   {
+    "con": [
+     "Golden Trinket",
+     "Mom's Box"
+    ],
+    "testo": "Ogni copia aggiunge una locusta."
+   },
+   {
+    "con": [
+     "BFFS!",
+     "Hive Mind"
+    ],
+    "testo": "+25% di danno alla locusta."
+   }
+  ],
+  "hash": "82e698a19d"
+ },
+ "t187": {
+  "nome_it": "Occhiali Rotti",
+  "effetto": "Le Stanze del Tesoro hanno il 50% di probabilità di avere un oggetto nascosto ('?') in più; puoi prenderne solo uno.",
+  "dettagli": [
+   "Nei piani alternativi (Downpour, Dross, Mines, Ashpit, Mausoleum, Gehenna) l'oggetto extra è visibile nel 50% dei casi."
+  ],
+  "sblocco": "Completa la sfida Seeing Double (n. 40).",
+  "sinergie": [
+   {
+    "con": [
+     "Golden Trinket",
+     "Mom's Box"
+    ],
+    "testo": "L'oggetto nascosto in più compare nel 100% dei casi."
+   },
+   {
+    "con": [
+     "Damocles"
+    ],
+    "testo": "Dall'oggetto nascosto ne nasce un altro visibile."
+   },
+   {
+    "con": [
+     "Devil's Crown"
+    ],
+    "testo": "Puoi prendere entrambi gli oggetti, pagandoli."
+   }
+  ],
+  "hash": "086bb56402"
+ },
+ "t188": {
+  "nome_it": "Cubetto di Ghiaccio",
+  "effetto": "Entrando in una stanza ogni nemico ha il 20% di probabilità di essere pietrificato per 4 secondi; se lo uccidi, si congela.",
+  "dettagli": [
+   "La probabilità aumenta con la fortuna, fino al 100% con 40 di fortuna."
+  ],
+  "sblocco": "Completa la sfida Pica Run (n. 41).",
+  "sinergie": [
+   {
+    "con": [
+     "Golden Trinket",
+     "Mom's Box"
+    ],
+    "testo": "Con uno dei due la probabilità base sale al 33%."
+   },
+   {
+    "con": [
+     "Second Hand"
+    ],
+    "testo": "Il tempo per congelare i nemici dopo la pietrificazione passa da 2 a 6 secondi."
+   }
+  ],
+  "hash": "4ac317b487"
+ },
+ "t189": {
+  "nome_it": "Sigillo di Baphomet",
+  "effetto": "Uccidendo un nemico ottieni uno scudo di invulnerabilità per 1 secondo; ogni altra uccisione aggiunge un secondo, fino a 5.",
+  "dettagli": [],
+  "sblocco": "Completa la sfida Bloody Mary (n. 37).",
+  "sinergie": [
+   {
+    "con": [
+     "Golden Trinket",
+     "Mom's Box"
+    ],
+    "testo": "Con uno dei due lo scudo dura 1,5 secondi per uccisione, fino a 7,5."
+   },
+   {
+    "con": [
+     "Kamikaze!"
+    ],
+    "testo": "Uccidi a catena senza subire danno dalle esplosioni."
+   }
+  ],
+  "hash": "a2b8915903"
+ }
+}

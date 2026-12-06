@@ -1,0 +1,565 @@
+{
+ "o423": {
+  "nome_it": "Cerchio di Protezione",
+  "effetto": "Hai intorno un grande alone bianco: una volta al secondo fa il tuo danno a tutti i nemici dentro, e ogni proiettile nemico ha il 30% di probabilità di essere riflesso.",
+  "dettagli": [],
+  "sinergie": [],
+  "hash": "a18311ea0f"
+ },
+ "o424": {
+  "nome_it": "Testa di Sacco",
+  "effetto": "Quando lo prendi compare un sacchetto (Grab Bag). Le monete hanno il 10% di probabilità di diventare sacchetti; bombe, chiavi, carte, rune e Lil' Battery il 20%.",
+  "dettagli": [
+   "Vale per quasi tutte le fonti (premi delle stanze, forzieri, slot machine, ondate Greed…), non per i raccoglibili creati da te direttamente o già dentro altri sacchetti."
+  ],
+  "sinergie": [
+   {
+    "con": [
+     "Head of the Keeper"
+    ],
+    "testo": "Le monete create colpendo i nemici possono diventare sacchetti."
+   },
+   {
+    "con": [
+     "Tainted Keeper"
+    ],
+    "testo": "Le monete lasciate dai nemici possono diventare sacchetti, che non spariscono."
+   }
+  ],
+  "hash": "668dd4b54c"
+ },
+ "o425": {
+  "nome_it": "Luce Notturna",
+  "effetto": "Dal tuo petto parte un cono di luce, nella direzione in cui ti muovi, che rallenta nemici e proiettili nemici.",
+  "dettagli": [
+   "Non rallenta i boss, ma rallenta i loro proiettili.",
+   "Toglie Curse of Darkness dal piano attuale e la attenua molto nei piani successivi."
+  ],
+  "sinergie": [],
+  "hash": "90a2b74bd7"
+ },
+ "o426": {
+  "nome_it": "Fan Ossessivo",
+  "effetto": "Una mosca ripete i tuoi movimenti con un breve ritardo e fa 2 danni per tick (30 al secondo) al contatto.",
+  "dettagli": [
+   "Conta per la trasformazione Beelzebub."
+  ],
+  "sinergie": [],
+  "hash": "80910a3b5e"
+ },
+ "o427": {
+  "nome_it": "Mine Crafter",
+  "effetto": "Attivo: crea un barile di TNT che puoi spingere. Se lo usi di nuovo mentre il barile c'è ancora, lo fai esplodere (anche a oggetto scarico).",
+  "dettagli": [],
+  "sinergie": [],
+  "hash": "369c266cc3"
+ },
+ "o428": {
+  "nome_it": "Pigiama",
+  "effetto": "Ti dà 4 cuori d'anima e cura 12 cuori.",
+  "dettagli": [],
+  "sinergie": [],
+  "hash": "8e9c7c26db"
+ },
+ "o429": {
+  "nome_it": "La Testa del Keeper",
+  "effetto": "Le lacrime diventano monete: ogni colpo su un nemico ha il 5% di probabilità di far cadere una moneta.",
+  "dettagli": [
+   "La probabilità non dipende dalla fortuna."
+  ],
+  "sinergie": [
+   {
+    "con": [
+     "Brimstone",
+     "Azazel",
+     "Tainted Azazel",
+     "Tech X",
+     "Technology"
+    ],
+    "testo": "Il laser diventa giallo e ogni colpo può far cadere una moneta."
+   },
+   {
+    "con": [
+     "Soy Milk",
+     "Technology 2"
+    ],
+    "testo": "Colpi rapidissimi: molte più monete."
+   },
+   {
+    "con": [
+     "Monstro's Lung"
+    ],
+    "testo": "Ogni lacrima della raffica può far cadere monete."
+   }
+  ],
+  "hash": "0831621fc3"
+ },
+ "o430": {
+  "nome_it": "Papà Mosca",
+  "effetto": "Una mosca blu ripete i tuoi movimenti con un breve ritardo e spara ai nemici vicini lacrime con il tuo danno, una al secondo.",
+  "dettagli": [
+   "Conta per la trasformazione Beelzebub."
+  ],
+  "sinergie": [],
+  "hash": "832aad2501"
+ },
+ "o431": {
+  "nome_it": "Bimbo Multidimensionale",
+  "effetto": "Un famiglio ripete il tuo percorso con un breve ritardo. Le tue lacrime che lo attraversano si sdoppiano in due lacrime parallele, più veloci (×1,33) e con più gittata (altezza ×1,5).",
+  "dettagli": [
+   "Conta per la trasformazione Conjoined."
+  ],
+  "sinergie": [
+   {
+    "con": [
+     "Brimstone",
+     "Technology",
+     "Revelation"
+    ],
+    "testo": "Il raggio che lo attraversa si sdoppia."
+   },
+   {
+    "con": [
+     "Duct Tape"
+    ],
+    "testo": "Se posizionato bene, le tue lacrime si sdoppiano sempre."
+   },
+   {
+    "con": [
+     "Papa Fly"
+    ],
+    "testo": "Papa Fly spara sempre due colpi."
+   }
+  ],
+  "hash": "5b33a8e099"
+ },
+ "o432": {
+  "nome_it": "Bombe Brillantinate",
+  "effetto": "+5 bombe. Le bombe che esplodono possono lasciare un raccoglibile o un trinket, e hanno il 15% di probabilità di ammaliare nemici.",
+  "dettagli": [
+   "La probabilità di lasciare qualcosa scende dell'1% a ogni premio, fino al piano successivo."
+  ],
+  "sinergie": [
+   {
+    "con": [
+     "Anarchist Cookbook",
+     "Curse of the Tower",
+     "XVI - The Tower"
+    ],
+    "testo": "Ogni bomba troll può lasciare un raccoglibile o un trinket."
+   },
+   {
+    "con": [
+     "Dr. Fetus",
+     "Epic Fetus"
+    ],
+    "testo": "Bombe e missili possono lasciare raccoglibili."
+   },
+   {
+    "con": [
+     "Scatter Bombs"
+    ],
+    "testo": "Anche ogni bomba piccola può lasciare qualcosa."
+   }
+  ],
+  "hash": "65d92da8f4"
+ },
+ "o433": {
+  "nome_it": "La Mia Ombra",
+  "effetto": "Un'ombra ripete i tuoi movimenti con un piccolissimo ritardo. Ogni volta che un nemico la tocca nasce un Charger nero alleato.",
+  "dettagli": [
+   "I Charger fanno 8,7 danni a colpo, hanno 20 di salute, durano per la stanza; massimo 16 insieme."
+  ],
+  "sblocco": "Sconfiggi Ultra Greed con Judas.",
+  "sinergie": [
+   {
+    "con": [
+     "Dark Arts"
+    ],
+    "testo": "Puoi trascinare l'ombra tra i nemici senza rischi."
+   },
+   {
+    "con": [
+     "Athame"
+    ],
+    "testo": "I Charger morendo creano anelli di Athame."
+   }
+  ],
+  "hash": "5d8578a99d"
+ },
+ "o434": {
+  "nome_it": "Barattolo di Mosche",
+  "effetto": "Ogni nemico ucciso aggiunge una mosca al barattolo (massimo 20). Attivo: libera tante mosche blu quante sono nel barattolo.",
+  "dettagli": [
+   "Conta per la trasformazione Beelzebub."
+  ],
+  "sinergie": [
+   {
+    "con": [
+     "Fish Tail"
+    ],
+    "testo": "Raddoppia le mosche."
+   },
+   {
+    "con": [
+     "Hive Mind"
+    ],
+    "testo": "Mosche più grandi e con doppio danno."
+   },
+   {
+    "con": [
+     "Schoolbag"
+    ],
+    "testo": "Le mosche si accumulano anche se il barattolo è nello spazio secondario."
+   }
+  ],
+  "hash": "0e4d5a7b51"
+ },
+ "o435": {
+  "nome_it": "Piccolo Loki",
+  "effetto": "Ti segue un famiglio simile a Loki che spara nelle quattro direzioni lacrime da 3,5 danni, ogni 3/4 di secondo.",
+  "dettagli": [
+   "Conta per la trasformazione Conjoined."
+  ],
+  "sinergie": [],
+  "hash": "85762219e5"
+ },
+ "o436": {
+  "nome_it": "Latte!",
+  "effetto": "Ti segue un bicchiere che blocca i proiettili; dopo 10 colpi si rompe e ti dà +1,0 cadenza per il resto del piano.",
+  "dettagli": [
+   "Questo bonus può superare il normale limite di cadenza."
+  ],
+  "sinergie": [
+   {
+    "con": [
+     "Rock Bottom"
+    ],
+    "testo": "Se si è attivato almeno una volta, il bonus resta per sempre."
+   }
+  ],
+  "hash": "d291dd36b2"
+ },
+ "o437": {
+  "nome_it": "D7",
+  "effetto": "Attivo: fa ricominciare la stanza con tutti i nemici; ripulendola ottieni di nuovo il premio di fine stanza.",
+  "dettagli": [],
+  "sinergie": [
+   {
+    "con": [
+     "9 Volt",
+     "AAA Battery"
+    ],
+    "testo": "Le stanze grandi o a L si possono ripetere all'infinito; con entrambi anche quelle normali."
+   },
+   {
+    "con": [
+     "4.5 Volt"
+    ],
+    "testo": "In alcune stanze ottieni abbastanza carica per ripeterle all'infinito."
+   }
+  ],
+  "hash": "84d8cee522"
+ },
+ "o438": {
+  "nome_it": "Ciuccio",
+  "effetto": "Ti dà 1 cuore d'anima e +0,75 lacrime. Isaac diventa più piccolo (e con la voce più acuta).",
+  "dettagli": [],
+  "sinergie": [],
+  "hash": "4d3fc3619f"
+ },
+ "o439": {
+  "nome_it": "La Scatola della Mamma",
+  "effetto": "Finché la tieni: +1 fortuna e l'effetto di alcuni trinket raddoppia. Attivo: fa comparire un trinket casuale.",
+  "dettagli": [
+   "Conta per la trasformazione Yes Mother?."
+  ],
+  "sinergie": [
+   {
+    "con": [
+     "Marbles",
+     "Smelter"
+    ],
+    "testo": "I trinket assorbiti restano raddoppiati."
+   }
+  ],
+  "hash": "4667e2b689"
+ },
+ "o440": {
+  "nome_it": "Calcolo Renale",
+  "effetto": "Circa ogni 25 secondi non puoi sparare e devi caricare un attacco: lanci un grande calcolo perforante e spettrale (10× il tuo danno, gittata circa doppia), seguito da una raffica di lacrime.",
+  "dettagli": [
+   "La raffica dà un moltiplicatore di cadenza ×6 che cala in fretta.",
+   "Carica e raffica continuano anche se cambi stanza."
+  ],
+  "sblocco": "Completa la sfida Onan's Streak (n. 29).",
+  "sinergie": [
+   {
+    "con": [
+     "Rock Bottom"
+    ],
+    "testo": "Il ×6 alla cadenza diventa permanente."
+   },
+   {
+    "con": [
+     "Maw Of The Void",
+     "Montezuma's Revenge"
+    ],
+    "testo": "La raffica li carica e li attiva di continuo."
+   }
+  ],
+  "hash": "f9070c77b7"
+ },
+ "o441": {
+  "nome_it": "Mega Raggio",
+  "effetto": "Attivo: per 15 secondi spari dalla bocca un enorme raggio di Brimstone, come Mega Satan, che fa 5 volte il tuo danno per tick.",
+  "dettagli": [
+   "Il raggio ti spinge indietro, si può puntare in ogni direzione e continua anche tra stanze e piani.",
+   "Mentre spari il raggio alcune azioni sono bloccate."
+  ],
+  "sblocco": "Sconfiggi Mega Satan con tutti i personaggi (tranne quelli Tainted).",
+  "sinergie": [
+   {
+    "con": [
+     "Car Battery"
+    ],
+    "testo": "Il raggio dura il 50% in più, circa 23 secondi."
+   },
+   {
+    "con": [
+     "4.5 Volt"
+    ],
+    "testo": "Si ricarica facendo danno, ottimo contro i boss con tanta salute."
+   },
+   {
+    "con": [
+     "Schoolbag"
+    ],
+    "testo": "Il raggio continua anche se passi all'altro oggetto attivo."
+   }
+  ],
+  "hash": "e1e41fe5c6"
+ },
+ "o442": {
+  "nome_it": "La Corona del Principe Oscuro",
+  "effetto": "Quando hai esattamente 1 cuore rosso (o d'osso o moneta): +2,0 cadenza, +1,5 gittata e +0,2 velocità del tiro.",
+  "dettagli": [
+   "Il bonus alla cadenza può superare il limite normale.",
+   "La corona è rossa quando è attiva, nera quando è spenta."
+  ],
+  "sblocco": "Sconfiggi Delirium con Azazel.",
+  "sinergie": [],
+  "hash": "4f0087c59f"
+ },
+ "o443": {
+  "nome_it": "Mela!",
+  "effetto": "+0,3 lacrime. Probabilità di sparare lamette che fanno 4 volte il tuo danno.",
+  "dettagli": [],
+  "sinergie": [
+   {
+    "con": [
+     "Cricket's Body",
+     "Compound Fracture",
+     "The Parasite"
+    ],
+    "testo": "Anche le lacrime divise delle lamette fanno danno quadruplo."
+   },
+   {
+    "con": [
+     "Glass Cannon"
+    ],
+    "testo": "Probabilità di sparare una lametta gigante a danno quadruplo."
+   },
+   {
+    "con": [
+     "Haemolacria"
+    ],
+    "testo": "Probabilità di danno quadruplo, anche per le lacrime che esplodono."
+   }
+  ],
+  "hash": "b515ff8b6b"
+ },
+ "o444": {
+  "nome_it": "Matita",
+  "effetto": "Ogni 15 lacrime spari una raffica corta di 12 lacrime insieme, come Monstro's Lung, con quasi tutti i tuoi effetti.",
+  "dettagli": [
+   "Spari solo dall'occhio destro.",
+   "Metà delle lacrime sono rosse."
+  ],
+  "sinergie": [
+   {
+    "con": [
+     "Blood Clot"
+    ],
+    "testo": "Le lacrime della raffica hanno sempre il bonus di Blood Clot."
+   },
+   {
+    "con": [
+     "Haemolacria"
+    ],
+    "testo": "Spari una raffica di lacrime di Haemolacria."
+   },
+   {
+    "con": [
+     "Torn Card"
+    ],
+    "testo": "Matita spara alla 14ª lacrima e Torn Card alla 15ª."
+   }
+  ],
+  "hash": "03cfcfce40"
+ },
+ "o445": {
+  "nome_it": "Dente di Cane",
+  "effetto": "+0,3 danno e +0,1 velocità. Senti un ululato entrando in una stanza collegata a una Stanza Segreta o Super Segreta non scoperta, e un abbaio se nella stanza c'è un Crawl Space nascosto.",
+  "dettagli": [],
+  "sinergie": [],
+  "hash": "85399df4d5"
+ },
+ "o446": {
+  "nome_it": "Dente Morto",
+  "effetto": "Mentre spari hai intorno un'aura verde (circa 2 caselle) che avvelena i nemici vicini con il tuo danno.",
+  "dettagli": [
+   "Il veleno dura 2 tick e si accumula fino a 6."
+  ],
+  "sinergie": [],
+  "hash": "cc6b22c5db"
+ },
+ "o447": {
+  "nome_it": "Fagiolo Persistente",
+  "effetto": "Sparando senza pause per 4 secondi rilasci una nube marrone che danneggia i nemici; la puoi spostare sparandole contro.",
+  "dettagli": [
+   "La nube parte con il tuo danno circa 5 volte al secondo; col tempo il danno cala e la nube si allarga.",
+   "Puoi cambiare direzione, ma una pausa o un colpo subito azzerano il conteggio."
+  ],
+  "sinergie": [
+   {
+    "con": [
+     "Gigante Bean"
+    ],
+    "testo": "Le nubi sono molto più grandi."
+   }
+  ],
+  "hash": "ea38dc99be"
+ },
+ "o448": {
+  "nome_it": "Scheggia di Vetro",
+  "effetto": "Quando subisci danno inizi a sanguinare: spruzzi di continuo lacrime di sangue intorno a te (o nella direzione di tiro).",
+  "dettagli": [
+   "25% di probabilità di far cadere un cuore rosso intero.",
+   "Le lacrime fanno dal 67% al 101% del tuo danno base.",
+   "Dopo 20 secondi il sanguinamento inizia a toglierti cuori rossi; si ferma quando ti curi con un cuore rosso."
+  ],
+  "sinergie": [
+   {
+    "con": [
+     "Epic Fetus",
+     "Marked"
+    ],
+    "testo": "Le lacrime di sangue mirano al mirino."
+   },
+   {
+    "con": [
+     "The Ludovico Technique"
+    ],
+    "testo": "Le lacrime di sangue mirano alla lacrima controllata."
+   },
+   {
+    "con": [
+     "Maggy's Bow"
+    ],
+    "testo": "I cuori che cadono curano il doppio."
+   }
+  ],
+  "hash": "6b048f136c"
+ },
+ "o449": {
+  "nome_it": "Placca di Metallo",
+  "effetto": "Ti dà 1 cuore d'anima. I proiettili nemici che ti colpiscono hanno il 25% di probabilità di essere riflessi.",
+  "dettagli": [
+   "Non subisci danno ma vieni spinto un po'.",
+   "I colpi riflessi sono a ricerca, stordiscono e usano il tuo danno e i tuoi effetti."
+  ],
+  "sinergie": [],
+  "hash": "c80aa0f8e7"
+ },
+ "o450": {
+  "nome_it": "L'Occhio dell'Avidità",
+  "effetto": "Ogni 20 lacrime spari in più una lacrima d'oro che pietrifica i nemici e li trasforma in oro, al costo di una moneta. I nemici uccisi in quello stato lasciano 1-3 monete.",
+  "dettagli": [
+   "Se non hai monete la lacrima d'oro parte lo stesso, ma con danno normale; altrimenti fa 1,5× il danno + 10."
+  ],
+  "sblocco": "Sconfiggi Ultra Greedier con Keeper.",
+  "sinergie": [
+   {
+    "con": [
+     "Chocolate Milk"
+    ],
+    "testo": "La carica della 20ª lacrima decide grandezza e danno della lacrima d'oro."
+   },
+   {
+    "con": [
+     "Humbleing Bundle"
+    ],
+    "testo": "Le monete lasciate possono raddoppiare."
+   }
+  ],
+  "hash": "7f7c52abeb"
+ },
+ "o451": {
+  "nome_it": "Telo dei Tarocchi",
+  "effetto": "Fa comparire una carta dei tarocchi casuale. Molte carte dei tarocchi hanno un effetto extra.",
+  "dettagli": [
+   "Esempi: V - The Hierophant crea 3 cuori d'anima, VI - The Lovers 3 cuori rossi, X - Wheel of Fortune 2 slot machine.",
+   "XIII - Death fa 80 danni a tutti i nemici, XIX - The Sun 400, XVI - The Tower crea 13 bombe troll.",
+   "Anche molte carte invertite hanno effetti potenziati."
+  ],
+  "sinergie": [],
+  "hash": "82ff5d68a9"
+ },
+ "o452": {
+  "nome_it": "Vene Varicose",
+  "effetto": "Quando vieni colpito spari 10 lacrime in cerchio, come Tammy's Head, con +25 danni.",
+  "dettagli": [
+   "Probabilità di attivare l'effetto di Anemic per 2 secondi."
+  ],
+  "sinergie": [],
+  "hash": "b02187e368"
+ },
+ "o453": {
+  "nome_it": "Frattura Esposta",
+  "effetto": "+1,5 gittata. Le lacrime diventano ossa che, colpendo un nemico o un ostacolo, si rompono in 1-3 schegge con metà del tuo danno.",
+  "dettagli": [
+   "A differenza di The Parasite non c'è un danno minimo, ma si dividono una volta sola."
+  ],
+  "sblocco": "Sconfiggi Delirium con Lazarus.",
+  "sinergie": [
+   {
+    "con": [
+     "Cricket's Body",
+     "The Parasite"
+    ],
+    "testo": "Ogni lacrima divisa si rompe anche lei."
+   },
+   {
+    "con": [
+     "The Ludovico Technique"
+    ],
+    "testo": "La lacrima diventa un osso rotante che spara schegge sui nemici."
+   },
+   {
+    "con": [
+     "Ipecac"
+    ],
+    "testo": "Colpendo muri o ostacoli l'osso si rompe in schegge esplosive."
+   }
+  ],
+  "hash": "091917d381"
+ },
+ "o454": {
+  "nome_it": "Polidattilia",
+  "effetto": "Puoi portare due carte o pillole, in qualsiasi combinazione. Fa comparire una carta, runa o pillola casuale.",
+  "dettagli": [],
+  "sinergie": [],
+  "hash": "358536e2fe"
+ }
+}

@@ -1,0 +1,749 @@
+{
+ "o657": {
+  "nome_it": "Vasculite",
+  "effetto": "Quando uccidi un nemico, esplode in 1-16 lacrime di sangue in direzioni casuali, che prendono gli effetti delle tue lacrime.",
+  "dettagli": [
+   "Il numero di lacrime dipende dalla vita del nemico, non dal tuo danno.",
+   "Ogni lacrima fa 3,2 + 0,3 × piano danni."
+  ],
+  "sinergie": [],
+  "hash": "abbbc23643"
+ },
+ "o658": {
+  "nome_it": "Cellula Gigante",
+  "effetto": "Quando subisci danno evochi un Minisaac, un piccolo Isaac che insegue i nemici vicini e spara da solo.",
+  "dettagli": [
+   "Ogni Minisaac fa 1,35 danni più 0,15 per ogni piano dopo il primo e spara 3 lacrime al secondo.",
+   "Restano con te tra stanze e piani.",
+   "Nascono con 15 punti vita che calano di 0,4 al secondo, fermandosi a 0,8."
+  ],
+  "sinergie": [
+   {
+    "con": [
+     "BFFS!"
+    ],
+    "testo": "I Minisaac fanno il 40% di danno in più."
+   },
+   {
+    "con": [
+     "Dull Razor"
+    ],
+    "testo": "Crei Minisaac (o curi quelli che hai) senza perdere vita."
+   },
+   {
+    "con": [
+     "Sacrificial Altar"
+    ],
+    "testo": "Trasforma ogni Minisaac in 1 penny."
+   }
+  ],
+  "hash": "499dfb36d6"
+ },
+ "o659": {
+  "nome_it": "Tropicamide",
+  "effetto": "+2,5 gittata e lacrime più grandi (+0,22 dimensione).",
+  "dettagli": [],
+  "sinergie": [],
+  "hash": "9da61665d3"
+ },
+ "o660": {
+  "nome_it": "Lettura delle Carte",
+  "effetto": "All'inizio di ogni piano compaiono 2 portali verso stanze speciali: rosso per la Stanza del Boss, giallo per la Stanza del Tesoro, blu per la Stanza Segreta, verde per il Negozio.",
+  "dettagli": [
+   "Nei piani senza Stanza del Tesoro o Stanza Segreta compare un solo portale.",
+   "I portali spariscono quando esci dalla stanza iniziale."
+  ],
+  "sinergie": [],
+  "hash": "db3890fc20"
+ },
+ "o661": {
+  "nome_it": "Quintupli",
+  "effetto": "Ogni nemico ucciso lascia al suo posto un famiglio fermo che spara, fino a 5 per stanza.",
+  "dettagli": [
+   "Tra i famigli possibili ci sono Abel, Boiled Baby, Brother Bobby e Demon Baby.",
+   "Conta per la trasformazione Conjoined."
+  ],
+  "sinergie": [
+   {
+    "con": [
+     "Baby-Bender"
+    ],
+    "testo": "Quasi tutti i famigli creati sparano a ricerca."
+   },
+   {
+    "con": [
+     "BFFS!"
+    ],
+    "testo": "Raddoppia il danno dei famigli."
+   },
+   {
+    "con": [
+     "Quints"
+    ],
+    "testo": "Ogni copia permette 5 famigli in più."
+   }
+  ],
+  "hash": "cc51ce18d7"
+ },
+ "o663": {
+  "nome_it": "Con le Unghie e coi Denti",
+  "effetto": "Ogni 6 secondi diventi di pietra e ti spuntano spine per 1 secondo: in quel momento sei immune al danno e fai 40 danni a contatto.",
+  "dettagli": [
+   "Lampeggi di bianco tre volte prima di trasformarti.",
+   "A differenza di Gnawed Leaf puoi ancora muoverti e sparare."
+  ],
+  "sinergie": [
+   {
+    "con": [
+     "Aries",
+     "Mom's Heels",
+     "The Virus"
+    ],
+    "testo": "Gli oggetti che fanno danno a contatto funzionano benissimo insieme."
+   },
+   {
+    "con": [
+     "Damocles"
+    ],
+    "testo": "Sei invincibile un sesto del tempo: con un po' di fortuna ti salva dalla spada."
+   },
+   {
+    "con": [
+     "Kamikaze!"
+    ],
+    "testo": "Usalo durante l'invincibilità senza subire danno."
+   }
+  ],
+  "hash": "0ddb1260ff"
+ },
+ "o664": {
+  "nome_it": "Abbuffata",
+  "effetto": "Ottieni un contenitore di cuore e recuperi tutta la vita. Gli oggetti su piedistallo si alternano con oggetti cibo.",
+  "dettagli": [
+   "Prendendo un cibo ottieni +3,6 danno temporaneo (dura 30 secondi), un aumento permanente a 2 statistiche (dipende dal cibo) e -0,03 velocità permanente.",
+   "Questi cibi curano 3 cuori rossi invece di 2."
+  ],
+  "sinergie": [],
+  "hash": "cffc486668"
+ },
+ "o665": {
+  "nome_it": "L'Occhio di Guppy",
+  "effetto": "Vedi il contenuto di forzieri, fuochi, sacchetti e Shopkeeper prima di aprirli o distruggerli.",
+  "dettagli": [
+   "Conta per la trasformazione Guppy."
+  ],
+  "sblocco": "Sconfiggi Mother con Cain.",
+  "sinergie": [],
+  "hash": "353fd234f0"
+ },
+ "o667": {
+  "nome_it": "Uomo di Paglia",
+  "effetto": "Compare Keeper come secondo personaggio accanto a te, controllato come Esau. Se muore crea 5 ragni blu e l'oggetto sparisce.",
+  "dettagli": [
+   "Keeper ha le sue statistiche base (tranne la velocità), usa monete come vita e non riceve i suoi oggetti iniziali.",
+   "Quando lo prendi ottieni 1 bomba."
+  ],
+  "sblocco": "Sconfiggi The Beast con Tainted Keeper.",
+  "sinergie": [
+   {
+    "con": [
+     "Crooked Penny",
+     "Diplopia"
+    ],
+    "testo": "Più copie creano altri Keeper, ognuno con il suo inventario."
+   },
+   {
+    "con": [
+     "Extension Cord"
+    ],
+    "testo": "Tra Keeper e te scorrono raggi elettrici."
+   },
+   {
+    "con": [
+     "Greed's Gullet"
+    ],
+    "testo": "Keeper ottiene cuori-moneta extra ogni 25 monete."
+   },
+   {
+    "con": [
+     "More Options",
+     "There's Options"
+    ],
+    "testo": "Posizionandovi bene potete prendere entrambi gli oggetti a scelta."
+   },
+   {
+    "con": [
+     "Yum Heart"
+    ],
+    "testo": "Usandolo curi anche un cuore-moneta di Keeper."
+   }
+  ],
+  "hash": "e9d1c8d59f"
+ },
+ "o668": {
+  "nome_it": "Il Biglietto di Papà",
+  "effetto": "Avvia l'Ascent verso Home.",
+  "dettagli": [
+   "I trinket lasciati nelle Stanze del Tesoro e nelle Stanze del Boss diventano Cracked Key."
+  ],
+  "sinergie": [],
+  "hash": "b7aae580f5"
+ },
+ "o669": {
+  "nome_it": "Salsiccia",
+  "effetto": "Recuperi tutta la vita e ottieni un contenitore di cuore, +0,2 velocità, +0,5 danno, +0,5 cadenza, +2,5 gittata, +0,16 velocità del tiro e +1,0 fortuna.",
+  "dettagli": [
+   "+6,9% di probabilità della Stanza del Diavolo/Angelo e +6,9% di Planetario."
+  ],
+  "sinergie": [],
+  "hash": "ce8643fb9c"
+ },
+ "o670": {
+  "nome_it": "Opzioni?",
+  "effetto": "Quando ripulire una stanza dà un premio, accanto compare un premio alternativo: prendendone uno l'altro sparisce.",
+  "dettagli": [
+   "Con fortuna 0 la probabilità di non ricevere premi scende dal 22% al 16%."
+  ],
+  "sblocco": "Sconfiggi The Beast con Isaac.",
+  "sinergie": [
+   {
+    "con": [
+     "Deep Pockets",
+     "Old Capacitor"
+    ],
+    "testo": "Ogni moneta o batteria extra ha la sua alternativa."
+   },
+   {
+    "con": [
+     "Guppy's Eye"
+    ],
+    "testo": "Vedi cosa contiene il forziere o il sacchetto prima di scegliere."
+   },
+   {
+    "con": [
+     "Guppy's Tail"
+    ],
+    "testo": "Puoi scegliere un forziere d'oro o un'altra cosa se hai poche chiavi."
+   },
+   {
+    "con": [
+     "Magneto"
+    ],
+    "testo": "Aprire un forziere non fa sparire l'altro premio."
+   }
+  ],
+  "hash": "bec61a5830"
+ },
+ "o671": {
+  "nome_it": "Cuore di Caramella",
+  "effetto": "Ogni mezzo cuore recuperato con cuori rossi ti dà un piccolo aumento permanente casuale: +0,02 velocità, +0,05 cadenza, +0,10 danno o +0,25 gittata.",
+  "dettagli": [
+   "Vale anche quando ottieni un contenitore di cuore pieno.",
+   "Quando lo prendi lascia a terra un cuore rosso."
+  ],
+  "sblocco": "Sconfiggi The Beast con Magdalene.",
+  "sinergie": [
+   {
+    "con": [
+     "Hypercoagulation",
+     "Tainted Magdalene"
+    ],
+    "testo": "Puoi ottenere aumenti infiniti se raccogli in tempo i cuori lasciati."
+   },
+   {
+    "con": [
+     "Maggy's Bow"
+    ],
+    "testo": "Aumenti più grandi, se recuperi più vita rossa."
+   }
+  ],
+  "hash": "5bbebc20ce"
+ },
+ "o672": {
+  "nome_it": "Una Libbra di Carne",
+  "effetto": "I patti col diavolo e il Black Market si pagano in monete, gli oggetti del Negozio si pagano con la vita, e i consumabili del Negozio sono gratis ma circondati da punte.",
+  "dettagli": [
+   "Anche i patti creati da altri effetti (Satanic Bible, forzieri della Dark Room) costano monete.",
+   "Le punte non si possono togliere con le esplosioni."
+  ],
+  "sblocco": "Sconfiggi The Beast con Cain.",
+  "sinergie": [
+   {
+    "con": [
+     "Binge Eater"
+    ],
+    "testo": "I cibi nei Negozi diventano aumenti di statistiche gratis."
+   },
+   {
+    "con": [
+     "Maggy's Bow"
+    ],
+    "testo": "Comprando un cuore rosso recuperi più di quanto perdi con le punte."
+   },
+   {
+    "con": [
+     "Restock"
+    ],
+    "testo": "Il prezzo non aumenta mai."
+   },
+   {
+    "con": [
+     "The Wafer",
+     "Cancer"
+    ],
+    "testo": "Le punte tolgono solo mezzo cuore: comprando cuori ci guadagni."
+   }
+  ],
+  "hash": "da8739af04"
+ },
+ "o673": {
+  "nome_it": "Redenzione",
+  "effetto": "Entrando in una Stanza del Diavolo ti compare una croce bianca rovesciata sopra la testa: se passi al piano successivo senza aver preso nulla dalla stanza, ottieni un cuore d'anima e +1,0 danno.",
+  "dettagli": [
+   "Prendere qualsiasi cosa (oggetti, consumabili, aprire Red Chest o Black Sack) fa sparire la croce."
+  ],
+  "sblocco": "Sconfiggi The Beast con Judas.",
+  "sinergie": [],
+  "hash": "af4a3c8476"
+ },
+ "o674": {
+  "nome_it": "Catene dello Spirito",
+  "effetto": "Se subisci un danno mortale, invece di morire diventi un fantasma con mezzo cuore, legato al tuo corpo: voli, spari lacrime spettrali e dopo 10 secondi torni in vita.",
+  "dettagli": [
+   "Dopo la rinascita sei invulnerabile per un terzo di secondo.",
+   "Dopo l'uso si disattiva finché non ottieni un cuore d'anima o nero (anche mezzo)."
+  ],
+  "sblocco": "Sconfiggi The Beast con The Forgotten.",
+  "sinergie": [
+   {
+    "con": [
+     "The Lost"
+    ],
+    "testo": "Diventa di fatto una vita extra ricaricabile."
+   },
+   {
+    "con": [
+     "Magic Skin"
+    ],
+    "testo": "Quando tutti i cuori sono spezzati rinasci con mezzo cuore d'anima."
+   },
+   {
+    "con": [
+     "Scapular"
+    ],
+    "testo": "Possono attivarsi insieme: il cuore d'anima di Scapular ricarica subito le catene."
+   }
+  ],
+  "hash": "d7238c99d5"
+ },
+ "o675": {
+  "nome_it": "Sfera Incrinata",
+  "effetto": "Quando subisci danno apri le porte chiuse a chiave della stanza e le Stanze Segrete e Super Segrete vicine, riveli una stanza casuale sulla mappa e distruggi rocce colorate e rocce con Crawl Space.",
+  "dettagli": [
+   "Non apre le porte che richiedono di ripulire la stanza."
+  ],
+  "sblocco": "Sconfiggi The Beast con Eve.",
+  "sinergie": [
+   {
+    "con": [
+     "Book of Secrets",
+     "The Mind",
+     "Blue Map",
+     "Treasure Map",
+     "The Compass"
+    ],
+    "testo": "Con più stanze già scoperte è più probabile che riveli la Ultra Stanza Segreta."
+   },
+   {
+    "con": [
+     "Dog Tooth",
+     "Shiny Rock",
+     "YO LISTEN!"
+    ],
+    "testo": "Distruggere rocce colorate e trovare i Crawl Space diventa facilissimo."
+   },
+   {
+    "con": [
+     "Dull Razor"
+    ],
+    "testo": "Ne sfrutti l'effetto senza perdere vita."
+   }
+  ],
+  "hash": "50b8476082"
+ },
+ "o676": {
+  "nome_it": "Cuore Vuoto",
+  "effetto": "Se all'inizio di un piano hai un cuore rosso o meno, ottieni un contenitore di cuore vuoto.",
+  "dettagli": [],
+  "sblocco": "Sconfiggi The Beast con Samson.",
+  "sinergie": [
+   {
+    "con": [
+     "Adrenaline"
+    ],
+    "testo": "Il contenitore vuoto attiva il bonus di danno."
+   },
+   {
+    "con": [
+     "Dark Prince's Crown"
+    ],
+    "testo": "I contenitori arrivano vuoti, così il bonus della corona resta attivo cambiando piano."
+   },
+   {
+    "con": [
+     "Guppy's Paw"
+    ],
+    "testo": "Puoi trasformare i contenitori in cuori d'anima restando a 1 cuore rosso."
+   },
+   {
+    "con": [
+     "Lazarus"
+    ],
+    "testo": "Annulla di fatto il cuore che Lazarus perde."
+   },
+   {
+    "con": [
+     "Potato Peeler"
+    ],
+    "testo": "Puoi usare i contenitori con Potato Peeler restando a 1 cuore rosso."
+   }
+  ],
+  "hash": "418c199106"
+ },
+ "o677": {
+  "nome_it": "Proiezione Astrale",
+  "effetto": "La prima volta che subisci danno in una stanza con nemici, il tempo si ferma per 2 secondi e diventi un fantasma: voli, spari lacrime spettrali e il colpo successivo viene annullato.",
+  "dettagli": [
+   "Mentre il tempo è fermo hai molta più cadenza e velocità.",
+   "Torni nel corpo quando ripulisci la stanza o vieni colpito di nuovo."
+  ],
+  "sblocco": "Sconfiggi The Beast con Lazarus.",
+  "sinergie": [
+   {
+    "con": [
+     "Hypercoagulation"
+    ],
+    "testo": "Grazie alla velocità raccogli facilmente il cuore prima che sparisca."
+   },
+   {
+    "con": [
+     "IV Bag",
+     "Dull Razor"
+    ],
+    "testo": "Usati in una stanza con nemici attivano l'effetto: volo e protezione per la stanza."
+   }
+  ],
+  "hash": "68b6d8a647"
+ },
+ "o678": {
+  "nome_it": "Parto Cesareo",
+  "effetto": "Al posto delle lacrime fai una breve carica e spari feti a ricerca, perforanti e spettrali che inseguono i nemici.",
+  "dettagli": [
+   "I feti fanno il 75% del tuo danno 3,75 volte al secondo, finché finisce la gittata.",
+   "Partono da soli a carica piena: non puoi tenere la carica.",
+   "Il tempo di carica dipende dalla cadenza."
+  ],
+  "sblocco": "Sconfiggi The Beast con Lilith.",
+  "sinergie": [
+   {
+    "con": [
+     "Brimstone",
+     "Azazel"
+    ],
+    "testo": "Spari 4 feti insieme al raggio."
+   },
+   {
+    "con": [
+     "Ipecac"
+    ],
+    "testo": "I feti esplodono all'impatto."
+   },
+   {
+    "con": [
+     "Mom's Knife"
+    ],
+    "testo": "I feti tengono piccoli coltelli che fanno danno extra."
+   },
+   {
+    "con": [
+     "Polyphemus"
+    ],
+    "testo": "+5 danno senza ridurre la cadenza."
+   },
+   {
+    "con": [
+     "Technology Zero"
+    ],
+    "testo": "I feti sono collegati dall'elettricità."
+   }
+  ],
+  "hash": "de26a5130a"
+ },
+ "o679": {
+  "nome_it": "Piccolo Abaddon",
+  "effetto": "Ottieni un famiglio che, mentre spari, dopo 1 secondo di carica crea un anello nero come Maw Of The Void, che danneggia i nemici che lo toccano.",
+  "dettagli": [
+   "L'anello dura 1 secondo e fa 3,5 danni per colpo, fino a 15 colpi (52,5 in tutto).",
+   "Conta per la trasformazione Conjoined."
+  ],
+  "sblocco": "Sconfiggi The Beast con Azazel.",
+  "sinergie": [
+   {
+    "con": [
+     "BFFS!"
+    ],
+    "testo": "Anello più largo e danno doppio."
+   },
+   {
+    "con": [
+     "Hemoptysis"
+    ],
+    "testo": "I nemici colpiti dallo starnuto subiscono 10 danni per colpo dall'anello."
+   }
+  ],
+  "hash": "0c4c86d65d"
+ },
+ "o680": {
+  "nome_it": "La Vendetta di Montezuma",
+  "effetto": "Sparando di continuo per 2,35 secondi, quando smetti lanci dietro di te un corto raggio Brimstone marrone e chicchi di mais.",
+  "dettagli": [
+   "Il raggio fa il tuo danno per colpo (15 volte al secondo), fino a 19 colpi, e dura circa 1,28 secondi.",
+   "I chicchi di mais fanno 6 danni ciascuno.",
+   "Conta per la trasformazione Oh Crap."
+  ],
+  "sblocco": "Sconfiggi The Beast con ???.",
+  "sinergie": [
+   {
+    "con": [
+     "Brain Worm"
+    ],
+    "testo": "Il raggio può agganciarsi a un bersaglio ovunque nella stanza."
+   },
+   {
+    "con": [
+     "Dark Arts"
+    ],
+    "testo": "Colpendo i chicchi di mais con Dark Arts ottieni un enorme bonus di danno."
+   },
+   {
+    "con": [
+     "Lachryphagy"
+    ],
+    "testo": "Alla fine del raggio compaiono tantissime lacrime."
+   },
+   {
+    "con": [
+     "My Reflection"
+    ],
+    "testo": "Il raggio dietro di te diventa molto più lungo."
+   },
+   {
+    "con": [
+     "The Parasite"
+    ],
+    "testo": "Il raggio si divide in due raggi laterali: più area coperta e meno rischi."
+   }
+  ],
+  "hash": "0e6239257e"
+ },
+ "o681": {
+  "nome_it": "Piccolo Portale",
+  "effetto": "Ottieni un portale che si lancia dove spari, fa danno ai nemici e inghiotte i raccoglibili sul suo percorso, trasformandoli in mosche blu e crescendo. Dopo 1 + numero del piano raccoglibili apre un portale verso una stanza speciale.",
+  "dettagli": [
+   "Si lancia premendo due volte lo sparo.",
+   "La stanza viola contiene un forziere casuale, a volte una batteria e altro; ciò che lasci lì resta per tutta la partita.",
+   "Dopo aver aperto il portale sparisce fino al piano successivo.",
+   "Fa 2 × la sua grandezza danni, fino a 10 volte al secondo."
+  ],
+  "sblocco": "Sconfiggi Mother con Apollyon.",
+  "sinergie": [],
+  "hash": "90f08ceefe"
+ },
+ "o682": {
+  "nome_it": "Amico Verme",
+  "effetto": "Ottieni un Nerve Ending che spunta dal terreno e afferra i nemici per 4 secondi: li blocca, li rallenta e fa loro danno nel tempo.",
+  "dettagli": [
+   "Fa 4 danni per colpo (8 al secondo), 32 per presa.",
+   "Può bloccare anche i boss, perfino Ultra Greed."
+  ],
+  "sblocco": "Sconfiggi The Beast con Apollyon.",
+  "sinergie": [],
+  "hash": "0a58cf27f9"
+ },
+ "o683": {
+  "nome_it": "Speroni Ossei",
+  "effetto": "I nemici uccisi lasciano 1-2 ossa fluttuanti che bloccano i proiettili e danneggiano e respingono i nemici.",
+  "dettagli": [
+   "Ogni osso regge 2 colpi.",
+   "A contatto fa il tuo danno del momento in cui è nato."
+  ],
+  "sblocco": "Sconfiggi Mother con The Forgotten.",
+  "sinergie": [
+   {
+    "con": [
+     "BFFS!"
+    ],
+    "testo": "Ossa grandi il doppio e danno doppio."
+   },
+   {
+    "con": [
+     "Spin to Win"
+    ],
+    "testo": "Aumenta il danno delle ossa mentre giri."
+   }
+  ],
+  "hash": "e1be8adffa"
+ },
+ "o684": {
+  "nome_it": "Anima Affamata",
+  "effetto": "I nemici uccisi hanno il 33% di probabilità di lasciare un fantasma amico che insegue i nemici e fa danno a contatto, poi esplode dopo 7 secondi.",
+  "dettagli": [
+   "La probabilità non dipende dalla fortuna.",
+   "A contatto fa metà del tuo danno 4 volte al secondo.",
+   "L'esplosione fa 7 danni ai nemici vicini fino a 3-4 volte e non danneggia te né l'ambiente."
+  ],
+  "sblocco": "Sconfiggi The Beast con The Lost.",
+  "sinergie": [],
+  "hash": "16bc86208c"
+ },
+ "o685": {
+  "nome_it": "Barattolo di Fuochi Fatui",
+  "effetto": "Usandolo crei fuochi fatui casuali che ti orbitano intorno, sparano, bloccano i proiettili e fanno danno a contatto, come quelli di Book of Virtues.",
+  "dettagli": [
+   "Il primo uso crea due fuochi fatui e ogni uso successivo uno in più, fino a 12 per uso.",
+   "Possono uscire anche fuochi fatui speciali, ma quelli base sono molto più comuni.",
+   "Puoi averne fino a 26, su tre anelli."
+  ],
+  "sblocco": "Sconfiggi The Beast con Bethany.",
+  "sinergie": [
+   {
+    "con": [
+     "The Book of Belial"
+    ],
+    "testo": "Crea solo fuochi fatui di Satanic Bible, che aumentano del 10% ciascuno la probabilità della Stanza del Diavolo di Judas."
+   },
+   {
+    "con": [
+     "Car Battery"
+    ],
+    "testo": "Raddoppia i fuochi fatui creati."
+   }
+  ],
+  "hash": "832ac95529"
+ },
+ "o686": {
+  "nome_it": "Medaglione dell'Anima",
+  "effetto": "Ogni mezzo cuore d'anima o nero raccolto ti dà un piccolo aumento permanente casuale: +0,04 velocità, +0,1 cadenza, +0,2 danno o +0,5 gittata.",
+  "dettagli": [
+   "Quando lo prendi lascia a terra un cuore d'anima."
+  ],
+  "sblocco": "Sconfiggi Ultra Greed con Bethany.",
+  "sinergie": [],
+  "hash": "3d860abc72"
+ },
+ "o687": {
+  "nome_it": "Trova Amici",
+  "effetto": "Usandolo crei un mostro amico casuale che copia i tuoi movimenti e attacchi, come Jacob ed Esau.",
+  "dettagli": [
+   "I mostri amici possono subire danno da fuochi, punte e altri pericoli."
+  ],
+  "sblocco": "Sconfiggi The Beast con Jacob and Esau.",
+  "sinergie": [
+   {
+    "con": [
+     "Car Battery"
+    ],
+    "testo": "Raddoppia i mostri creati."
+   },
+   {
+    "con": [
+     "Forgotten Lullaby"
+    ],
+    "testo": "I mostri che sparano lo fanno al doppio della velocità."
+   }
+  ],
+  "hash": "e5f1648d5a"
+ },
+ "o688": {
+  "nome_it": "Bambino Interiore",
+  "effetto": "Ottieni una vita extra: quando muori rinasci nella stanza con mezzo cuore rosso, molto più piccolo e con +0,2 velocità.",
+  "dettagli": [
+   "Se non hai contenitori rossi rinasci con mezzo cuore d'anima.",
+   "Rinascendo emetti un'esplosione di sangue che fa 35 danni ai nemici vicini."
+  ],
+  "sblocco": "Sconfiggi Ultra Greed con Jacob and Esau.",
+  "sinergie": [],
+  "hash": "06cdc002a0"
+ },
+ "o689": {
+  "nome_it": "Corona Glitchata",
+  "effetto": "I nuovi oggetti su piedistallo si alternano velocissimi tra 5 oggetti casuali, sempre nello stesso ordine.",
+  "dettagli": [
+   "Cambiano ogni 0,2 secondi."
+  ],
+  "sblocco": "Sconfiggi The Beast con Tainted Isaac.",
+  "sinergie": [
+   {
+    "con": [
+     "Spindown Dice"
+    ],
+    "testo": "Abbassa di 1 il numero dell'oggetto mostrato e cambia gli altri 4."
+   },
+   {
+    "con": [
+     "The D6"
+    ],
+    "testo": "Rimescola tutti e 5 gli oggetti."
+   }
+  ],
+  "hash": "4d35b2adfb"
+ },
+ "o690": {
+  "nome_it": "Pancia di Gelatina",
+  "effetto": "I nemici che ti toccano rimbalzano via; se sbattono contro un muro, un ostacolo o un altro nemico subiscono danno.",
+  "dettagli": [
+   "Quando un nemico rimbalza hai il 50% di probabilità di non subire danno.",
+   "Anche i proiettili hanno il 50% di probabilità di rimbalzare senza ferirti."
+  ],
+  "sblocco": "Sconfiggi The Beast con Tainted Magdalene.",
+  "sinergie": [
+   {
+    "con": [
+     "Aries"
+    ],
+    "testo": "Fai rimbalzare i nemici senza subire danno."
+   },
+   {
+    "con": [
+     "Book of Shadows",
+     "Unicorn Stump"
+    ],
+    "testo": "Diventa un'arma potente: i nemici rimbalzano anche mentre sei invincibile."
+   },
+   {
+    "con": [
+     "Cone Head",
+     "Hallowed Ground",
+     "Host Hat",
+     "Infamy",
+     "Metal Plate",
+     "Star of Bethlehem"
+    ],
+    "testo": "Ti dà un'altra probabilità separata di annullare il danno."
+   },
+   {
+    "con": [
+     "Gnawed Leaf"
+    ],
+    "testo": "Il rimbalzo funziona anche quando sei una statua."
+   },
+   {
+    "con": [
+     "Serpent's Kiss"
+    ],
+    "testo": "Fai rimbalzare e avveleni i nemici insieme."
+   }
+  ],
+  "hash": "211cf8ce53"
+ }
+}

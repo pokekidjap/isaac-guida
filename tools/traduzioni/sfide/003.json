@@ -1,0 +1,169 @@
+{
+ "s21": {
+  "nome_it": "XXXXXXXXL",
+  "regole": "Ogni piano è grande come un piano XL del Womb, ma i due piani di ogni capitolo non vengono uniti. L'obiettivo è sconfiggere Mom's Heart o It Lives! (oppure Delirium, se dopo Mom compare il portale per The Void).",
+  "dettagli": [
+   "Con piani così grandi le stanze importanti (Stanza del Tesoro, Negozio) richiedono molto più tempo per essere trovate, e le Stanze Segrete e Super Segrete sono molto più difficili da individuare.",
+   "C'è comunque una sola Stanza del Tesoro e una sola stanza del boss per piano (due se compare Curse of the Labyrinth).",
+   "Raramente si parte vicino a una Stanza del Tesoro."
+  ],
+  "consigli": [
+   "Oggetti e raccoglibili che rivelano la mappa sono fondamentali.",
+   "Gli oggetti che danno vantaggi a ogni stanza completata, come Little C.H.A.D., aiutano molto perché attraversi tantissime stanze.",
+   "Le carte di teletrasporto (The Stars, The Hermit) sono preziose; The Emperor ti porta direttamente al boss e fa saltare tutto il piano.",
+   "Evita gli oggetti che ti teletrasportano a caso, come Cursed Skull e Cursed Eye: rischi di finire dall'altra parte della mappa.",
+   "I Planetarium sono molto utili: Sol trova la stanza del boss, Terra rompe le porte e Mercurius ti fa attraversare le stanze facilmente."
+  ],
+  "sblocco": "Sconfiggi Mom.",
+  "hash": "de9a455cc5"
+ },
+ "s22": {
+  "nome_it": "SPEED!",
+  "regole": "Tutto è accelerato come con l'effetto veloce di Broken Watch, e anche Isaac è molto più veloce. Quando il timer arriva a 16 minuti, Isaac subisce un danno ogni 10 secondi. L'obiettivo è sconfiggere Mom's Heart o It Lives!",
+  "dettagli": [
+   "È considerata una delle sfide più difficili: la velocità rende difficili anche le stanze e i boss normali, e il limite di 16 minuti ti costringe a esplorare poco."
+  ],
+  "consigli": [
+   "La salute conta più del solito: compensa i danni e ti permette i patti col diavolo. Aiutano The Wafer, Cancer, Yum Heart, Unicorn Stump, Prayer Card e simili.",
+   "Blank Card è potente con carte e rune che ti fanno avanzare in fretta (IV - The Emperor, XIX - The Sun, Ansuz, Ehwaz) o che ti curano o proteggono.",
+   "Stop Watch rallenta i nemici e annulla in parte la loro velocità; The Ludovico Technique va evitato se non hai una buona velocità del tiro.",
+   "The Bible uccide all'istante Mom e Mom's Heart / It Lives!; Plan C funziona contro il boss finale. Clicker può trasformarti in un personaggio più forte come Azazel o The Forgotten.",
+   "Per battere il timer esplora il minimo: Stanza del Tesoro, a volte il Negozio, il boss e via. The Compass, Blue Map, Crystal Ball, The Mind e la carta IV - The Emperor aiutano molto."
+  ],
+  "sblocco": "Sconfiggi Mom.",
+  "hash": "ced6087d63"
+ },
+ "s23": {
+  "nome_it": "Blue Bomber",
+  "regole": "Giochi con ??? (Blue Baby), che parte con Kamikaze!, Pyromaniac, Mr. Mega e Brother Bobby ed è bendato: non può sparare lacrime. L'obiettivo è sconfiggere Satan.",
+  "dettagli": [
+   "Kamikaze! è stato potenziato (da 40 a 185 danni, con un'esplosione più ampia) e la sfida è diventata molto più facile.",
+   "Grazie a Pyromaniac le esplosioni non ti feriscono, quindi puoi usare Kamikaze! quando vuoi; ma usarlo per attaccare ti costringe ad avvicinarti molto ai nemici.",
+   "??? non può avere contenitori di cuore rosso: ogni danno pesa, perché i cuori sono difficili da recuperare."
+  ],
+  "consigli": [
+   "Con Kamikaze! puoi uscire dalle stanze senza completarle; Broken Remote ti dà un teletrasporto quasi infinito.",
+   "Usa le bombe per i boss e i nemici più duri: con Mr. Mega fanno più danno e hanno un raggio molto più ampio. Puoi anche piazzare una bomba e spingerla verso i nemici con Kamikaze!",
+   "Hai esplosioni infinite: rompi rocce (Crawl Space), rocce segnate, teschi e fuochi blu e cerca le Stanze Segrete gratis. Attento a funghi e polipi, che possono ferirti quando si rompono.",
+   "Non sostituire né rimescolare Kamikaze!: senza diventa quasi impossibile. Attento alle Stanze dei Dadi e a Missing No.",
+   "I famigli e BFFS! aiutano con i nemici pericolosi da vicino; BBF e Bob's Brain sono potenziati da Mr. Mega."
+  ],
+  "sblocco": "Distruggi 10 rocce segnate (Tinted Rocks) e sconfiggi Mom's Heart 11 volte.",
+  "hash": "7630b0d8f7"
+ },
+ "s24": {
+  "nome_it": "PAY TO PLAY",
+  "regole": "Isaac parte con 50 monete, Money Power e Sack of Pennies. Ogni porta costa 1 moneta per entrare, quando vieni colpito perdi monete e se resti a 0 monete muori. L'obiettivo è sconfiggere Isaac.",
+  "dettagli": [
+   "Le porte delle Curse Room ti feriscono comunque dopo averle aperte con una moneta (a meno che tu non voli o abbia uno scudo); quelle delle Challenge Room continuano a controllare i tuoi cuori.",
+   "I bambini del co-op muoiono subito appena entrano, probabilmente perché hanno 0 monete.",
+   "Comprare nel Negozio diventa rischioso: oltre ai cuori devi trovare monete in più quando vieni colpito.",
+   "Di solito puoi aprire con una moneta anche le porte che normalmente richiedono chiavi o bombe."
+  ],
+  "consigli": [
+   "A Quarter e A Dollar sono ottimi perché danno molte monete; la carta IV - The Emperor ti porta dritto al boss senza spendere.",
+   "Lucky Rock dà monete rompendo le rocce: con bombe infinite o Samson's Chains diventa preziosissimo.",
+   "Store Credit, Credit Card, Diplopia, Mr. ME! e Coupon ti fanno prendere oggetti del Negozio gratis; la runa Jera copia i raccoglibili del Negozio. Rune Bag aiuta molto.",
+   "Una carta 2 of Diamonds presto può portarti al massimo di monete; Blank Card la rende riutilizzabile.",
+   "Counterfeit Penny, Piggy Bank e Swallowed Penny compensano le monete perse quando vieni colpito. Dull Razor invece ti fa perdere monete come un danno vero."
+  ],
+  "sblocco": "Sconfiggi Isaac giocando come Cain.",
+  "hash": "fd8f0133a6"
+ },
+ "s25": {
+  "nome_it": "Have a Heart",
+  "regole": "Isaac parte con Charm of the Vampire e 12 contenitori di cuore rosso, ma solo uno è pieno. Al posto dei cuori rossi cadono monete e molti oggetti che curano non hanno effetto. A differenza di molte sfide ci sono Stanze del Tesoro e Negozi.",
+  "dettagli": [
+   "Il modo principale per riempire i contenitori è Charm of the Vampire. Ogni cuore rosso diventa una moneta (mezzo cuore = Penny, cuore = Double Penny, cuore doppio = Nickel).",
+   "Gli oggetti che aumentano la salute danno contenitori, ma non li riempiono."
+  ],
+  "consigli": [
+   "La pillola Full Health è un grande aiuto; Bad Trip cura tutto solo se hai al massimo un cuore. Con queste pillole Placebo (in vendita nel Negozio) diventa potentissimo.",
+   "La carta XIX - The Sun cura completamente; con Blank Card la sfida diventa banale. Anche Sol cura completamente dopo ogni boss.",
+   "Rainbow Poop cura completamente ma è rara (Bozo può crearla quando vieni colpito). I letti curano ancora.",
+   "Adrenaline è molto utile, perché avrai molti contenitori vuoti.",
+   "Far esplodere un negoziante conta come uccidere un nemico; un boss che evoca servitori (come The Duke of Flies) ti permette di curarti uccidendoli."
+  ],
+  "sblocco": "Sconfiggi Mom.",
+  "hash": "6282eb2edc"
+ },
+ "s26": {
+  "nome_it": "I RULE!",
+  "regole": "Isaac parte con Key Piece 1, Key Piece 2, Trinity Shield, Mom's Knife, The Ladder e The Boomerang. L'obiettivo è sconfiggere Mega Satan. È l'unica sfida in modalità Difficile.",
+  "dettagli": [
+   "Con oggetti iniziali così forti è una sfida abbastanza facile, una volta presa la mano con Mom's Knife. La parte più difficile è Mega Satan.",
+   "La stanza del boss con ??? o The Lamb non compare e dopo Mom's Heart / It Lives! si apre solo la strada per Sheol.",
+   "Anche sconfiggere Delirium conta come sfida completata."
+  ],
+  "consigli": [
+   "Mom's Knife sostituisce molti oggetti, quindi è difficile trovare sinergie: nelle Stanze dell'Angelo e del Diavolo cerca oggetti che funzionano col coltello (Godhead, Holy Light, Brimstone).",
+   "Avendo già entrambi i Key Piece, le Stanze dell'Angelo compaiono molto più spesso.",
+   "I forzieri rossi nella Dark Room offrono patti col diavolo: oggetti forti in cambio di contenitori di cuore."
+  ],
+  "sblocco": "Sconfiggi Mega Satan e sblocca The Negative.",
+  "hash": "6c23aacd91"
+ },
+ "s27": {
+  "nome_it": "BRAINS!",
+  "regole": "Giochi con ??? (Blue Baby), bendato, con 3 Bob's Brain, Thunder Thighs e la trasformazione Bob. L'obiettivo è sconfiggere ??? (nel Chest). Non ci sono Stanze del Tesoro.",
+  "dettagli": [
+   "Bob's Brain è difficile da usare: è facile ferirti da solo con le esplosioni e resti scoperto mentre i cervelli ricompaiono. In più ??? non può avere cuori rossi."
+  ],
+  "consigli": [
+   "Dopo Mom prendi The Polaroid (The Negative non compare): serve per arrivare al Chest.",
+   "Distanzia i lanci dei cervelli per non doverli aspettare a lungo: trovare un ritmo rende tutto più facile.",
+   "Ogni altro modo di fare danno aiuta molto, come Sharp Straw o i famigli. Pyromaniac e Host Hat ti proteggono dalle esplosioni dei cervelli.",
+   "Crawl Space e Sala Giochi (Arcade) possono dare oggetti della Stanza del Tesoro; Thunder Thighs rompe gratis le rocce segnate, che danno cuori d'anima.",
+   "Velocità e volo ti aiutano a tenere le distanze; la carta IV - The Emperor ti fa saltare piani difficili come la Cattedrale e il Chest."
+  ],
+  "sblocco": "Sconfiggi Isaac 5 volte.",
+  "hash": "29c8f86184"
+ },
+ "s28": {
+  "nome_it": "PRIDE DAY!",
+  "regole": "Isaac parte con Rainbow Worm, 3 Dollar Bill e Rainbow Baby. Non puoi lasciare né sostituire Rainbow Worm.",
+  "dettagli": [
+   "È una sfida abbastanza tranquilla: molti effetti delle lacrime arcobaleno sono utili, ma alcuni possono danneggiarti per un po' (Fire Mind ti ferisce, Proptosis riduce molto la gittata).",
+   "Devi adattarti alle traiettorie delle lacrime che cambiano con Rainbow Worm.",
+   "Puoi avere altri trinket con la pillola Gulp! o con oggetti che ti fanno tenere due trinket."
+  ],
+  "consigli": [],
+  "sblocco": "Sconfiggi Mom.",
+  "hash": "056dec9b09"
+ },
+ "s29": {
+  "nome_it": "Onan's Streak",
+  "regole": "Giochi con Judas, che parte con The Book of Belial, Chocolate Milk e +2 al danno (danno iniziale 8,71). Ogni lacrima che non colpisce niente ti ferisce. Ci sono le Stanze del Tesoro. L'obiettivo è sconfiggere Isaac.",
+  "dettagli": [
+   "La precisione è fondamentale: pochi tiri sbagliati possono finire la salute. I nemici veloci o che si muovono in modo irregolare sono molto pericolosi.",
+   "Alcuni oggetti non compaiono in questa sfida, tra cui Brimstone, Dr. Fetus, Epic Fetus, Mom's Knife, Technology e Spirit Sword."
+  ],
+  "consigli": [
+   "Colpire cacche, fuochi, bombe, blocchi di spuntoni, Stone Grimace o nemici congelati non conta come errore (ma le cacche colpite con lacrime spettrali sì).",
+   "Se spari e lasci la stanza prima che la lacrima tocchi muro o pavimento, non subisci danno.",
+   "Isaac's Heart annulla completamente il danno dei tiri sbagliati e la rende una normale partita con Judas. Toxic Shock ti fa superare molte stanze senza sparare.",
+   "Holy Mantle annulla un colpo per stanza; l'invulnerabilità temporanea (Book of Shadows, Celtic Cross, Gnawed Leaf) invece non ti protegge dai tiri sbagliati.",
+   "Rubber Cement è consigliato: le lacrime che colpiscono un muro non ti feriscono."
+  ],
+  "sblocco": "Sblocca Judas e It Lives!",
+  "hash": "406f3dd2bd"
+ },
+ "s30": {
+  "nome_it": "The Guardian",
+  "regole": "Isaac parte bendato con Punching Bag, Isaac's Heart, Holy Grail e Spear Of Destiny. Isaac's Heart segue Punching Bag invece di Isaac. L'obiettivo è sconfiggere Mom's Heart o It Lives!",
+  "dettagli": [
+   "Perdi salute quando qualcosa colpisce Punching Bag, che si muove da solo in modo imprevedibile: hai poco controllo su come evitare i danni.",
+   "Punching Bag non vola, quindi non è immune a spuntoni e scie. Senza lacrime e senza Stanze del Tesoro alcune stanze e boss diventano molto più difficili.",
+   "Isaac stesso è invincibile e può fare da scudo ai colpi diretti verso il cuore."
+  ],
+  "consigli": [
+   "Elimina prima i nemici che corrono verso Punching Bag, poi quelli che esplodono, poi quelli con colpi perforanti e infine quelli con colpi normali.",
+   "Spear Of Destiny dipende solo dal danno: Eve's Mascara, Proptosis e Polyphemus sono aumenti di danno puri; Ipecac è fortissimo.",
+   "Meglio le Stanze dell'Angelo: The Bible, The Wafer e Breath of Life non costano salute. The Bible uccide all'istante Mom e Mom's Heart.",
+   "Resta il meno possibile nelle stanze con spuntoni. I famigli orbitanti (come Sacrificial Dagger, 15 danni per colpo) e la velocità aiutano molto.",
+   "La paura della lancia allontana boss e mini-boss da Punching Bag, utile contro quelli che lo inseguono (Gemini, Lust)."
+  ],
+  "sblocco": "Sconfiggi Mom.",
+  "hash": "3ab74664c7"
+ }
+}

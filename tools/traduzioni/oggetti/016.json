@@ -1,0 +1,730 @@
+{
+ "o488": {
+  "nome_it": "Metronomo",
+  "effetto": "Usandolo ottieni l'effetto di un oggetto casuale per la stanza attuale.",
+  "dettagli": [],
+  "sblocco": "Sconfiggi Ultra Greedier con Eden.",
+  "sinergie": [
+   {
+    "con": [
+     "Rock Bottom"
+    ],
+    "testo": "Tieni gli aumenti di statistiche dati dall'oggetto temporaneo, se superano il tuo valore più alto."
+   }
+  ],
+  "hash": "124a8d90f1"
+ },
+ "o489": {
+  "nome_it": "D Infinito",
+  "effetto": "Usandolo funziona come uno qualsiasi dei dadi (tranne Spindown Dice); cambi dado premendo il tasto per lasciare gli oggetti.",
+  "dettagli": [
+   "Appena preso richiede 4 cariche, poi prende le cariche dell'ultimo dado usato; cambiare dado non le modifica."
+  ],
+  "sblocco": "Sconfiggi Delirium con Isaac.",
+  "sinergie": [],
+  "hash": "2048ffa3fd"
+ },
+ "o490": {
+  "nome_it": "Anima di Eden",
+  "effetto": "Parte senza cariche. Usandolo crei due oggetti su piedistallo dal pool della stanza attuale, poi sparisce.",
+  "dettagli": [],
+  "sblocco": "Sconfiggi Delirium con Eden.",
+  "sinergie": [
+   {
+    "con": [
+     "? Card"
+    ],
+    "testo": "Attiva l'oggetto senza consumarlo, quindi puoi usarlo più volte."
+   },
+   {
+    "con": [
+     "Wild Card"
+    ],
+    "testo": "Dà l'effetto di Eden's Soul se è stato l'ultimo oggetto o carta usato."
+   }
+  ],
+  "hash": "268377d584"
+ },
+ "o491": {
+  "nome_it": "Bimbo Acido",
+  "effetto": "Ottieni un famiglio che lascia una pillola casuale ogni 7 stanze ripulite. Quando usi una pillola, tutti i nemici della stanza vengono avvelenati.",
+  "dettagli": [
+   "La prima pillola arriva dopo 6 stanze.",
+   "Il veleno dura 6 colpi e i nemici subiscono anche 10 danni in più.",
+   "Conta per la trasformazione Conjoined."
+  ],
+  "sinergie": [
+   {
+    "con": [
+     "BFFS!"
+    ],
+    "testo": "Lascia una pillola ogni 6 stanze ripulite."
+   }
+  ],
+  "hash": "bbb2abb495"
+ },
+ "o492": {
+  "nome_it": "YO LISTEN!",
+  "effetto": "+1 fortuna. Ottieni una fatina che vola verso le entrate delle Stanze Segrete e Super Segrete, le rocce colorate e le rocce con sotto un Crawl Space.",
+  "dettagli": [
+   "Se ci sono più segreti, vola dall'uno all'altro.",
+   "Conta per la trasformazione Beelzebub."
+  ],
+  "sinergie": [],
+  "hash": "19dc8c20f7"
+ },
+ "o493": {
+  "nome_it": "Adrenalina",
+  "effetto": "Ottieni danno extra in base a quanti contenitori di cuore rossi vuoti hai.",
+  "dettagli": [
+   "Contano solo i contenitori completamente vuoti.",
+   "Conta per la trasformazione Spun."
+  ],
+  "sinergie": [
+   {
+    "con": [
+     "Birthright",
+     "Magdalene"
+    ],
+    "testo": "Magdalene può ottenere più danno degli altri grazie ai suoi 6 contenitori di cuore in più."
+   },
+   {
+    "con": [
+     "Blood Oath"
+    ],
+    "testo": "A inizio piano i contenitori svuotati attivano il bonus di danno."
+   },
+   {
+    "con": [
+     "Empty Heart"
+    ],
+    "testo": "Il contenitore vuoto dato a inizio piano attiva il bonus di danno."
+   },
+   {
+    "con": [
+     "Rock Bottom"
+    ],
+    "testo": "Tieni il bonus di danno anche dopo aver riempito i cuori."
+   }
+  ],
+  "hash": "4e097abb6e"
+ },
+ "o494": {
+  "nome_it": "Scala di Giacobbe",
+  "effetto": "Quando una lacrima colpisce un nemico o un ostacolo, lancia una scintilla elettrica in direzione casuale che può saltare fino a quattro volte da un nemico all'altro.",
+  "dettagli": [
+   "Le scintille fanno metà del danno della lacrima e sono spettrali e perforanti.",
+   "Le lacrime che cadono a terra per fine gittata non creano scintille.",
+   "Sui pavimenti bagnati (Downpour, Dross, Flooded Caves, alcune stanze di Scarred Womb e Corpse, o dopo Flush!) le scintille arrivano più lontano."
+  ],
+  "sinergie": [
+   {
+    "con": [
+     "Angelic Prism"
+    ],
+    "testo": "Tutte le lacrime divise sono elettrificate."
+   },
+   {
+    "con": [
+     "Brimstone",
+     "Azazel",
+     "Tainted Azazel"
+    ],
+    "testo": "Il raggio crea scintille alla sua fine e vicino ai nemici colpiti."
+   },
+   {
+    "con": [
+     "Little Horn"
+    ],
+    "testo": "I nemici colpiti dalle scintille vengono colpiti anche dalla mano di Big Horn."
+   },
+   {
+    "con": [
+     "Tech.5",
+     "Technology",
+     "Technology 2",
+     "Tech X"
+    ],
+    "testo": "I laser diventano azzurri e creano scintille."
+   },
+   {
+    "con": [
+     "Tainted Magdalene"
+    ],
+    "testo": "Gli abbracci creano scintille."
+   }
+  ],
+  "hash": "105173ce1c"
+ },
+ "o495": {
+  "nome_it": "Peperoncino Fantasma",
+  "effetto": "Sparando, a volte crei una fiamma blu (come The Candle) che fa danno ai nemici e distrugge i proiettili; resta a terra per poco e attraversa gli ostacoli.",
+  "dettagli": [
+   "La fiamma fa 6× il tuo danno all'inizio e scende a 3× mentre si rimpicciolisce.",
+   "Anche le scorregge di oggetti e pillole (Re-Lax, The Poop, Butter Bean ecc.) sparano una fiamma."
+  ],
+  "sinergie": [
+   {
+    "con": [
+     "Brimstone"
+    ],
+    "testo": "Ogni tanto emetti una fiamma mentre spari il raggio."
+   },
+   {
+    "con": [
+     "Butter Bean",
+     "Mega Bean",
+     "The Black Bean",
+     "Wait What?"
+    ],
+    "testo": "Creano fiamme quando li usi o si attivano."
+   },
+   {
+    "con": [
+     "Dr. Fetus"
+    ],
+    "testo": "Puoi creare fiamme anche sparando bombe."
+   },
+   {
+    "con": [
+     "Pupula Duplex"
+    ],
+    "testo": "Le fiamme diventano molto più grandi e durano di più."
+   },
+   {
+    "con": [
+     "Urn of Souls"
+    ],
+    "testo": "L'urna emette anche le fiamme di Ghost Pepper."
+   }
+  ],
+  "hash": "89f39cb102"
+ },
+ "o496": {
+  "nome_it": "Eutanasia",
+  "effetto": "Hai una probabilità, legata alla fortuna, di sparare aghi che fanno il triplo del tuo danno: uccidono subito i nemici normali, che esplodono in altre 10 lacrime in tutte le direzioni.",
+  "dettagli": [
+   "Contro i boss gli aghi fanno solo il triplo del danno.",
+   "Anche le lacrime liberate possono essere aghi: non uccidono all'istante, ma fanno il triplo del danno.",
+   "Conta per la trasformazione Spun."
+  ],
+  "sblocco": "Sconfiggi Delirium con Lilith.",
+  "sinergie": [],
+  "hash": "04741fc44c"
+ },
+ "o497": {
+  "nome_it": "Mutande Mimetiche",
+  "effetto": "Entrando in una stanza diventi mimetico: i nemici (non i boss) restano confusi finché non premi un tasto di sparo.",
+  "dettagli": [
+   "Mentre sei mimetico hai +0,5 velocità.",
+   "Quando la mimetizzazione finisce, i nemici vicini subiscono 15 danni e ottieni un aumento temporaneo di cadenza e danno."
+  ],
+  "sinergie": [
+   {
+    "con": [
+     "Aries"
+    ],
+    "testo": "Puoi correre addosso ai nemici senza perdere la mimetizzazione."
+   },
+   {
+    "con": [
+     "Mars"
+    ],
+    "testo": "Puoi usarlo per fare danno senza annullare l'effetto."
+   },
+   {
+    "con": [
+     "Rock Bottom"
+    ],
+    "testo": "Gli aumenti temporanei di cadenza e danno restano per il resto della partita."
+   },
+   {
+    "con": [
+     "Tainted Judas"
+    ],
+    "testo": "Il suo Dark Arts integrato non rompe la mimetizzazione, quindi lo sfrutta moltissimo."
+   },
+   {
+    "con": [
+     "Venus"
+    ],
+    "testo": "L'effetto di Venus si attiva anche mentre sei mimetico."
+   }
+  ],
+  "hash": "242c0a85c4"
+ },
+ "o498": {
+  "nome_it": "Dualità",
+  "effetto": "Quando dopo un boss compare la porta della Stanza del Diavolo o della Stanza dell'Angelo, compare anche l'altra. Entrando in una, l'altra sparisce.",
+  "dettagli": [
+   "Compaiono entrambe anche se hai già fatto un patto col diavolo.",
+   "Nelle stanze senza abbastanza muri liberi ne compare solo una."
+  ],
+  "sblocco": "Sconfiggi Ultra Greedier con Lilith.",
+  "sinergie": [
+   {
+    "con": [
+     "Goat Head",
+     "Eucharist"
+    ],
+    "testo": "Dopo ogni boss compaiono sempre sia la Stanza dell'Angelo sia la Stanza del Diavolo."
+   },
+   {
+    "con": [
+     "Glowing Hourglass"
+    ],
+    "testo": "Dopo essere entrato in una stanza puoi tornare indietro nel tempo ed entrare nell'altra."
+   }
+  ],
+  "hash": "cc0891734c"
+ },
+ "o499": {
+  "nome_it": "Eucaristia",
+  "effetto": "La probabilità della Stanza dell'Angelo diventa 100% e quella della Stanza del Diavolo 0%, qualunque altro modificatore ci sia (tranne Duality): la porta della Stanza dell'Angelo compare sempre quando possibile e non si chiude.",
+  "dettagli": [],
+  "sblocco": "Sconfiggi Delirium con Magdalene.",
+  "sinergie": [
+   {
+    "con": [
+     "Duality"
+    ],
+    "testo": "Dopo ogni boss compaiono entrambe le porte e quella scelta non sparisce mai."
+   },
+   {
+    "con": [
+     "Filigree Feather"
+    ],
+    "testo": "Con le Stanze dell'Angelo garantite ottieni moltissimi oggetti nel tempo."
+   },
+   {
+    "con": [
+     "Red Key"
+    ],
+    "testo": "Puoi ancora trovare Stanze del Diavolo creando stanze rosse."
+   }
+  ],
+  "hash": "27d9addc84"
+ },
+ "o500": {
+  "nome_it": "Sacco di Sacchi",
+  "effetto": "Ottieni un famiglio che ti segue e lascia un sacchetto (Grab Bag) ogni 7 o 8 stanze ripulite, alternando.",
+  "dettagli": [],
+  "sblocco": "Sconfiggi Ultra Greedier con Cain.",
+  "sinergie": [
+   {
+    "con": [
+     "BFFS!"
+    ],
+    "testo": "Lascia un sacchetto ogni 6 stanze."
+   }
+  ],
+  "hash": "56a05c5945"
+ },
+ "o501": {
+  "nome_it": "La Gola di Greed",
+  "effetto": "Ottieni un contenitore di cuore rosso extra ogni 25 monete che hai, fino a 4 cuori con 99 monete.",
+  "dettagli": [
+   "Se scendi sotto la soglia di monete perdi il contenitore."
+  ],
+  "sblocco": "Completa la sfida Pong (n. 35).",
+  "sinergie": [
+   {
+    "con": [
+     "Deep Pockets"
+    ],
+    "testo": "Oltre le 100 monete ottieni un contenitore extra ogni 100 monete invece che ogni 25."
+   },
+   {
+    "con": [
+     "Strawman"
+    ],
+    "testo": "Anche il Keeper che ti aiuta può ottenere cuori dalle monete."
+   }
+  ],
+  "hash": "4c20668acc"
+ },
+ "o502": {
+  "nome_it": "Brufolo Gigante",
+  "effetto": "Mentre spari hai una probabilità di sparare anche un colpo di pus che fa il doppio del danno, rallenta i nemici e lascia una breve scia bianca rallentante.",
+  "dettagli": [
+   "La probabilità non dipende dalla fortuna.",
+   "I colpi di pus non prendono gli effetti delle lacrime, restano sempre piccoli e possono andare in diagonale.",
+   "Quando subisci danno spari un colpo di pus in direzione casuale.",
+   "Non spara quando sei bendato."
+  ],
+  "sinergie": [
+   {
+    "con": [
+     "Brimstone",
+     "Chocolate Milk",
+     "Epic Fetus",
+     "Mom's Knife",
+     "Monstro's Lung",
+     "Tech X"
+    ],
+    "testo": "I colpi di pus partono comunque ogni tanto mentre tieni premuto lo sparo."
+   },
+   {
+    "con": [
+     "Dr. Fetus"
+    ],
+    "testo": "I colpi di pus partono ogni tanto insieme alle bombe."
+   },
+   {
+    "con": [
+     "Ipecac"
+    ],
+    "testo": "Il danno alto di Ipecac viene raddoppiato: colpi di pus potentissimi."
+   },
+   {
+    "con": [
+     "Polyphemus"
+    ],
+    "testo": "Il danno alto di Polyphemus viene raddoppiato."
+   },
+   {
+    "con": [
+     "Technology Zero"
+    ],
+    "testo": "I colpi di pus vengono collegati alle altre lacrime dall'elettricità."
+   }
+  ],
+  "hash": "94f65803f2"
+ },
+ "o503": {
+  "nome_it": "Piccolo Corno",
+  "effetto": "Hai una probabilità di sparare una lacrima che evoca la mano di Big Horn: schiaccia e uccide subito i nemici normali, mentre ai boss fa 3 colpi da 12 danni.",
+  "dettagli": [
+   "Correndo addosso ai nemici fai loro 3,5 danni, fino a due volte al secondo per nemico."
+  ],
+  "sinergie": [
+   {
+    "con": [
+     "Angelic Prism"
+    ],
+    "testo": "Le lacrime di Little Horn vengono divise dal prisma e quadruplicate."
+   },
+   {
+    "con": [
+     "Brimstone",
+     "Mom's Knife"
+    ],
+    "testo": "Ogni colpo di danno può attivare l'effetto."
+   },
+   {
+    "con": [
+     "Kidney Stone"
+    ],
+    "testo": "Il calcolo può avere l'effetto di Little Horn."
+   },
+   {
+    "con": [
+     "Soy Milk"
+    ],
+    "testo": "Con la cadenza altissima l'effetto si attiva spessissimo, anche con fortuna media."
+   },
+   {
+    "con": [
+     "Tech.5",
+     "Technology",
+     "Tech X"
+    ],
+    "testo": "Ogni tanto spari un laser di Little Horn."
+   }
+  ],
+  "hash": "d4d908aded"
+ },
+ "o504": {
+  "nome_it": "Pepita Marrone",
+  "effetto": "Usandolo crei, per la stanza attuale, una torretta-mosca ferma che spara ai nemici entro 3 caselle.",
+  "dettagli": [
+   "Le mosche sono invulnerabili e i nemici le ignorano.",
+   "Ogni colpo fa 3,5 danni.",
+   "Conta per la trasformazione Oh Crap."
+  ],
+  "sblocco": "Sconfiggi Ultra Greed con Apollyon.",
+  "sinergie": [
+   {
+    "con": [
+     "Car Battery"
+    ],
+    "testo": "Crea due mosche invece di una."
+   },
+   {
+    "con": [
+     "BFFS!",
+     "Hive Mind"
+    ],
+    "testo": "Le mosche sono più grandi e fanno il doppio del danno."
+   },
+   {
+    "con": [
+     "Sacrificial Altar"
+    ],
+    "testo": "Le torrette contano come mosche blu e vengono trasformate in penny."
+   }
+  ],
+  "hash": "5395fed597"
+ },
+ "o505": {
+  "nome_it": "Poke Go",
+  "effetto": "Entrando in una stanza con nemici hai il 20% di probabilità di creare un nemico amico casuale che ti segue di stanza in stanza.",
+  "dettagli": [
+   "Tra i nemici possibili ci sono Attack Fly, Fat Bat, Frowning Gaper e One Tooth."
+  ],
+  "sinergie": [],
+  "hash": "8b071f72dd"
+ },
+ "o506": {
+  "nome_it": "Pugnalata alle Spalle",
+  "effetto": "Se colpisci i nemici alle spalle fai il doppio del danno e li fai sanguinare.",
+  "dettagli": [
+   "Il sanguinamento dura 5 secondi e fa più danno quanto più velocemente si muove il nemico.",
+   "Il danno extra vale anche se il nemico sanguina già."
+  ],
+  "sinergie": [
+   {
+    "con": [
+     "Dark Arts"
+    ],
+    "testo": "Bloccare un nemico alle spalle con Dark Arts lo fa sanguinare, ma senza danno diretto extra."
+   },
+   {
+    "con": [
+     "Dr. Fetus",
+     "Epic Fetus",
+     "Ipecac"
+    ],
+    "testo": "Le esplosioni possono colpire alle spalle, ma fanno solo 3,5 danni extra invece del doppio."
+   },
+   {
+    "con": [
+     "The Ludovico Technique"
+    ],
+    "testo": "La lacrima colpisce quasi sempre alle spalle quando è sopra un nemico."
+   },
+   {
+    "con": [
+     "Trisagion"
+    ],
+    "testo": "I raggi colpiscono quasi sempre alle spalle."
+   },
+   {
+    "con": [
+     "Hook Worm",
+     "Wiggle Worm"
+    ],
+    "testo": "Con i trinket verme puoi colpire alle spalle anche i nemici rivolti verso di te."
+   }
+  ],
+  "hash": "d764b15761"
+ },
+ "o507": {
+  "nome_it": "Cannuccia Appuntita",
+  "effetto": "Usandolo danneggi tutti i nemici della stanza: il danno è pari a quello delle tue lacrime più il 10% della vita massima del nemico.",
+  "dettagli": [
+   "Ha il 15% di probabilità di lasciare mezzo cuore rosso quando colpisce; il numero di nemici colpiti non cambia la probabilità."
+  ],
+  "sinergie": [],
+  "hash": "cd4cf2aff0"
+ },
+ "o508": {
+  "nome_it": "Il Rasoio della Mamma",
+  "effetto": "Ottieni un rasoio che ti orbita intorno, fa danno a contatto, fa sanguinare i nemici e blocca i proiettili.",
+  "dettagli": [
+   "A contatto fa il 20% del danno delle tue lacrime per colpo.",
+   "I nemici che sanguinano subiscono più danno quanto più velocemente si muovono.",
+   "Conta per la trasformazione Yes Mother?."
+  ],
+  "sinergie": [
+   {
+    "con": [
+     "BFFS!"
+    ],
+    "testo": "Il rasoio è più grande e fa più danno a contatto, ma il sanguinamento non aumenta."
+   }
+  ],
+  "hash": "50f9551783"
+ },
+ "o509": {
+  "nome_it": "Occhio Iniettato di Sangue",
+  "effetto": "Ottieni un occhio orbitante che fa danno a contatto, blocca i proiettili e spara lacrime da 3,5 danni ai nemici che vede.",
+  "dettagli": [
+   "A contatto fa 2 danni per colpo (20 al secondo).",
+   "Spara una lacrima ogni terzo di secondo finché vede un nemico."
+  ],
+  "sinergie": [],
+  "hash": "0da02864df"
+ },
+ "o510": {
+  "nome_it": "Delirante",
+  "effetto": "Usandolo evochi Delirium sotto forma di un boss amico casuale che combatte per te. Le cariche dipendono dalla potenza del boss evocato.",
+  "dettagli": [
+   "Il boss ti segue tra le stanze finché non muore; usando di nuovo l'oggetto uccidi quello attuale.",
+   "Cambia l'aspetto della stanza attuale come se fosse un altro capitolo."
+  ],
+  "sblocco": "Sconfiggi Delirium.",
+  "sinergie": [],
+  "hash": "3f4a11c8e6"
+ },
+ "o511": {
+  "nome_it": "Mosca Arrabbiata",
+  "effetto": "Ottieni una mosca che orbita intorno a un nemico casuale e fa 2 danni per colpo (30 al secondo) a chi tocca.",
+  "dettagli": [
+   "Ogni tanto si lancia verso il nemico, così colpisce anche quelli piccoli.",
+   "Se il nemico muore passa a un altro; senza nemici orbita intorno a te.",
+   "Conta per la trasformazione Beelzebub."
+  ],
+  "sblocco": "Ottieni la trasformazione Beelzebub.",
+  "sinergie": [],
+  "hash": "c90beba5f3"
+ },
+ "o512": {
+  "nome_it": "Buco Nero",
+  "effetto": "Usandolo lanci a terra un buco nero che per circa 6 secondi risucchia nemici e proiettili e fa loro danno.",
+  "dettagli": [
+   "Fa 0,4 danni per colpo molto rapidamente, fino a 6 danni al secondo.",
+   "Anche tu e i raccoglibili venite attirati un po'.",
+   "Ogni tanto distrugge gli ostacoli vicini."
+  ],
+  "sblocco": "Sconfiggi 20 Portal.",
+  "sinergie": [],
+  "hash": "d2a13dc8c3"
+ },
+ "o513": {
+  "nome_it": "Bozo",
+  "effetto": "+0,1 danno e un cuore d'anima. A caso, i nemici possono essere ammaliati o spaventati per poco.",
+  "dettagli": [
+   "Quando subisci danno hai il 5% di probabilità di creare una Rainbow Poop."
+  ],
+  "sblocco": "Distruggi 5 cacche arcobaleno.",
+  "sinergie": [
+   {
+    "con": [
+     "Blood Oath"
+    ],
+    "testo": "Ogni mezzo cuore perso può creare una cacca arcobaleno, che ti ricarica tutti i cuori rossi."
+   },
+   {
+    "con": [
+     "IV Bag"
+    ],
+    "testo": "Ogni uso può creare una cacca arcobaleno."
+   }
+  ],
+  "hash": "6677d7c892"
+ },
+ "o514": {
+  "nome_it": "Modem Rotto",
+  "effetto": "Ogni tanto nemici, proiettili nemici, lacrime e raccoglibili si bloccano per un attimo. I premi di fine stanza hanno il 25% di probabilità di essere duplicati (non forzieri, pillole o carte).",
+  "dettagli": [
+   "La frequenza dipende dalla fortuna.",
+   "I proiettili nemici bloccati spariscono, ma fanno ancora danno se li tocchi."
+  ],
+  "sblocco": "Completa 7 Daily Challenge (toccando il trofeo alla fine).",
+  "sinergie": [],
+  "hash": "3967776d7f"
+ },
+ "o515": {
+  "nome_it": "Regalo Misterioso",
+  "effetto": "Usandolo crei un oggetto casuale dal pool della stanza attuale; in circa il 17% dei casi ottieni invece A Lump of Coal o The Poop.",
+  "dettagli": [],
+  "sblocco": "Distruggi 500 rocce.",
+  "sinergie": [
+   {
+    "con": [
+     "Damocles"
+    ],
+    "testo": "Con Damocles attivo compare un secondo oggetto dal pool della stanza."
+   }
+  ],
+  "hash": "2f5f8707ce"
+ },
+ "o516": {
+  "nome_it": "Irrigatore",
+  "effetto": "Usandolo piazzi, per la stanza attuale, un irrigatore fermo che ruota e spara lacrime in 8 direzioni, con le tue statistiche e quasi tutti i tuoi effetti.",
+  "dettagli": [],
+  "sblocco": "Completa il Capitolo 1 senza subire danni.",
+  "sinergie": [
+   {
+    "con": [
+     "20/20",
+     "The Inner Eye",
+     "Mutant Spider"
+    ],
+    "testo": "L'irrigatore spara più lacrime alla volta."
+   },
+   {
+    "con": [
+     "Brimstone",
+     "Azazel"
+    ],
+    "testo": "Spara raggi Brimstone corti invece di lacrime."
+   },
+   {
+    "con": [
+     "Camo Undies"
+    ],
+    "testo": "Resti mimetico dopo aver piazzato l'irrigatore."
+   },
+   {
+    "con": [
+     "Car Battery"
+    ],
+    "testo": "Crea due irrigatori uno sopra l'altro."
+   },
+   {
+    "con": [
+     "Mom's Knife"
+    ],
+    "testo": "Spara coltelli invece di lacrime: vanno dritti, fanno 1,5 volte il tuo danno e non tornano."
+   }
+  ],
+  "hash": "73651e1bca"
+ },
+ "o517": {
+  "nome_it": "Bombe Rapide",
+  "effetto": "+7 bombe. Puoi piazzare le bombe una dopo l'altra senza attesa, e non si spingono più a vicenda.",
+  "dettagli": [],
+  "sblocco": "Sconfiggi Little Horn 20 volte.",
+  "sinergie": [
+   {
+    "con": [
+     "Remote Detonator"
+    ],
+    "testo": "Puoi piazzare tante bombe in fretta e farle esplodere insieme su un boss."
+   }
+  ],
+  "hash": "07b8007687"
+ },
+ "o518": {
+  "nome_it": "Amico in Scatola",
+  "effetto": "Ottieni un famiglio con effetti delle lacrime, cadenza e danno casuali; cambia a ogni nuovo piano.",
+  "dettagli": [
+   "Il suo danno va da circa 2 a 6.",
+   "Ha l'aspetto di un bimbo casuale della modalità cooperativa.",
+   "Conta per la trasformazione Conjoined."
+  ],
+  "sblocco": "Raccogli 5 famigli in una sola partita.",
+  "sinergie": [],
+  "hash": "182805d55e"
+ },
+ "o519": {
+  "nome_it": "Piccolo Delirium",
+  "effetto": "Ottieni un famiglio che ogni 10 secondi si trasforma in un altro famiglio casuale.",
+  "dettagli": [
+   "I famigli sono bianchi e sciolti come Delirium e fanno lo stesso danno degli originali.",
+   "Non fanno danno a contatto."
+  ],
+  "sblocco": "Sconfiggi Delirium per la prima volta.",
+  "sinergie": [
+   {
+    "con": [
+     "Box of Friends"
+    ],
+    "testo": "La copia di Lil Delirium diventa un famiglio casuale diverso."
+   }
+  ],
+  "hash": "b956aea2da"
+ }
+}

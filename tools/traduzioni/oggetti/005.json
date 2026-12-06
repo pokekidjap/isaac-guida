@@ -1,0 +1,739 @@
+{
+ "o128": {
+  "nome_it": "Per Sempre Solo",
+  "effetto": "Una mosca blu ti orbita intorno a grande distanza e fa 2 danni per tick (30 al secondo) al contatto.",
+  "dettagli": [
+   "Conta per la trasformazione Beelzebub."
+  ],
+  "sinergie": [],
+  "hash": "4312d5dba8"
+ },
+ "o129": {
+  "nome_it": "Secchio di Strutto",
+  "effetto": "+2 contenitori di cuore rosso pieni, −0,2 velocità.",
+  "dettagli": [],
+  "sinergie": [],
+  "hash": "16a81b57a6"
+ },
+ "o130": {
+  "nome_it": "Un Pony",
+  "effetto": "Ti fa volare e porta la tua velocità a 1,5 se è più bassa. Attivo: scatti nella direzione del pony, invulnerabile, danneggiando i nemici che tocchi.",
+  "dettagli": [
+   "Volo e velocità valgono anche se l'oggetto è scarico.",
+   "Lo scatto fa 4 volte il tuo danno più 28 danni fissi.",
+   "Puoi scattare attraverso le porte, evitando il danno delle porte della Stanza Maledetta.",
+   "L'invulnerabilità non ti protegge dai danni che ti infliggi da solo (per esempio la macchina per donare il sangue)."
+  ],
+  "sblocco": "Sconfiggi Mom.",
+  "sinergie": [
+   {
+    "con": [
+     "Mars"
+    ],
+    "testo": "Usando A Pony dopo lo scatto di Mars, l'attesa scende a circa 1 secondo."
+   }
+  ],
+  "hash": "fcd58073f5"
+ },
+ "o131": {
+  "nome_it": "Sacca di Bombe",
+  "effetto": "Un famiglio che lascia una bomba ogni 3 stanze (la prima dopo 2 stanze).",
+  "dettagli": [
+   "La bomba può essere doppia, troll, mega troll, d'oro o troll d'oro."
+  ],
+  "sblocco": "Sconfiggi Satan con Cain.",
+  "sinergie": [
+   {
+    "con": [
+     "BFFS!"
+    ],
+    "testo": "Lascia bombe con lo schema 2, 2, 3 stanze, che si ripete."
+   }
+  ],
+  "hash": "6fa340cc64"
+ },
+ "o132": {
+  "nome_it": "Un Pezzo di Carbone",
+  "effetto": "Più strada fanno le lacrime, più danno fanno: circa +0,5-0,6 danno fisso per ogni casella percorsa, senza limite.",
+  "dettagli": [
+   "Il bonus non viene modificato dai moltiplicatori di danno."
+  ],
+  "sinergie": [
+   {
+    "con": [
+     "My Reflection"
+    ],
+    "testo": "Le lacrime che tornano indietro dopo aver mancato il bersaglio possono fare molto danno in più."
+   },
+   {
+    "con": [
+     "Tiny Planet"
+    ],
+    "testo": "Le lacrime restano in aria molto più a lungo e colpiscono già potenziate."
+   },
+   {
+    "con": [
+     "Soy Milk"
+    ],
+    "testo": "Il bonus non è ridotto dal moltiplicatore di Soy Milk: lo ottieni tutto."
+   },
+   {
+    "con": [
+     "Pop!"
+    ],
+    "testo": "Le lacrime crescono in danno e dimensione mentre viaggiano e non hanno limite di gittata."
+   },
+   {
+    "con": [
+     "The Ludovico Technique"
+    ],
+    "testo": "Più la lacrima è lontana da te, più cresce in danno e dimensione."
+   }
+  ],
+  "hash": "2df76842aa"
+ },
+ "o133": {
+  "nome_it": "La Zampa di Guppy",
+  "effetto": "Attivo: trasforma 1 contenitore di cuore rosso in 3 cuori d'anima.",
+  "dettagli": [
+   "Conta per la trasformazione Guppy."
+  ],
+  "sinergie": [
+   {
+    "con": [
+     "The Book of Belial"
+    ],
+    "testo": "+0,5 danno permanente per ogni cuore convertito."
+   },
+   {
+    "con": [
+     "Dead Cat"
+    ],
+    "testo": "Conta per la trasformazione e può convertire in cuori d'anima il contenitore che ottieni rinascendo."
+   }
+  ],
+  "hash": "b82cd600eb"
+ },
+ "o134": {
+  "nome_it": "La Coda di Guppy",
+  "effetto": "Il premio di fine stanza ha 1/3 di probabilità di diventare un forziere (anche chiuso a chiave), ma 2/9 di probabilità di sparire.",
+  "dettagli": [
+   "Conta per la trasformazione Guppy."
+  ],
+  "sinergie": [
+   {
+    "con": [
+     "Deep Pockets"
+    ],
+    "testo": "Quando il premio sparisce, ottieni invece monete."
+   },
+   {
+    "con": [
+     "Paper Clip"
+    ],
+    "testo": "Apri i forzieri chiusi senza chiavi: niente più problemi di chiavi."
+   },
+   {
+    "con": [
+     "Mom's Key"
+    ],
+    "testo": "I forzieri danno più raccoglibili."
+   },
+   {
+    "con": [
+     "The Left Hand"
+    ],
+    "testo": "Tutti i forzieri diventano forzieri rossi."
+   }
+  ],
+  "hash": "ad88d3eae3"
+ },
+ "o135": {
+  "nome_it": "Flebo",
+  "effetto": "Attivo: perdi mezzo cuore (un cuore intero dal Capitolo 4 in poi) e ottieni monete, come con la macchina per donare il sangue.",
+  "dettagli": [
+   "Ogni uso dà 1-2 monete in modalità Normale e 1 in Difficile.",
+   "Toglie prima i cuori rossi."
+  ],
+  "sinergie": [
+   {
+    "con": [
+     "The Book of Belial"
+    ],
+    "testo": "+0,66 danno temporaneo a ogni uso."
+   },
+   {
+    "con": [
+     "Keeper",
+     "Tainted Keeper"
+    ],
+    "testo": "Dà invece 0-1 monete."
+   },
+   {
+    "con": [
+     "Portable Slot"
+    ],
+    "testo": "Alternandoli ottieni moltissimi raccoglibili partendo da poche monete o cuori."
+   }
+  ],
+  "hash": "c879b37570"
+ },
+ "o136": {
+  "nome_it": "Migliore Amico",
+  "effetto": "Attivo: crea un'esca simile a Isaac in lacrime, che esplode dopo 5 secondi. I nemici attaccano l'esca invece di te, ovunque si trovino.",
+  "dettagli": [
+   "L'esplosione ha il raggio di una mega bomba troll e fa 185 danni."
+  ],
+  "sinergie": [
+   {
+    "con": [
+     "Car Battery"
+    ],
+    "testo": "Crea due esche una sopra l'altra."
+   },
+   {
+    "con": [
+     "Remote Detonator"
+    ],
+    "testo": "Puoi far esplodere l'esca quando vuoi."
+   }
+  ],
+  "hash": "59a6c015cb"
+ },
+ "o137": {
+  "nome_it": "Detonatore a Distanza",
+  "effetto": "Attivo: fa esplodere tutte le bombe che hai piazzato. Le tue bombe non esplodono più da sole. +5 bombe.",
+  "dettagli": [
+   "Le 5 bombe le ottieni solo la prima volta che raccogli quella copia dell'oggetto."
+  ],
+  "sinergie": [
+   {
+    "con": [
+     "Anarchist Cookbook",
+     "Best Friend",
+     "Mr. Boom"
+    ],
+    "testo": "Anche le bombe di questi oggetti esplodono col detonatore."
+   },
+   {
+    "con": [
+     "Bobby-Bomb"
+    ],
+    "testo": "Le bombe inseguono il nemico finché non le fai esplodere."
+   },
+   {
+    "con": [
+     "Dr. Fetus"
+    ],
+    "testo": "Puoi far esplodere in anticipo le bombe sparate, utile contro i nemici in movimento."
+   },
+   {
+    "con": [
+     "No. 2"
+    ],
+    "testo": "Le bombe di No. 2 non esplodono da sole: meno esplosioni accidentali."
+   },
+   {
+    "con": [
+     "Rocket in a Jar"
+    ],
+    "testo": "I razzi non esplodono contro le superfici: vanno fatti esplodere a mano."
+   }
+  ],
+  "hash": "3c78d53b43"
+ },
+ "o138": {
+  "nome_it": "Stimmate",
+  "effetto": "+1 contenitore di cuore rosso pieno e +0,3 danno. Cura anche un cuore rosso in più.",
+  "dettagli": [],
+  "sinergie": [],
+  "hash": "88dd1ee1e7"
+ },
+ "o139": {
+  "nome_it": "La Borsetta della Mamma",
+  "effetto": "Puoi portare 2 trinket diversi insieme. Fa comparire un trinket casuale.",
+  "dettagli": [
+   "Conta per la trasformazione Yes Mother?."
+  ],
+  "sinergie": [
+   {
+    "con": [
+     "Tick"
+    ],
+    "testo": "Ottieni i vantaggi di Tick senza perdere il tuo unico spazio per i trinket."
+   }
+  ],
+  "hash": "f4f23481b0"
+ },
+ "o140": {
+  "nome_it": "La Maledizione di Bob",
+  "effetto": "+5 bombe. Le bombe avvelenano e lasciano una nube velenosa. Diventi immune al veleno.",
+  "dettagli": [
+   "L'immunità vale per esempio contro i funghi distrutti e le Sick Boom Fly.",
+   "Conta per la trasformazione Bob."
+  ],
+  "sinergie": [],
+  "hash": "1de31a2cd9"
+ },
+ "o141": {
+  "nome_it": "Reginetto di Bellezza",
+  "effetto": "Fa comparire 7 monete intorno a te e un trinket a forma di moneta.",
+  "dettagli": [
+   "Le monete sono di tipo casuale con le normali probabilità; la fortuna non conta.",
+   "Il trinket è uno tra Blessed Penny, Bloody Penny, Burnt Penny, Butt Penny, Charged Penny, Counterfeit Penny, Cursed Penny, Flat Penny e Rotten Penny."
+  ],
+  "sinergie": [],
+  "hash": "887e730fa8"
+ },
+ "o142": {
+  "nome_it": "Scapolare",
+  "effetto": "Una volta per stanza, quando scendi all'ultimo mezzo cuore (rosso, d'anima o nero), ottieni 1 cuore d'anima.",
+  "dettagli": [
+   "Rientrando in una stanza l'effetto si può attivare di nuovo.",
+   "Con i cuori d'osso si attiva sia con quelli mezzi pieni sia con quelli vuoti.",
+   "Conta per la trasformazione Seraphim."
+  ],
+  "sinergie": [
+   {
+    "con": [
+     "Kamikaze!"
+    ],
+    "testo": "Le esplosioni di Kamikaze! attivano Scapular: puoi attivare all'infinito gli effetti \"quando subisci danno\"."
+   }
+  ],
+  "hash": "6cda4d0dc0"
+ },
+ "o143": {
+  "nome_it": "Speed Ball",
+  "effetto": "+0,3 velocità e +0,2 velocità del tiro.",
+  "dettagli": [
+   "Conta per la trasformazione Spun."
+  ],
+  "sinergie": [],
+  "hash": "6f06f1c3d8"
+ },
+ "o144": {
+  "nome_it": "Amico Barbone",
+  "effetto": "Un famiglio che raccoglie le monete da terra e in cambio ti lascia dei raccoglibili; può anche lasciare oggetti dal pool del Mendicante.",
+  "dettagli": [
+   "La prima volta lascia qualcosa dopo 6 monete; poi dopo 3 monete (67%) o 4 monete (33%).",
+   "Conta per la trasformazione Super Bum."
+  ],
+  "sinergie": [
+   {
+    "con": [
+     "BFFS!"
+    ],
+    "testo": "Lascia qualcosa ogni 3 monete."
+   },
+   {
+    "con": [
+     "King Baby",
+     "RC Remote"
+    ],
+    "testo": "Nessun effetto."
+   },
+   {
+    "con": [
+     "Chaos"
+    ],
+    "testo": "Gli oggetti che lascia vengono da un pool casuale."
+   }
+  ],
+  "hash": "cf71e56ed1"
+ },
+ "o145": {
+  "nome_it": "La Testa di Guppy",
+  "effetto": "Attivo: crea 2-4 mosche blu che danneggiano i nemici.",
+  "dettagli": [
+   "Conta per la trasformazione Guppy."
+  ],
+  "sinergie": [
+   {
+    "con": [
+     "Car Battery"
+    ],
+    "testo": "Crea 4-8 mosche."
+   },
+   {
+    "con": [
+     "Fish Tail"
+    ],
+    "testo": "Raddoppia le mosche."
+   },
+   {
+    "con": [
+     "9 Volt"
+    ],
+    "testo": "Si ricarica lentamente nelle stanze con nemici."
+   }
+  ],
+  "hash": "36b604f574"
+ },
+ "o146": {
+  "nome_it": "Santino",
+  "effetto": "Attivo: ti dà un cuore eterno.",
+  "dettagli": [],
+  "sinergie": [
+   {
+    "con": [
+     "Car Battery"
+    ],
+    "testo": "Ti dà un contenitore di cuore pieno."
+   }
+  ],
+  "hash": "e4336be1bb"
+ },
+ "o147": {
+  "nome_it": "Ascia Intaccata",
+  "effetto": "Attivo: smetti di sparare e impugni un'ascia, come la clava di The Forgotten. Rompe gli ostacoli, apre le porte e colpisce i nemici con 3× il tuo danno.",
+  "dettagli": [
+   "Ha 64 cariche: ogni roccia rotta o porta aperta ne consuma 1.",
+   "Si ricarica solo arrivando a un nuovo piano o con Iron Bar (non con batterie, 4.5 Volt e simili)."
+  ],
+  "sinergie": [
+   {
+    "con": [
+     "Iron Bar"
+    ],
+    "testo": "Raccogliendolo ricarichi del tutto l'ascia."
+   },
+   {
+    "con": [
+     "The Battery"
+    ],
+    "testo": "Le cariche rimaste passano al piano successivo."
+   },
+   {
+    "con": [
+     "Broken Padlock"
+    ],
+    "testo": "L'ascia apre anche forzieri e porte chiusi a chiave."
+   },
+   {
+    "con": [
+     "Technology"
+    ],
+    "testo": "Ogni colpo crea intorno a te un anello laser."
+   },
+   {
+    "con": [
+     "Ipecac"
+    ],
+    "testo": "I colpi esplodono a contatto con i nemici."
+   }
+  ],
+  "hash": "e543ca253b"
+ },
+ "o148": {
+  "nome_it": "Infestazione",
+  "effetto": "Quando subisci danno compaiono 2-6 mosche blu.",
+  "dettagli": [
+   "Conta per la trasformazione Beelzebub."
+  ],
+  "sinergie": [],
+  "hash": "311071aeab"
+ },
+ "o149": {
+  "nome_it": "Ipecac",
+  "effetto": "Spari ad arco proiettili esplosivi e velenosi: +40 danno fisso, ma cadenza ridotta a 1/3.",
+  "dettagli": [
+   "Gittata ×0,8 e velocità del tiro ×0,8.",
+   "Lacrime più piccole (dimensione ×0,4).",
+   "Conta per la trasformazione Bob."
+  ],
+  "sblocco": "Sconfiggi Mom's Heart 6 volte.",
+  "sinergie": [
+   {
+    "con": [
+     "Dr. Fetus"
+    ],
+    "testo": "Le bombe esplodono al contatto, non ti fanno danno e diventano bombe di Bob's Curse."
+   },
+   {
+    "con": [
+     "Brain Worm"
+    ],
+    "testo": "Se il colpo manca, gira di 90 gradi e cade sul nemico vicino."
+   },
+   {
+    "con": [
+     "Epic Fetus"
+    ],
+    "testo": "I missili diventano velenosi e il danno aumenta molto."
+   },
+   {
+    "con": [
+     "Technology"
+    ],
+    "testo": "Il laser diventa velenoso ma perde il bonus di danno fisso."
+   },
+   {
+    "con": [
+     "Mom's Knife"
+    ],
+    "testo": "Il coltello può avvelenare, ma perdi l'aumento di danno di Ipecac."
+   }
+  ],
+  "hash": "582892415c"
+ },
+ "o150": {
+  "nome_it": "Amore Severo",
+  "effetto": "Probabilità di sparare un dente invece di una lacrima: fa 3,2 volte il tuo danno.",
+  "dettagli": [],
+  "sinergie": [],
+  "hash": "db1b991810"
+ },
+ "o151": {
+  "nome_it": "Il Mulligan",
+  "effetto": "Le lacrime che colpiscono un nemico hanno il 16,67% di probabilità di creare una mosca blu.",
+  "dettagli": [
+   "Conta per la trasformazione Beelzebub."
+  ],
+  "sinergie": [
+   {
+    "con": [
+     "Azazel",
+     "Brimstone"
+    ],
+    "testo": "I danni rapidi del raggio possono creare moltissime mosche blu."
+   },
+   {
+    "con": [
+     "Chocolate Milk"
+    ],
+    "testo": "La probabilità non dipende dalla carica: tanti colpi rapidi creano tante mosche."
+   },
+   {
+    "con": [
+     "Cricket's Body",
+     "The Parasite"
+    ],
+    "testo": "Anche ogni colpo delle lacrime divise può creare una mosca."
+   },
+   {
+    "con": [
+     "Finger!"
+    ],
+    "testo": "Puntato su un nemico crea mosche blu molto in fretta."
+   }
+  ],
+  "hash": "6d711136b2"
+ },
+ "o152": {
+  "nome_it": "Tecnologia 2",
+  "effetto": "L'occhio destro spara un laser perforante continuo con gittata illimitata, che colpisce 15 volte al secondo con il 13% del tuo danno.",
+  "dettagli": [
+   "Lacrime al secondo ×2/3.",
+   "Il laser respinge i nemici."
+  ],
+  "sinergie": [
+   {
+    "con": [
+     "Brimstone",
+     "Chocolate Milk",
+     "Mom's Knife"
+    ],
+    "testo": "Il laser spara mentre carichi il colpo normalmente."
+   },
+   {
+    "con": [
+     "Ipecac"
+    ],
+    "testo": "Il danno del laser aumenta moltissimo e il laser avvelena."
+   },
+   {
+    "con": [
+     "Incubus",
+     "Lil Clot",
+     "Sumptorium",
+     "Twisted Pair"
+    ],
+    "testo": "Anche questi famigli sparano un laser continuo."
+   },
+   {
+    "con": [
+     "Rubber Cement"
+    ],
+    "testo": "Il laser rimbalza sui muri."
+   },
+   {
+    "con": [
+     "Lost Contact"
+    ],
+    "testo": "Il laser distrugge i proiettili nemici che tocca."
+   }
+  ],
+  "hash": "10ea82d6e2"
+ },
+ "o153": {
+  "nome_it": "Ragno Mutante",
+  "effetto": "Spari 4 lacrime alla volta, ma la cadenza scende (lacrime al secondo ×0,42).",
+  "dettagli": [
+   "Conta per la trasformazione Spider Baby."
+  ],
+  "sinergie": [
+   {
+    "con": [
+     "20/20"
+    ],
+    "testo": "Toglie la penalità alla cadenza ma riduce il danno all'80%."
+   },
+   {
+    "con": [
+     "The Inner Eye"
+    ],
+    "testo": "Spari 5 lacrime senza ridurre ancora la cadenza."
+   },
+   {
+    "con": [
+     "Brimstone"
+    ],
+    "testo": "Spari 4 raggi alla volta."
+   },
+   {
+    "con": [
+     "Mutant Spider"
+    ],
+    "testo": "Ogni copia aggiunge 2 lacrime, fino a un massimo di 16."
+   },
+   {
+    "con": [
+     "Libra"
+    ],
+    "testo": "Annulla la riduzione della cadenza."
+   }
+  ],
+  "hash": "39c04ee5ae"
+ },
+ "o154": {
+  "nome_it": "Peeling Chimico",
+  "effetto": "Le lacrime sparate dall'occhio sinistro fanno +2 danni fissi.",
+  "dettagli": [],
+  "sinergie": [
+   {
+    "con": [
+     "Technology 2"
+    ],
+    "testo": "Tutte le lacrime ricevono il bonus (il laser no)."
+   },
+   {
+    "con": [
+     "Soy Milk",
+     "Almond Milk"
+    ],
+    "testo": "Il bonus non viene ridotto: il danno al secondo aumenta molto."
+   },
+   {
+    "con": [
+     "20/20",
+     "The Inner Eye",
+     "Mutant Spider"
+    ],
+    "testo": "Una raffica sì e una no riceve il bonus."
+   },
+   {
+    "con": [
+     "Lead Pencil"
+    ],
+    "testo": "Tutte le lacrime della raffica ricevono il bonus."
+   }
+  ],
+  "hash": "16e626b9e7"
+ },
+ "o155": {
+  "nome_it": "Il Guardone",
+  "effetto": "Un occhio fluttua lentamente in diagonale per la stanza rimbalzando sui muri: blocca i proiettili e fa 8 danni per tick (circa 17,1 al secondo). Le lacrime dell'occhio sinistro fanno il 35% di danno in più.",
+  "dettagli": [
+   "Le lacrime dell'occhio sinistro diventano rosse."
+  ],
+  "sinergie": [
+   {
+    "con": [
+     "The Scooper"
+    ],
+    "testo": "Anche l'occhio destro viene cavato, con lo stesso bonus del sinistro."
+   }
+  ],
+  "hash": "8955d35774"
+ },
+ "o156": {
+  "nome_it": "Habit",
+  "effetto": "Quando vieni colpito, il tuo oggetto attivo guadagna la carica di 1 stanza.",
+  "dettagli": [],
+  "sinergie": [
+   {
+    "con": [
+     "Larynx"
+    ],
+    "testo": "I due effetti si sommano: Larynx guadagna 2 cariche per colpo."
+   },
+   {
+    "con": [
+     "Blood Rights",
+     "Razor Blade",
+     "Schoolbag"
+    ],
+    "testo": "Il danno di questi oggetti ricarica l'altro oggetto attivo che porti."
+   },
+   {
+    "con": [
+     "Dull Razor",
+     "Car Battery",
+     "The Battery"
+    ],
+    "testo": "Dull Razor si ricarica da solo: lo puoi usare all'infinito."
+   }
+  ],
+  "hash": "8d302bf4e0"
+ },
+ "o157": {
+  "nome_it": "Brama di Sangue",
+  "effetto": "Il tuo danno aumenta ogni volta che vieni colpito, fino a 6 volte. Il bonus dura per il piano e si azzera al piano successivo.",
+  "dettagli": [
+   "Più il danno sale, più Isaac diventa rosso."
+  ],
+  "sblocco": "Sconfiggi Isaac con Samson.",
+  "sinergie": [
+   {
+    "con": [
+     "Dull Razor"
+    ],
+    "testo": "Ottieni il bonus senza subire danni veri."
+   },
+   {
+    "con": [
+     "Blood Rights",
+     "Razor Blade",
+     "IV Bag"
+    ],
+    "testo": "Il danno di questi oggetti conta per il bonus."
+   },
+   {
+    "con": [
+     "Birthright"
+    ],
+    "testo": "Con Samson ottieni altri 4 aumenti (+0,2 ciascuno), fino a un massimo di +14,0."
+   }
+  ],
+  "hash": "5447c5da21"
+ },
+ "o158": {
+  "nome_it": "Sfera di Cristallo",
+  "effetto": "Attivo: rivela la mappa e tutte le stanze speciali tranne la Stanza Super Segreta e l'Ultra Stanza Segreta, e lascia un cuore d'anima o una carta/runa casuale (50% ciascuno).",
+  "dettagli": [
+   "Finché la tieni, +15% di probabilità di trovare un Planetario (100% se hai saltato una Stanza del Tesoro)."
+  ],
+  "sinergie": [],
+  "hash": "c9c2d255e8"
+ },
+ "o159": {
+  "nome_it": "Spirito della Notte",
+  "effetto": "Lacrime spettrali e volo.",
+  "dettagli": [
+   "Conta per la trasformazione Leviathan."
+  ],
+  "sinergie": [],
+  "hash": "fb6a16af95"
+ }
+}

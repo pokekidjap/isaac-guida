@@ -1,0 +1,492 @@
+{
+ "o65": {
+  "nome_it": "Il Ricettario dell'Anarchico",
+  "effetto": "Attivo: fa comparire 6 bombe troll, di solito vicino al centro della stanza.",
+  "dettagli": [
+   "Conta per la trasformazione Bookworm."
+  ],
+  "sinergie": [
+   {
+    "con": [
+     "Car Battery"
+    ],
+    "testo": "Compaiono 13 bombe troll."
+   },
+   {
+    "con": [
+     "Remote Detonator"
+    ],
+    "testo": "Le bombe troll esplodono solo quando attivi Remote Detonator."
+   },
+   {
+    "con": [
+     "Blasting Cap"
+    ],
+    "testo": "Le bombe troll possono lasciare bombe extra da raccogliere."
+   }
+  ],
+  "hash": "ff2a488882"
+ },
+ "o66": {
+  "nome_it": "La Clessidra",
+  "effetto": "Attivo: rallenta tutti i nemici della stanza per 8 secondi.",
+  "dettagli": [],
+  "sinergie": [
+   {
+    "con": [
+     "Car Battery"
+    ],
+    "testo": "Raddoppia la durata."
+   }
+  ],
+  "hash": "6b6927ba5e"
+ },
+ "o67": {
+  "nome_it": "Sorella Maggy",
+  "effetto": "Ti segue un famiglio che spara lacrime normali (1,36 al secondo) da 6 danni ciascuna.",
+  "dettagli": [
+   "Le lacrime sono rosse ma senza effetti speciali.",
+   "Conta per la trasformazione Conjoined."
+  ],
+  "sinergie": [
+   {
+    "con": [
+     "Mongo Baby"
+    ],
+    "testo": "Mongo Baby copia le lacrime di Sorella Maggy."
+   }
+  ],
+  "hash": "5a017fdd12"
+ },
+ "o68": {
+  "nome_it": "Tecnologia",
+  "effetto": "Le lacrime sono sostituite da un laser perforante con gittata illimitata, sparato dall'occhio sinistro.",
+  "dettagli": [],
+  "sinergie": [
+   {
+    "con": [
+     "Brimstone"
+    ],
+    "testo": "Il laser si avvolge al raggio di Brimstone e dà un moltiplicatore di danno ×1,5."
+   },
+   {
+    "con": [
+     "Technology"
+    ],
+    "testo": "Ogni copia in più aggiunge un laser (massimo 16) senza ridurre danno o cadenza."
+   },
+   {
+    "con": [
+     "The Ludovico Technique"
+    ],
+    "testo": "Il laser diventa un grande anello controllabile, simile a Tech X."
+   },
+   {
+    "con": [
+     "Epic Fetus"
+    ],
+    "testo": "All'impatto del missile partono laser in tutte le direzioni."
+   },
+   {
+    "con": [
+     "Lachryphagy"
+    ],
+    "testo": "Spari un laser corto che forma una lacrima di Lachryphagy perforante."
+   }
+  ],
+  "hash": "84e91d02c2"
+ },
+ "o69": {
+  "nome_it": "Latte al Cioccolato",
+  "effetto": "Lacrime a carica: più carichi, più fanno danno (da circa il 10% fino al 400% del tuo danno).",
+  "dettagli": [],
+  "sinergie": [
+   {
+    "con": [
+     "Ipecac"
+    ],
+    "testo": "I colpi carichi fanno danni enormi, perché anche il +40 di Ipecac viene moltiplicato dalla carica."
+   },
+   {
+    "con": [
+     "Polyphemus"
+    ],
+    "testo": "Ogni colpo fa molto più danno e perde danno più lentamente quando trafigge."
+   },
+   {
+    "con": [
+     "20/20",
+     "The Inner Eye",
+     "Mutant Spider"
+    ],
+    "testo": "Spari più colpi carichi insieme."
+   },
+   {
+    "con": [
+     "Guppy",
+     "Explosivo"
+    ],
+    "testo": "Sparando velocemente colpi deboli generi tante mosche blu / lacrime esplosive."
+   },
+   {
+    "con": [
+     "The Forgotten"
+    ],
+    "testo": "Caricando la clava, invece di lanciarla la ingrandisci e aumenti il danno."
+   }
+  ],
+  "hash": "a0a2b83725"
+ },
+ "o70": {
+  "nome_it": "Ormoni della Crescita",
+  "effetto": "+1 danno e +0,2 velocità.",
+  "dettagli": [
+   "Conta per la trasformazione Spun."
+  ],
+  "sinergie": [],
+  "hash": "9686e6c79b"
+ },
+ "o71": {
+  "nome_it": "Mini Fungo",
+  "effetto": "Isaac diventa più piccolo e quindi più difficile da colpire. +0,3 velocità e +2,5 gittata.",
+  "dettagli": [
+   "Conta per la trasformazione Fun Guy."
+  ],
+  "sinergie": [],
+  "hash": "57e61395f0"
+ },
+ "o72": {
+  "nome_it": "Rosario",
+  "effetto": "+3 cuori d'anima e +0,5 lacrime. The Bible può comparire in qualsiasi pool di oggetti.",
+  "dettagli": [
+   "Quando The Bible prende il posto di un oggetto, quell'oggetto conta come già visto e potrebbe non ricomparire.",
+   "Conta per la trasformazione Seraphim."
+  ],
+  "sinergie": [],
+  "hash": "4086bd2a09"
+ },
+ "o73": {
+  "nome_it": "Cubo di Carne",
+  "effetto": "Un famiglio orbitante blocca i proiettili e fa 52,5 danni da contatto al secondo. Le copie successive lo potenziano.",
+  "dettagli": [
+   "Livello 2: spara anche lacrime da 3,5 danni ogni 0,73 secondi.",
+   "Livello 3: diventa un Meat Boy che insegue i nemici (12,5 danni al secondo).",
+   "Livello 4: il Meat Boy si ingrandisce e fa 25 danni al secondo. La quinta copia ricomincia dal livello 1."
+  ],
+  "sblocco": "Sconfiggi Mom.",
+  "sinergie": [
+   {
+    "con": [
+     "Book of Revelations"
+    ],
+    "testo": "I Cavalieri (Harbinger) non ancora sconfitti sostituiscono il boss del piano: più occasioni di trovare altri Cubi."
+   },
+   {
+    "con": [
+     "Box of Friends",
+     "Monster Manual"
+    ],
+    "testo": "Le copie extra si uniscono al primo cubo e ne alzano il livello."
+   }
+  ],
+  "hash": "6be43dba2b"
+ },
+ "o74": {
+  "nome_it": "Un Quarto di Dollaro",
+  "effetto": "Ti dà 25 monete.",
+  "dettagli": [],
+  "sblocco": "Sconfiggi Mom's Heart 8 volte.",
+  "sinergie": [],
+  "hash": "34a13bbf53"
+ },
+ "o75": {
+  "nome_it": "PHD",
+  "effetto": "Identifica tutte le pillole, ne crea una e cura 2 cuori rossi. Trasforma alcune pillole negative in positive o ne toglie l'effetto negativo.",
+  "dettagli": [
+   "La macchina per donare il sangue e IV Bag rendono 2-3 monete in modalità Normale e 2 in Difficile."
+  ],
+  "sinergie": [],
+  "hash": "362d0ebb32"
+ },
+ "o76": {
+  "nome_it": "Vista a Raggi X",
+  "effetto": "Apre automaticamente le Stanze Segrete e Super Segrete.",
+  "dettagli": [],
+  "sinergie": [],
+  "hash": "b52b140550"
+ },
+ "o77": {
+  "nome_it": "Il Mio Piccolo Unicorno",
+  "effetto": "Attivo: per 6 secondi sei invulnerabile e hai +0,28 velocità; non spari, ma fai danno da contatto (20 danni, due volte al secondo).",
+  "dettagli": [],
+  "sinergie": [
+   {
+    "con": [
+     "Car Battery"
+    ],
+    "testo": "Raddoppia la durata dell'invulnerabilità."
+   },
+   {
+    "con": [
+     "4.5 Volt"
+    ],
+    "testo": "Con una fonte di danno attiva puoi restare invulnerabile per tutta la stanza."
+   },
+   {
+    "con": [
+     "Mom's Knife"
+    ],
+    "testo": "Il coltello fa danno da contatto nella direzione in cui lo tenevi."
+   }
+  ],
+  "hash": "7b64f7c9c6"
+ },
+ "o78": {
+  "nome_it": "Libro della Rivelazione",
+  "effetto": "Attivo: +1 cuore d'anima. Se lo usi su un piano, uno dei Cavalieri (Harbinger) sostituisce il boss quando possibile.",
+  "dettagli": [
+   "Tenerlo in mano mentre uccidi il boss finale del piano aumenta del 17,5% la probabilità della Stanza del Diavolo/Angelo.",
+   "Conta per la trasformazione Bookworm."
+  ],
+  "sblocco": "Sconfiggi uno dei Cavalieri (Harbinger).",
+  "sinergie": [
+   {
+    "con": [
+     "Car Battery"
+    ],
+    "testo": "Ti dà due cuori d'anima."
+   },
+   {
+    "con": [
+     "There's Options"
+    ],
+    "testo": "Battuto il Cavaliere compaiono sia un oggetto del pool del boss sia Ball of Bandages o Cube of Meat."
+   }
+  ],
+  "hash": "2466aa617e"
+ },
+ "o79": {
+  "nome_it": "Il Marchio",
+  "effetto": "+1 cuore nero, +1 danno e +0,2 velocità.",
+  "dettagli": [
+   "Conta per la trasformazione Leviathan."
+  ],
+  "sinergie": [
+   {
+    "con": [
+     "Black Feather"
+    ],
+    "testo": "Conta come oggetto malvagio e dà un aumento di danno."
+   }
+  ],
+  "hash": "09a2887cbc"
+ },
+ "o80": {
+  "nome_it": "Il Patto",
+  "effetto": "+2 cuori neri, +0,5 danno e +0,7 lacrime.",
+  "dettagli": [
+   "Conta per la trasformazione Leviathan."
+  ],
+  "sinergie": [
+   {
+    "con": [
+     "Black Feather"
+    ],
+    "testo": "Conta come oggetto malvagio e dà un aumento di danno."
+   }
+  ],
+  "hash": "6b86268201"
+ },
+ "o81": {
+  "nome_it": "Gatto Morto",
+  "effetto": "I tuoi contenitori di cuore rosso scendono a 1, ma ottieni 9 vite extra: quando muori rinasci con 1 contenitore di cuore, di solito nella stanza precedente.",
+  "dettagli": [
+   "Non toglie cuori d'anima o neri, tranne se lo prendi con ???, The Soul, Black Judas, Tainted Judas, Tainted ???, Tainted Forgotten o Tainted Bethany.",
+   "La testa di Guppy ti segue ma non fa nulla; sparisce quando hai usato tutte le vite.",
+   "Conta per la trasformazione Guppy."
+  ],
+  "sinergie": [
+   {
+    "con": [
+     "Guppy's Paw"
+    ],
+    "testo": "Conta per la trasformazione e può convertire in cuori d'anima il contenitore che ottieni rinascendo."
+   }
+  ],
+  "hash": "fc7f0399fe"
+ },
+ "o82": {
+  "nome_it": "Signore dell'Abisso",
+  "effetto": "Ti fa volare. +0,3 velocità.",
+  "dettagli": [
+   "Conta per la trasformazione Leviathan."
+  ],
+  "sinergie": [],
+  "hash": "17d9224b7f"
+ },
+ "o83": {
+  "nome_it": "Il Chiodo",
+  "effetto": "Attivo: +mezzo cuore nero. Per la stanza attuale +2 danno, −0,18 velocità, rompi gli ostacoli camminandoci contro e fai danno da contatto.",
+  "dettagli": [
+   "Usato più volte nella stessa stanza il danno si somma, il malus di velocità no.",
+   "Fai 20 danni da contatto due volte al secondo, ma il contatto ti fa comunque male.",
+   "Conta per la trasformazione Leviathan."
+  ],
+  "sblocco": "Completa la Boss Rush con Azazel.",
+  "sinergie": [],
+  "hash": "8dc731655b"
+ },
+ "o84": {
+  "nome_it": "Dobbiamo Scendere Più Giù!",
+  "effetto": "Attivo: crea una botola verso il piano successivo. Una volta per piano, usato sulle caselle decorate crea invece un Crawl Space.",
+  "dettagli": [
+   "Le caselle decorate sono quelle con grafica speciale (per esempio erba o carta nel Basement).",
+   "Nella Dark Room, usato sulle chiazze di terra fa uscire un forziere casuale."
+  ],
+  "sinergie": [],
+  "hash": "366c4d1610"
+ },
+ "o85": {
+  "nome_it": "Mazzo di Carte",
+  "effetto": "Attivo: ti dà una carta casuale.",
+  "dettagli": [
+   "Se gli spazi per le carte sono pieni, la nuova carta va nel primo e quella vecchia cade a terra."
+  ],
+  "sinergie": [],
+  "hash": "ad26559b97"
+ },
+ "o86": {
+  "nome_it": "Il Dente di Monstro",
+  "effetto": "Attivo: un Monstro amico salta su un nemico casuale, facendo 120 danni e distruggendo gli ostacoli vicini.",
+  "dettagli": [
+   "Se non ci sono nemici, salta su di te."
+  ],
+  "sblocco": "Completa il Capitolo 1.",
+  "sinergie": [
+   {
+    "con": [
+     "Car Battery"
+    ],
+    "testo": "Monstro fa il doppio dei danni."
+   }
+  ],
+  "hash": "13022d8f13"
+ },
+ "o87": {
+  "nome_it": "Le Corna di Loki",
+  "effetto": "Probabilità di sparare lacrime nelle quattro direzioni, come il boss Loki.",
+  "dettagli": [],
+  "sblocco": "Sconfiggi Lokii.",
+  "sinergie": [
+   {
+    "con": [
+     "Mom's Eye"
+    ],
+    "testo": "Quando si attiverebbe Mom's Eye si attivano le Corna; altrimenti la loro probabilità resta normale."
+   },
+   {
+    "con": [
+     "Tiny Planet"
+    ],
+    "testo": "Le lacrime extra seguono l'orbita di Tiny Planet: grande aumento delle lacrime sparate."
+   }
+  ],
+  "hash": "1d0193003c"
+ },
+ "o88": {
+  "nome_it": "Piccolo Paffuto",
+  "effetto": "Un famiglio Charger: quando spari si lancia attraverso la stanza e danneggia i nemici sulla sua strada finché non colpisce un muro o un ostacolo.",
+  "dettagli": [
+   "Fa 3,5 danni per tick.",
+   "Risente dello slancio come le lacrime, quindi può partire in diagonale."
+  ],
+  "sblocco": "Completa il Capitolo 2.",
+  "sinergie": [],
+  "hash": "0dffd42466"
+ },
+ "o89": {
+  "nome_it": "Morso di Ragno",
+  "effetto": "25% di probabilità di sparare lacrime che rallentano i nemici e i loro proiettili.",
+  "dettagli": [
+   "Conta per la trasformazione Spider Baby."
+  ],
+  "sinergie": [
+   {
+    "con": [
+     "Technology",
+     "Technology 2",
+     "Tech.5",
+     "Tech X",
+     "Brimstone"
+    ],
+    "testo": "Il laser diventa rosa chiaro e può rallentare i nemici."
+   }
+  ],
+  "hash": "41e64a53fe"
+ },
+ "o90": {
+  "nome_it": "Il Sassolino",
+  "effetto": "+1 danno e +0,2 lacrime, ma −0,2 velocità.",
+  "dettagli": [],
+  "sblocco": "Distruggi 100 rocce colorate (Tinted Rocks).",
+  "sinergie": [],
+  "hash": "810f1a228a"
+ },
+ "o91": {
+  "nome_it": "Elmetto da Speleologo",
+  "effetto": "Mostra sulla mappa il tipo delle stanze vicine fino a 2 stanze di distanza, comprese Stanze Segrete e Super Segrete. Blocca i proiettili che cadono dall'alto.",
+  "dettagli": [
+   "Rivela anche le stanze dei mini-boss.",
+   "Non blocca il piede di Mom o altri attacchi a pestone."
+  ],
+  "sinergie": [],
+  "hash": "075f2e57bf"
+ },
+ "o92": {
+  "nome_it": "Super Benda",
+  "effetto": "+1 contenitore di cuore rosso pieno e +2 cuori d'anima. Cura anche un cuore in più.",
+  "dettagli": [],
+  "sblocco": "Ottieni Super Bandage Girl raccogliendo 4 copie di Ball of Bandages nella stessa partita.",
+  "sinergie": [],
+  "hash": "5eacf4238c"
+ },
+ "o93": {
+  "nome_it": "Il Gamekid",
+  "effetto": "Attivo: per 6,5 secondi diventi una creatura simile a Pac-Man: invulnerabile, spaventi tutti i nemici e fai danno da contatto invece di sparare.",
+  "dettagli": [
+   "Fai 20 danni da contatto, due colpi al secondo per nemico.",
+   "Ogni nemico ucciso ha una probabilità di curarti mezzo cuore rosso."
+  ],
+  "sblocco": "Visita 10 sale giochi (Arcade).",
+  "sinergie": [
+   {
+    "con": [
+     "Car Battery"
+    ],
+    "testo": "Raddoppia la durata dell'invincibilità (non il danno)."
+   },
+   {
+    "con": [
+     "4.5 Volt"
+    ],
+    "testo": "Con una fonte di danno attiva puoi restare invulnerabile per tutta la stanza."
+   }
+  ],
+  "hash": "358bea0d5d"
+ },
+ "o94": {
+  "nome_it": "Sacco di Monete",
+  "effetto": "Un famiglio che lascia una moneta ogni 2 stanze (la prima dopo 1 stanza).",
+  "dettagli": [],
+  "sblocco": "Sconfiggi Isaac con Cain.",
+  "sinergie": [
+   {
+    "con": [
+     "BFFS!"
+    ],
+    "testo": "Lascia monete più spesso, con lo schema 1, 2, 2, 2 stanze."
+   }
+  ],
+  "hash": "61813822d5"
+ }
+}
