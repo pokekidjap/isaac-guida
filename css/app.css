@@ -275,3 +275,6 @@ textarea {
 .avviso.versione { border-left: 3px solid #8fb8ff; }
 .bottoni-versione { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 8px; }
 .bottoni-versione button { border: 1px solid var(--bordo); background: var(--pannello-2); color: var(--testo); border-radius: 999px; padding: 6px 12px; cursor: pointer; font-weight: 600; }
+
+/* elenco completo: il browser disegna davvero solo le righe vicine allo schermo */
+.elenco .voce { content-visibility: auto; contain-intrinsic-size: auto 76px; }

@@ -6,7 +6,6 @@
   "use strict";
 
   const FILE_DATI = ["oggetti", "trinket", "carte", "pillole"];
-  const BLOCCO = 60; // voci disegnate alla volta nell'elenco
 
   const D = { voci: [], personaggi: [], sfide: [], obiettivi: [], perAch: new Map(), segniPer: new Map(), perCodice: new Map(), perNomeEn: new Map(), glossario: null, meta: null };
   const vista = document.getElementById("vista");
@@ -15,7 +14,7 @@
 
   // stato della ricerca, conservato quando apri una scheda e torni indietro
   const FILTRI = ["tipo", "dlc", "qualita", "pool", "sblocco"];
-  const stato = { q: "", tipo: "", dlc: "", qualita: "", pool: "", sblocco: "", scroll: 0, mostrati: BLOCCO };
+  const stato = { q: "", tipo: "", dlc: "", qualita: "", pool: "", sblocco: "", scroll: 0 };
   try { stato.vista = localStorage.getItem("isaac-guida-vista") || "elenco"; } catch (err) { stato.vista = "elenco"; }
   try { stato.ordine = localStorage.getItem("isaac-guida-ordine") || ""; } catch (err) { stato.ordine = ""; }
 
@@ -288,22 +287,21 @@
           <button data-vista="elenco" aria-pressed="${stato.vista !== "griglia"}">Elenco</button>
           <button data-vista="griglia" aria-pressed="${stato.vista === "griglia"}">Griglia</button>
         </span></div>
-      <ul class="elenco" id="elenco"></ul>
-      <div id="altri" class="altri" hidden><button>Mostra altri</button></div>`;
+      <ul class="elenco" id="elenco"></ul>`;
 
     const q = document.getElementById("q");
-    q.addEventListener("input", () => { stato.q = q.value; stato.mostrati = BLOCCO; disegnaElenco(); });
+    q.addEventListener("input", () => { stato.q = q.value; disegnaElenco(); });
     vista.querySelectorAll(".filtri select[data-f]").forEach((s) => {
-      s.addEventListener("change", () => { stato[s.dataset.f] = s.value; stato.mostrati = BLOCCO; disegnaElenco(); });
+      s.addEventListener("change", () => { stato[s.dataset.f] = s.value; disegnaElenco(); });
     });
     // l'ordine non è un filtro: non lo azzera "Azzera filtri" e resta ricordato sul dispositivo
     vista.querySelector("[data-o]").addEventListener("change", (e) => {
       stato.ordine = e.target.value;
       try { localStorage.setItem("isaac-guida-ordine", stato.ordine); } catch (err) { /* memoria piena o bloccata */ }
-      stato.mostrati = BLOCCO; disegnaElenco();
+      disegnaElenco();
     });
     document.getElementById("azzera").addEventListener("click", () => {
-      Object.assign(stato, { q: "", tipo: "", dlc: "", qualita: "", pool: "", sblocco: "", mostrati: BLOCCO, scroll: 0 });
+      Object.assign(stato, { q: "", tipo: "", dlc: "", qualita: "", pool: "", sblocco: "", scroll: 0 });
       elenco();
     });
     vista.querySelectorAll("[data-vista]").forEach((b) => b.addEventListener("click", () => {
@@ -312,12 +310,6 @@
       vista.querySelectorAll("[data-vista]").forEach((x) => x.setAttribute("aria-pressed", String(x === b)));
       disegnaElenco();
     }));
-    const altri = document.getElementById("altri");
-    altri.querySelector("button").addEventListener("click", mostraAltri);
-    if ("IntersectionObserver" in window) {
-      new IntersectionObserver((ee) => { if (ee.some((e) => e.isIntersecting)) mostraAltri(); },
-        { rootMargin: "600px" }).observe(altri);
-    }
     disegnaElenco();
     window.scrollTo(0, stato.scroll);
   }
@@ -355,21 +347,11 @@
     const ul = document.getElementById("elenco");
     if (!risultati.length) {
       ul.innerHTML = `<li class="vuoto">Nessun risultato.</li>`;
-      document.getElementById("altri").hidden = true;
       return;
     }
     ul.classList.toggle("griglia", stato.vista === "griglia");
-    ul.innerHTML = risultati.slice(0, stato.mostrati).map(riga).join("");
-    document.getElementById("altri").hidden = stato.mostrati >= risultati.length;
-  }
-
-  function mostraAltri() {
-    const ul = document.getElementById("elenco");
-    if (!ul || stato.mostrati >= risultati.length) return;
-    const da = stato.mostrati;
-    stato.mostrati += BLOCCO;
-    ul.insertAdjacentHTML("beforeend", risultati.slice(da, stato.mostrati).map(riga).join(""));
-    document.getElementById("altri").hidden = stato.mostrati >= risultati.length;
+    // tutte le voci in una volta: le icone si caricano solo quando arrivano sullo schermo
+    ul.innerHTML = risultati.map(riga).join("");
   }
 
   // salva la posizione nell'elenco prima di aprire una scheda
