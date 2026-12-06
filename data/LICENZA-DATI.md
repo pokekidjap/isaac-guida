@@ -12,5 +12,9 @@ Ogni voce contiene il collegamento alla pagina originale della wiki ("fonte").
 
 Questi dati derivati sono distribuiti con la stessa licenza CC BY-SA 4.0.
 
+Le icone del gioco (cartella `icone/sprite/`, fuori da questa cartella) **non** sono coperte
+da questa licenza: sono grafica originale © Edmund McMillen / Nicalis, prese dalla stessa wiki,
+e vengono rimosse su richiesta dei titolari.
+
 The Binding of Isaac è un'opera di Edmund McMillen / Nicalis. Questa è una guida
 non ufficiale, senza legami con gli autori del gioco.

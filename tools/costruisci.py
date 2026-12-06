@@ -48,6 +48,20 @@ def leggi(p):
     return json.loads(Path(p).read_text(encoding="utf-8"))
 
 
+SPRITE = BASE.parent / "icone" / "sprite"
+SPRITE_MANCANTI = []
+
+
+def con_immagine(voce, codice):
+    """Aggiunge il percorso dell'icona (tools/scarica_sprite.py) se il file esiste."""
+    nome = "pillola" if codice.startswith("p") else codice
+    if (SPRITE / f"{nome}.png").exists():
+        voce["img"] = f"icone/sprite/{nome}.png"
+    else:
+        SPRITE_MANCANTI.append(codice)
+    return voce
+
+
 def scrivi(p, obj, compatto=False):
     testo = json.dumps(obj, ensure_ascii=False, separators=(",", ":")) if compatto \
         else json.dumps(obj, ensure_ascii=False, indent=1)
@@ -312,7 +326,7 @@ def costruisci_personaggi(trad, indice, usate, nomi_it, scadute, numeri_sospetti
                 numeri_sospetti.append(f"{codice} {o['nome_en']}: {', '.join(sorted(extra))}")
             if t.get("nome_it"):
                 nomi_it.setdefault(t["nome_it"].lower(), []).append(codice)
-        uscita.append(voce)
+        uscita.append(con_immagine(voce, codice))
     scrivi(DATA / "personaggi.json", uscita, compatto=True)
     for a in avvisi:
         print("  ", a)
@@ -506,6 +520,15 @@ def aggiorna_service_worker():
     testo = sw.read_text(encoding="utf-8")
     testo = re.sub(r'const VERSIONE = ".*?";', f'const VERSIONE = "{versione}";', testo)
     testo = re.sub(r"const FILE = \[.*?\];", "const FILE = " + json.dumps(["./"] + file) + ";", testo, flags=re.S)
+    # le icone hanno una cache a parte, con una versione propria: correggere un testo
+    # non fa riscaricare tutte le immagini
+    sprite = sorted(SPRITE.glob("*.png"))
+    hs = hashlib.sha1()
+    for f in sprite:
+        hs.update(f.name.encode() + f.read_bytes())
+    testo = re.sub(r'const VERSIONE_SPRITE = ".*?";', f'const VERSIONE_SPRITE = "{hs.hexdigest()[:12]}";', testo)
+    testo = re.sub(r"const SPRITE = \[.*?\];", "const SPRITE = " + json.dumps([f.stem for f in sprite], separators=(",", ":")) + ";",
+                   testo, flags=re.S)
     sw.write_text(testo, encoding="utf-8")
     return versione
 
@@ -538,7 +561,7 @@ def main():
                     numeri_sospetti.append(f"{codice} {o['nome_en']}: {', '.join(sorted(extra))}")
                 if t.get("nome_it"):
                     nomi_it.setdefault(t["nome_it"].lower(), []).append(codice)
-            uscita.append(costruisci_voce(o, cat, pref, t))
+            uscita.append(con_immagine(costruisci_voce(o, cat, pref, t), codice))
             indice.setdefault(o["nome_en"], codice)
         scrivi(DATA / f"{nome_file}.json", uscita, compatto=True)
         conteggi[nome_file] = {"tradotti": sum(v["tr"] for v in uscita), "totale_wiki": len(uscita)}
@@ -569,6 +592,9 @@ def main():
     for nome, c in conteggi.items():
         print(f"{nome}: {c['tradotti']} tradotti su {c['totale_wiki']}")
     print("versione per l'uso offline (sw.js):", aggiorna_service_worker())
+    if SPRITE_MANCANTI:
+        print(f"  ATTENZIONE: {len(SPRITE_MANCANTI)} voci senza icona (esegui tools/scarica_sprite.py):",
+              ", ".join(SPRITE_MANCANTI[:30]))
     orfane = set(trad) - usate
     if orfane:
         print("  Traduzioni senza voce corrispondente:", ", ".join(sorted(orfane)))

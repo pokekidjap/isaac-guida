@@ -16,6 +16,7 @@
   // stato della ricerca, conservato quando apri una scheda e torni indietro
   const FILTRI = ["tipo", "dlc", "qualita", "pool", "sblocco"];
   const stato = { q: "", tipo: "", dlc: "", qualita: "", pool: "", sblocco: "", scroll: 0, mostrati: BLOCCO };
+  try { stato.vista = localStorage.getItem("isaac-guida-vista") || "elenco"; } catch (err) { stato.vista = "elenco"; }
   const statoPers = { q: "", gruppo: "", scroll: 0 };
   const statoSfide = { q: "", filtro: "", scroll: 0 };
   let risultati = [];
@@ -46,8 +47,9 @@
     ["pillola", "Pillole", (v) => v.cat === "pillola"],
   ];
 
-  // riquadro segnaposto (niente sprite del gioco): lettera + colore
+  // riquadro colorato (lettera + colore): si usa per le sfide e quando un'icona non è disponibile
   function segno(v) {
+    if (v.cat === "personaggio") return { t: iniziale(v), c: v.tainted ? "c-tainted" : "c-pers" };
     if (v.cat === "oggetto") return { t: v.tipo === "attivo" ? "A" : "P", c: "q" + (v.qualita ?? 0) };
     if (v.cat === "trinket") return { t: "T", c: "c-trinket" };
     if (v.cat === "pillola") return { t: "●", c: "c-pill-" + (v.polarita || "neutra") };
@@ -62,6 +64,21 @@
     if (v.cat === "pillola") return v.polarita === "positiva" ? "+" : v.polarita === "negativa" ? "−" : "±";
     return nomeTipo(v.tipo).split(" (")[0];
   }
+
+  // icona del gioco (scaricata dalla wiki); se manca o non si carica resta il riquadro colorato
+  function icona(v, grande) {
+    const s = segno(v);
+    const cl = `segno${grande ? " grande" : ""}`;
+    if (!v.img) return `<span class="${cl} ${s.c}" aria-hidden="true">${esc(s.t)}</span>`;
+    return `<span class="${cl} sprite${v.cat === "carta" ? " carta" : ""}" aria-hidden="true" data-t="${esc(s.t)}" data-c="${s.c}"><img src="${v.img}" alt="" loading="lazy" decoding="async"></span>`;
+  }
+  document.addEventListener("error", (e) => {
+    const box = e.target.tagName === "IMG" && e.target.parentNode;
+    if (!box || !box.classList || !box.classList.contains("sprite")) return;
+    box.classList.remove("sprite");
+    box.classList.add(box.dataset.c);
+    box.textContent = box.dataset.t;
+  }, true);
 
   async function carica(file) {
     const r = await fetch(file, { cache: "no-cache" });
@@ -221,7 +238,11 @@
             ...(daTradurre ? [["en", "Non ancora tradotti"]] : [])], stato.sblocco)}
         </select>
       </div>
-      <div class="conteggio"><span id="conta"></span><button id="azzera" hidden>Azzera filtri</button></div>
+      <div class="conteggio"><span id="conta"></span><button id="azzera" hidden>Azzera filtri</button>
+        <span class="scelta-vista" role="group" aria-label="Aspetto dell'elenco">
+          <button data-vista="elenco" aria-pressed="${stato.vista !== "griglia"}">Elenco</button>
+          <button data-vista="griglia" aria-pressed="${stato.vista === "griglia"}">Griglia</button>
+        </span></div>
       <ul class="elenco" id="elenco"></ul>
       <div id="altri" class="altri" hidden><button>Mostra altri</button></div>`;
 
@@ -234,6 +255,12 @@
       Object.assign(stato, { q: "", tipo: "", dlc: "", qualita: "", pool: "", sblocco: "", mostrati: BLOCCO, scroll: 0 });
       elenco();
     });
+    vista.querySelectorAll("[data-vista]").forEach((b) => b.addEventListener("click", () => {
+      stato.vista = b.dataset.vista;
+      try { localStorage.setItem("isaac-guida-vista", stato.vista); } catch (err) { /* memoria piena o bloccata */ }
+      vista.querySelectorAll("[data-vista]").forEach((x) => x.setAttribute("aria-pressed", String(x === b)));
+      disegnaElenco();
+    }));
     const altri = document.getElementById("altri");
     altri.querySelector("button").addEventListener("click", mostraAltri);
     if ("IntersectionObserver" in window) {
@@ -245,10 +272,9 @@
   }
 
   function rigaVoce(v) {
-    const s = segno(v);
     return `
       <li class="voce"><a href="#/voce/${v.k}">
-        <span class="segno ${s.c}" aria-hidden="true">${s.t}</span>
+        ${icona(v)}
         <span>
           <span class="nome">${esc(nomeVisibile(v))}</span>
           ${haNomeIt(v) ? `<span class="nome-en"> (${esc(v.nome_en)})</span>` : ""}
@@ -262,6 +288,13 @@
       </a></li>`;
   }
 
+  function cellaGriglia(v) {
+    const nome = nomeVisibile(v) + (haNomeIt(v) ? ` (${v.nome_en})` : "");
+    return `<li class="cella"><a href="#/voce/${v.k}" title="${esc(nome)}" aria-label="${esc(nome)}">
+      ${icona(v)}${v.cat === "pillola" ? `<span class="angolo c-pill-${v.polarita || "neutra"}" aria-hidden="true">${esc(etichettaBreve(v))}</span>` : ""}</a></li>`;
+  }
+  const riga = (v) => (stato.vista === "griglia" ? cellaGriglia(v) : rigaVoce(v));
+
   function disegnaElenco() {
     risultati = filtra();
     const attivi = FILTRI.some((k) => stato[k] !== "") || stato.q;
@@ -274,7 +307,8 @@
       document.getElementById("altri").hidden = true;
       return;
     }
-    ul.innerHTML = risultati.slice(0, stato.mostrati).map(rigaVoce).join("");
+    ul.classList.toggle("griglia", stato.vista === "griglia");
+    ul.innerHTML = risultati.slice(0, stato.mostrati).map(riga).join("");
     document.getElementById("altri").hidden = stato.mostrati >= risultati.length;
   }
 
@@ -283,13 +317,13 @@
     if (!ul || stato.mostrati >= risultati.length) return;
     const da = stato.mostrati;
     stato.mostrati += BLOCCO;
-    ul.insertAdjacentHTML("beforeend", risultati.slice(da, stato.mostrati).map(rigaVoce).join(""));
+    ul.insertAdjacentHTML("beforeend", risultati.slice(da, stato.mostrati).map(riga).join(""));
     document.getElementById("altri").hidden = stato.mostrati >= risultati.length;
   }
 
   // salva la posizione nell'elenco prima di aprire una scheda
   vista.addEventListener("click", (e) => {
-    if (!e.target.closest(".voce a")) return;
+    if (!e.target.closest(".voce a, .cella a")) return;
     if (location.hash.startsWith("#/personaggi")) statoPers.scroll = window.scrollY;
     else if (location.hash.startsWith("#/sfide")) statoSfide.scroll = window.scrollY;
     else stato.scroll = window.scrollY;
@@ -310,7 +344,6 @@
     if (v.cat === "sfida") return schedaSfida(v);
     const sfidaPremio = v.sblocco && D.sfide.find((x) => x.premio.achievement_id === v.sblocco.achievement_id);
     titolo.textContent = nomeVisibile(v);
-    const s = segno(v);
     const q = v.qualita ?? 0;
     const pool = (lista) => lista.length ? lista.map((p) => esc(nomePool(p))).join(", ") : "—";
 
@@ -328,7 +361,7 @@
     vista.innerHTML = `
       <article class="dettaglio">
         <div class="intestazione">
-          <span class="segno grande ${s.c}" aria-hidden="true">${s.t}</span>
+          ${icona(v, true)}
           <div>
             <h2>${esc(nomeVisibile(v))}</h2>
             ${haNomeIt(v) ? `<div class="nome-en">Nel gioco: <strong>${esc(v.nome_en)}</strong></div>` : ""}
@@ -473,7 +506,7 @@
   function rigaPersonaggio(v) {
     return `
       <li class="voce"><a href="#/voce/${v.k}">
-        <span class="segno ${v.tainted ? "c-tainted" : "c-pers"}" aria-hidden="true">${esc(iniziale(v))}</span>
+        ${icona(v)}
         <span>
           <span class="nome">${esc(nomeVisibile(v))}</span>
           <span class="riassunto">${esc(v.effetto)}</span>
@@ -534,7 +567,7 @@
     vista.innerHTML = `
       <article class="dettaglio">
         <div class="intestazione">
-          <span class="segno grande ${v.tainted ? "c-tainted" : "c-pers"}" aria-hidden="true">${esc(iniziale(v))}</span>
+          ${icona(v, true)}
           <div>
             <h2>${esc(nomeVisibile(v))}</h2>
             ${haNomeIt(v) ? `<div class="nome-en">Nel gioco: <strong>${esc(v.nome_en)}</strong></div>` : ""}
@@ -1060,11 +1093,15 @@
           così puoi riconoscere l'oggetto nel gioco. La ricerca funziona con entrambi i nomi.</p>
 
         <h2>Immagini</h2>
-        <p>Questa guida non usa immagini, sprite o grafica del gioco né di altre guide:
-          i riquadri colorati sono segnaposto generici. Per gli oggetti il colore indica la qualità e la lettera
-          A/P indica attivo o passivo; T = trinket, C = carta, R = runa, ✦ = pietra dell'anima, ● = pillola
-          (verde positiva, rossa negativa, grigia neutra). Per i personaggi c'è l'iniziale del nome
-          (chiaro = normale, scuro = Tainted) e i cuori sono semplici simboli colorati.</p>
+        <p>Le icone di oggetti, trinket, carte, pillole e personaggi sono la grafica originale del gioco,
+          © Edmund McMillen / Nicalis. Sono prese dalla
+          <a href="https://bindingofisaacrebirth.wiki.gg/" target="_blank" rel="noopener">The Binding of Isaac: Rebirth Wiki</a>
+          e <strong>non</strong> rientrano nella licenza CC BY-SA dei testi: restano dei loro proprietari e vengono
+          rimosse su richiesta. Le pillole hanno tutte la stessa icona perché nel gioco il colore di ogni effetto
+          cambia a ogni partita: il segno +, − o ± indica se l'effetto è positivo, negativo o neutro.</p>
+        <p>Se un'icona non è disponibile compare un riquadro colorato: per gli oggetti il colore indica la qualità
+          e la lettera A/P attivo o passivo; T = trinket, C = carta, R = runa, ✦ = pietra dell'anima, ● = pillola.
+          Le sfide e i cuori usano sempre simboli generici.</p>
 
         <h2>Versione dei dati</h2>
         <ul>
@@ -1092,6 +1129,8 @@
   if ("serviceWorker" in navigator && location.protocol.startsWith("http")) {
     const giaControllata = !!navigator.serviceWorker.controller;
     navigator.serviceWorker.register("sw.js").catch(() => { /* senza offline la guida funziona lo stesso */ });
+    // completa in sottofondo il salvataggio delle icone (se un avvio precedente è stato interrotto)
+    navigator.serviceWorker.ready.then((r) => r.active && r.active.postMessage("riempi-sprite")).catch(() => {});
     navigator.serviceWorker.addEventListener("controllerchange", () => {
       if (!giaControllata) return; // prima installazione: niente da ricaricare
       const d = avviso(`Guida aggiornata. <a href="#" id="ricarica">Tocca qui per vedere la nuova versione.</a>`);

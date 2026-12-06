@@ -24,7 +24,9 @@ Afterbirth, Afterbirth+, Repentance e Repentance+. Pensata per iPhone.
 | `tools/da_tradurre.py` | Mostra le voci ancora da tradurre o da ricontrollare. |
 | `tools/costruisci.py` | Unisce dati e traduzioni → `data/*.json` e aggiorna la versione in `sw.js`. |
 | `tools/icone.py` | Ridisegna le icone PNG in `icone/` (disegno generico, nessuna grafica del gioco). |
+| `tools/scarica_sprite.py` | Scarica dalla wiki le icone del gioco in `icone/sprite/` (o1.png = oggetto 1, g1.png = personaggio 1…). |
 | `icone/` | Icone dell'app. |
+| `icone/sprite/` | Icone del gioco (© Edmund McMillen / Nicalis, vedi Licenze). |
 
 ## Provarla sul computer
 
@@ -42,6 +44,7 @@ clic la pagina resta vuota: il browser blocca la lettura dei file JSON.
 ```
 python tools/scarica_wiki.py --pagine-tutte
 python tools/estrai.py
+python tools/scarica_sprite.py
 python tools/costruisci.py
 ```
 
@@ -60,7 +63,7 @@ continua a usare la copia vecchia salvata.
 ## Funzionamento offline
 
 Alla prima apertura con internet l'app salva tutti i suoi file sul dispositivo
-(19 file, circa 1,2 MB) e da quel momento funziona anche senza connessione.
+(19 file, circa 1,2 MB, più le 1039 icone, circa 1,4 MB, scaricate in sottofondo) e da quel momento funziona anche senza connessione.
 I progressi (achievement spuntati) restano solo sul dispositivo: dalla pagina
 Progressi si può esportare un codice/file di backup e reimportarlo.
 
@@ -70,4 +73,6 @@ Progressi si può esportare un codice/file di backup e reimportarlo.
   [The Binding of Isaac: Rebirth Wiki](https://bindingofisaacrebirth.wiki.gg/),
   tradotti e adattati. Licenza [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
   Vedi `data/LICENZA-DATI.md`.
+- **Icone del gioco** (`icone/sprite/`): grafica originale © Edmund McMillen / Nicalis, presa
+  dalla wiki. **Non** è coperta dalla licenza CC BY-SA dei dati e viene rimossa su richiesta dei titolari.
 - **Codice** (`index.html`, `css/`, `js/`, `tools/*.py`): scritto per questo progetto.
