@@ -71,7 +71,29 @@ def con_immagine(voce, codice):
     return voce
 
 
+# "???" nel gioco è il nome di Blue Baby (personaggio e boss), del piano Blue Womb e di una pillola:
+# nei testi italiani si aggiunge tra parentesi di quale si tratta.
+PIANO_BLUE_WOMB = re.compile(r"\b(verso|per Boss Rush e|tranne|in stile|porte chiuse in) \?\?\?( \(e Hush\))?")
+BLUE_BABY = re.compile(r"(?<!pillole )(?<!pillola )\?\?\?(?!'s| \(|\))")
+NON_TOCCARE = {"nome_en", "nome_it", "con", "fonte", "pagina", "k", "img", "segno"}
+
+
+def chiarisci(x, chiave=None):
+    if isinstance(x, dict):
+        if x.get("k") == "p31":  # la pillola "???"
+            return x
+        return {k: (v if k in NON_TOCCARE else chiarisci(v, k)) for k, v in x.items()}
+    if isinstance(x, list):
+        return [chiarisci(v, chiave) for v in x]
+    if isinstance(x, str) and "???" in x:
+        x = PIANO_BLUE_WOMB.sub(lambda m: f"{m.group(1)} ??? (Blue Womb){' e Hush' if m.group(2) else ''}", x)
+        return BLUE_BABY.sub("??? (Blue Baby)", x)
+    return x
+
+
 def scrivi(p, obj, compatto=False):
+    if Path(p).parent == DATA:
+        obj = chiarisci(obj)
     testo = json.dumps(obj, ensure_ascii=False, separators=(",", ":")) if compatto \
         else json.dumps(obj, ensure_ascii=False, indent=1)
     Path(p).write_text(testo + "\n", encoding="utf-8")
@@ -378,6 +400,7 @@ def costruisci_sfide(trad, indice, usate, nomi_it, scadute, numeri_sospetti, fir
         t, f = trad.get(codice, (None, None))
         pers = PERSONAGGI_ALIAS.get(o["personaggio_en"], o["personaggio_en"])
         premio = o["premio"]
+        k_pers = {x["nome_en"]: f"g{x['id']}" for x in leggi(BASE / "fonte" / "personaggi.en.json")}.get(pers)
         premio_it, nome_pers, tipo = PREMI_IT.get(premio["achievement"], (None, None, None))
         voci_premio = per_ach.get(premio["achievement_id"], [])
         if nome_pers:
@@ -386,7 +409,7 @@ def costruisci_sfide(trad, indice, usate, nomi_it, scadute, numeri_sospetti, fir
             avvisi.append(f"{codice}: premio senza voce: {premio['achievement']}")
         voce = {
             "k": codice, "cat": "sfida", "id": o["id"], "nome_it": None, "nome_en": o["nome_en"], "dlc": o["dlc"],
-            "personaggio": {"nome": pers, "k": indice.get(pers)},
+            "personaggio": {"nome": pers, "k": k_pers or indice.get(pers)},  # "???" è Blue Baby, non la pillola
             "obiettivo": [OBIETTIVI_IT.get(x, x) for x in o["obiettivo_en"]],
             "obiettivo_speciale": o["obiettivo_speciale_en"] or None,
             "maledizioni": o["maledizioni_en"],

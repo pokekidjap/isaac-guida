@@ -1232,6 +1232,9 @@
         D.perCodice.set(v.k, v);
         if (!D.perNomeEn.has(v.nome_en)) D.perNomeEn.set(v.nome_en, v);
       });
+      // "???" nei collegamenti è quasi sempre Blue Baby, non la pillola con lo stesso nome
+      const blueBaby = personaggi.find((p) => p.nome_en === "???");
+      if (blueBaby) D.perNomeEn.set("???", blueBaby);
       Object.defineProperty(D, "obiettivi", {  // con Repentance (senza +) spariscono i 4 achievement solo-plus
         get: () => (suRep() ? obiettivi.filter((a) => !a.solo_plus) : obiettivi), configurable: true });
       obiettivi.forEach((a) => {
