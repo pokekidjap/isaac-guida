@@ -85,12 +85,31 @@ main { padding: 12px 14px 24px; max-width: 760px; margin: 0 auto; outline: none;
   color: var(--testo); -webkit-appearance: none; appearance: none;
 }
 .filtri select.attivo { border-color: var(--accento); color: #fff; background-color: #3a1a20; }
-.tipi { display: flex; flex-wrap: wrap; gap: 6px; margin: 0 0 8px; }
-.tipi button {
-  font-size: 14px; padding: 7px 12px; border-radius: 999px; cursor: pointer;
-  border: 1px solid var(--bordo); background: var(--pannello); color: var(--testo-2);
+.zona-filtri { position: relative; }
+.filtri .filtro {
+  flex: 0 0 auto; font-size: 15px; padding: 8px 28px 8px 12px; border-radius: 999px; cursor: pointer;
+  border: 1px solid var(--bordo); background: var(--pannello) no-repeat right 10px center / 10px
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10 6'%3E%3Cpath d='M0 0l5 6 5-6z' fill='%23a3a3ad'/%3E%3C/svg%3E");
+  color: var(--testo); white-space: nowrap;
 }
-.tipi button[aria-pressed="true"] { border-color: var(--accento); color: #fff; background: #3a1a20; }
+.filtri .filtro.attivo { border-color: var(--accento); color: #fff; background-color: #3a1a20; }
+.menu-tipi {
+  position: absolute; z-index: 20; top: calc(100% - 6px); left: 0; width: min(300px, 100%);
+  background: #26262c; border: 1px solid var(--bordo); border-radius: 14px; padding: 6px;
+  box-shadow: 0 12px 32px rgba(0, 0, 0, .55); display: grid;
+}
+.menu-tipi[hidden] { display: none; }
+.menu-tipi button {
+  display: flex; align-items: center; gap: 8px; text-align: left; font-size: 16px;
+  padding: 11px 10px; border: 0; border-radius: 9px; background: none; color: var(--testo); cursor: pointer;
+}
+.menu-tipi button:active { background: var(--pannello-2); }
+.menu-tipi .v { width: 18px; color: var(--accento-2); font-weight: 700; }
+.menu-tipi .fatto-menu {
+  justify-content: center; margin-top: 4px; border-top: 1px solid var(--bordo); border-radius: 0 0 9px 9px;
+  color: var(--accento-2); font-weight: 650;
+}
+.elenco > li[hidden] { display: none !important; }
 .conteggio { color: var(--testo-2); font-size: 13px; margin: 0 2px 8px; display: flex; justify-content: space-between; }
 .conteggio button { border: 0; background: none; color: var(--accento-2); padding: 0; cursor: pointer; font-size: 13px; }
 
@@ -284,3 +303,6 @@ textarea {
 
 /* elenco completo: il browser disegna davvero solo le righe vicine allo schermo */
 .elenco .voce { content-visibility: auto; contain-intrinsic-size: auto 76px; }
+
+/* niente attesa del doppio tocco (zoom) su iPhone: i tocchi rispondono subito */
+a, button, select, input, label { touch-action: manipulation; }

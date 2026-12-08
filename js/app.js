@@ -29,6 +29,7 @@
   const qual = (v) => (suRep() && v.qr != null ? v.qr : v.qualita);
   function scegliVersione(val) {
     versione = val;
+    svuotaListe();  // qualità e colori nelle righe dipendono dalla versione
     try { localStorage.setItem(CHIAVE_VERSIONE, val); } catch (err) { /* niente */ }
     document.querySelectorAll(".barra-versione").forEach((d) => d.remove());
     vai();
@@ -68,17 +69,24 @@
   const nomeVisibile = (v) => v.nome_it || v.nome_en;
   const haNomeIt = (v) => v.nome_it && v.nome_it !== v.nome_en;
 
-  // gruppi del filtro "Tipo" (chiave, etichetta del bottone, regola)
+  // gruppi del filtro "Tipo": chiave, nome nel menu, regola, nome corto sul bottone
   const GRUPPI_TIPO = [
-    ["passivo", "Passivi", (v) => v.cat === "oggetto" && v.tipo === "passivo"],
-    ["attivo", "Attivi", (v) => v.cat === "oggetto" && v.tipo === "attivo"],
-    ["trinket", "Trinket", (v) => v.cat === "trinket"],
-    ["carte", "Carte", (v) => v.cat === "carta" && (v.tipo === "carta" || v.tipo === "carta speciale")],
-    ["rune", "Rune", (v) => v.cat === "carta" && v.tipo === "runa"],
-    ["pietre", "Pietre dell'anima", (v) => v.cat === "carta" && v.tipo === "pietra dell'anima"],
-    ["altri", "Altri consumabili", (v) => v.cat === "carta" && v.tipo === "altro consumabile"],
-    ["pillola", "Pillole", (v) => v.cat === "pillola"],
+    ["passivo", "Oggetti passivi", (v) => v.cat === "oggetto" && v.tipo === "passivo", "Passivi"],
+    ["attivo", "Oggetti attivi", (v) => v.cat === "oggetto" && v.tipo === "attivo", "Attivi"],
+    ["trinket", "Trinket", (v) => v.cat === "trinket", "Trinket"],
+    ["carte", "Carte", (v) => v.cat === "carta" && (v.tipo === "carta" || v.tipo === "carta speciale"), "Carte"],
+    ["rune", "Rune", (v) => v.cat === "carta" && v.tipo === "runa", "Rune"],
+    ["pietre", "Pietre dell'anima", (v) => v.cat === "carta" && v.tipo === "pietra dell'anima", "Pietre"],
+    ["altri", "Altri consumabili", (v) => v.cat === "carta" && v.tipo === "altro consumabile", "Altri"],
+    ["pillola", "Pillole", (v) => v.cat === "pillola", "Pillole"],
   ];
+  function etichettaTipi() {
+    const s = GRUPPI_TIPO.filter((g) => stato.tipi.has(g[0]));
+    if (!s.length) return "Tutti i tipi";
+    if (s.length === 1) return s[0][1];
+    if (s.length === 2) return s[0][3] + " + " + s[1][3];
+    return s.length + " tipi";
+  }
 
   // riquadro colorato (lettera + colore): si usa per le sfide e quando un'icona non è disponibile
   function segno(v) {
@@ -139,6 +147,7 @@
   } catch (e) { salvataggioOk = false; }
 
   function salvaProgressi() {
+    giroFatti++;  // i lucchetti ✓/🔒 nelle righe già pronte si aggiornano quando si torna all'elenco
     try {
       localStorage.setItem(CHIAVE, JSON.stringify({ app: "isaac-guida", versione: 1,
         aggiornato: new Date().toISOString(), fatti: [...fatti].sort((a, b) => a - b) }));
@@ -214,12 +223,13 @@
     return v._cerca;
   }
 
-  function filtra() {
+  const listaBase = () => (stato.ordine === "qualita" ? ordinePerQualita() : (D.ordini[stato.ordine] || D.voci));
+
+  function criterio() {
     const parole = norm(stato.q).split(/\s+/).filter(Boolean);
     const gruppi = GRUPPI_TIPO.filter((g) => stato.tipi.has(g[0]));
     const [poolTipo, poolNome] = stato.pool ? [stato.pool.slice(0, 1), stato.pool.slice(2)] : [];
-    const lista = stato.ordine === "qualita" ? ordinePerQualita() : (D.ordini[stato.ordine] || D.voci);
-    return lista.filter((v) => {
+    return (v) => {
       if (gruppi.length && !gruppi.some((g) => g[2](v))) return false;
       if (stato.dlc && v.dlc !== stato.dlc) return false;
       if (stato.qualita !== "" && (v.cat !== "oggetto" || String(qual(v)) !== stato.qualita)) return false;
@@ -236,7 +246,7 @@
         if (!parole.every((p) => t.includes(p))) return false;
       }
       return true;
-    });
+    };
   }
 
   function opzioni(valori, scelto) {
@@ -259,11 +269,9 @@
         <input id="q" type="search" placeholder="Cerca per nome o effetto (es. lacrime, D6)"
           value="${esc(stato.q)}" autocomplete="off" autocorrect="off" spellcheck="false" enterkeyhint="search">
       </div>
-      <div class="tipi" role="group" aria-label="Tipo (puoi sceglierne più di uno)">
-        <button data-tipo="" aria-pressed="${!stato.tipi.size}">Tutti</button>
-        ${GRUPPI_TIPO.map((g) => `<button data-tipo="${g[0]}" aria-pressed="${stato.tipi.has(g[0])}">${esc(g[1])}</button>`).join("")}
-      </div>
+      <div class="zona-filtri">
       <div class="filtri">
+        <button class="filtro" id="b-tipi" aria-haspopup="true" aria-expanded="false">${esc(etichettaTipi())}</button>
         <select data-o="ordine" aria-label="Ordine">
           ${opzioni([["", "Ordine del gioco"], ["nome", "Nome A–Z"], ["qualita", "Qualità (dalla 4)"]], stato.ordine)}
         </select>
@@ -284,28 +292,62 @@
             ...(daTradurre ? [["en", "Non ancora tradotti"]] : [])], stato.sblocco)}
         </select>
       </div>
+      <div class="menu-tipi" id="menu-tipi" role="group" aria-label="Tipi da mostrare (anche più di uno)" hidden>
+        <button data-tipo=""><span class="v" aria-hidden="true"></span>Tutti i tipi</button>
+        ${GRUPPI_TIPO.map((g) => `<button data-tipo="${g[0]}"><span class="v" aria-hidden="true"></span>${esc(g[1])}</button>`).join("")}
+        <button class="fatto-menu" data-chiudi>Fatto</button>
+      </div>
+      </div>
       <div class="conteggio"><span id="conta"></span><button id="azzera" hidden>Azzera filtri</button>
         <span class="scelta-vista" role="group" aria-label="Aspetto dell'elenco">
           <button data-vista="elenco" aria-pressed="${stato.vista !== "griglia"}">Elenco</button>
           <button data-vista="griglia" aria-pressed="${stato.vista === "griglia"}">Griglia</button>
         </span></div>
-      <ul class="elenco" id="elenco"></ul>`;
+      <ul class="elenco" id="elenco"></ul>
+      <p class="vuoto" id="nessuno" hidden>Nessun risultato.</p>`;
 
     const q = document.getElementById("q");
-    q.addEventListener("input", () => { stato.q = q.value; disegnaElenco(); });
+    // la ricerca aspetta una piccola pausa fra una lettera e l'altra
+    let attesa = 0;
+    q.addEventListener("input", () => {
+      stato.q = q.value;
+      clearTimeout(attesa);
+      attesa = setTimeout(disegnaElenco, 90);
+    });
     vista.querySelectorAll(".filtri select[data-f]").forEach((s) => {
       s.addEventListener("change", () => { stato[s.dataset.f] = s.value; disegnaElenco(); });
     });
-    // tipi: ogni bottone si accende/spegne; "Tutti" toglie la scelta
-    vista.querySelectorAll("[data-tipo]").forEach((b) => b.addEventListener("click", () => {
+    // menu dei tipi: si possono spuntare più tipi; "Tutti i tipi" toglie la scelta
+    const bTipi = document.getElementById("b-tipi");
+    const menu = document.getElementById("menu-tipi");
+    const segnaTipi = () => {
+      menu.querySelectorAll("[data-tipo]").forEach((x) => {
+        const si = x.dataset.tipo ? stato.tipi.has(x.dataset.tipo) : !stato.tipi.size;
+        x.setAttribute("aria-pressed", String(si));
+        x.firstElementChild.textContent = si ? "✓" : "";
+      });
+      bTipi.textContent = etichettaTipi();
+      bTipi.classList.toggle("attivo", stato.tipi.size > 0);
+    };
+    const apriMenu = (si) => {
+      menu.hidden = !si;
+      bTipi.setAttribute("aria-expanded", String(si));
+    };
+    segnaTipi();
+    bTipi.addEventListener("click", (e) => { e.stopPropagation(); apriMenu(menu.hidden); });
+    menu.addEventListener("click", (e) => {
+      e.stopPropagation();
+      if (e.target.closest("[data-chiudi]")) return apriMenu(false);
+      const b = e.target.closest("[data-tipo]");
+      if (!b) return;
       const k = b.dataset.tipo;
       if (!k) stato.tipi.clear();
       else if (stato.tipi.has(k)) stato.tipi.delete(k);
       else stato.tipi.add(k);
-      vista.querySelectorAll("[data-tipo]").forEach((x) =>
-        x.setAttribute("aria-pressed", String(x.dataset.tipo ? stato.tipi.has(x.dataset.tipo) : !stato.tipi.size)));
+      segnaTipi();
       disegnaElenco();
-    }));
+    });
+    vista.addEventListener("click", () => apriMenu(false), { once: false, signal: fineElenco() });
     // l'ordine non è un filtro: non lo azzera "Azzera filtri" e resta ricordato sul dispositivo
     vista.querySelector("[data-o]").addEventListener("change", (e) => {
       stato.ordine = e.target.value;
@@ -349,22 +391,87 @@
     return `<li class="cella"><a href="#/voce/${v.k}" title="${esc(nome)}" aria-label="${esc(nome)}">
       ${icona(v)}${v.cat === "pillola" ? `<span class="angolo c-pill-${v.polarita || "neutra"}" aria-hidden="true">${esc(etichettaBreve(v))}</span>` : ""}</a></li>`;
   }
-  const riga = (v) => (stato.vista === "griglia" ? cellaGriglia(v) : rigaVoce(v));
+  // Le righe (e le celle della griglia) si costruiscono una volta sola e poi si riusano:
+  // filtri e ricerca nascondono/mostrano quelle già pronte, l'ordine le sposta,
+  // e tornando da una scheda l'elenco è già lì con le icone già caricate.
+  let giroElenco = 0;
+  let giroFatti = 0;
+  let liste = {};  // "elenco" | "griglia" -> { ul, nodi: Map(k -> li), base }
+  function svuotaListe() { liste = {}; }
+
+  // un solo ascoltatore "fuori dal menu" alla volta: si annulla quando l'elenco viene ridisegnato
+  let fineAscolto = null;
+  function fineElenco() {
+    if (fineAscolto) fineAscolto.abort();
+    fineAscolto = new AbortController();
+    return fineAscolto.signal;
+  }
+
+  function listaPronta() {
+    const modo = stato.vista === "griglia" ? "griglia" : "elenco";
+    const base = listaBase();
+    let L = liste[modo];
+    if (!L) {
+      const ul = document.createElement("ul");
+      ul.className = modo === "griglia" ? "elenco griglia" : "elenco";
+      ul.id = "elenco";
+      ul.innerHTML = base.map(modo === "griglia" ? cellaGriglia : rigaVoce).join("");
+      const nodi = new Map();
+      Array.from(ul.children).forEach((li, i) => nodi.set(base[i].k, li));
+      L = liste[modo] = { ul, nodi, base, fatti: giroFatti };
+    } else if (L.base !== base) {
+      // si nascondono prima di spostarle: poi riappaiono a gruppi, come dopo un filtro
+      const f = document.createDocumentFragment();
+      base.forEach((v) => { const li = L.nodi.get(v.k); li.hidden = true; f.appendChild(li); });
+      L.ul.appendChild(f);
+      L.base = base;
+    }
+    if (L.fatti !== giroFatti) {  // cambiati i progressi: si rifanno solo i lucchetti
+      L.fatti = giroFatti;
+      if (modo === "elenco") {
+        for (const v of base) {
+          if (!v.sblocco) continue;
+          const vecchio = L.nodi.get(v.k).querySelector(".lato .fatto, .lato .bloccato");
+          if (vecchio && vecchio.classList.contains("fatto") !== sbloccata(v)) vecchio.outerHTML = lucchetto(v);
+        }
+      }
+    }
+    return L;
+  }
 
   function disegnaElenco() {
-    risultati = filtra();
+    const L = listaPronta();
+    const ul = document.getElementById("elenco");
+    if (ul !== L.ul) ul.replaceWith(L.ul);
+    // Le prime righe compaiono subito, le altre a gruppi nei momenti liberi:
+    // così il tocco risponde all'istante anche quando l'elenco intero è lungo.
+    // Le righe già visibili restano come sono (tornando da una scheda non cambia nulla).
+    const passa = criterio();
+    const mio = ++giroElenco;
+    const primi = stato.vista === "griglia" ? 120 : 30;
+    const coda = [];
+    let mostrati = 0;
+    risultati = [];
+    for (const v of L.base) {
+      const li = L.nodi.get(v.k);
+      if (!passa(v)) { if (!li.hidden) li.hidden = true; continue; }
+      risultati.push(v);
+      if (!li.hidden) mostrati++;
+      else if (mostrati < primi) { li.hidden = false; mostrati++; }
+      else coda.push(li);
+    }
+    const gruppo = stato.vista === "griglia" ? 160 : 60;
+    const passo = () => {
+      if (mio !== giroElenco) return;  // nel frattempo è cambiato il filtro
+      coda.splice(0, gruppo).forEach((li) => { li.hidden = false; });
+      if (coda.length) requestAnimationFrame(() => setTimeout(passo, 0));
+    };
+    if (coda.length) requestAnimationFrame(() => setTimeout(passo, 0));
     const attivi = FILTRI.some((k) => stato[k] !== "") || stato.tipi.size || stato.q;
     vista.querySelectorAll(".filtri select[data-f]").forEach((s) => s.classList.toggle("attivo", s.value !== ""));
     document.getElementById("azzera").hidden = !attivi;
     document.getElementById("conta").textContent = `${risultati.length} ${risultati.length === 1 ? "voce" : "voci"}`;
-    const ul = document.getElementById("elenco");
-    if (!risultati.length) {
-      ul.innerHTML = `<li class="vuoto">Nessun risultato.</li>`;
-      return;
-    }
-    ul.classList.toggle("griglia", stato.vista === "griglia");
-    // tutte le voci in una volta: le icone si caricano solo quando arrivano sullo schermo
-    ul.innerHTML = risultati.map(riga).join("");
+    document.getElementById("nessuno").hidden = risultati.length > 0;
   }
 
   // salva la posizione nell'elenco prima di aprire una scheda
