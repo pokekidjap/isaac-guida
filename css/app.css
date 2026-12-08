@@ -85,6 +85,12 @@ main { padding: 12px 14px 24px; max-width: 760px; margin: 0 auto; outline: none;
   color: var(--testo); -webkit-appearance: none; appearance: none;
 }
 .filtri select.attivo { border-color: var(--accento); color: #fff; background-color: #3a1a20; }
+.tipi { display: flex; flex-wrap: wrap; gap: 6px; margin: 0 0 8px; }
+.tipi button {
+  font-size: 14px; padding: 7px 12px; border-radius: 999px; cursor: pointer;
+  border: 1px solid var(--bordo); background: var(--pannello); color: var(--testo-2);
+}
+.tipi button[aria-pressed="true"] { border-color: var(--accento); color: #fff; background: #3a1a20; }
 .conteggio { color: var(--testo-2); font-size: 13px; margin: 0 2px 8px; display: flex; justify-content: space-between; }
 .conteggio button { border: 0; background: none; color: var(--accento-2); padding: 0; cursor: pointer; font-size: 13px; }
 

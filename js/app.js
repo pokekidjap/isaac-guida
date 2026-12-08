@@ -13,8 +13,9 @@
   const btnIndietro = document.getElementById("indietro");
 
   // stato della ricerca, conservato quando apri una scheda e torni indietro
-  const FILTRI = ["tipo", "dlc", "qualita", "pool", "sblocco"];
-  const stato = { q: "", tipo: "", dlc: "", qualita: "", pool: "", sblocco: "", scroll: 0 };
+  const FILTRI = ["dlc", "qualita", "pool", "sblocco"];
+  // tipi: insieme dei gruppi scelti (vuoto = tutti); se ne possono scegliere più di uno
+  const stato = { q: "", tipi: new Set(), dlc: "", qualita: "", pool: "", sblocco: "", scroll: 0 };
   try { stato.vista = localStorage.getItem("isaac-guida-vista") || "elenco"; } catch (err) { stato.vista = "elenco"; }
   try { stato.ordine = localStorage.getItem("isaac-guida-ordine") || ""; } catch (err) { stato.ordine = ""; }
 
@@ -67,10 +68,10 @@
   const nomeVisibile = (v) => v.nome_it || v.nome_en;
   const haNomeIt = (v) => v.nome_it && v.nome_it !== v.nome_en;
 
-  // gruppi del filtro "Tipo"
+  // gruppi del filtro "Tipo" (chiave, etichetta del bottone, regola)
   const GRUPPI_TIPO = [
-    ["passivo", "Oggetti passivi", (v) => v.cat === "oggetto" && v.tipo === "passivo"],
-    ["attivo", "Oggetti attivi", (v) => v.cat === "oggetto" && v.tipo === "attivo"],
+    ["passivo", "Passivi", (v) => v.cat === "oggetto" && v.tipo === "passivo"],
+    ["attivo", "Attivi", (v) => v.cat === "oggetto" && v.tipo === "attivo"],
     ["trinket", "Trinket", (v) => v.cat === "trinket"],
     ["carte", "Carte", (v) => v.cat === "carta" && (v.tipo === "carta" || v.tipo === "carta speciale")],
     ["rune", "Rune", (v) => v.cat === "carta" && v.tipo === "runa"],
@@ -215,11 +216,11 @@
 
   function filtra() {
     const parole = norm(stato.q).split(/\s+/).filter(Boolean);
-    const gruppo = GRUPPI_TIPO.find((g) => g[0] === stato.tipo);
+    const gruppi = GRUPPI_TIPO.filter((g) => stato.tipi.has(g[0]));
     const [poolTipo, poolNome] = stato.pool ? [stato.pool.slice(0, 1), stato.pool.slice(2)] : [];
     const lista = stato.ordine === "qualita" ? ordinePerQualita() : (D.ordini[stato.ordine] || D.voci);
     return lista.filter((v) => {
-      if (gruppo && !gruppo[2](v)) return false;
+      if (gruppi.length && !gruppi.some((g) => g[2](v))) return false;
       if (stato.dlc && v.dlc !== stato.dlc) return false;
       if (stato.qualita !== "" && (v.cat !== "oggetto" || String(qual(v)) !== stato.qualita)) return false;
       if (stato.pool) {
@@ -258,12 +259,13 @@
         <input id="q" type="search" placeholder="Cerca per nome o effetto (es. lacrime, D6)"
           value="${esc(stato.q)}" autocomplete="off" autocorrect="off" spellcheck="false" enterkeyhint="search">
       </div>
+      <div class="tipi" role="group" aria-label="Tipo (puoi sceglierne più di uno)">
+        <button data-tipo="" aria-pressed="${!stato.tipi.size}">Tutti</button>
+        ${GRUPPI_TIPO.map((g) => `<button data-tipo="${g[0]}" aria-pressed="${stato.tipi.has(g[0])}">${esc(g[1])}</button>`).join("")}
+      </div>
       <div class="filtri">
         <select data-o="ordine" aria-label="Ordine">
           ${opzioni([["", "Ordine del gioco"], ["nome", "Nome A–Z"], ["qualita", "Qualità (dalla 4)"]], stato.ordine)}
-        </select>
-        <select data-f="tipo" aria-label="Tipo">
-          ${opzioni([["", "Tutti i tipi"], ...GRUPPI_TIPO.map((g) => [g[0], g[1]])], stato.tipo)}
         </select>
         <select data-f="qualita" aria-label="Qualità">
           ${opzioni([["", "Ogni qualità"], ...[4, 3, 2, 1, 0].map((q) => [String(q), "Qualità " + q])], stato.qualita)}
@@ -294,6 +296,16 @@
     vista.querySelectorAll(".filtri select[data-f]").forEach((s) => {
       s.addEventListener("change", () => { stato[s.dataset.f] = s.value; disegnaElenco(); });
     });
+    // tipi: ogni bottone si accende/spegne; "Tutti" toglie la scelta
+    vista.querySelectorAll("[data-tipo]").forEach((b) => b.addEventListener("click", () => {
+      const k = b.dataset.tipo;
+      if (!k) stato.tipi.clear();
+      else if (stato.tipi.has(k)) stato.tipi.delete(k);
+      else stato.tipi.add(k);
+      vista.querySelectorAll("[data-tipo]").forEach((x) =>
+        x.setAttribute("aria-pressed", String(x.dataset.tipo ? stato.tipi.has(x.dataset.tipo) : !stato.tipi.size)));
+      disegnaElenco();
+    }));
     // l'ordine non è un filtro: non lo azzera "Azzera filtri" e resta ricordato sul dispositivo
     vista.querySelector("[data-o]").addEventListener("change", (e) => {
       stato.ordine = e.target.value;
@@ -301,7 +313,8 @@
       disegnaElenco();
     });
     document.getElementById("azzera").addEventListener("click", () => {
-      Object.assign(stato, { q: "", tipo: "", dlc: "", qualita: "", pool: "", sblocco: "", scroll: 0 });
+      stato.tipi.clear();
+      Object.assign(stato, { q: "", dlc: "", qualita: "", pool: "", sblocco: "", scroll: 0 });
       elenco();
     });
     vista.querySelectorAll("[data-vista]").forEach((b) => b.addEventListener("click", () => {
@@ -340,7 +353,7 @@
 
   function disegnaElenco() {
     risultati = filtra();
-    const attivi = FILTRI.some((k) => stato[k] !== "") || stato.q;
+    const attivi = FILTRI.some((k) => stato[k] !== "") || stato.tipi.size || stato.q;
     vista.querySelectorAll(".filtri select[data-f]").forEach((s) => s.classList.toggle("attivo", s.value !== ""));
     document.getElementById("azzera").hidden = !attivi;
     document.getElementById("conta").textContent = `${risultati.length} ${risultati.length === 1 ? "voce" : "voci"}`;
