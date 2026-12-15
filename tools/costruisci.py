@@ -542,7 +542,7 @@ def aggiorna_service_worker():
     quando cambia uno qualsiasi di essi (così il telefono scarica gli aggiornamenti)."""
     import hashlib
     radice = BASE.parent
-    file = (["index.html", "manifest.webmanifest", "css/app.css", "js/app.js"]
+    file = (["index.html", "manifest.webmanifest", "css/app.css", "js/app.js", "js/scan.js"]
             + sorted(f"data/{f.name}" for f in DATA.glob("*.json"))
             + sorted(f"icone/{f.name}" for f in (radice / "icone").iterdir() if f.suffix in (".png", ".svg")))
     h = hashlib.sha1()

@@ -306,3 +306,17 @@ textarea {
 
 /* niente attesa del doppio tocco (zoom) su iPhone: i tocchi rispondono subito */
 a, button, select, input, label { touch-action: manipulation; }
+
+/* ---------- riconoscimento da foto */
+.cerca.con-foto { display: flex; gap: 8px; align-items: center; }
+.cerca.con-foto input { flex: 1 1 auto; min-width: 0; }
+.bottone-foto {
+  flex: 0 0 auto; width: 46px; height: 46px; display: grid; place-items: center; font-size: 22px;
+  border-radius: var(--raggio); border: 1px solid var(--bordo); background: var(--pannello); text-decoration: none;
+}
+.scansione .scan-scegli { display: block; text-align: center; padding: 12px; font-size: 16px; cursor: pointer; margin: 8px 0 12px; }
+.scan-area { margin: 0 0 8px; }
+.scan-area canvas { display: block; border-radius: 10px; touch-action: none; background: #000; }
+.scan-comandi { display: flex; gap: 8px; margin-top: 8px; }
+.scan-comandi .bottone:disabled { opacity: .45; }
+.scan-titolo { list-style: none; margin: 6px 2px 0; }

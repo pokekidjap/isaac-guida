@@ -195,7 +195,7 @@
     const sezione = parti[0] || "oggetti";
     const codice = decodeURIComponent(parti[1] || "");
     // una scheda personaggio (#/voce/g1) accende la linguetta Personaggi, una sfida (s1) Sfide, le altre Oggetti
-    const linguetta = sezione !== "voce" ? sezione
+    const linguetta = sezione === "scansiona" ? "oggetti" : sezione !== "voce" ? sezione
       : codice.startsWith("g") ? "personaggi" : codice.startsWith("s") ? "sfide" : "oggetti";
     document.querySelectorAll(".schede a").forEach((a) => {
       a.classList.toggle("attiva", a.dataset.sezione === linguetta);
@@ -204,6 +204,7 @@
 
     if (sezione === "voce") return schedaVoce(codice);
     if (sezione === "info") return paginaInfo();
+    if (sezione === "scansiona") return paginaScansione();
     if (sezione === "personaggi") return elencoPersonaggi();
     if (sezione === "sfide") return elencoSfide();
     if (sezione === "progressi") return paginaProgressi();
@@ -265,9 +266,10 @@
     const daTradurre = D.voci.some((v) => !v.tr);
 
     vista.innerHTML = `
-      <div class="cerca">
+      <div class="cerca con-foto">
         <input id="q" type="search" placeholder="Cerca per nome o effetto (es. lacrime, D6)"
           value="${esc(stato.q)}" autocomplete="off" autocorrect="off" spellcheck="false" enterkeyhint="search">
+        <a class="bottone-foto" href="#/scansiona" aria-label="Riconosci un oggetto da una foto" title="Riconosci da una foto">📷</a>
       </div>
       <div class="zona-filtri">
       <div class="filtri">
@@ -479,6 +481,7 @@
     if (!e.target.closest(".voce a, .cella a")) return;
     if (location.hash.startsWith("#/personaggi")) statoPers.scroll = window.scrollY;
     else if (location.hash.startsWith("#/sfide")) statoSfide.scroll = window.scrollY;
+    else if (location.hash.startsWith("#/scansiona")) { /* la pagina foto non ha una posizione da ricordare */ }
     else stato.scroll = window.scrollY;
   });
 
@@ -1207,6 +1210,163 @@
     titolo.textContent = nome;
     vista.innerHTML = `<div class="testo"><p class="vuoto">In arrivo.<br>${esc(testo)}</p></div>`;
     window.scrollTo(0, 0);
+  }
+
+  // ------------------------------------------------------------ riconoscimento da foto (prova)
+  // Tutto sul telefono: js/scan.js confronta la parte di foto scelta con le icone salvate.
+  const scan = { img: null, url: "", vista: null, riq: null, risultati: [] };
+  let scanCaricato = null;
+  function caricaScan() {
+    if (!scanCaricato) {
+      scanCaricato = new Promise((ok, no) => {
+        const s = document.createElement("script");
+        s.src = "js/scan.js";
+        s.onload = ok;
+        s.onerror = () => { scanCaricato = null; no(new Error("scan.js")); };
+        document.head.appendChild(s);
+      });
+    }
+    return scanCaricato;
+  }
+
+  function paginaScansione() {
+    titolo.textContent = "Riconosci da foto";
+    btnIndietro.hidden = false;
+    vista.innerHTML = `
+      <div class="testo scansione">
+        <p class="piccolo">Fotografa la TV, poi <strong>con il dito disegna un riquadro stretto intorno all'oggetto</strong>
+          (solo l'oggetto, senza il piedistallo). Se l'oggetto è piccolo, disegna un riquadro largo e tocca
+          <strong>Ingrandisci</strong>, poi ridisegnalo. Funziona tutto sul telefono, anche senza internet.
+          È una prova: controlla sempre il risultato.</p>
+        <label class="bottone scan-scegli">📷 Fai o scegli una foto
+          <input type="file" accept="image/*" id="scan-file" hidden></label>
+        <div class="scan-area" id="scan-area" hidden>
+          <canvas id="scan-tela"></canvas>
+          <div class="scan-comandi">
+            <button class="bottone" id="scan-zoom" disabled>🔍 Ingrandisci</button>
+            <button class="bottone" id="scan-tutta" disabled>Foto intera</button>
+          </div>
+        </div>
+        <p class="piccolo" id="scan-stato" aria-live="polite"></p>
+        <ul class="elenco" id="scan-risultati"></ul>
+      </div>`;
+    const file = document.getElementById("scan-file");
+    const area = document.getElementById("scan-area");
+    const tela = document.getElementById("scan-tela");
+    const ctx = tela.getContext("2d");
+    const statoEl = document.getElementById("scan-stato");
+    const bZoom = document.getElementById("scan-zoom");
+    const bTutta = document.getElementById("scan-tutta");
+    const lista = document.getElementById("scan-risultati");
+    const voci = D.voci.filter((v) => (v.cat === "oggetto" || v.cat === "trinket") && v.img);
+
+    let pronta = false;
+    caricaScan()
+      .then(() => window.Scansione.prepara(voci, (n, tot) => {
+        if (n % 50 === 0 || n === tot) statoEl.textContent = `Preparo le icone… ${n} di ${tot}`;
+      }))
+      .then(() => { pronta = true; statoEl.textContent = scan.img ? "" : "Pronto: scegli una foto."; if (scan.riq) cercaOra(); })
+      .catch(() => { statoEl.textContent = "Non riesco a preparare il riconoscimento. Riapri la pagina con internet."; });
+
+    // la foto si disegna nella tela; "vista" è la parte di foto mostrata (per lo zoom)
+    const scala = () => tela.width / scan.vista.w;
+    function disegna() {
+      const v = scan.vista;
+      const larg = area.clientWidth || 340;
+      const dpr = Math.min(2, window.devicePixelRatio || 1);
+      tela.style.width = larg + "px";
+      tela.style.height = Math.round(larg * v.h / v.w) + "px";
+      tela.width = Math.round(larg * dpr);
+      tela.height = Math.round(larg * dpr * v.h / v.w);
+      ctx.imageSmoothingQuality = "high";
+      ctx.drawImage(scan.img, v.x, v.y, v.w, v.h, 0, 0, tela.width, tela.height);
+      const r = scan.riq;
+      if (r) {
+        const s = scala(), x = (r.x - v.x) * s, y = (r.y - v.y) * s, w = r.w * s, h = r.h * s;
+        ctx.fillStyle = "rgba(0,0,0,.45)";
+        ctx.fillRect(0, 0, tela.width, y); ctx.fillRect(0, y + h, tela.width, tela.height - y - h);
+        ctx.fillRect(0, y, x, h); ctx.fillRect(x + w, y, tela.width - x - w, h);
+        ctx.strokeStyle = "#ffcf5a"; ctx.lineWidth = 2 * dpr; ctx.strokeRect(x, y, w, h);
+      }
+      bZoom.disabled = !r;
+      bTutta.disabled = v.w === scan.img.naturalWidth && v.h === scan.img.naturalHeight;
+    }
+    function mostraRisultati() {
+      lista.innerHTML = scan.risultati.length
+        ? `<li class="piccolo scan-titolo">Gli oggetti più simili (il primo è il più probabile):</li>` + scan.risultati.map((r) => rigaVoce(r.v)).join("")
+        : "";
+    }
+    function cercaOra() {
+      if (!pronta || !scan.riq) return;
+      const r = scan.riq;
+      scan.risultati = window.Scansione.cerca(scan.img, r.x, r.y, r.w, r.h, 6);
+      mostraRisultati();
+      statoEl.textContent = "";
+    }
+
+    file.addEventListener("change", () => {
+      const f = file.files && file.files[0];
+      if (!f) return;
+      if (scan.url) URL.revokeObjectURL(scan.url);
+      scan.url = URL.createObjectURL(f);
+      const img = new Image();
+      img.onload = () => {
+        Object.assign(scan, { img, vista: { x: 0, y: 0, w: img.naturalWidth, h: img.naturalHeight }, riq: null, risultati: [] });
+        area.hidden = false;
+        disegna(); mostraRisultati();
+        statoEl.textContent = pronta ? "Ora disegna un riquadro intorno all'oggetto." : statoEl.textContent;
+      };
+      img.onerror = () => { statoEl.textContent = "Non riesco ad aprire questa foto."; };
+      img.src = scan.url;
+      file.value = "";
+    });
+
+    // riquadro disegnato con il dito (o il mouse)
+    let inizio = null;
+    const punto = (e) => {
+      const b = tela.getBoundingClientRect(), v = scan.vista;
+      return { x: v.x + (e.clientX - b.left) / b.width * v.w, y: v.y + (e.clientY - b.top) / b.height * v.h };
+    };
+    tela.addEventListener("pointerdown", (e) => {
+      if (!scan.img) return;
+      tela.setPointerCapture(e.pointerId);
+      inizio = punto(e);
+      scan.riq = null;
+    });
+    tela.addEventListener("pointermove", (e) => {
+      if (!inizio) return;
+      const p = punto(e);
+      scan.riq = { x: Math.min(inizio.x, p.x), y: Math.min(inizio.y, p.y), w: Math.abs(p.x - inizio.x), h: Math.abs(p.y - inizio.y) };
+      disegna();
+    });
+    const fine = () => {
+      if (!inizio) return;
+      inizio = null;
+      const r = scan.riq;
+      if (!r || r.w * scala() < 12 || r.h * scala() < 12) { scan.riq = null; disegna(); return; }
+      disegna();
+      if (pronta) cercaOra(); else statoEl.textContent = "Un attimo: sto ancora preparando le icone…";
+    };
+    tela.addEventListener("pointerup", fine);
+    tela.addEventListener("pointercancel", fine);
+
+    bZoom.addEventListener("click", () => {
+      const r = scan.riq;
+      if (!r) return;
+      const m = Math.max(r.w, r.h) * 0.15;  // un po' di margine intorno
+      const x = Math.max(0, r.x - m), y = Math.max(0, r.y - m);
+      scan.vista = { x, y, w: Math.min(scan.img.naturalWidth - x, r.w + 2 * m), h: Math.min(scan.img.naturalHeight - y, r.h + 2 * m) };
+      scan.riq = null;
+      disegna();
+      statoEl.textContent = "Ora disegna il riquadro stretto intorno all'oggetto.";
+    });
+    bTutta.addEventListener("click", () => {
+      scan.vista = { x: 0, y: 0, w: scan.img.naturalWidth, h: scan.img.naturalHeight };
+      disegna();
+    });
+
+    // tornando da una scheda si ritrova la foto com'era
+    if (scan.img) { area.hidden = false; disegna(); mostraRisultati(); }
   }
 
   function paginaInfo() {
