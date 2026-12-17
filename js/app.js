@@ -197,7 +197,9 @@
     const sezione = parti[0] || "oggetti";
     const codice = decodeURIComponent(parti[1] || "");
     // una scheda personaggio (#/voce/g1) accende la linguetta Personaggi, una sfida (s1) Sfide, le altre Oggetti
-    const linguetta = sezione === "scansiona" ? "oggetti" : sezione !== "voce" ? sezione
+    const linguetta = sezione === "scansiona" ? "oggetti"
+      : ["guide", "info", "stanze"].includes(sezione) ? "guide"
+      : sezione !== "voce" ? sezione
       : codice.startsWith("g") ? "personaggi" : codice.startsWith("s") ? "sfide" : "oggetti";
     document.querySelectorAll(".schede a").forEach((a) => {
       a.classList.toggle("attiva", a.dataset.sezione === linguetta);
@@ -207,6 +209,8 @@
     if (sezione === "voce") return schedaVoce(codice);
     if (sezione === "info") return paginaInfo();
     if (sezione === "scansiona") return paginaScansione();
+    if (sezione === "guide") return paginaGuide();
+    if (sezione === "stanze") return paginaStanze();
     if (sezione === "personaggi") return elencoPersonaggi();
     if (sezione === "sfide") return elencoSfide();
     if (sezione === "progressi") return paginaProgressi();
@@ -1422,7 +1426,49 @@
     if (scan.img) { area.hidden = false; disegna(); mostraRisultati(); }
   }
 
+  // ------------------------------------------------------------ guide
+  function paginaGuide() {
+    titolo.textContent = "Guide";
+    vista.innerHTML = `
+      <ul class="elenco-guide">
+        <li><a href="#/stanze"><strong>Stanze speciali</strong>
+          <span>Come si entra e cosa c'è in ogni stanza, con le tabelle della Stanza del Dado (1-6) e del Sacrificio.</span></a></li>
+        <li><a href="#/progressi"><strong>Trofei PS5 e progressi</strong>
+          <span>Gli 84 trofei, i segni di completamento, le sfide e cosa ti conviene sbloccare adesso.</span></a></li>
+        <li><a href="#/scansiona"><strong>Riconosci un oggetto da una foto</strong>
+          <span>Fotografa la TV e trova l'oggetto (prova).</span></a></li>
+        <li><a href="#/info"><strong>Info</strong>
+          <span>Versione del gioco, installazione su iPhone, uso senza internet e crediti.</span></a></li>
+      </ul>`;
+  }
+
+  let stanze = null;
+  function paginaStanze() {
+    titolo.textContent = "Stanze speciali";
+    btnIndietro.hidden = false;
+    const disegna = () => {
+      vista.innerHTML = `
+        <div class="testo"><p class="piccolo">Tocca una stanza per aprirla. I nomi inglesi sono quelli del gioco.</p></div>
+        ${stanze.gruppi.map((g) => `<h2 class="titolo-gruppo">${esc(g.titolo)}</h2>
+          ${g.stanze.map((r) => `<details class="riquadro stanza" id="stanza-${r.k}">
+            <summary><h3>${esc(r.nome)}${r.nome !== r.en ? ` <span class="nome-en">(${esc(r.en)})</span>` : ""}</h3></summary>
+            <p><strong>Come si entra.</strong> ${esc(r.entrare)}</p>
+            <p><strong>Cosa c'è.</strong> ${esc(r.cosa)}</p>
+            ${r.consiglio ? `<p class="consiglio"><strong>Consiglio.</strong> ${esc(r.consiglio)}</p>` : ""}
+            ${r.tabella ? `<table class="tabella"><caption>${esc(r.tabella.titolo)}</caption>
+              ${r.tabella.righe.map(([a, b]) => `<tr><th scope="row">${esc(a)}</th><td>${esc(b)}</td></tr>`).join("")}</table>` : ""}
+          </details>`).join("")}`).join("")}
+        <p class="piccolo fonte-stanze">Fonte: <a href="${esc(stanze.fonte)}" target="_blank" rel="noopener">wiki di Isaac</a> (CC BY-SA 4.0), riassunta e tradotta.</p>`;
+    };
+    if (stanze) return disegna();
+    vista.innerHTML = `<p class="caricamento">Carico…</p>`;
+    carica("data/stanze.json")
+      .then((d) => { stanze = d; if (location.hash.startsWith("#/stanze")) disegna(); })
+      .catch(() => { vista.innerHTML = `<p class="vuoto">Non riesco a caricare le stanze. Riprova con internet.</p>`; });
+  }
+
   function paginaInfo() {
+    btnIndietro.hidden = false;
     window.scrollTo(0, 0);
     titolo.textContent = "Fonti e crediti";
     const m = D.meta || {};

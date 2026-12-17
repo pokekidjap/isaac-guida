@@ -1,0 +1,233 @@
+{
+ "fonte": "https://bindingofisaacrebirth.wiki.gg/wiki/Rooms",
+ "gruppi": [
+  {
+   "titolo": "Le stanze di ogni piano",
+   "stanze": [
+    {
+     "k": "boss", "nome": "Stanza del Boss", "en": "Boss Room",
+     "entrare": "Porta speciale, di solito la stanza più lontana dall'inizio del piano.",
+     "cosa": "Un boss. Quando lo batti lascia un oggetto (dal pool del Boss), qualche cuore e la botola per il piano successivo.",
+     "consiglio": "Dopo il boss può aprirsi una porta in più: la Stanza del Diavolo o dell'Angelo. Controlla sempre prima di scendere."
+    },
+    {
+     "k": "tesoro", "nome": "Stanza del Tesoro", "en": "Treasure Room",
+     "entrare": "C'è sempre dal primo piano fino al secondo piano delle Depths. Dal secondo piano in poi serve 1 chiave.",
+     "cosa": "Un oggetto dal pool del Tesoro. Raramente ce ne sono due da prendere entrambi, o nessuno. Nei piani alternativi (Downpour, Mines, Mausoleum e varianti) ci sono almeno due oggetti e uno è nascosto da un punto interrogativo.",
+     "consiglio": "È la fonte principale di oggetti: entraci quasi sempre."
+    },
+    {
+     "k": "negozio", "nome": "Negozio", "en": "Shop",
+     "entrare": "Serve 1 chiave. In Repentance il negozio del primo piano è aperto gratis.",
+     "cosa": "Oggetti e raccolte da comprare con le monete. All'inizio vende poche cose; donando monete alla Donation Machine il negozio sale di livello e vende di più. A volte al posto del negoziante c'è il mini-boss Greed.",
+     "consiglio": "Tieni da parte monete e chiavi: un buon negozio può cambiare la partita."
+    },
+    {
+     "k": "miniboss", "nome": "Stanza del Mini-boss", "en": "Mini-Boss Room",
+     "entrare": "Sembra una stanza normale, senza porta speciale.",
+     "cosa": "Uno dei Sette Peccati Capitali. Le porte restano bloccate finché non lo batti, anche con le bombe.",
+     "consiglio": "Battere tutti e 7 i peccati sblocca The Book of Sin."
+    },
+    {
+     "k": "maledetta", "nome": "Stanza Maledetta", "en": "Curse Room",
+     "entrare": "Porta con le punte: ti ferisce quando entri e quando esci. Se voli non ti ferisce all'entrata, ma all'uscita sì.",
+     "cosa": "Di tutto un po': nemici, forzieri rossi, a volte un oggetto dal pool della Stanza Maledetta.",
+     "consiglio": "Entra solo se hai vita da spendere."
+    },
+    {
+     "k": "sacrificio", "nome": "Stanza del Sacrificio", "en": "Sacrifice Room",
+     "entrare": "Porta insanguinata, senza chiave. Compare più spesso se hai la vita piena.",
+     "cosa": "Punte al centro: ogni volta che ti ferisci lì conta come un sacrificio. Cosa ottieni dipende da quante volte l'hai fatto nel piano (vedi la tabella). Il conteggio riparte da zero al piano successivo.",
+     "consiglio": "Ogni sacrificio toglie un cuore intero. Scudi e invulnerabilità non contano. Le volte 9 e 11 fanno comparire gli angeli Uriel e Gabriel, che lasciano i pezzi della chiave per Mega Satana.",
+     "tabella": {
+      "titolo": "Cosa succede a ogni sacrificio (nello stesso piano)",
+      "righe": [
+       ["1ª e 2ª", "Metà delle volte niente, metà delle volte 1 moneta."],
+       ["3ª", "2 volte su 3 «You feel blessed!»: aumenta la probabilità che dopo il boss si apra la Stanza dell'Angelo invece di quella del Diavolo. Altrimenti niente."],
+       ["4ª", "Metà delle volte un forziere, altrimenti niente."],
+       ["5ª", "2 volte su 3 un «You feel blessed!» più forte, altrimenti 3 monete."],
+       ["6ª", "2 volte su 3 un forziere; 1 volta su 3 ti teletrasporta nella Stanza dell'Angelo."],
+       ["7ª", "2 volte su 3 un cuore anima; 1 volta su 3 un oggetto dell'Angelo."],
+       ["8ª", "7 bombe che esplodono (Troll Bomb): scappa!"],
+       ["9ª", "Combattimento con l'angelo Uriel."],
+       ["10ª", "Metà delle volte 7 cuori anima, metà delle volte 30 monete."],
+       ["11ª", "Combattimento con l'angelo Gabriel."],
+       ["12ª e oltre", "Metà delle volte ti teletrasporta nella Dark Room, altrimenti niente."]
+      ]
+     }
+    },
+    {
+     "k": "arcade", "nome": "Sala Giochi", "en": "Arcade",
+     "entrare": "Costa 1 moneta. Compare solo nei piani pari (il secondo di ogni capitolo) se hai finito il piano prima con almeno 5 monete. In Repentance anche nel primo piano dei capitoli alternativi.",
+     "cosa": "Slot machine, mendicanti e altre macchine dove spendere monete.",
+     "consiglio": "Le slot machine e i mendicanti possono dare oggetti: utile se hai molte monete."
+    },
+    {
+     "k": "sfida", "nome": "Stanza della Sfida", "en": "Challenge Room",
+     "entrare": "Compare e si apre solo se hai la vita piena (cuori rossi più cuori anima e neri almeno pari ai contenitori).",
+     "cosa": "Un premio (oggetto o forziere). Quando lo prendi arrivano 3 ondate di nemici.",
+     "consiglio": "Entra quando sei in forma: durante le ondate la porta è chiusa."
+    },
+    {
+     "k": "sfida-boss", "nome": "Stanza della Sfida dei Boss", "en": "Boss Challenge Room",
+     "entrare": "Nel secondo piano di un capitolo. In Repentance si entra solo se hai al massimo 1 cuore in tutto.",
+     "cosa": "Sempre un oggetto dal pool del Boss. Quando lo prendi arrivano 2 ondate di boss.",
+     "consiglio": "Rischiosa: entraci solo se sei sicuro di reggere due boss con poca vita."
+    },
+    {
+     "k": "biblioteca", "nome": "Biblioteca", "en": "Library",
+     "entrare": "Serve 1 chiave.",
+     "cosa": "Libri (oggetti attivi del pool della Biblioteca), carte, rune e trinket."
+    },
+    {
+     "k": "planetario", "nome": "Planetario", "en": "Planetarium",
+     "entrare": "Serve 1 chiave.",
+     "cosa": "Un oggetto celestiale molto forte (pool del Planetario, i pianeti e i segni zodiacali).",
+     "consiglio": "Compare più facilmente se NON entri nelle Stanze del Tesoro: la probabilità sale ogni volta che ne salti una."
+    },
+    {
+     "k": "caveau", "nome": "Caveau", "en": "Vault",
+     "entrare": "Servono 2 chiavi.",
+     "cosa": "Di tutto: oggetti, raccolte o una Donation Machine."
+    },
+    {
+     "k": "dado", "nome": "Stanza del Dado", "en": "Dice Room",
+     "entrare": "Servono 2 chiavi. Prende il posto di una Stanza del Sacrificio (mai entrambe nello stesso piano). Con 2 o più chiavi compare più spesso.",
+     "cosa": "Sul pavimento c'è un grande dado rosso. Camminandoci sopra parte un effetto, uno solo per stanza, che dipende dal numero di punti. Nell'angolo del dado un piccolo simbolo ricorda l'effetto.",
+     "consiglio": "Guarda il numero prima di salirci: alcuni effetti cambiano tutti i tuoi oggetti! Se sul dado ci sono raccolte, puoi spingerle via con un'esplosione per prenderle senza attivarlo.",
+     "tabella": {
+      "titolo": "Cosa fa ogni numero",
+      "righe": [
+       ["⚀ 1", "Cambia a caso gli oggetti che hai, come il D4."],
+       ["⚁ 2", "Cambia a caso le raccolte nella stanza, come il D20."],
+       ["⚂ 3", "Cambia a caso raccolte e trinket di tutto il piano, negozio compreso (non Diavolo, Angelo, Mercato Nero e Crawl Space). Nel negozio a volte diventano oggetti."],
+       ["⚃ 4", "Cambia a caso gli oggetti sui piedistalli di tutto il piano, come il D6 (non Diavolo, Angelo, Biblioteca, Mercato Nero e Crawl Space)."],
+       ["⚄ 5", "Ricomincia il piano da capo, nuovo e diverso, come Forget Me Now. Trucco: nel secondo piano del Womb puoi battere Mom's Heart due volte nella stessa partita."],
+       ["⚅ 6", "Fa insieme gli effetti di 1, 3 e 4: cambia i tuoi oggetti, le raccolte e i piedistalli, come il D100."]
+      ]
+     }
+    },
+    {
+     "k": "camera", "nome": "Camera da Letto (pulita o sporca)", "en": "Clean / Dirty Bedroom",
+     "entrare": "Servono 2 bombe.",
+     "cosa": "Un letto, usabile una volta: ti cura tutta la vita. Se non hai cuori rossi ti dà 3 cuori anima e una carica all'oggetto attivo.",
+     "consiglio": "Fai esplodere una bomba al centro del tappeto: nella camera pulita trovi un Crawl Space, in quella sporca una botola per il piano successivo."
+    },
+    {
+     "k": "diavolo", "nome": "Stanza del Diavolo", "en": "Devil Room",
+     "entrare": "A volte si apre una porta rossa dopo aver battuto il boss del piano.",
+     "cosa": "Oggetti potenti (pool del Diavolo) da pagare con contenitori di cuore, o con cuori anima se non ne hai. A volte ci sono cuori neri, forzieri rossi o il mini-boss Krampus.",
+     "consiglio": "Fare 3 patti nella stessa partita sblocca Azazel. Dopo un patto col Diavolo è molto difficile che compaiano Stanze dell'Angelo."
+    },
+    {
+     "k": "angelo", "nome": "Stanza dell'Angelo", "en": "Angel Room",
+     "entrare": "Prende il posto della Stanza del Diavolo dopo il boss, più facilmente se non hai fatto patti col Diavolo.",
+     "cosa": "Oggetti gratis dal pool dell'Angelo (se ne prende uno), cuori anima o eterni.",
+     "consiglio": "Se colpisci la statua dell'angelo con una bomba compare un angelo da combattere, che lascia un pezzo della chiave per Mega Satana."
+    }
+   ]
+  },
+  {
+   "titolo": "Stanze segrete e nascoste",
+   "stanze": [
+    {
+     "k": "segreta", "nome": "Stanza Segreta", "en": "Secret Room",
+     "entrare": "Si apre con una bomba contro un muro. Di solito è circondata da 3 o 4 stanze.",
+     "cosa": "Raccolte e spesso un negoziante (Shopkeeper)."
+    },
+    {
+     "k": "super-segreta", "nome": "Super Stanza Segreta", "en": "Super Secret Room",
+     "entrare": "Si apre con una bomba. Confina con una sola stanza normale, spesso vicino al boss.",
+     "cosa": "Raccolte varie, a volte un oggetto."
+    },
+    {
+     "k": "ultra-segreta", "nome": "Ultra Stanza Segreta", "en": "Ultra Secret Room",
+     "entrare": "È fuori dalla mappa: ci arrivi creando Stanze Rosse con Red Key, Cracked Key, Crystal Key o Soul of Cain, oppure con la carta XVIII - The Moon?.",
+     "cosa": "Chiavi, blocchi da aprire con le chiavi e un oggetto dal pool dell'Ultra Stanza Segreta."
+    },
+    {
+     "k": "rossa", "nome": "Stanza Rossa", "en": "Red Room",
+     "entrare": "Usa Red Key, Cracked Key, Crystal Key o Soul of Cain vicino a una porta con il contorno rosso.",
+     "cosa": "Una stanza nuova attaccata alla mappa: normale o anche speciale (tranne Boss e altre Ultra Segrete).",
+     "consiglio": "Se vai troppo lontano dal centro della mappa finisci nella stanza I AM ERROR."
+    },
+    {
+     "k": "crawl", "nome": "Crawl Space", "en": "Crawl Space",
+     "entrare": "Botola con la scala: a volte sotto le rocce, sotto il tappeto della camera da letto pulita, o con We Need To Go Deeper!, la runa Ehwaz o XXI - The World?.",
+     "cosa": "Stanza vista di lato, con un oggetto o delle raccolte. Raramente porta al Mercato Nero."
+    },
+    {
+     "k": "mercato-nero", "nome": "Mercato Nero", "en": "Black Market",
+     "entrare": "Da un Crawl Space raro.",
+     "cosa": "Oggetti del negozio da pagare con 1 contenitore di cuore ciascuno, come i patti col Diavolo, più macchine, mendicanti e una botola per il piano successivo."
+    },
+    {
+     "k": "error", "nome": "Stanza I AM ERROR", "en": "I AM ERROR Room",
+     "entrare": "A volte con i teletrasporti (pillola Telepills, Undefined, Teleport 2.0 quando hai visitato tutto) o andando troppo lontano con la Red Key.",
+     "cosa": "Raccolte o oggetti e una botola: si esce solo da lì o teletrasportandosi."
+    },
+    {
+     "k": "negozio-segreto", "nome": "Negozio Segreto", "en": "Secret Shop",
+     "entrare": "Compra la Member Card: nel negozio compare una botola speciale.",
+     "cosa": "Un negozio sotterraneo con più oggetti e raccolte, a prezzi alti."
+    },
+    {
+     "k": "negozio-angelo", "nome": "Negozio dell'Angelo", "en": "Angel Room Shop",
+     "entrare": "Con l'oggetto The Stairway: nella prima stanza di ogni piano compare una scala che sale.",
+     "cosa": "Un negozio con oggetti dell'Angelo da comprare con le monete."
+    }
+   ]
+  },
+  {
+   "titolo": "Stanze per arrivare ai finali",
+   "stanze": [
+    {
+     "k": "boss-rush", "nome": "Boss Rush", "en": "Boss Rush",
+     "entrare": "Batti Mom entro 20 minuti dall'inizio della partita (un orologio lo segnala nella scena fra i piani): nel muro della stanza si apre un passaggio. In Repentance vale anche Mom nel Mausoleum, entro 25 minuti.",
+     "cosa": "Una stanza con alcuni oggetti: ne prendi uno e partono le ondate di boss, due alla volta.",
+     "consiglio": "Serve per il trofeo Boss Rush e per molti segni di completamento. Gioca veloce nei primi capitoli."
+    },
+    {
+     "k": "blue-womb", "nome": "Passaggio per ??? (Blue Womb)", "en": "??? Entrance",
+     "entrare": "Batti Mom's Heart o It Lives! entro 30 minuti: nel muro della stanza del boss si apre un passaggio con una botola.",
+     "cosa": "Porta al piano ??? (Blue Womb), dove c'è il boss Hush.",
+     "consiglio": "Batti Hush per sbloccare il trofeo New Area."
+    },
+    {
+     "k": "mega-satana", "nome": "Arena di Mega Satana", "en": "Mega Satan Arena",
+     "entrare": "La porta grande nella prima stanza della Chest o della Dark Room. Serve Dad's Key oppure i due pezzi di chiave lasciati dagli angeli Uriel e Gabriel.",
+     "cosa": "Lo scontro con Mega Satana."
+    },
+    {
+     "k": "alternativo", "nome": "Porte del percorso alternativo", "en": "Alternate Path Exit Rooms",
+     "entrare": "Compaiono vicino alla stanza del boss, dopo averle sbloccate. Piani 1-2: serve 1 chiave (verso Downpour o Dross). Piani 3-4: servono 2 bombe (verso Mines o Ashpit). Piani 5-6: devi sacrificare 2 cuori (verso Mausoleum o Gehenna).",
+     "cosa": "Portano ai capitoli alternativi di Repentance, la strada per Mother e per il finale della Bestia.",
+     "consiglio": "The Lost entra gratis nelle porte che chiedono cuori."
+    },
+    {
+     "k": "specchio", "nome": "Stanza dello Specchio", "en": "Mirror Room",
+     "entrare": "Nel secondo piano di Downpour o Dross.",
+     "cosa": "Uno specchio che porta al Mondo Riflesso, dove c'è Knife Piece 1. Possono entrarci solo personaggi \"fantasma\": tocca il fuoco bianco del piano per diventare The Lost per un po'.",
+     "consiglio": "Da fantasma un colpo ti uccide: sii prudente."
+    },
+    {
+     "k": "carrello", "nome": "Stanza del Carrello", "en": "Mine Cart Room",
+     "entrare": "Nel secondo piano di Mines o Ashpit, solo se hai già Knife Piece 1.",
+     "cosa": "Un carrello e una porta bloccata. Premi i 3 pulsanti gialli sparsi nel piano per riparare i binari: dall'altra parte c'è Knife Piece 2, con un inseguimento.",
+     "consiglio": "Con il volo e 2 bombe puoi passare anche senza pulsanti."
+    },
+    {
+     "k": "porta-strana", "nome": "Porta Strana", "en": "A Strange Door",
+     "entrare": "Sopra la prima stanza del secondo piano delle Depths (o Necropolis). Si apre portando e sacrificando The Polaroid o The Negative, oppure con Broken Padlock, Cracked Orb, Faded Polaroid, Soul of Cain o Sharp Key.",
+     "cosa": "Porta a una versione speciale del secondo piano del Mausoleum, sulla strada per Home e per il finale con la Bestia."
+    },
+    {
+     "k": "tombe", "nome": "Stanza delle Tombe", "en": "Grave Room",
+     "entrare": "Nella Dark Room.",
+     "cosa": "Da 1 a 3 mucchi di terra.",
+     "consiglio": "Scavando con Mom's Shovel sblocchi The Forgotten."
+    }
+   ]
+  }
+ ]
+}
