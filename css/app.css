@@ -378,3 +378,4 @@ a, button, select, input, label { touch-action: manipulation; }
 .trasformazione p { color: #d4d4dc; margin: 8px 0; }
 .trasformazione .elenco.griglia { margin-top: 8px; }
 a.etichetta.trasf { text-decoration: none; color: var(--accento-2); border: 1px solid var(--accento-2); }
+.intro-gruppo { margin: -2px 2px 10px; }

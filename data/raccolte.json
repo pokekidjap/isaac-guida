@@ -1,0 +1,334 @@
+{
+ "fonte": "https://bindingofisaacrebirth.wiki.gg/wiki/Beggars",
+ "etichette": {
+  "entrare": "Come si usa",
+  "cosa": "Cosa dà"
+ },
+ "gruppi": [
+  {
+   "titolo": "Mendicanti",
+   "intro": "Toccali per donare. Ogni tanto ricambiano con qualcosa; a volte lasciano un oggetto e se ne vanno. Se li fai esplodere con una bomba lasciano un po' di raccolte, ma poi non ti daranno più niente.",
+   "stanze": [
+    {
+     "k": "mendicante",
+     "nome": "Mendicante",
+     "en": "Beggar",
+     "entrare": "Chiede 1 moneta per volta.",
+     "cosa": "Cuori, bombe, chiavi, carte, cibo o, ogni tanto, un oggetto del suo pool (poi sparisce).",
+     "consiglio": "Ogni volta che ricambia aumenta un po' la probabilità della Stanza dell'Angelo.",
+     "tabella": {
+      "titolo": "Cosa può dare a ogni ricompensa",
+      "righe": [
+       [
+        "1 su 4",
+        "Una carta"
+       ],
+       [
+        "1 su 6",
+        "Un cuore rosso"
+       ],
+       [
+        "1 su 6",
+        "Una bomba"
+       ],
+       [
+        "1 su 6",
+        "Una chiave"
+       ],
+       [
+        "1 su 8",
+        "Un cibo (colazione, pranzo, cena...)"
+       ],
+       [
+        "1 su 8",
+        "Un oggetto, poi se ne va"
+       ]
+      ]
+     }
+    },
+    {
+     "k": "mendicante-diavolo",
+     "nome": "Mendicante del Diavolo",
+     "en": "Devil Beggar",
+     "entrare": "Chiede vita: mezzo cuore per volta (un cuore intero dal capitolo 4). Prende prima i cuori rossi.",
+     "cosa": "Pillole, carte, trinket o un oggetto dal pool del Mendicante del Diavolo (poi sparisce).",
+     "consiglio": "Ogni ricompensa abbassa la probabilità della Stanza dell'Angelo. Attento a non scendere troppo con la vita."
+    },
+    {
+     "k": "mendicante-chiavi",
+     "nome": "Mendicante delle Chiavi",
+     "en": "Key Master",
+     "entrare": "Chiede 1 chiave per volta. È raro.",
+     "cosa": "Spesso niente; circa una volta su tre un forziere; raramente il trinket Paper Clip o un oggetto.",
+     "consiglio": "Nella Chest e nella Dark Room i suoi forzieri contengono oggetti."
+    },
+    {
+     "k": "mendicante-bombe",
+     "nome": "Mendicante delle Bombe",
+     "en": "Bomb Bum",
+     "entrare": "Chiede 1 bomba per volta.",
+     "cosa": "Spesso niente; a volte 1-3 monete o un cuore; raramente un oggetto (poi sparisce).",
+     "consiglio": "Non provare a farlo esplodere: risponde con una pioggia di bombe."
+    },
+    {
+     "k": "mendicante-batterie",
+     "nome": "Mendicante delle Batterie",
+     "en": "Battery Bum",
+     "entrare": "Chiede 1 moneta per volta.",
+     "cosa": "Quasi sempre ricarica il tuo oggetto attivo di 1-3 tacche; a volte una batteria o un trinket batteria; raramente un oggetto.",
+     "consiglio": "Utilissimo se hai un buon oggetto attivo da usare spesso."
+    },
+    {
+     "k": "mendicante-marcio",
+     "nome": "Mendicante Marcio",
+     "en": "Rotten Beggar",
+     "entrare": "Chiede 1 moneta per volta (va sbloccato).",
+     "cosa": "Mosche e ragni blu alleati, cuori marci o d'osso, trinket strani o un oggetto (poi sparisce)."
+    },
+    {
+     "k": "gioco-conchiglie",
+     "nome": "Gioco delle Conchiglie",
+     "en": "Shell Game",
+     "entrare": "Costa 1 moneta. Ti mostra cosa c'è sotto un teschio, li mescola e tu scegli toccandone uno.",
+     "cosa": "Se indovini: 2 di quello che ti ha mostrato (monete, bombe, cuori, chiavi o il trinket Skatole). Se sbagli: una mosca nemica.",
+     "consiglio": "Si vince una volta su tre (con Lucky Foot più spesso). Si trova soprattutto nella Sala Giochi."
+    },
+    {
+     "k": "gioco-inferno",
+     "nome": "Gioco dell'Inferno",
+     "en": "Hell Game",
+     "entrare": "Come il Gioco delle Conchiglie, ma si paga con la vita.",
+     "cosa": "Se indovini: un cuore nero, ragni blu, bombe, chiavi, monete, una carta o perfino un oggetto della Stanza del Diavolo. Se sbagli: un ragno."
+    }
+   ]
+  },
+  {
+   "titolo": "Macchine",
+   "intro": "Si usano toccandole. Facendole esplodere con una bomba lasciano un po' di raccolte e smettono di funzionare.",
+   "stanze": [
+    {
+     "k": "slot",
+     "nome": "Slot machine",
+     "en": "Slot Machine",
+     "entrare": "1 moneta per giocata.",
+     "cosa": "Circa metà delle volte niente; altrimenti monete, cuori, bombe, chiavi, pillole, mosche alleate o, raramente, il trinket A Dollar. A volte si rompe da sola lasciando raccolte.",
+     "consiglio": "In modalità Difficile si vince la metà delle volte. Distruggerne 30 (con le bombe) sblocca il D4."
+    },
+    {
+     "k": "indovino",
+     "nome": "Macchina dell'indovino",
+     "en": "Fortune Telling Machine",
+     "entrare": "1 moneta per giocata.",
+     "cosa": "Spesso solo una frase \"profetica\"; altrimenti un trinket, un cuore anima, una carta o una runa; raramente l'oggetto Crystal Ball.",
+     "consiglio": "Ottima per i cuori anima e i trinket."
+    },
+    {
+     "k": "sangue",
+     "nome": "Macchina del sangue",
+     "en": "Blood Donation Machine",
+     "entrare": "Ti toglie mezzo cuore per volta (un cuore intero dal capitolo 4).",
+     "cosa": "1-2 monete per volta. Ogni tanto esplode lasciando Blood Bag o IV Bag.",
+     "consiglio": "Ottima per fare soldi se hai cuori rossi da spendere. Il Holy Mantle non ti protegge."
+    },
+    {
+     "k": "confessionale",
+     "nome": "Confessionale",
+     "en": "Confessional",
+     "entrare": "Ti toglie vita come la macchina del sangue. Si trova nelle Stanze dell'Angelo e nelle Super Stanze Segrete (va sbloccato).",
+     "cosa": "Cuori anima o eterni, un cuore spezzato in meno, oppure \"You Feel Blessed!\": più probabilità di Stanza dell'Angelo nel piano."
+    },
+    {
+     "k": "gru",
+     "nome": "Gioco della gru",
+     "en": "Crane Game",
+     "entrare": "5 monete per tentativo (va sbloccato). Si trova nella Sala Giochi.",
+     "cosa": "Un oggetto, quello che vedi dentro la macchina. Vince 1 volta su 4 ed esplode dopo 3 premi."
+    },
+    {
+     "k": "rifornimento",
+     "nome": "Macchina del rifornimento",
+     "en": "Shop Restock Machine",
+     "entrare": "Monete; a volte sostituisce la Donation Machine nel negozio.",
+     "cosa": "Nel negozio cambia tutta la merce e riempie gli spazi vuoti. Dopo alcuni usi può rompersi."
+    },
+    {
+     "k": "donazioni",
+     "nome": "Donation Machine",
+     "en": "Donation Machine",
+     "entrare": "Si trova nei negozi: doni monete.",
+     "cosa": "Le donazioni si sommano tra una partita e l'altra e fanno salire di livello i negozi (più merce in vendita). Con certe quantità sblocca anche segreti."
+    },
+    {
+     "k": "toeletta",
+     "nome": "Toeletta della mamma",
+     "en": "Mom's Dressing Table",
+     "entrare": "Compare se hai molti oggetti, soprattutto nelle camere da letto.",
+     "cosa": "Toccandola cambi aspetto. Facendola esplodere lascia 1-4 pillole o, raramente, un oggetto della mamma."
+    }
+   ]
+  },
+  {
+   "titolo": "Forzieri",
+   "intro": "Nella Chest e nella Dark Room ogni forziere (tranne quello rosso) contiene un oggetto.",
+   "stanze": [
+    {
+     "k": "forziere",
+     "nome": "Forziere normale",
+     "en": "Chest",
+     "entrare": "Si apre toccandolo.",
+     "cosa": "Di solito 2-3 raccolte (monete, bombe, chiavi, cuori); a volte un trinket o una pillola; raramente un altro forziere."
+    },
+    {
+     "k": "forziere-oro",
+     "nome": "Forziere d'oro",
+     "en": "Locked Chest (Golden Chest)",
+     "entrare": "Serve 1 chiave (o il trinket Paper Clip).",
+     "cosa": "1 volta su 5 un oggetto; altrimenti 2-6 raccolte, un trinket, una carta o un altro forziere.",
+     "consiglio": "Vale quasi sempre la chiave."
+    },
+    {
+     "k": "forziere-rosso",
+     "nome": "Forziere rosso",
+     "en": "Red Chest",
+     "entrare": "Si apre toccandolo. Si trova nelle Stanze Maledette e del Diavolo.",
+     "cosa": "Un po' di tutto, anche cose cattive: bombe nemiche, ragni, oppure cuori anima, pillole, mosche e ragni blu, un oggetto o il teletrasporto nella Stanza del Diavolo o dell'Angelo.",
+     "consiglio": "Aprilo con un po' di vita di scorta: può uscire una bomba che esplode."
+    },
+    {
+     "k": "forziere-pietra",
+     "nome": "Forziere di pietra",
+     "en": "Bomb Chest (Stone Chest)",
+     "entrare": "Si apre solo con un'esplosione.",
+     "cosa": "Come il forziere d'oro.",
+     "consiglio": "Puoi spingerlo vicino ad altri forzieri di pietra e aprirli con una sola bomba."
+    },
+    {
+     "k": "forziere-eterno",
+     "nome": "Forziere eterno",
+     "en": "Eternal Chest",
+     "entrare": "Serve 1 chiave. È azzurro e brilla.",
+     "cosa": "Come il forziere d'oro, ma dopo un po' si richiude e puoi riaprirlo con un'altra chiave, finché non resta vuoto o dà un oggetto."
+    },
+    {
+     "k": "forziere-spine",
+     "nome": "Forziere con le spine",
+     "en": "Spiked Chest",
+     "entrare": "Aprendolo perdi mezzo cuore.",
+     "cosa": "Come il forziere normale."
+    },
+    {
+     "k": "forziere-mimic",
+     "nome": "Forziere trappola",
+     "en": "Mimic Chest",
+     "entrare": "Sembra normale, ma quando ti avvicini tira fuori le spine e ti ferisce.",
+     "cosa": "Come il forziere normale.",
+     "consiglio": "Si riconosce da una macchiolina di sangue in basso a destra."
+    },
+    {
+     "k": "forziere-vecchio",
+     "nome": "Forziere vecchio",
+     "en": "Old Chest",
+     "entrare": "Serve 1 chiave.",
+     "cosa": "Cuori anima, 3 trinket, oppure un oggetto (anche dell'Angelo)."
+    },
+    {
+     "k": "forziere-legno",
+     "nome": "Forziere di legno",
+     "en": "Wooden Chest",
+     "entrare": "Si apre toccandolo (va sbloccato).",
+     "cosa": "2 carte o rune, 2-3 pillole, oppure un oggetto."
+    },
+    {
+     "k": "mega-forziere",
+     "nome": "Mega forziere",
+     "en": "Mega Chest",
+     "entrare": "Servono da 1 a 7 chiavi.",
+     "cosa": "Metà delle volte 2 oggetti, metà delle volte tantissime raccolte."
+    },
+    {
+     "k": "forziere-stregato",
+     "nome": "Forziere stregato",
+     "en": "Haunted Chest",
+     "entrare": "Dentro c'è un fantasma che, se ti avvicini, esce e te lo lancia contro aprendolo.",
+     "cosa": "Come il forziere normale, più il fantasma da combattere."
+    }
+   ]
+  },
+  {
+   "titolo": "Cuori",
+   "intro": "I cuori sono la tua vita. I rossi stanno nei contenitori; gli altri si aggiungono in fondo alla barra.",
+   "stanze": [
+    {
+     "k": "cuore-rosso",
+     "nome": "Cuore rosso (intero o mezzo)",
+     "en": "Red Heart",
+     "entrare": "Raccoglilo.",
+     "cosa": "Riempie i contenitori di cuore rossi. Non puoi averne più dei contenitori."
+    },
+    {
+     "k": "cuore-doppio",
+     "nome": "Cuore rosso doppio",
+     "en": "Double Red Heart",
+     "entrare": "Raccoglilo.",
+     "cosa": "Vale due cuori rossi."
+    },
+    {
+     "k": "cuore-anima",
+     "nome": "Cuore anima (blu)",
+     "en": "Soul Heart",
+     "entrare": "Raccoglilo.",
+     "cosa": "Un cuore in più in fondo alla barra. Si perde prima dei rossi e non si ricarica."
+    },
+    {
+     "k": "cuore-nero",
+     "nome": "Cuore nero",
+     "en": "Black Heart",
+     "entrare": "Raccoglilo.",
+     "cosa": "Come il cuore anima, ma quando lo perdi ferisce tutti i nemici della stanza."
+    },
+    {
+     "k": "cuore-eterno",
+     "nome": "Cuore eterno (bianco)",
+     "en": "Eternal Heart",
+     "entrare": "Raccoglilo.",
+     "cosa": "Se lo porti al piano successivo, o ne prendi due nello stesso piano, diventa un nuovo contenitore di cuore."
+    },
+    {
+     "k": "cuore-oro",
+     "nome": "Cuore d'oro",
+     "en": "Gold Heart",
+     "entrare": "Raccoglilo.",
+     "cosa": "Non aggiunge vita: avvolge un cuore e, quando quel cuore si perde, si rompe lasciando 3-8 monete."
+    },
+    {
+     "k": "cuore-osso",
+     "nome": "Cuore d'osso",
+     "en": "Bone Heart",
+     "entrare": "Raccoglilo.",
+     "cosa": "Un contenitore in più che si può riempire di cuori rossi; vuoto regge un colpo, poi si rompe."
+    },
+    {
+     "k": "cuore-marcio",
+     "nome": "Cuore marcio",
+     "en": "Rotten Heart",
+     "entrare": "Raccoglilo.",
+     "cosa": "Riempie un contenitore ma regge solo mezzo cuore di danno. A ogni stanza finita crea mosche blu alleate."
+    },
+    {
+     "k": "cuore-misto",
+     "nome": "Cuore misto (rosso e blu)",
+     "en": "Blended Heart",
+     "entrare": "Raccoglilo.",
+     "cosa": "Riempie un cuore rosso; se i contenitori sono pieni diventa un cuore anima."
+    },
+    {
+     "k": "cuore-pauroso",
+     "nome": "Cuore pauroso",
+     "en": "Scared Heart",
+     "entrare": "Scappa quando ti avvicini: inseguilo.",
+     "cosa": "Come un cuore rosso."
+    }
+   ]
+  }
+ ]
+}

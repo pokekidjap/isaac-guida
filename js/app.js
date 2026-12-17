@@ -198,7 +198,7 @@
     const codice = decodeURIComponent(parti[1] || "");
     // una scheda personaggio (#/voce/g1) accende la linguetta Personaggi, una sfida (s1) Sfide, le altre Oggetti
     const linguetta = sezione === "scansiona" ? "oggetti"
-      : ["guide", "info", "stanze", "percorso", "boss", "trasformazioni"].includes(sezione) ? "guide"
+      : ["guide", "info", "stanze", "percorso", "boss", "trasformazioni", "raccolte"].includes(sezione) ? "guide"
       : sezione !== "voce" ? sezione
       : codice.startsWith("g") ? "personaggi" : codice.startsWith("s") ? "sfide" : "oggetti";
     document.querySelectorAll(".schede a").forEach((a) => {
@@ -211,6 +211,7 @@
     if (sezione === "scansiona") return paginaScansione();
     if (sezione === "guide") return paginaGuide();
     if (sezione === "stanze") return paginaStanze();
+    if (sezione === "raccolte") return paginaRaccolte();
     if (sezione === "percorso") return paginaPercorso();
     if (sezione === "boss") return paginaBoss();
     if (sezione === "trasformazioni") return paginaTrasformazioni(codice);
@@ -1452,6 +1453,8 @@
           <span>Le forme che ottieni con 3 oggetti dello stesso tipo (Guppy, Beelzebub, Seraphim…): cosa fanno e quali oggetti contano.</span></a></li>
         <li><a href="#/stanze"><strong>Stanze speciali</strong>
           <span>Come si entra e cosa c'è in ogni stanza, con le tabelle della Stanza del Dado (1-6) e del Sacrificio.</span></a></li>
+        <li><a href="#/raccolte"><strong>Mendicanti, macchine e forzieri</strong>
+          <span>Cosa danno i mendicanti, le slot machine e le altre macchine, i tipi di forziere e di cuori.</span></a></li>
         <li><a href="#/progressi"><strong>Trofei PS5 e progressi</strong>
           <span>Gli 84 trofei, i segni di completamento, le sfide e cosa ti conviene sbloccare adesso.</span></a></li>
         <li><a href="#/scansiona"><strong>Riconosci un oggetto da una foto</strong>
@@ -1577,30 +1580,35 @@
       .catch(() => { vista.innerHTML = `<p class="vuoto">Non riesco a caricare i boss. Riprova con internet.</p>`; });
   }
 
-  let stanze = null;
-  function paginaStanze() {
-    titolo.textContent = "Stanze speciali";
+  // pagine-guida a schede (stanze, mendicanti e forzieri...): stessi campi, file diversi
+  const guideCaricate = {};
+  function paginaSchede(file, nomePagina, hash) {
+    titolo.textContent = nomePagina;
     btnIndietro.hidden = false;
-    const disegna = () => {
+    const disegna = (d) => {
+      const et = Object.assign({ entrare: "Come si entra", cosa: "Cosa c'è" }, d.etichette || {});
       vista.innerHTML = `
-        <div class="testo"><p class="piccolo">Tocca una stanza per aprirla. I nomi inglesi sono quelli del gioco.</p></div>
-        ${stanze.gruppi.map((g) => `<h2 class="titolo-gruppo">${esc(g.titolo)}</h2>
-          ${g.stanze.map((r) => `<details class="riquadro stanza" id="stanza-${r.k}">
+        <div class="testo"><p class="piccolo">Tocca una voce per aprirla. I nomi inglesi sono quelli del gioco.</p></div>
+        ${d.gruppi.map((g) => `<h2 class="titolo-gruppo">${esc(g.titolo)}</h2>
+          ${g.intro ? `<p class="piccolo intro-gruppo">${esc(g.intro)}</p>` : ""}
+          ${g.stanze.map((r) => `<details class="riquadro stanza" id="scheda-${r.k}">
             <summary><h3>${esc(r.nome)}${r.nome !== r.en ? ` <span class="nome-en">(${esc(r.en)})</span>` : ""}</h3></summary>
-            <p><strong>Come si entra.</strong> ${esc(r.entrare)}</p>
-            <p><strong>Cosa c'è.</strong> ${esc(r.cosa)}</p>
+            <p><strong>${esc(et.entrare)}.</strong> ${esc(r.entrare)}</p>
+            <p><strong>${esc(et.cosa)}.</strong> ${esc(r.cosa)}</p>
             ${r.consiglio ? `<p class="consiglio"><strong>Consiglio.</strong> ${esc(r.consiglio)}</p>` : ""}
             ${r.tabella ? `<table class="tabella"><caption>${esc(r.tabella.titolo)}</caption>
-              ${r.tabella.righe.map(([a, b]) => `<tr><th scope="row">${esc(a)}</th><td>${esc(b)}</td></tr>`).join("")}</table>` : ""}
+              ${r.tabella.righe.map(([x, y]) => `<tr><th scope="row">${esc(x)}</th><td>${esc(y)}</td></tr>`).join("")}</table>` : ""}
           </details>`).join("")}`).join("")}
-        <p class="piccolo fonte-stanze">Fonte: <a href="${esc(stanze.fonte)}" target="_blank" rel="noopener">wiki di Isaac</a> (CC BY-SA 4.0), riassunta e tradotta.</p>`;
+        <p class="piccolo fonte-stanze">Fonte: <a href="${esc(d.fonte)}" target="_blank" rel="noopener">wiki di Isaac</a> (CC BY-SA 4.0), riassunta e tradotta.</p>`;
     };
-    if (stanze) return disegna();
+    if (guideCaricate[file]) return disegna(guideCaricate[file]);
     vista.innerHTML = `<p class="caricamento">Carico…</p>`;
-    carica("data/stanze.json")
-      .then((d) => { stanze = d; if (location.hash.startsWith("#/stanze")) disegna(); })
-      .catch(() => { vista.innerHTML = `<p class="vuoto">Non riesco a caricare le stanze. Riprova con internet.</p>`; });
+    carica(`data/${file}.json`)
+      .then((d) => { guideCaricate[file] = d; if (location.hash.startsWith(hash)) disegna(d); })
+      .catch(() => { vista.innerHTML = `<p class="vuoto">Non riesco a caricare questa guida. Riprova con internet.</p>`; });
   }
+  const paginaStanze = () => paginaSchede("stanze", "Stanze speciali", "#/stanze");
+  const paginaRaccolte = () => paginaSchede("raccolte", "Mendicanti, macchine e forzieri", "#/raccolte");
 
   function paginaInfo() {
     btnIndietro.hidden = false;
