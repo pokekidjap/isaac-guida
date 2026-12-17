@@ -198,7 +198,7 @@
     const codice = decodeURIComponent(parti[1] || "");
     // una scheda personaggio (#/voce/g1) accende la linguetta Personaggi, una sfida (s1) Sfide, le altre Oggetti
     const linguetta = sezione === "scansiona" ? "oggetti"
-      : ["guide", "info", "stanze"].includes(sezione) ? "guide"
+      : ["guide", "info", "stanze", "percorso"].includes(sezione) ? "guide"
       : sezione !== "voce" ? sezione
       : codice.startsWith("g") ? "personaggi" : codice.startsWith("s") ? "sfide" : "oggetti";
     document.querySelectorAll(".schede a").forEach((a) => {
@@ -211,6 +211,7 @@
     if (sezione === "scansiona") return paginaScansione();
     if (sezione === "guide") return paginaGuide();
     if (sezione === "stanze") return paginaStanze();
+    if (sezione === "percorso") return paginaPercorso();
     if (sezione === "personaggi") return elencoPersonaggi();
     if (sezione === "sfide") return elencoSfide();
     if (sezione === "progressi") return paginaProgressi();
@@ -1431,6 +1432,8 @@
     titolo.textContent = "Guide";
     vista.innerHTML = `
       <ul class="elenco-guide">
+        <li><a href="#/percorso"><strong>Percorso consigliato</strong>
+          <span>Le tappe del gioco in ordine, da Mom alla Bestia: come arrivarci, cosa sbloccano e quali hai già fatto.</span></a></li>
         <li><a href="#/stanze"><strong>Stanze speciali</strong>
           <span>Come si entra e cosa c'è in ogni stanza, con le tabelle della Stanza del Dado (1-6) e del Sacrificio.</span></a></li>
         <li><a href="#/progressi"><strong>Trofei PS5 e progressi</strong>
@@ -1440,6 +1443,61 @@
         <li><a href="#/info"><strong>Info</strong>
           <span>Versione del gioco, installazione su iPhone, uso senza internet e crediti.</span></a></li>
       </ul>`;
+  }
+
+  let percorso = null;
+  function paginaPercorso() {
+    titolo.textContent = "Percorso consigliato";
+    btnIndietro.hidden = false;
+    const fattaT = (t) => (t.trofeo ? trofeiAMano.has(t.trofeo) : t.fatto.every(fatto));
+    const pronta = (t) => t.prereq.every(fatto);
+    const disegna = () => {
+      const prossima = percorso.tappe.find((t) => !fattaT(t) && pronta(t));
+      const fatte = percorso.tappe.filter(fattaT).length;
+      const segni = D.meta && D.meta.segni ? D.meta.segni : {};
+      vista.innerHTML = `
+        <div class="testo"><p class="piccolo">Le tappe principali del gioco, nell'ordine in cui di solito si sbloccano.
+          Lo stato si calcola dai tuoi progressi: puoi spuntare gli achievement direttamente qui.</p></div>
+        <section class="riquadro">${barra("Tappe completate", fatte, percorso.tappe.length)}
+          ${prossima ? `<p>Prossima tappa: <a href="#tappa-${prossima.k}" data-vai-tappa="${prossima.k}"><strong>${esc(prossima.titolo)}</strong></a></p>` : ""}</section>
+        ${percorso.tappe.map((t, i) => {
+          const ok = fattaT(t), aperta = pronta(t);
+          const stato = ok ? `<span class="etichetta fatto">✓ Fatta</span>`
+            : aperta ? `<span class="etichetta">Puoi farla</span>` : `<span class="etichetta bloccato">🔒 Prima le tappe precedenti</span>`;
+          const ach = t.sotto.map((id) => D.perAch.get(id)).filter(Boolean);
+          return `<details class="riquadro tappa${ok ? " fatta" : ""}" id="tappa-${t.k}"${t === prossima ? " open" : ""}>
+            <summary><h3><span class="numero">${i + 1}</span> ${esc(t.titolo)}</h3> ${stato}</summary>
+            <p><strong>Dove.</strong> ${esc(t.dove)}</p>
+            <p><strong>Come.</strong> ${esc(t.come)}</p>
+            ${t.consiglio ? `<p class="consiglio"><strong>Consiglio.</strong> ${esc(t.consiglio)}</p>` : ""}
+            <p><strong>Sblocca.</strong> ${esc(t.sblocca)}</p>
+            ${t.trofeo ? `<p class="piccolo">Non c'è un achievement per la prima Boss Rush: si segna con il trofeo PS5.</p>
+              <button class="spunta${ok ? " si" : ""}" data-trofeo="${esc(t.trofeo)}" aria-pressed="${ok}">
+              <span class="casella" aria-hidden="true">${ok ? "✓" : ""}</span>${ok ? "Fatta" : "Segna come fatta"}</button>` : ""}
+            ${ach.length ? `<ul class="sblocchi obiettivi">${ach.map(rigaObiettivo).join("")}</ul>` : ""}
+          </details>`;
+        }).join("")}
+        <section class="riquadro">
+          <h3>Segni di completamento</h3>
+          <p class="piccolo">Ogni personaggio ha la sua scheda di segni: battere un boss finale con quel personaggio
+            gli dà il segno e sblocca qualcosa (lo vedi nella scheda del personaggio). In modalità Difficile il segno vale anche per la Normale.</p>
+          <ul class="lista-segni">${Object.entries(segni).filter(([k]) => !["tutti_difficile", "armadio", "quartetto", "hush_bossrush", "cuore_mamma_difficile"].includes(k))
+            .map(([, v]) => `<li>${esc(v)}</li>`).join("")}</ul>
+          <p class="piccolo">I segni si spuntano in <a href="#/progressi">Progressi</a>, nella sezione dei personaggi.</p>
+        </section>
+        <p class="piccolo">Fonte: <a href="${esc(percorso.fonte)}" target="_blank" rel="noopener">wiki di Isaac</a> (CC BY-SA 4.0), riassunta e tradotta.</p>`;
+      vista.querySelectorAll("[data-vai-tappa]").forEach((a) => a.addEventListener("click", (e) => {
+        e.preventDefault();
+        const d = document.getElementById("tappa-" + a.dataset.vaiTappa);
+        d.open = true;
+        d.scrollIntoView({ behavior: "smooth", block: "start" });
+      }));
+    };
+    if (percorso) return disegna();
+    vista.innerHTML = `<p class="caricamento">Carico…</p>`;
+    carica("data/percorso.json")
+      .then((d) => { percorso = d; if (location.hash.startsWith("#/percorso")) disegna(); })
+      .catch(() => { vista.innerHTML = `<p class="vuoto">Non riesco a caricare il percorso. Riprova con internet.</p>`; });
   }
 
   let stanze = null;

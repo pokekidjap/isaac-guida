@@ -348,3 +348,15 @@ a, button, select, input, label { touch-action: manipulation; }
 .tabella td { padding: 7px 0; color: #d4d4dc; }
 .tabella tr + tr th, .tabella tr + tr td { border-top: 1px solid var(--bordo); }
 .fonte-stanze { margin-top: 16px; }
+
+/* ---------- percorso */
+.tappa summary { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 10px; }
+.tappa summary h3 { display: inline; font-size: 16px; margin: 0; }
+.tappa .numero {
+  display: inline-grid; place-items: center; width: 24px; height: 24px; border-radius: 50%;
+  background: var(--pannello-2); font-size: 13px; margin-right: 4px;
+}
+.tappa.fatta .numero { background: #2d5a3d; }
+.tappa p { color: #d4d4dc; margin: 8px 0; }
+.tappa .consiglio { border-left: 3px solid var(--accento-2); padding-left: 8px; }
+.lista-segni { columns: 2; padding-left: 18px; margin: 8px 0; color: #d4d4dc; }

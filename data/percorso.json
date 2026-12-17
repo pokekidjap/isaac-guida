@@ -1,0 +1,78 @@
+{
+ "fonte": "https://bindingofisaacrebirth.wiki.gg/wiki/Chapters",
+ "tappe": [
+  {
+   "k": "mom", "titolo": "Batti Mom", "dove": "Fine del capitolo 3: secondo piano delle Depths (o Necropolis, Dank Depths).",
+   "come": "È il primo grande traguardo: arriva in fondo al capitolo 3 e batti Mom. Attenzione: attacca con piedi e mani dalle porte.",
+   "fatto": [4], "prereq": [], "sotto": [4, 641],
+   "sblocca": "Apre il capitolo 4, The Womb."
+  },
+  {
+   "k": "cuore", "titolo": "Batti Mom's Heart", "dove": "Fine del capitolo 4: secondo piano del Womb (o Utero, Scarred Womb).",
+   "come": "Dopo Mom scendi nel Womb e batti il cuore della mamma. Ogni volta che lo batti conta: alcuni sblocchi arrivano a 3, 5, 8, 9, 10 e 11 vittorie.",
+   "consiglio": "Una Stanza del Dado con 5 punti nel secondo piano del Womb ricomincia il piano: così puoi battere Mom's Heart due volte nella stessa partita.",
+   "fatto": [81], "prereq": [4], "sotto": [81, 8, 159, 33, 10, 11, 32, 234, 34],
+   "sblocca": "Eden; poi, contando le vittorie, oggetti, il personaggio ??? (10), il capitolo Blue Womb (10) e It Lives! (11)."
+  },
+  {
+   "k": "isaac-satana", "titolo": "Isaac nella Cathedral o Satana nello Sheol", "dove": "Capitolo 5, dopo Mom's Heart (servono le 11 vittorie di It Lives!).",
+   "come": "Dopo aver battuto Mom's Heart (o It Lives!) compaiono un raggio di luce, che porta alla Cathedral dove c'è Isaac, e una botola, che porta allo Sheol dove c'è Satana. Scegli tu la strada.",
+   "consiglio": "Batti Isaac 5 volte per sbloccare The Polaroid e Satana 5 volte per The Negative: servono per la tappa successiva.",
+   "fatto": [3], "prereq": [34], "sotto": [3, 57, 78],
+   "sblocca": "Judas (Satana), The Polaroid (Isaac ×5), The Negative (Satana ×5) e i segni Isaac e Satan per il personaggio che usi."
+  },
+  {
+   "k": "chest-dark", "titolo": "??? nella Chest e The Lamb nella Dark Room", "dove": "Capitolo 6, dopo Isaac o Satana.",
+   "come": "Se hai con te The Polaroid quando batti Isaac, il forziere che compare porta alla Chest, dove c'è ??? (Blue Baby). Se hai The Negative quando batti Satana, la botola porta alla Dark Room, dove c'è The Lamb. Polaroid e Negative compaiono nella stanza di Mom, una volta sbloccati.",
+   "fatto": [348], "prereq": [57], "sotto": [348, 41],
+   "sblocca": "I segni ??? e The Lamb, nuovi nemici e la porta di Mega Satana."
+  },
+  {
+   "k": "boss-rush", "titolo": "Boss Rush", "dove": "Nella stanza di Mom (capitolo 3).",
+   "come": "Batti Mom entro 20 minuti dall'inizio della partita: nel muro si apre un passaggio. Prendi un oggetto e affronta le ondate di boss, due alla volta.",
+   "consiglio": "Gioca veloce nei primi piani: salta le stanze che non servono.",
+   "trofeo": "Boss Rush", "prereq": [4], "sotto": [],
+   "sblocca": "Il segno Boss Rush per il personaggio che usi."
+  },
+  {
+   "k": "hush", "titolo": "Hush nel Blue Womb", "dove": "Capitolo ??? (Blue Womb), dopo Mom's Heart.",
+   "come": "Batti Mom's Heart (o It Lives!) entro 30 minuti: si apre un passaggio verso il Blue Womb, in fondo al quale c'è Hush, uno dei boss più difficili.",
+   "consiglio": "Batti Hush 3 volte per aprire il percorso alternativo di Repentance (Downpour, Mines, Mausoleum).",
+   "fatto": [320], "prereq": [234], "sotto": [320, 407],
+   "sblocca": "The Void (dove c'è Delirium) e, dopo 3 vittorie, il percorso alternativo."
+  },
+  {
+   "k": "mega-satana", "titolo": "Mega Satana", "dove": "Nella prima stanza della Chest o della Dark Room.",
+   "come": "C'è una grande porta chiusa: si apre con Dad's Key oppure con i due pezzi di chiave lasciati dagli angeli Uriel e Gabriel (li trovi bombardando le statue nelle Stanze dell'Angelo, o con il 9° e l'11° sacrificio).",
+   "fatto": [340], "prereq": [348], "sotto": [340],
+   "sblocca": "Apollyon e il segno Mega Satan."
+  },
+  {
+   "k": "delirium", "titolo": "Delirium in The Void", "dove": "The Void, dopo un boss finale.",
+   "come": "Dopo aver battuto Hush almeno una volta, a volte dopo un boss finale compare un portale per The Void. Battendo ???, The Lamb, Mega Satana o Mother il portale compare sempre. Delirium è nascosto in una delle stanze dei boss del piano.",
+   "fatto": [338], "prereq": [320], "sotto": [338],
+   "sblocca": "Il segno Delirium e nuovi oggetti."
+  },
+  {
+   "k": "mother", "titolo": "Mother nel Corpse (percorso alternativo)", "dove": "Capitoli alternativi di Repentance, fino al secondo piano del Corpse.",
+   "come": "1) Nel secondo piano di Downpour (o Dross) diventa fantasma toccando il fuoco bianco ed entra nello specchio: trovi Knife Piece 1. 2) Nel secondo piano di Mines (o Ashpit) premi i 3 pulsanti per il carrello: trovi Knife Piece 2. 3) Nel secondo piano del Mausoleum (o Gehenna) batti Mom e colpisci la porta di carne con il coltello. 4) Batti il cuore e scendi nel Corpse: in fondo c'è Mother.",
+   "consiglio": "Le porte del percorso alternativo compaiono vicino alla stanza del boss: chiave nei piani 1-2, 2 bombe nei piani 3-4, 2 cuori nei piani 5-6.",
+   "fatto": [405], "prereq": [407], "sotto": [405, 635],
+   "sblocca": "Jacob & Esau, la Porta Strana (strada per la Bestia), nuove sfide e il segno Mother."
+  },
+  {
+   "k": "bestia", "titolo": "La Bestia (Home)", "dove": "Home, la casa di Isaac: l'ultimo finale.",
+   "come": "Dopo aver battuto Mother: nel secondo piano delle Depths sopra la prima stanza c'è la Porta Strana. Aprila sacrificando The Polaroid o The Negative, batti Mom nel Mausoleum speciale e prendi Dad's Note. Risali tutti i piani (l'Ascesa) fino a Home: apri il forziere della mamma, poi batti Dogma, i quattro Cavalieri e The Beast.",
+   "consiglio": "Nell'armadio di Home trovi la versione Tainted del personaggio che stai usando: toccala per sbloccarla.",
+   "fatto": [415], "prereq": [635], "sotto": [415],
+   "sblocca": "Red Key, i personaggi Tainted e il segno The Beast."
+  },
+  {
+   "k": "greed", "titolo": "Modalità Greed: Ultra Greed", "dove": "Modalità Greed (si sceglie all'inizio della partita).",
+   "come": "Una modalità a ondate: in ogni piano premi il pulsante al centro, combatti le ondate e raccogli monete. In fondo c'è Ultra Greed. Dopo averlo battuto puoi donare monete alla Greed Donation Machine.",
+   "consiglio": "Le monete donate si sommano tra una partita e l'altra: a 500 sblocchi la modalità Greedier, a 1000 il personaggio Keeper.",
+   "fatto": [341], "prereq": [], "sotto": [341, 251, 199],
+   "sblocca": "Keeper, Greedier, Lilith (con Azazel) e i segni Ultra Greed e Ultra Greedier."
+  }
+ ]
+}
