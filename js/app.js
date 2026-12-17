@@ -393,7 +393,7 @@
           <span class="riassunto">${esc(v.effetto)}</span>
         </span>
         <span class="lato">
-          <span class="etichetta">${esc(etichettaBreve(v))}</span>
+          <span class="etichetta${v.cat === "oggetto" ? " qb" + (qual(v) ?? 0) : ""}">${esc(etichettaBreve(v))}</span>
           ${lucchetto(v)}
           ${v.tr ? "" : `<span class="etichetta en" title="Non ancora tradotto">EN</span>`}
         </span>
@@ -505,6 +505,13 @@
     return `<a href="#/voce/${v.k}">${esc(t)}</a>`;
   }
 
+  // oggetto citato in una sinergia: icona piccola e nome (tocca per aprire la sua scheda)
+  function chipVoce(nomeEn) {
+    const v = D.perNomeEn.get(nomeEn);
+    if (!v) return `<span class="chip-voce">${esc(nomeEn)}</span>`;
+    return `<a class="chip-voce" href="#/voce/${v.k}" title="${esc(v.nome_en)}">${icona(v)}<span>${esc(nomeVisibile(v))}${haNomeIt(v) ? ` <span class="en">(${esc(v.nome_en)})</span>` : ""}</span></a>`;
+  }
+
   function schedaVoce(k) {
     const v = D.perCodice.get(k);
     if (!v) { titolo.textContent = "Voce"; vista.innerHTML = `<p class="vuoto">Voce non trovata.</p>`; return; }
@@ -515,24 +522,26 @@
     const q = qual(v) ?? 0;
     const pool = (lista) => lista.length ? lista.map((p) => esc(nomePool(p))).join(", ") : "—";
 
-    const etichette = [`<span class="etichetta ${v.tipo === "attivo" ? "attivo" : ""}">${esc(v.cat === "oggetto" ? nomeTipo(v.tipo) : nomeTipo(v.tipo).split(" (")[0])}</span>`];
-    if (v.dlc) etichette.push(`<span class="etichetta dlc">${esc(nomeDlc(v.dlc))}</span>`);
+    // in ordine di importanza: qualità, tipo, sblocco, trasformazioni; DLC e numero in fondo, più discreti
+    const etichette = [];
     if (v.cat === "oggetto") {
-      etichette.push(`<span class="etichetta" title="${esc(G().qualita[q])}">Qualità ${q} <span class="qualita-punti">${"★".repeat(q)}${"☆".repeat(4 - q)}</span></span>`);
+      etichette.push(`<span class="etichetta qb${q}" title="${esc(G().qualita[q])}">Qualità ${q} <span class="qualita-punti">${"★".repeat(q)}${"☆".repeat(4 - q)}</span></span>`);
     }
+    etichette.push(`<span class="etichetta ${v.tipo === "attivo" ? "attivo" : ""}">${esc(v.cat === "oggetto" ? nomeTipo(v.tipo) : nomeTipo(v.tipo).split(" (")[0])}</span>`);
     if (v.cat === "pillola") {
       etichette.push(`<span class="etichetta">${esc(G().polarita[v.polarita] || v.polarita)}</span>`);
     }
-    etichette.push(`<span class="etichetta">ID ${v.id}</span>`);
-    etichette.push(v.sblocco ? `<span class="etichetta bloccato">🔒 Da sbloccare</span>` : `<span class="etichetta">Disponibile da subito</span>`);
+    etichette.push(v.sblocco ? `<span class="etichetta bloccato">🔒 Da sbloccare</span>` : `<span class="etichetta fatto">Disponibile da subito</span>`);
     (D.trasfPer.get(v.k) || []).filter((t) => !(t.plus && suRep())).forEach((t) => {
       etichette.push(`<a class="etichetta trasf" href="#/trasformazioni/${t.k}">Trasformazione: ${esc(t.nome)}</a>`);
     });
+    if (v.dlc) etichette.push(`<span class="etichetta tenue">${esc(nomeDlc(v.dlc))}</span>`);
+    etichette.push(`<span class="etichetta tenue">ID ${v.id}</span>`);
 
     vista.innerHTML = `
       <article class="dettaglio">
         <div class="intestazione">
-          ${icona(v, true)}
+          <div class="tessera${v.cat === "oggetto" ? " tq" + (qual(v) ?? 0) : ""}">${icona(v, true)}</div>
           <div>
             <h2>${esc(nomeVisibile(v))}</h2>
             ${haNomeIt(v) ? `<div class="nome-en">Nel gioco: <strong>${esc(v.nome_en)}</strong></div>` : ""}
@@ -576,7 +585,7 @@
           <h3>Sinergie principali (una selezione)</h3>
           ${v.sinergie.map((x) => `
             <div class="sinergia">
-              ${x.con.length ? `<div class="con">+ ${x.con.map(linkVoce).join(" / ")}</div>` : ""}
+              ${x.con.length ? `<div class="con">${x.con.map(chipVoce).join(`<span class="o">o</span>`)}</div>` : ""}
               <div>${esc(x.testo)}</div>
             </div>`).join("")}
           <p class="fonte-link"><a href="${esc(v.fonte)}#Synergies" target="_blank" rel="noopener">Elenco completo sulla wiki (in inglese)</a></p>
@@ -684,7 +693,6 @@
           <span class="riassunto">${esc(v.effetto)}</span>
         </span>
         <span class="lato">
-          <span class="etichetta dlc">${esc(nomeDlc(v.dlc))}</span>
           ${lucchetto(v)}
           ${v.tr ? "" : `<span class="etichetta en" title="Non ancora tradotto">EN</span>`}
         </span>
@@ -740,7 +748,7 @@
     vista.innerHTML = `
       <article class="dettaglio">
         <div class="intestazione">
-          ${icona(v, true)}
+          <div class="tessera${v.cat === "oggetto" ? " tq" + (qual(v) ?? 0) : ""}">${icona(v, true)}</div>
           <div>
             <h2>${esc(nomeVisibile(v))}</h2>
             ${haNomeIt(v) ? `<div class="nome-en">Nel gioco: <strong>${esc(v.nome_en)}</strong></div>` : ""}
@@ -1446,26 +1454,31 @@
   // ------------------------------------------------------------ guide
   function paginaGuide() {
     titolo.textContent = "Guide";
+    // un'immagine del gioco per ogni guida (se manca, resta solo il testo)
+    const img = (nomeEn, file) => {
+      const src = file ? `icone/sprite/${file}.png` : (D.perNomeEn.get(nomeEn) || {}).img;
+      return src ? `<img src="${src}" alt="" loading="lazy" decoding="async">` : "";
+    };
+    const voce = (href, immagine, nome, testo) => `<li><a href="${href}"><span class="immagine">${immagine}</span>
+      <span class="testi"><strong>${nome}</strong><span>${testo}</span></span></a></li>`;
     vista.innerHTML = `
+      <h2 class="titolo-gruppo">Per giocare</h2>
       <ul class="elenco-guide">
-        <li><a href="#/percorso"><strong>Percorso consigliato</strong>
-          <span>Le tappe del gioco in ordine, da Mom alla Bestia: come arrivarci, cosa sbloccano e quali hai già fatto.</span></a></li>
-        <li><a href="#/boss"><strong>Boss</strong>
-          <span>Tutti i boss: dove si trovano, come attaccano e come batterli.</span></a></li>
-        <li><a href="#/trasformazioni"><strong>Trasformazioni</strong>
-          <span>Le forme che ottieni con 3 oggetti dello stesso tipo (Guppy, Beelzebub, Seraphim…): cosa fanno e quali oggetti contano.</span></a></li>
-        <li><a href="#/tainted"><strong>Personaggi Tainted</strong>
-          <span>Come si sbloccano le versioni Tainted nell'armadio di Home, e quali hai già.</span></a></li>
-        <li><a href="#/stanze"><strong>Stanze speciali</strong>
-          <span>Come si entra e cosa c'è in ogni stanza, con le tabelle della Stanza del Dado (1-6) e del Sacrificio.</span></a></li>
-        <li><a href="#/raccolte"><strong>Mendicanti, macchine e forzieri</strong>
-          <span>Cosa danno i mendicanti, le slot machine e le altre macchine, i tipi di forziere e di cuori.</span></a></li>
-        <li><a href="#/progressi"><strong>Trofei PS5 e progressi</strong>
-          <span>Gli 84 trofei, i segni di completamento, le sfide e cosa ti conviene sbloccare adesso.</span></a></li>
-        <li><a href="#/scansiona"><strong>Riconosci un oggetto da una foto</strong>
-          <span>Fotografa la TV e trova l'oggetto (prova).</span></a></li>
-        <li><a href="#/info"><strong>Info</strong>
-          <span>Versione del gioco, installazione su iPhone, uso senza internet e crediti.</span></a></li>
+        ${voce("#/percorso", img(null, "boss-mom"), "Percorso consigliato", "Le tappe del gioco in ordine, da Mom alla Bestia: come arrivarci e cosa sbloccano.")}
+        ${voce("#/boss", img(null, "boss-monstro"), "Boss", "Tutti i boss: dove si trovano, come attaccano e come batterli.")}
+        ${voce("#/trasformazioni", img("Guppy's Head"), "Trasformazioni", "Le forme che ottieni con 3 oggetti dello stesso tipo e quali oggetti contano.")}
+        ${voce("#/stanze", img("Treasure Map"), "Stanze speciali", "Come si entra e cosa c'è in ogni stanza, con le tabelle del Dado e del Sacrificio.")}
+        ${voce("#/raccolte", img("Bum Friend"), "Mendicanti, macchine e forzieri", "Cosa danno i mendicanti, le slot machine, i forzieri e i cuori.")}
+        ${voce("#/scansiona", img("The Polaroid"), "Riconosci un oggetto da una foto", "Fotografa la TV e trova l'oggetto (prova).")}
+      </ul>
+      <h2 class="titolo-gruppo">Personaggi e progressi</h2>
+      <ul class="elenco-guide">
+        ${voce("#/tainted", img(null, "g18"), "Personaggi Tainted", "Come si sbloccano nell'armadio di Home, e quali hai già.")}
+        ${voce("#/progressi", img("Crown Of Light"), "Trofei PS5 e progressi", "Gli 84 trofei, i segni di completamento, le sfide e cosa ti conviene sbloccare adesso.")}
+      </ul>
+      <h2 class="titolo-gruppo">Altro</h2>
+      <ul class="elenco-guide">
+        ${voce("#/info", img("Book of Secrets"), "Info", "Versione del gioco, installazione su iPhone, uso senza internet e crediti.")}
       </ul>`;
   }
 
@@ -1490,7 +1503,7 @@
             : aperta ? `<span class="etichetta">Puoi farla</span>` : `<span class="etichetta bloccato">🔒 Prima le tappe precedenti</span>`;
           const ach = t.sotto.map((id) => D.perAch.get(id)).filter(Boolean);
           return `<details class="riquadro tappa${ok ? " fatta" : ""}" id="tappa-${t.k}"${t === prossima ? " open" : ""}>
-            <summary><h3><span class="numero">${i + 1}</span> ${esc(t.titolo)}</h3> ${stato}</summary>
+            <summary><span class="sommario"><h3><span class="numero">${i + 1}</span> ${esc(t.titolo)}</h3> ${stato}</span></summary>
             <p><strong>Dove.</strong> ${esc(t.dove)}</p>
             <p><strong>Come.</strong> ${esc(t.come)}</p>
             ${t.consiglio ? `<p class="consiglio"><strong>Consiglio.</strong> ${esc(t.consiglio)}</p>` : ""}
