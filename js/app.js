@@ -1742,8 +1742,15 @@
             telefono: da lì in poi funziona anche offline.</li>
         </ol>
         <p>I progressi della checklist restano solo nel telefono: segnali nell'app installata (non in Safari,
-          che ha una memoria separata) e ogni tanto fai un backup dalla pagina Progressi.
-          Quando la guida viene aggiornata, alla prima apertura con internet compare l'avviso «Guida aggiornata».</p>
+          che ha una memoria separata) e ogni tanto fai un backup dalla pagina Progressi.</p>
+
+        <h2 id="aggiornamenti">Aggiornamenti</h2>
+        <p>La guida si aggiorna da sola quando la apri con internet: in alto compare «Sto scaricando una nuova versione»
+          e poi il bottone <strong>Aggiorna ora</strong>. Se non lo vedi, puoi controllare qui.</p>
+        <p class="piccolo">Versione installata: <strong id="ver-installata">…</strong>
+          · dati del ${esc(m.versione_dati || "—")}</p>
+        <div class="bottoni"><button class="bottone" id="b-controlla">Controlla aggiornamenti</button></div>
+        <p class="piccolo" id="esito-agg" aria-live="polite"></p>
 
         <h2>Da dove vengono i dati</h2>
         <p>Le informazioni sono prese dalla
@@ -1782,6 +1789,38 @@
           ${righe}
         </ul>
       </div>`;
+    attivaControlloAggiornamenti();
+  }
+
+  // versione installata = nome della cache dei file dell'app (isaac-guida-<versione>)
+  async function versioneInstallata() {
+    try { return ((await caches.keys()).find((k) => k.startsWith("isaac-guida-")) || "").slice("isaac-guida-".length); }
+    catch (e) { return ""; }
+  }
+  function attivaControlloAggiornamenti() {
+    const etic = document.getElementById("ver-installata");
+    const esito = (t) => { document.getElementById("esito-agg").textContent = t; };
+    versioneInstallata().then((v) => { etic.textContent = v || "non installata (stai usando la versione online)"; });
+    document.getElementById("b-controlla").addEventListener("click", async () => {
+      if (!registrazione) { esito("Qui l'aggiornamento automatico non è disponibile: ricarica la pagina."); return; }
+      esito("Controllo…");
+      let online = "";
+      try {
+        const testo = await (await fetch("sw.js", { cache: "no-store" })).text();
+        online = (testo.match(/VERSIONE = "([^"]+)"/) || [])[1] || "";
+      } catch (e) {
+        esito("Sei senza internet: riprova quando sei connesso.");
+        return;
+      }
+      ultimoControllo = 0;
+      await controllaAggiornamenti();
+      const installata = await versioneInstallata();
+      if (registrazione.installing || registrazione.waiting || (online && online !== installata)) {
+        esito("C'è una versione nuova: la sto scaricando. Tra pochi secondi compare in alto il bottone «Aggiorna ora».");
+      } else {
+        esito("Hai già l'ultima versione.");
+      }
+    });
   }
 
   // ------------------------------------------------------------ offline e installazione
@@ -1798,16 +1837,48 @@
     return d;
   }
 
+  // ---- aggiornamenti: un solo avviso in alto, prima "sto scaricando", poi il bottone "Aggiorna ora"
+  let barraAggiornamento = null;
+  function mostraAggiornamento(pronto) {
+    if (!barraAggiornamento || !barraAggiornamento.isConnected) {
+      barraAggiornamento = avviso("");
+      barraAggiornamento.classList.add("aggiornamento");
+    }
+    barraAggiornamento.firstElementChild.innerHTML = pronto
+      ? `È pronta una nuova versione della guida. <button class="bottone-agg" type="button">Aggiorna ora</button>`
+      : "Sto scaricando una nuova versione della guida…";
+    const b = barraAggiornamento.querySelector(".bottone-agg");
+    if (b) b.addEventListener("click", () => location.reload());
+  }
+  let registrazione = null;
+  let ultimoControllo = 0;
+  // chiede al server se c'è una versione nuova (al massimo una volta al minuto)
+  function controllaAggiornamenti() {
+    if (!registrazione || Date.now() - ultimoControllo < 60000) return Promise.resolve();
+    ultimoControllo = Date.now();
+    return registrazione.update().catch(() => { /* senza internet: si riprova la prossima volta */ });
+  }
   if ("serviceWorker" in navigator && location.protocol.startsWith("http")) {
     const giaControllata = !!navigator.serviceWorker.controller;
-    navigator.serviceWorker.register("sw.js").catch(() => { /* senza offline la guida funziona lo stesso */ });
+    navigator.serviceWorker.register("sw.js").then((r) => {
+      registrazione = r;
+      ultimoControllo = Date.now();  // register() ha appena controllato
+      r.addEventListener("updatefound", () => {
+        if (navigator.serviceWorker.controller) mostraAggiornamento(false);
+      });
+    }).catch(() => { /* senza offline la guida funziona lo stesso */ });
     // completa in sottofondo il salvataggio delle icone (se un avvio precedente è stato interrotto)
     navigator.serviceWorker.ready.then((r) => r.active && r.active.postMessage("riempi-sprite")).catch(() => {});
     navigator.serviceWorker.addEventListener("controllerchange", () => {
       if (!giaControllata) return; // prima installazione: niente da ricaricare
-      const d = avviso(`Guida aggiornata. <a href="#" id="ricarica">Tocca qui per vedere la nuova versione.</a>`);
-      d.querySelector("#ricarica").addEventListener("click", (e) => { e.preventDefault(); location.reload(); });
+      mostraAggiornamento(true);
     });
+    // su iPhone l'app installata spesso torna dallo sfondo senza riavviarsi: si controlla anche allora,
+    // e ogni mezz'ora se resta aperta
+    document.addEventListener("visibilitychange", () => {
+      if (document.visibilityState === "visible") controllaAggiornamenti();
+    });
+    setInterval(controllaAggiornamenti, 30 * 60 * 1000);
   }
 
   // su iPhone, in Safari (non ancora installata): suggerisci di aggiungerla alla schermata Home
