@@ -1031,9 +1031,13 @@
 
   // ---- trofei PS5
   const GRADI = { platinum: "Platino", gold: "Oro", silver: "Argento", bronze: "Bronzo" };
+  // con Repentance senza "+" i 4 trofei online non si possono ottenere: non contano nei totali
+  const trofeoPossibile = (t) => !(t.plus && suRep());
+  const trofeiPossibili = () => D.trofei.filter(trofeoPossibile);
   function trofeoOttenuto(t) {
     if (t.ach) return fatto(t.ach);
-    if (t.grado === "platinum") return D.trofei.every((x) => x === t || trofeoOttenuto(x));
+    // su PlayStation il Platino chiede solo i trofei del gioco base (non quelli dei DLC)
+    if (t.grado === "platinum") return D.trofei.every((x) => x === t || x.gruppo !== t.gruppo || trofeoOttenuto(x));
     return trofeiAMano.has(t.nome);
   }
   function rigaTrofeo(t) {
@@ -1046,12 +1050,13 @@
       : t.grado === "platinum" ? `<span class="etichetta${ok ? " fatto" : ""}">${ok ? "✓ Ottenuto" : "si spunta da solo"}</span>`
       : `<button class="spunta${ok ? " si" : ""}" data-trofeo="${esc(t.nome)}" aria-pressed="${ok}">
           <span class="casella" aria-hidden="true">${ok ? "✓" : ""}</span>${ok ? "Ottenuto" : "Segna come ottenuto"}</button>`;
-    return `<li class="${ok ? "fatto" : ""}">
+    return `<li class="${ok ? "fatto" : ""}${trofeoPossibile(t) ? "" : " impossibile"}">
       <div class="req"><span class="coppa ${t.grado}" title="${GRADI[t.grado] || ""}" aria-label="Trofeo ${GRADI[t.grado] || ""}">🏆</span>
         <strong>${esc(t.nome)}</strong>${t.rarita != null ? ` <span class="piccolo">(${t.rarita}%)</span>` : ""}</div>
       <div>${esc(t.testo || (a ? a.req : ""))}</div>
       ${premio}
-      ${t.plus ? `<div class="piccolo">Esiste solo con Repentance+ (gioco online e descrizioni degli oggetti).</div>` : ""}
+      ${t.plus ? `<div class="piccolo">${suRep() ? "<strong>Non ottenibile con la tua versione</strong> (serve Repentance+): non conta nel totale."
+        : "Esiste solo con Repentance+ (gioco online e descrizioni degli oggetti)."}</div>` : ""}
       ${bottone}</li>`;
   }
   vista.addEventListener("click", (e) => {
@@ -1110,10 +1115,12 @@
     const corpoTrofei = () => {
       const gruppi = [...new Set(D.trofei.map((t) => t.gruppo))];
       return `<p class="piccolo">Gli 84 trofei della versione PS5. Quasi tutti coincidono con un achievement del gioco:
-        spuntare il trofeo o l'achievement è la stessa cosa. Tra parentesi quanti giocatori PS5 ce l'hanno.</p>
+        spuntare il trofeo o l'achievement è la stessa cosa. Tra parentesi quanti giocatori PS5 ce l'hanno.
+        Il Platino richiede solo i trofei del gioco base.${suRep() ? " Con Repentance senza \"+\" i 4 trofei online non si possono ottenere: il totale è 80." : ""}</p>
         ${gruppi.map((g) => {
           const lista = D.trofei.filter((t) => t.gruppo === g);
-          return `<h4 class="gruppo-trofei">${esc(g)} <span class="piccolo">${lista.filter(trofeoOttenuto).length} / ${lista.length}</span></h4>
+          const possibili = lista.filter(trofeoPossibile);
+          return `<h4 class="gruppo-trofei">${esc(g)} <span class="piccolo">${possibili.filter(trofeoOttenuto).length} / ${possibili.length}</span></h4>
             <ul class="sblocchi trofei">${lista.map(rigaTrofeo).join("")}</ul>`;
         }).join("")}`;
     };
@@ -1145,12 +1152,12 @@
         ${barra("Personaggi sbloccati", D.personaggi.filter(sbloccata).length, D.personaggi.length)}
         ${barra("Segni di completamento", segniFatti, segniTot)}
         ${barra("Sfide completate", D.sfide.filter(sfidaCompletata).length, D.sfide.length)}
-        ${D.trofei.length ? barra("Trofei PS5", D.trofei.filter(trofeoOttenuto).length, D.trofei.length) : ""}
+        ${D.trofei.length ? barra("Trofei PS5", trofeiPossibili().filter(trofeoOttenuto).length, trofeiPossibili().length) : ""}
         ${barra("Oggetti, trinket, carte e pillole sbloccati", bloccabili.filter(sbloccata).length, bloccabili.length)}
         <p class="piccolo">Nell'ultima riga contano solo le voci che vanno sbloccate.</p>
       </section>
       ${sezioneProg("consigli", "Cosa ti conviene sbloccare adesso", corpoConsigli)}
-      ${D.trofei.length ? sezioneProg("trofei", `Trofei PS5 (${D.trofei.filter(trofeoOttenuto).length} / ${D.trofei.length})`, corpoTrofei) : ""}
+      ${D.trofei.length ? sezioneProg("trofei", `Trofei PS5 (${trofeiPossibili().filter(trofeoOttenuto).length} / ${trofeiPossibili().length})`, corpoTrofei) : ""}
       ${sezioneProg("personaggi", "Personaggi e segni di completamento", corpoPersonaggi)}
       ${sezioneProg("sfide", "Sfide", corpoSfide)}
       ${sezioneProg("tutti", `Tutti gli achievement (${D.obiettivi.length})`, corpoTutti)}

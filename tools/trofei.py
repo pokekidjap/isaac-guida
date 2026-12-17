@@ -32,7 +32,7 @@ MANUALE = {
 }
 # trofei senza achievement corrispondente: testo italiano scritto qui
 SENZA = {
-    "Platinum": "Ottieni tutti gli altri trofei. Si spunta da solo.",
+    "Platinum": "Ottieni tutti gli altri trofei del gioco base (quelli dei DLC non servono). Si spunta da solo.",
     "Challenges": "Completa tutte le sfide.",
     "Boss Rush": "Completa la Boss Rush: sconfiggi Mom entro 20 minuti dall'inizio della partita ed entra nella porta che si apre.",
     "The Chest": "Sconfiggi ??? (Blue Baby) alla fine del Chest.",
