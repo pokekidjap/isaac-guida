@@ -1,0 +1,682 @@
+[
+ {
+  "n": 1,
+  "nome": "Platinum",
+  "grado": "platinum",
+  "gruppo": "Gioco base",
+  "ach": null,
+  "rarita": 10.05,
+  "testo": "Ottieni tutti gli altri trofei. Si spunta da solo."
+ },
+ {
+  "n": 2,
+  "nome": "Isaac's Tears",
+  "grado": "bronze",
+  "gruppo": "Gioco base",
+  "ach": 106,
+  "rarita": 47.72
+ },
+ {
+  "n": 3,
+  "nome": "Mom's Knife",
+  "grado": "bronze",
+  "gruppo": "Gioco base",
+  "ach": 43,
+  "rarita": 49.87
+ },
+ {
+  "n": 4,
+  "nome": "Isaac's Heart",
+  "grado": "bronze",
+  "gruppo": "Gioco base",
+  "ach": 129,
+  "rarita": 26.87
+ },
+ {
+  "n": 5,
+  "nome": "The Mind",
+  "grado": "bronze",
+  "gruppo": "Gioco base",
+  "ach": 130,
+  "rarita": 26.55
+ },
+ {
+  "n": 6,
+  "nome": "Magdalene",
+  "grado": "bronze",
+  "gruppo": "Gioco base",
+  "ach": 1,
+  "rarita": 75.72
+ },
+ {
+  "n": 7,
+  "nome": "The Relic",
+  "grado": "bronze",
+  "gruppo": "Gioco base",
+  "ach": 20,
+  "rarita": 39.36
+ },
+ {
+  "n": 8,
+  "nome": "Guardian Angel",
+  "grado": "bronze",
+  "gruppo": "Gioco base",
+  "ach": 45,
+  "rarita": 38.65
+ },
+ {
+  "n": 9,
+  "nome": "Cain",
+  "grado": "bronze",
+  "gruppo": "Gioco base",
+  "ach": 2,
+  "rarita": 76.94
+ },
+ {
+  "n": 10,
+  "nome": "The Coin Bag",
+  "grado": "bronze",
+  "gruppo": "Gioco base",
+  "ach": 21,
+  "rarita": 42.12
+ },
+ {
+  "n": 11,
+  "nome": "The Bomb Bag",
+  "grado": "bronze",
+  "gruppo": "Gioco base",
+  "ach": 46,
+  "rarita": 42.36
+ },
+ {
+  "n": 12,
+  "nome": "Judas",
+  "grado": "bronze",
+  "gruppo": "Gioco base",
+  "ach": 3,
+  "rarita": 59.63
+ },
+ {
+  "n": 13,
+  "nome": "The Guillotine",
+  "grado": "bronze",
+  "gruppo": "Gioco base",
+  "ach": 107,
+  "rarita": 38.99
+ },
+ {
+  "n": 14,
+  "nome": "Judas' Tongue",
+  "grado": "bronze",
+  "gruppo": "Gioco base",
+  "ach": 72,
+  "rarita": 38.62
+ },
+ {
+  "n": 15,
+  "nome": "Eve",
+  "grado": "bronze",
+  "gruppo": "Gioco base",
+  "ach": 42,
+  "rarita": 72.94
+ },
+ {
+  "n": 16,
+  "nome": "Eve's Bird Foot",
+  "grado": "bronze",
+  "gruppo": "Gioco base",
+  "ach": 76,
+  "rarita": 34.33
+ },
+ {
+  "n": 17,
+  "nome": "The Razor",
+  "grado": "bronze",
+  "gruppo": "Gioco base",
+  "ach": 44,
+  "rarita": 33.93
+ },
+ {
+  "n": 18,
+  "nome": "Samson",
+  "grado": "bronze",
+  "gruppo": "Gioco base",
+  "ach": 67,
+  "rarita": 66.41
+ },
+ {
+  "n": 19,
+  "nome": "Bloody Lust",
+  "grado": "bronze",
+  "gruppo": "Gioco base",
+  "ach": 54,
+  "rarita": 35.83
+ },
+ {
+  "n": 20,
+  "nome": "Blood Rights",
+  "grado": "bronze",
+  "gruppo": "Gioco base",
+  "ach": 56,
+  "rarita": 35.14
+ },
+ {
+  "n": 21,
+  "nome": "Azazel",
+  "grado": "bronze",
+  "gruppo": "Gioco base",
+  "ach": 79,
+  "rarita": 77.39
+ },
+ {
+  "n": 22,
+  "nome": "The Satanic Bible",
+  "grado": "bronze",
+  "gruppo": "Gioco base",
+  "ach": 126,
+  "rarita": 48.71
+ },
+ {
+  "n": 23,
+  "nome": "Daemon's Tail",
+  "grado": "bronze",
+  "gruppo": "Gioco base",
+  "ach": 127,
+  "rarita": 51.89
+ },
+ {
+  "n": 24,
+  "nome": "Lazarus",
+  "grado": "bronze",
+  "gruppo": "Gioco base",
+  "ach": 80,
+  "rarita": 84.87
+ },
+ {
+  "n": 25,
+  "nome": "Lazarus' Rags",
+  "grado": "bronze",
+  "gruppo": "Gioco base",
+  "ach": 116,
+  "rarita": 35.07
+ },
+ {
+  "n": 26,
+  "nome": "Broken Ankh",
+  "grado": "bronze",
+  "gruppo": "Gioco base",
+  "ach": 117,
+  "rarita": 35.51
+ },
+ {
+  "n": 27,
+  "nome": "Eden",
+  "grado": "bronze",
+  "gruppo": "Gioco base",
+  "ach": 81,
+  "rarita": 72.31
+ },
+ {
+  "n": 28,
+  "nome": "A Blank Card",
+  "grado": "bronze",
+  "gruppo": "Gioco base",
+  "ach": 121,
+  "rarita": 38.24
+ },
+ {
+  "n": 29,
+  "nome": "The Book Of Secrets",
+  "grado": "bronze",
+  "gruppo": "Gioco base",
+  "ach": 122,
+  "rarita": 36.47
+ },
+ {
+  "n": 30,
+  "nome": "Something from the future",
+  "grado": "bronze",
+  "gruppo": "Gioco base",
+  "ach": 16,
+  "rarita": 58.16
+ },
+ {
+  "n": 31,
+  "nome": "Something Cute",
+  "grado": "bronze",
+  "gruppo": "Gioco base",
+  "ach": 17,
+  "rarita": 55.2
+ },
+ {
+  "n": 32,
+  "nome": "Something sticky",
+  "grado": "bronze",
+  "gruppo": "Gioco base",
+  "ach": 18,
+  "rarita": 56.07
+ },
+ {
+  "n": 33,
+  "nome": "Basement Boy",
+  "grado": "bronze",
+  "gruppo": "Gioco base",
+  "ach": 37,
+  "rarita": 64.84
+ },
+ {
+  "n": 34,
+  "nome": "Spelunker Boy",
+  "grado": "bronze",
+  "gruppo": "Gioco base",
+  "ach": 38,
+  "rarita": 46.79
+ },
+ {
+  "n": 35,
+  "nome": "Dark Boy",
+  "grado": "bronze",
+  "gruppo": "Gioco base",
+  "ach": 39,
+  "rarita": 39.67
+ },
+ {
+  "n": 36,
+  "nome": "Mama's Boy",
+  "grado": "bronze",
+  "gruppo": "Gioco base",
+  "ach": 40,
+  "rarita": 44.48
+ },
+ {
+  "n": 37,
+  "nome": "Dead Boy",
+  "grado": "bronze",
+  "gruppo": "Gioco base",
+  "ach": 83,
+  "rarita": 35.77
+ },
+ {
+  "n": 38,
+  "nome": "Challenges",
+  "grado": "bronze",
+  "gruppo": "Gioco base",
+  "ach": null,
+  "rarita": 10.78,
+  "testo": "Completa tutte le sfide."
+ },
+ {
+  "n": 39,
+  "nome": "Boss Rush",
+  "grado": "silver",
+  "gruppo": "Gioco base",
+  "ach": null,
+  "rarita": 62.96,
+  "testo": "Completa la Boss Rush: sconfiggi Mom entro 20 minuti dall'inizio della partita ed entra nella porta che si apre."
+ },
+ {
+  "n": 40,
+  "nome": "Dark Room",
+  "grado": "bronze",
+  "gruppo": "Gioco base",
+  "ach": 348,
+  "rarita": 49.94
+ },
+ {
+  "n": 41,
+  "nome": "The Chest",
+  "grado": "bronze",
+  "gruppo": "Gioco base",
+  "ach": null,
+  "rarita": 48.82,
+  "testo": "Sconfiggi ??? (Blue Baby) alla fine del Chest."
+ },
+ {
+  "n": 42,
+  "nome": "Lost Poster",
+  "grado": "bronze",
+  "gruppo": "Gioco base",
+  "ach": 149,
+  "rarita": 41.29
+ },
+ {
+  "n": 43,
+  "nome": "Little Baggy",
+  "grado": "bronze",
+  "gruppo": "Gioco base",
+  "ach": 146,
+  "rarita": 74.08
+ },
+ {
+  "n": 44,
+  "nome": "The Womb",
+  "grado": "bronze",
+  "gruppo": "Gioco base",
+  "ach": 4,
+  "rarita": 83.11
+ },
+ {
+  "n": 45,
+  "nome": "The Halo",
+  "grado": "bronze",
+  "gruppo": "Gioco base",
+  "ach": 27,
+  "rarita": 57.3
+ },
+ {
+  "n": 46,
+  "nome": "Transcendence",
+  "grado": "bronze",
+  "gruppo": "Gioco base",
+  "ach": 8,
+  "rarita": 65.15
+ },
+ {
+  "n": 47,
+  "nome": "Everything Is Terrible",
+  "grado": "bronze",
+  "gruppo": "Gioco base",
+  "ach": 33,
+  "rarita": 61.41
+ },
+ {
+  "n": 48,
+  "nome": "A Quarter",
+  "grado": "bronze",
+  "gruppo": "Gioco base",
+  "ach": 10,
+  "rarita": 57.41
+ },
+ {
+  "n": 49,
+  "nome": "A Fetus In A Jar",
+  "grado": "bronze",
+  "gruppo": "Gioco base",
+  "ach": 11,
+  "rarita": 56.43
+ },
+ {
+  "n": 50,
+  "nome": "Blue Baby",
+  "grado": "bronze",
+  "gruppo": "Gioco base",
+  "ach": 32,
+  "rarita": 55.56
+ },
+ {
+  "n": 51,
+  "nome": "It Lives",
+  "grado": "bronze",
+  "gruppo": "Gioco base",
+  "ach": 34,
+  "rarita": 54.87
+ },
+ {
+  "n": 52,
+  "nome": "Forget Me Now",
+  "grado": "bronze",
+  "gruppo": "Gioco base",
+  "ach": 48,
+  "rarita": 31.89
+ },
+ {
+  "n": 53,
+  "nome": "The Book Of Sin",
+  "grado": "bronze",
+  "gruppo": "Gioco base",
+  "ach": 22,
+  "rarita": 70.53
+ },
+ {
+  "n": 54,
+  "nome": "The Polaroid",
+  "grado": "bronze",
+  "gruppo": "Gioco base",
+  "ach": 57,
+  "rarita": 47.08
+ },
+ {
+  "n": 55,
+  "nome": "The Negative",
+  "grado": "bronze",
+  "gruppo": "Gioco base",
+  "ach": 78,
+  "rarita": 46.76
+ },
+ {
+  "n": 56,
+  "nome": "Golden God",
+  "grado": "silver",
+  "gruppo": "Gioco base",
+  "ach": 41,
+  "rarita": 43.32
+ },
+ {
+  "n": 57,
+  "nome": "Platinum God",
+  "grado": "gold",
+  "gruppo": "Gioco base",
+  "ach": 69,
+  "rarita": 13.13
+ },
+ {
+  "n": 58,
+  "nome": "The Lost",
+  "grado": "bronze",
+  "gruppo": "Gioco base",
+  "ach": 82,
+  "rarita": 33.36
+ },
+ {
+  "n": 59,
+  "nome": "Real Platinum God",
+  "grado": "gold",
+  "gruppo": "Gioco base",
+  "ach": 84,
+  "rarita": 12.89
+ },
+ {
+  "n": 60,
+  "nome": "Lilith",
+  "grado": "bronze",
+  "gruppo": "Afterbirth",
+  "ach": 199,
+  "rarita": 73.08
+ },
+ {
+  "n": 61,
+  "nome": "Cambion Conception",
+  "grado": "bronze",
+  "gruppo": "Afterbirth",
+  "ach": 219,
+  "rarita": 34.36
+ },
+ {
+  "n": 62,
+  "nome": "Succubus",
+  "grado": "bronze",
+  "gruppo": "Afterbirth",
+  "ach": 221,
+  "rarita": 32.71
+ },
+ {
+  "n": 63,
+  "nome": "Keeper",
+  "grado": "silver",
+  "gruppo": "Afterbirth",
+  "ach": 251,
+  "rarita": 36.61
+ },
+ {
+  "n": 64,
+  "nome": "Deep Pockets",
+  "grado": "bronze",
+  "gruppo": "Afterbirth",
+  "ach": 238,
+  "rarita": 28.24
+ },
+ {
+  "n": 65,
+  "nome": "Karma",
+  "grado": "bronze",
+  "gruppo": "Afterbirth",
+  "ach": 239,
+  "rarita": 26.62
+ },
+ {
+  "n": 66,
+  "nome": "1001%",
+  "grado": "gold",
+  "gruppo": "Afterbirth",
+  "ach": 235,
+  "rarita": 38.94
+ },
+ {
+  "n": 67,
+  "nome": "Void",
+  "grado": "bronze",
+  "gruppo": "Afterbirth+",
+  "ach": 295,
+  "rarita": 27.22
+ },
+ {
+  "n": 68,
+  "nome": "Black Rune",
+  "grado": "bronze",
+  "gruppo": "Afterbirth+",
+  "ach": 309,
+  "rarita": 25.97
+ },
+ {
+  "n": 69,
+  "nome": "Apollyon Baby",
+  "grado": "silver",
+  "gruppo": "Afterbirth+",
+  "ach": 319,
+  "rarita": 20.71
+ },
+ {
+  "n": 70,
+  "nome": "New Area",
+  "grado": "bronze",
+  "gruppo": "Afterbirth+",
+  "ach": 320,
+  "rarita": 67.89
+ },
+ {
+  "n": 71,
+  "nome": "Delirious",
+  "grado": "bronze",
+  "gruppo": "Afterbirth+",
+  "ach": 338,
+  "rarita": 60.14
+ },
+ {
+  "n": 72,
+  "nome": "RERUN",
+  "grado": "bronze",
+  "gruppo": "Afterbirth+",
+  "ach": 337,
+  "rarita": 32.66
+ },
+ {
+  "n": 73,
+  "nome": "1000000%",
+  "grado": "gold",
+  "gruppo": "Afterbirth+",
+  "ach": 339,
+  "rarita": 26.57
+ },
+ {
+  "n": 74,
+  "nome": "A Secret Exit",
+  "grado": "bronze",
+  "gruppo": "Repentance",
+  "ach": 407,
+  "rarita": 58.32
+ },
+ {
+  "n": 75,
+  "nome": "Bethany",
+  "grado": "bronze",
+  "gruppo": "Repentance",
+  "ach": 404,
+  "rarita": 62.78
+ },
+ {
+  "n": 76,
+  "nome": "Jacob & Esau",
+  "grado": "bronze",
+  "gruppo": "Repentance",
+  "ach": 405,
+  "rarita": 49.49
+ },
+ {
+  "n": 77,
+  "nome": "Red Key",
+  "grado": "bronze",
+  "gruppo": "Repentance",
+  "ach": 415,
+  "rarita": 47.76
+ },
+ {
+  "n": 78,
+  "nome": "Mega Mush",
+  "grado": "bronze",
+  "gruppo": "Repentance",
+  "ach": 547,
+  "rarita": 15.09
+ },
+ {
+  "n": 79,
+  "nome": "Death Certificate",
+  "grado": "silver",
+  "gruppo": "Repentance",
+  "ach": 636,
+  "rarita": 9.79
+ },
+ {
+  "n": 80,
+  "nome": "Dead God",
+  "grado": "gold",
+  "gruppo": "Repentance",
+  "ach": 637,
+  "rarita": 8.76
+ },
+ {
+  "n": 81,
+  "nome": "Play Online",
+  "grado": "bronze",
+  "gruppo": "Repentance",
+  "ach": 638,
+  "rarita": 17.64,
+  "plus": 1
+ },
+ {
+  "n": 82,
+  "nome": "Win Online",
+  "grado": "bronze",
+  "gruppo": "Repentance",
+  "ach": 639,
+  "rarita": 4.67,
+  "plus": 1
+ },
+ {
+  "n": 83,
+  "nome": "Win Online Daily",
+  "grado": "bronze",
+  "gruppo": "Repentance",
+  "ach": 640,
+  "rarita": 5.11,
+  "plus": 1
+ },
+ {
+  "n": 84,
+  "nome": "Item Descriptions",
+  "grado": "bronze",
+  "gruppo": "Repentance",
+  "ach": 641,
+  "rarita": 30.55,
+  "plus": 1
+ }
+]

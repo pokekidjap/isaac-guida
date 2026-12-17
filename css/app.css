@@ -320,3 +320,11 @@ a, button, select, input, label { touch-action: manipulation; }
 .scan-comandi { display: flex; gap: 8px; margin-top: 8px; }
 .scan-comandi .bottone:disabled { opacity: .45; }
 .scan-titolo { list-style: none; margin: 6px 2px 0; }
+
+/* ---------- trofei PS5 */
+.gruppo-trofei { margin: 14px 0 6px; font-size: 15px; display: flex; justify-content: space-between; align-items: baseline; }
+.coppa { display: inline-block; width: 1.3em; text-align: center; }
+.coppa.bronze { filter: sepia(1) saturate(2.5) hue-rotate(-20deg) brightness(.85); }
+.coppa.silver { filter: grayscale(1) brightness(1.3); }
+.coppa.gold { filter: saturate(1.4); }
+.coppa.platinum { filter: grayscale(1) brightness(1.6) drop-shadow(0 0 3px #9fd4ff); }

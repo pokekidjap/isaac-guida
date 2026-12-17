@@ -7,7 +7,7 @@
 
   const FILE_DATI = ["oggetti", "trinket", "carte", "pillole"];
 
-  const D = { voci: [], personaggi: [], sfide: [], obiettivi: [], perAch: new Map(), segniPer: new Map(), perCodice: new Map(), perNomeEn: new Map(), glossario: null, meta: null };
+  const D = { voci: [], personaggi: [], sfide: [], obiettivi: [], perAch: new Map(), segniPer: new Map(), perCodice: new Map(), perNomeEn: new Map(), glossario: null, meta: null, trofei: [] };
   const vista = document.getElementById("vista");
   const titolo = document.getElementById("titolo");
   const btnIndietro = document.getElementById("indietro");
@@ -140,17 +140,19 @@
   // personaggi si ricavano da lì, così non possono mai contraddirsi.
   const CHIAVE = "isaac-guida-progressi";
   const fatti = new Set();
+  const trofeiAMano = new Set();  // i pochi trofei PS5 senza achievement corrispondente (per nome)
   let salvataggioOk = true;
   try {
     const p = JSON.parse(localStorage.getItem(CHIAVE) || "null");
     if (p && Array.isArray(p.fatti)) p.fatti.forEach((i) => Number.isInteger(i) && fatti.add(i));
+    if (p && Array.isArray(p.trofei)) p.trofei.forEach((n) => typeof n === "string" && trofeiAMano.add(n));
   } catch (e) { salvataggioOk = false; }
 
   function salvaProgressi() {
     giroFatti++;  // i lucchetti ✓/🔒 nelle righe già pronte si aggiornano quando si torna all'elenco
     try {
       localStorage.setItem(CHIAVE, JSON.stringify({ app: "isaac-guida", versione: 1,
-        aggiornato: new Date().toISOString(), fatti: [...fatti].sort((a, b) => a - b) }));
+        aggiornato: new Date().toISOString(), fatti: [...fatti].sort((a, b) => a - b), trofei: [...trofeiAMano] }));
       salvataggioOk = true;
     } catch (e) { salvataggioOk = false; }
   }
@@ -176,7 +178,7 @@
 
   vista.addEventListener("click", (e) => {
     const b = e.target.closest(".spunta");
-    if (!b) return;
+    if (!b || !b.dataset.ach) return;
     e.preventDefault();
     const ids = b.dataset.ach.split(",").map(Number).filter(Number.isInteger);
     const togli = tuttiFatti(ids);
@@ -1021,6 +1023,41 @@
         <div class="piccolo">n. ${a.id} «${esc(a.nome)}»</div></div></li>`;
   }
 
+  // ---- trofei PS5
+  const GRADI = { platinum: "Platino", gold: "Oro", silver: "Argento", bronze: "Bronzo" };
+  function trofeoOttenuto(t) {
+    if (t.ach) return fatto(t.ach);
+    if (t.grado === "platinum") return D.trofei.every((x) => x === t || trofeoOttenuto(x));
+    return trofeiAMano.has(t.nome);
+  }
+  function rigaTrofeo(t) {
+    const a = t.ach ? D.perAch.get(t.ach) : null;
+    const ok = trofeoOttenuto(t);
+    const voci = a ? a.voci.map((k) => D.perCodice.get(k)).filter(Boolean) : [];
+    const premio = a && (voci.length || (a.premio && a.premio !== "Solo traguardo"))
+      ? `<div class="premio">Sblocca: ${linkVoci(voci, a.premio)}</div>` : "";
+    const bottone = t.ach ? spunta([t.ach], "Ottenuto", "Segna come ottenuto")
+      : t.grado === "platinum" ? `<span class="etichetta${ok ? " fatto" : ""}">${ok ? "✓ Ottenuto" : "si spunta da solo"}</span>`
+      : `<button class="spunta${ok ? " si" : ""}" data-trofeo="${esc(t.nome)}" aria-pressed="${ok}">
+          <span class="casella" aria-hidden="true">${ok ? "✓" : ""}</span>${ok ? "Ottenuto" : "Segna come ottenuto"}</button>`;
+    return `<li class="${ok ? "fatto" : ""}">
+      <div class="req"><span class="coppa ${t.grado}" title="${GRADI[t.grado] || ""}" aria-label="Trofeo ${GRADI[t.grado] || ""}">🏆</span>
+        <strong>${esc(t.nome)}</strong>${t.rarita != null ? ` <span class="piccolo">(${t.rarita}%)</span>` : ""}</div>
+      <div>${esc(t.testo || (a ? a.req : ""))}</div>
+      ${premio}
+      ${t.plus ? `<div class="piccolo">Esiste solo con Repentance+ (gioco online e descrizioni degli oggetti).</div>` : ""}
+      ${bottone}</li>`;
+  }
+  vista.addEventListener("click", (e) => {
+    const b = e.target.closest("[data-trofeo]");
+    if (!b) return;
+    e.preventDefault();
+    const n = b.dataset.trofeo;
+    if (trofeiAMano.has(n)) trofeiAMano.delete(n); else trofeiAMano.add(n);
+    salvaProgressi();
+    ridisegna();
+  });
+
   function barra(t, n, tot) {
     const pc = tot ? Math.round((n / tot) * 100) : 0;
     return `<div class="barra-riga"><div class="barra-testo"><span>${esc(t)}</span><span>${n} / ${tot}</span></div>
@@ -1064,6 +1101,17 @@
         }).join("")}</div></div>`;
     }).join("");
 
+    const corpoTrofei = () => {
+      const gruppi = [...new Set(D.trofei.map((t) => t.gruppo))];
+      return `<p class="piccolo">Gli 84 trofei della versione PS5. Quasi tutti coincidono con un achievement del gioco:
+        spuntare il trofeo o l'achievement è la stessa cosa. Tra parentesi quanti giocatori PS5 ce l'hanno.</p>
+        ${gruppi.map((g) => {
+          const lista = D.trofei.filter((t) => t.gruppo === g);
+          return `<h4 class="gruppo-trofei">${esc(g)} <span class="piccolo">${lista.filter(trofeoOttenuto).length} / ${lista.length}</span></h4>
+            <ul class="sblocchi trofei">${lista.map(rigaTrofeo).join("")}</ul>`;
+        }).join("")}`;
+    };
+
     const corpoSfide = () => `<ul class="sblocchi">${D.sfide.map((v) => `<li>
       <div class="req"><a href="#/voce/${v.k}">${v.id}. ${esc(nomeVisibile(v))}</a>
         ${sbloccata(v) ? "" : `<span class="etichetta bloccato">🔒 da sbloccare</span>`}</div>
@@ -1091,10 +1139,12 @@
         ${barra("Personaggi sbloccati", D.personaggi.filter(sbloccata).length, D.personaggi.length)}
         ${barra("Segni di completamento", segniFatti, segniTot)}
         ${barra("Sfide completate", D.sfide.filter(sfidaCompletata).length, D.sfide.length)}
+        ${D.trofei.length ? barra("Trofei PS5", D.trofei.filter(trofeoOttenuto).length, D.trofei.length) : ""}
         ${barra("Oggetti, trinket, carte e pillole sbloccati", bloccabili.filter(sbloccata).length, bloccabili.length)}
         <p class="piccolo">Nell'ultima riga contano solo le voci che vanno sbloccate.</p>
       </section>
       ${sezioneProg("consigli", "Cosa ti conviene sbloccare adesso", corpoConsigli)}
+      ${D.trofei.length ? sezioneProg("trofei", `Trofei PS5 (${D.trofei.filter(trofeoOttenuto).length} / ${D.trofei.length})`, corpoTrofei) : ""}
       ${sezioneProg("personaggi", "Personaggi e segni di completamento", corpoPersonaggi)}
       ${sezioneProg("sfide", "Sfide", corpoSfide)}
       ${sezioneProg("tutti", `Tutti gli achievement (${D.obiettivi.length})`, corpoTutti)}
@@ -1147,7 +1197,7 @@
     // ---- backup
     const esito = (t) => { document.getElementById("b-esito").textContent = t; };
     const testoBackup = () => JSON.stringify({ app: "isaac-guida", versione: 1,
-      esportato: new Date().toISOString(), fatti: [...fatti].sort((a, b) => a - b) });
+      esportato: new Date().toISOString(), fatti: [...fatti].sort((a, b) => a - b), trofei: [...trofeiAMano] });
     document.getElementById("b-scarica").addEventListener("click", async () => {
       const nome = `isaac-progressi-${new Date().toISOString().slice(0, 10)}.json`;
       const file = new File([testoBackup()], nome, { type: "application/json" });
@@ -1186,6 +1236,8 @@
       if (!confirm(`Sostituire i progressi attuali (${fatti.size} achievement) con quelli del backup (${ids.length})?`)) return;
       fatti.clear();
       ids.forEach((i) => fatti.add(i));
+      trofeiAMano.clear();
+      if (Array.isArray(dati.trofei)) dati.trofei.forEach((n) => typeof n === "string" && trofeiAMano.add(n));
       salvaProgressi();
       ridisegna();
       esito(`Backup importato: ${ids.length} achievement.`);
@@ -1200,6 +1252,7 @@
       if (!fatti.size) { esito("Non ci sono progressi da azzerare."); return; }
       if (!confirm("Cancellare tutti i progressi salvati su questo dispositivo? Non si può annullare (a meno che tu non abbia un backup).")) return;
       fatti.clear();
+      trofeiAMano.clear();
       salvaProgressi();
       ridisegna();
     });
@@ -1405,6 +1458,9 @@
         <p>Le informazioni sono prese dalla
           <a href="https://bindingofisaacrebirth.wiki.gg/" target="_blank" rel="noopener">The Binding of Isaac: Rebirth Wiki</a>
           (bindingofisaacrebirth.wiki.gg), scritta dalla community, tramite le sue API pubbliche.</p>
+        <p>L'elenco dei trofei PS5 (nomi, tipo e percentuale di giocatori che li hanno) viene da
+          <a href="https://psnprofiles.com/trophies/14535-the-binding-of-isaac-repentance" target="_blank" rel="noopener">PSNProfiles</a>;
+          il collegamento con gli achievement e i testi in italiano sono di questa guida.</p>
         <p>I testi della wiki sono distribuiti con licenza
           <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.it" target="_blank" rel="noopener">Creative Commons Attribuzione – Condividi allo stesso modo 4.0 (CC BY-SA 4.0)</a>.
           In questa guida sono stati <strong>tradotti in italiano, riassunti e adattati</strong>.
@@ -1485,12 +1541,14 @@
 
   async function avvio() {
     try {
-      const [glossario, meta, personaggi, sfide, obiettivi, ...gruppi] = await Promise.all([
+      const [glossario, meta, personaggi, sfide, obiettivi, trofei, ...gruppi] = await Promise.all([
         carica("data/glossario.json"), carica("data/meta.json").catch(() => null),
         carica("data/personaggi.json"), carica("data/sfide.json"), carica("data/obiettivi.json"),
+        carica("data/trofei.json").catch(() => []),
         ...FILE_DATI.map((f) => carica(`data/${f}.json`)),
       ]);
       D.glossario = glossario;
+      D.trofei = trofei;
       D.meta = meta;
       // l'ordine dei file decide chi vince sui nomi uguali (es. "Cancer": prima l'oggetto)
       gruppi.flat().forEach((v) => {
