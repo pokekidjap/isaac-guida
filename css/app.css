@@ -372,3 +372,9 @@ a, button, select, input, label { touch-action: manipulation; }
 .boss .consiglio { border-left: 3px solid var(--accento-2); padding-left: 8px; }
 .elenco .voce, .boss { content-visibility: auto; contain-intrinsic-size: auto 80px; }
 .trofei li.impossibile { opacity: .55; }
+
+/* ---------- trasformazioni */
+.trasformazione summary h3 { display: inline; font-size: 16px; }
+.trasformazione p { color: #d4d4dc; margin: 8px 0; }
+.trasformazione .elenco.griglia { margin-top: 8px; }
+a.etichetta.trasf { text-decoration: none; color: var(--accento-2); border: 1px solid var(--accento-2); }

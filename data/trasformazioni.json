@@ -1,0 +1,336 @@
+[
+ {
+  "k": "guppy",
+  "nome": "Guppy",
+  "effetto": "Voli, e ogni lacrima che colpisce un nemico ha 2 probabilità su 3 di creare una mosca blu che attacca per te.",
+  "come": "Raccogli 3 oggetti di questo elenco nella stessa partita.",
+  "voci": [
+   "o81",
+   "o133",
+   "o134",
+   "o145",
+   "o187",
+   "o212",
+   "o665"
+  ]
+ },
+ {
+  "k": "beelzebub",
+  "nome": "Beelzebub",
+  "effetto": "Voli; le piccole mosche nemiche diventano mosche blu alleate e quelle grandi diventano amiche e ti seguono.",
+  "come": "Raccogli 3 oggetti di questo elenco nella stessa partita.",
+  "voci": [
+   "o9",
+   "o10",
+   "o57",
+   "o128",
+   "o151",
+   "o248",
+   "o264",
+   "o272",
+   "o274",
+   "o279",
+   "o320",
+   "o364",
+   "o365",
+   "o426",
+   "o430",
+   "o434",
+   "o461",
+   "o492",
+   "o511",
+   "o581",
+   "o629",
+   "o649",
+   "o650",
+   "o693"
+  ],
+  "voci_plus": [
+   "o148"
+  ]
+ },
+ {
+  "k": "fun-guy",
+  "nome": "Fun Guy",
+  "effetto": "+1 contenitore di cuore rosso.",
+  "come": "Raccogli 3 oggetti di questo elenco nella stessa partita.",
+  "voci": [
+   "o11",
+   "o12",
+   "o71",
+   "o120",
+   "o121",
+   "o342",
+   "o398",
+   "o553",
+   "o582",
+   "o625"
+  ]
+ },
+ {
+  "k": "seraphim",
+  "nome": "Seraphim",
+  "effetto": "Voli e ricevi 3 cuori anima.",
+  "come": "Raccogli 3 oggetti di questo elenco nella stessa partita.",
+  "voci": [
+   "o33",
+   "o72",
+   "o101",
+   "o142",
+   "o162",
+   "o173",
+   "o182",
+   "o184",
+   "o185",
+   "o313",
+   "o331",
+   "o374",
+   "o568",
+   "o573",
+   "o643",
+   "o691",
+   "o696"
+  ],
+  "voci_plus": [
+   "o390"
+  ]
+ },
+ {
+  "k": "bob",
+  "nome": "Bob",
+  "effetto": "Lasci dietro di te una scia verde velenosa che ferisce i nemici.",
+  "come": "Raccogli 3 oggetti di questo elenco nella stessa partita.",
+  "voci": [
+   "o42",
+   "o140",
+   "o149",
+   "o273"
+  ]
+ },
+ {
+  "k": "spun",
+  "nome": "Spun",
+  "effetto": "+2 danno, un po' più di velocità e una pillola in regalo.",
+  "come": "Raccogli 3 oggetti di questo elenco nella stessa partita.",
+  "voci": [
+   "o13",
+   "o14",
+   "o70",
+   "o143",
+   "o240",
+   "o345",
+   "o493",
+   "o496"
+  ]
+ },
+ {
+  "k": "yes-mother",
+  "nome": "Yes Mother?",
+  "effetto": "Un coltello fisso dietro di te che ferisce i nemici, come Mom's Knife.",
+  "come": "Raccogli 3 oggetti di questo elenco nella stessa partita.",
+  "voci": [
+   "o29",
+   "o30",
+   "o31",
+   "o39",
+   "o41",
+   "o55",
+   "o102",
+   "o110",
+   "o114",
+   "o139",
+   "o195",
+   "o199",
+   "o200",
+   "o217",
+   "o228",
+   "o355",
+   "o439",
+   "o508",
+   "o552",
+   "o604",
+   "o732"
+  ]
+ },
+ {
+  "k": "conjoined",
+  "nome": "Conjoined",
+  "effetto": "Due piccoli tumori sulla testa sparano lacrime in diagonale; in cambio un po' meno danno e meno lacrime.",
+  "come": "Raccogli 3 oggetti di questo elenco nella stessa partita.",
+  "voci": [
+   "o8",
+   "o67",
+   "o95",
+   "o100",
+   "o112",
+   "o113",
+   "o163",
+   "o167",
+   "o174",
+   "o188",
+   "o265",
+   "o267",
+   "o268",
+   "o269",
+   "o275",
+   "o322",
+   "o360",
+   "o363",
+   "o390",
+   "o404",
+   "o431",
+   "o435",
+   "o472",
+   "o491",
+   "o518",
+   "o607",
+   "o608",
+   "o652",
+   "o661",
+   "o679",
+   "o698"
+  ],
+  "voci_plus": [
+   "o519"
+  ]
+ },
+ {
+  "k": "leviathan",
+  "nome": "Leviathan",
+  "effetto": "Voli e ricevi 2 cuori neri.",
+  "come": "Raccogli 3 oggetti di questo elenco nella stessa partita.",
+  "voci": [
+   "o51",
+   "o79",
+   "o80",
+   "o82",
+   "o83",
+   "o118",
+   "o159",
+   "o230",
+   "o399",
+   "o556",
+   "o572"
+  ]
+ },
+ {
+  "k": "oh-crap",
+  "nome": "Oh Crap",
+  "effetto": "Ogni volta che distruggi una cacca recuperi mezzo cuore rosso.",
+  "come": "Raccogli 3 oggetti di questo elenco nella stessa partita.",
+  "voci": [
+   "o9",
+   "o36",
+   "o209",
+   "o236",
+   "o291",
+   "o378",
+   "o504",
+   "o543",
+   "o576",
+   "o680"
+  ],
+  "voci_plus": [
+   "o725"
+  ]
+ },
+ {
+  "k": "bookworm",
+  "nome": "Bookworm",
+  "effetto": "Circa una volta su quattro spari una lacrima in più, come con 20/20.",
+  "come": "Raccogli 3 oggetti di questo elenco nella stessa partita.",
+  "voci": [
+   "o33",
+   "o34",
+   "o35",
+   "o58",
+   "o65",
+   "o78",
+   "o97",
+   "o123",
+   "o192",
+   "o282",
+   "o287",
+   "o292",
+   "o545",
+   "o584",
+   "o712"
+  ]
+ },
+ {
+  "k": "spider-baby",
+  "nome": "Spider Baby",
+  "effetto": "Un ragno amico che dà effetti strani (veleno, rallentamento...) ai nemici che tocca.",
+  "come": "Raccogli 3 oggetti di questo elenco nella stessa partita.",
+  "voci": [
+   "o89",
+   "o153",
+   "o170",
+   "o171",
+   "o211",
+   "o234",
+   "o248",
+   "o266",
+   "o280",
+   "o288",
+   "o367",
+   "o377",
+   "o403",
+   "o461",
+   "o575",
+   "o717"
+  ]
+ },
+ {
+  "k": "adult",
+  "nome": "Adult",
+  "effetto": "+1 contenitore di cuore rosso.",
+  "come": "Prendi 3 volte la pillola Puberty.",
+  "voci": []
+ },
+ {
+  "k": "stompy",
+  "nome": "Stompy",
+  "effetto": "Quando subisci danni a volte crei onde di roccia; in Repentance rompi gli ostacoli camminandoci sopra.",
+  "come": "Diventa gigante 3 volte: con Leo, Magic Mushroom o la pillola One makes you larger.",
+  "voci": [
+   "o12",
+   "o302"
+  ]
+ },
+ {
+  "k": "super-bum",
+  "nome": "Super Bum",
+  "effetto": "I tuoi tre mendicanti amici si uniscono in uno solo che raccoglie tutto: monete, cuori e chiavi.",
+  "come": "Raccogli Bum Friend, Dark Bum e Key Bum nella stessa partita.",
+  "voci": [
+   "o144",
+   "o278",
+   "o388"
+  ]
+ },
+ {
+  "k": "necromancer",
+  "nome": "Necromancer",
+  "effetto": "Potenzia The Necronomicon.",
+  "come": "Raccogli 3 oggetti di questo elenco nella stessa partita.",
+  "voci": [
+   "o4",
+   "o38",
+   "o42",
+   "o81",
+   "o117",
+   "o133",
+   "o134",
+   "o145",
+   "o224",
+   "o336",
+   "o610",
+   "o667"
+  ],
+  "voci_plus": [
+   "o665"
+  ],
+  "plus": 1
+ }
+]

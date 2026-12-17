@@ -7,7 +7,7 @@
 
   const FILE_DATI = ["oggetti", "trinket", "carte", "pillole"];
 
-  const D = { voci: [], personaggi: [], sfide: [], obiettivi: [], perAch: new Map(), segniPer: new Map(), perCodice: new Map(), perNomeEn: new Map(), glossario: null, meta: null, trofei: [] };
+  const D = { voci: [], personaggi: [], sfide: [], obiettivi: [], perAch: new Map(), segniPer: new Map(), perCodice: new Map(), perNomeEn: new Map(), glossario: null, meta: null, trofei: [], trasformazioni: [], trasfPer: new Map() };
   const vista = document.getElementById("vista");
   const titolo = document.getElementById("titolo");
   const btnIndietro = document.getElementById("indietro");
@@ -198,7 +198,7 @@
     const codice = decodeURIComponent(parti[1] || "");
     // una scheda personaggio (#/voce/g1) accende la linguetta Personaggi, una sfida (s1) Sfide, le altre Oggetti
     const linguetta = sezione === "scansiona" ? "oggetti"
-      : ["guide", "info", "stanze", "percorso", "boss"].includes(sezione) ? "guide"
+      : ["guide", "info", "stanze", "percorso", "boss", "trasformazioni"].includes(sezione) ? "guide"
       : sezione !== "voce" ? sezione
       : codice.startsWith("g") ? "personaggi" : codice.startsWith("s") ? "sfide" : "oggetti";
     document.querySelectorAll(".schede a").forEach((a) => {
@@ -213,6 +213,7 @@
     if (sezione === "stanze") return paginaStanze();
     if (sezione === "percorso") return paginaPercorso();
     if (sezione === "boss") return paginaBoss();
+    if (sezione === "trasformazioni") return paginaTrasformazioni(codice);
     if (sezione === "personaggi") return elencoPersonaggi();
     if (sezione === "sfide") return elencoSfide();
     if (sezione === "progressi") return paginaProgressi();
@@ -489,7 +490,7 @@
     if (!e.target.closest(".voce a, .cella a")) return;
     if (location.hash.startsWith("#/personaggi")) statoPers.scroll = window.scrollY;
     else if (location.hash.startsWith("#/sfide")) statoSfide.scroll = window.scrollY;
-    else if (location.hash.startsWith("#/scansiona")) { /* la pagina foto non ha una posizione da ricordare */ }
+    else if (/^#\/(scansiona|trasformazioni)/.test(location.hash)) { /* pagine senza una posizione da ricordare */ }
     else stato.scroll = window.scrollY;
   });
 
@@ -521,6 +522,9 @@
     }
     etichette.push(`<span class="etichetta">ID ${v.id}</span>`);
     etichette.push(v.sblocco ? `<span class="etichetta bloccato">🔒 Da sbloccare</span>` : `<span class="etichetta">Disponibile da subito</span>`);
+    (D.trasfPer.get(v.k) || []).filter((t) => !(t.plus && suRep())).forEach((t) => {
+      etichette.push(`<a class="etichetta trasf" href="#/trasformazioni/${t.k}">Trasformazione: ${esc(t.nome)}</a>`);
+    });
 
     vista.innerHTML = `
       <article class="dettaglio">
@@ -1444,6 +1448,8 @@
           <span>Le tappe del gioco in ordine, da Mom alla Bestia: come arrivarci, cosa sbloccano e quali hai già fatto.</span></a></li>
         <li><a href="#/boss"><strong>Boss</strong>
           <span>Tutti i boss: dove si trovano, come attaccano e come batterli.</span></a></li>
+        <li><a href="#/trasformazioni"><strong>Trasformazioni</strong>
+          <span>Le forme che ottieni con 3 oggetti dello stesso tipo (Guppy, Beelzebub, Seraphim…): cosa fanno e quali oggetti contano.</span></a></li>
         <li><a href="#/stanze"><strong>Stanze speciali</strong>
           <span>Come si entra e cosa c'è in ogni stanza, con le tabelle della Stanza del Dado (1-6) e del Sacrificio.</span></a></li>
         <li><a href="#/progressi"><strong>Trofei PS5 e progressi</strong>
@@ -1508,6 +1514,29 @@
     carica("data/percorso.json")
       .then((d) => { percorso = d; if (location.hash.startsWith("#/percorso")) disegna(); })
       .catch(() => { vista.innerHTML = `<p class="vuoto">Non riesco a caricare il percorso. Riprova con internet.</p>`; });
+  }
+
+  function paginaTrasformazioni(aperta) {
+    titolo.textContent = "Trasformazioni";
+    btnIndietro.hidden = false;
+    const lista = D.trasformazioni.filter((t) => !(t.plus && suRep()));
+    vista.innerHTML = `
+      <div class="testo"><p class="piccolo">Raccogliendo 3 oggetti dello stesso gruppo nella stessa partita Isaac si trasforma:
+        cambia aspetto e ottiene un potere. Tocca una trasformazione per vedere gli oggetti che contano; tocca un oggetto per la sua scheda.</p></div>
+      ${lista.map((t) => {
+        const voci = [...t.voci, ...(suRep() ? [] : t.voci_plus || [])].map((c) => D.perCodice.get(c)).filter(Boolean);
+        return `<details class="riquadro trasformazione" id="trasf-${t.k}"${t.k === aperta ? " open" : ""}>
+          <summary><h3>${esc(t.nome)}</h3>${t.plus ? ` <span class="etichetta">solo Repentance+</span>` : ""}</summary>
+          <p><strong>Effetto.</strong> ${esc(t.effetto)}</p>
+          <p><strong>Come.</strong> ${esc(t.come)}</p>
+          ${voci.length ? `<ul class="elenco griglia">${voci.map(cellaGriglia).join("")}</ul>` : ""}
+        </details>`;
+      }).join("")}
+      <p class="piccolo">Fonte: <a href="https://bindingofisaacrebirth.wiki.gg/wiki/Transformations" target="_blank" rel="noopener">wiki di Isaac</a> (CC BY-SA 4.0), riassunta e tradotta.</p>`;
+    if (aperta) {
+      const d = document.getElementById("trasf-" + aperta);
+      if (d) requestAnimationFrame(() => d.scrollIntoView({ block: "start" }));
+    }
   }
 
   let bossDati = null;
@@ -1693,14 +1722,20 @@
 
   async function avvio() {
     try {
-      const [glossario, meta, personaggi, sfide, obiettivi, trofei, ...gruppi] = await Promise.all([
+      const [glossario, meta, personaggi, sfide, obiettivi, trofei, trasformazioni, ...gruppi] = await Promise.all([
         carica("data/glossario.json"), carica("data/meta.json").catch(() => null),
         carica("data/personaggi.json"), carica("data/sfide.json"), carica("data/obiettivi.json"),
         carica("data/trofei.json").catch(() => []),
+        carica("data/trasformazioni.json").catch(() => []),
         ...FILE_DATI.map((f) => carica(`data/${f}.json`)),
       ]);
       D.glossario = glossario;
       D.trofei = trofei;
+      D.trasformazioni = trasformazioni;
+      trasformazioni.forEach((t) => [...t.voci, ...(t.voci_plus || [])].forEach((c) => {
+        if (!D.trasfPer.has(c)) D.trasfPer.set(c, []);
+        D.trasfPer.get(c).push(t);
+      }));
       D.meta = meta;
       // l'ordine dei file decide chi vince sui nomi uguali (es. "Cancer": prima l'oggetto)
       gruppi.flat().forEach((v) => {
