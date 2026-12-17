@@ -199,7 +199,7 @@
     // una scheda personaggio (#/voce/g1) accende la linguetta Personaggi, una sfida (s1) Sfide, le altre Oggetti
     const linguetta = sezione === "scansiona" ? "oggetti"
       : sezione === "tainted" ? "personaggi"
-      : ["guide", "info", "stanze", "percorso", "boss", "trasformazioni", "raccolte"].includes(sezione) ? "guide"
+      : ["guide", "info", "stanze", "percorso", "boss", "trasformazioni", "raccolte", "glossario"].includes(sezione) ? "guide"
       : sezione !== "voce" ? sezione
       : codice.startsWith("g") ? "personaggi" : codice.startsWith("s") ? "sfide" : "oggetti";
     document.querySelectorAll(".schede a").forEach((a) => {
@@ -214,6 +214,7 @@
     if (sezione === "stanze") return paginaStanze();
     if (sezione === "raccolte") return paginaRaccolte();
     if (sezione === "tainted") return paginaTainted();
+    if (sezione === "glossario") return paginaGlossario();
     if (sezione === "percorso") return paginaPercorso();
     if (sezione === "boss") return paginaBoss();
     if (sezione === "trasformazioni") return paginaTrasformazioni(codice);
@@ -1469,6 +1470,7 @@
         ${voce("#/trasformazioni", img("Guppy's Head"), "Trasformazioni", "Le forme che ottieni con 3 oggetti dello stesso tipo e quali oggetti contano.")}
         ${voce("#/stanze", img("Treasure Map"), "Stanze speciali", "Come si entra e cosa c'è in ogni stanza, con le tabelle del Dado e del Sacrificio.")}
         ${voce("#/raccolte", img("Bum Friend"), "Mendicanti, macchine e forzieri", "Cosa danno i mendicanti, le slot machine, i forzieri e i cuori.")}
+        ${voce("#/glossario", img("Black Candle"), "Maledizioni e glossario", "Cosa fanno le maledizioni dei piani, cosa vogliono dire le statistiche e le parole del gioco.")}
         ${voce("#/scansiona", img("The Polaroid"), "Riconosci un oggetto da una foto", "Fotografa la TV e trova l'oggetto (prova).")}
       </ul>
       <h2 class="titolo-gruppo">Personaggi e progressi</h2>
@@ -1636,6 +1638,48 @@
           </div></li>`;
       }).join("")}</ul>
       <p class="piccolo">Fonte: <a href="https://bindingofisaacrebirth.wiki.gg/wiki/Tainted_Characters" target="_blank" rel="noopener">wiki di Isaac</a> (CC BY-SA 4.0), riassunta e tradotta.</p>`;
+  }
+
+  // ------------------------------------------------------------ maledizioni e glossario
+  let termini = null;
+  const statoGloss = { q: "" };
+  function paginaGlossario() {
+    titolo.textContent = "Maledizioni e glossario";
+    btnIndietro.hidden = false;
+    const riga = (t, extra) => `<li><div class="termine"><strong>${esc(t.nome)}</strong>${t.en && t.en !== t.nome ? ` <span class="en">${esc(t.en)}</span>` : ""}</div>
+      <p>${esc(t.cosa)}</p>${extra || ""}</li>`;
+    const disegna = () => {
+      vista.innerHTML = `
+        <div class="cerca"><input id="qg" type="search" placeholder="Cerca una parola (es. creep, fortuna, buio)"
+          value="${esc(statoGloss.q)}" autocomplete="off" autocorrect="off" spellcheck="false" enterkeyhint="search"></div>
+        <div id="gloss"></div>
+        <p class="piccolo">Fonte: <a href="${esc(termini.fonte)}" target="_blank" rel="noopener">wiki di Isaac</a> (CC BY-SA 4.0), riassunta e tradotta.</p>`;
+      const box = document.getElementById("gloss");
+      const filtra = () => {
+        const parole = norm(statoGloss.q).split(/\s+/).filter(Boolean);
+        const ok = (t) => parole.every((p) => norm(`${t.nome} ${t.en} ${t.cosa} ${t.consiglio || ""}`).includes(p));
+        const sezione = (titoloSez, intro, lista, conConsiglio) => {
+          const scelti = lista.filter(ok);
+          return scelti.length ? `<h2 class="titolo-gruppo">${titoloSez}</h2>
+            ${intro && !parole.length ? `<p class="piccolo intro-gruppo">${esc(intro)}</p>` : ""}
+            <ul class="glossario riquadro">${scelti.map((t) => riga(t, conConsiglio && t.consiglio
+              ? `<p class="consiglio"><strong>Consiglio.</strong> ${esc(t.consiglio)}</p>` : "")).join("")}</ul>` : "";
+        };
+        const html = sezione("Maledizioni", termini.maledizioni_intro, termini.maledizioni, true)
+          + sezione("Statistiche", termini.statistiche_intro, termini.statistiche)
+          + sezione("Parole del gioco", "", termini.parole);
+        box.innerHTML = html || `<p class="vuoto">Nessuna parola trovata.</p>`;
+      };
+      const q = document.getElementById("qg");
+      let attesa = 0;
+      q.addEventListener("input", () => { statoGloss.q = q.value; clearTimeout(attesa); attesa = setTimeout(filtra, 90); });
+      filtra();
+    };
+    if (termini) return disegna();
+    vista.innerHTML = `<p class="caricamento">Carico…</p>`;
+    carica("data/termini.json")
+      .then((d) => { termini = d; if (location.hash.startsWith("#/glossario")) disegna(); })
+      .catch(() => { vista.innerHTML = `<p class="vuoto">Non riesco a caricare il glossario. Riprova con internet.</p>`; });
   }
 
   // pagine-guida a schede (stanze, mendicanti e forzieri...): stessi campi, file diversi
