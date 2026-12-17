@@ -1,0 +1,507 @@
+{
+ "???": {
+  "dove_extra": "Fine della Chest (capitolo 6)",
+  "cosa": "Il boss finale della Chest. Resta a terra e comincia solo quando lo colpisci. Spara raffiche di proiettili in tutte le direzioni (alcuni ti inseguono) e chiama mosche che gli girano intorno; poi si alza protetto da due mosche eterne che bloccano le lacrime e alla fine mette le ali e si teletrasporta davanti a te.",
+  "consiglio": "Ci arrivi battendo Isaac mentre hai The Polaroid. Nell'ultima fase non correre dritto: ti taglia la strada."
+ },
+ "Baby Plum": {
+  "dove_extra": "Capitolo 1 (Basement, Cellar, Burning Basement)",
+  "cosa": "Una bimba volante che ti gira intorno: spruzza una scia di proiettili che la spinge all'indietro contro i muri, gira su se stessa sparando a spirale e sbatte a terra lanciando due anelli di proiettili.",
+  "consiglio": "Se non la colpisci per 30 secondi ti saluta e se ne va: al posto del solito oggetto lascia Plum Flute."
+ },
+ "Big Horn": {
+  "dove_extra": "",
+  "cosa": "Si nasconde nei buchi del pavimento: le sue mani lanciano bombe (anche bombe di fuoco o grandi) e schiaffeggiano il pavimento, la testa sputa grandi palle nere che ti inseguono o rimbalzano.",
+  "consiglio": "Colpisci la testa quando esce dal buco grande e tieniti lontano dalle bombe."
+ },
+ "Blastocyst": {
+  "dove_extra": "",
+  "cosa": "Un grosso grumo che salta verso di te o piomba dall'alto sulla tua posizione, sparando proiettili all'atterraggio. Quando perde vita si divide in due medi, poi in quattro piccoli.",
+  "consiglio": "Quando sparisce dallo schermo spostati: sta per atterrare dove sei. I pezzi grandi e medi tolgono un cuore intero se li tocchi."
+ },
+ "Blighted Ovum": {
+  "dove_extra": "",
+  "cosa": "Due gemelli: Suture, un fantasma invincibile che spara un raggio orizzontale quando sei alla sua sinistra o destra, e Contusion, che ti insegue lasciando sangue a terra.",
+  "consiglio": "Colpisci solo Contusion: quando muore, muore anche il fantasma. Non metterti alla stessa altezza di Suture."
+ },
+ "Brownie": {
+  "dove_extra": "",
+  "cosa": "Una cacca gigante che gira e scivola per la stanza lasciando una scia marrone e mine di mais, e quando lo colpisci libera pannocchiette: se le schiaccia si cura.",
+  "consiglio": "Elimina le pannocchie prima che le raccolga. Le bombe di cacca (Butt Bombs) lo curano: non usarle."
+ },
+ "Bumbino": {
+  "dove_extra": "Capitolo 2 (Caves, Catacombs, Flooded Caves), dopo averlo sbloccato",
+  "cosa": "Un bimbo forzuto che ti viene incontro: dà schiaffi che rompono le rocce, carica contro i muri facendo cadere sassi e lancia bombe di cacca. Raccoglie le monete a terra prima di attaccare.",
+  "consiglio": "Fallo sbattere contro un muro: resta stordito. Lascia una moneta a terra per distrarlo."
+ },
+ "C.H.A.D.": {
+  "dove_extra": "",
+  "cosa": "Un grosso verme che si muove in linea retta e ti carica quando sei allineato con lui. Genera sanguisughe e diventa più piccolo e veloce man mano che lo colpisci.",
+  "consiglio": "Mettigli una bomba sulla traiettoria: la mangia e subisce molti danni. Non stare in linea con lui."
+ },
+ "Carrion Queen": {
+  "dove_extra": "",
+  "cosa": "Un verme di ossa: si può ferire solo nella parte di carne in fondo al corpo. Carica quando sei allineato e crea cacche rosse; sotto metà vita rimbalza in diagonale.",
+  "consiglio": "Le lacrime che trapassano i nemici aiutano molto. Anche lei mangia le bombe che le metti davanti."
+ },
+ "Chimera": {
+  "dove_extra": "",
+  "cosa": "Una bestia che corre sempre più veloce lasciando una scia verde, sputa vermi e mosche esplosive, salta e lancia proiettili ad arco. A metà vita la testa si stacca e combattono separate.",
+  "consiglio": "Falla girare in tondo: con la corsa prende curve larghe. Nella seconda fase occupati prima della testa."
+ },
+ "Chub": {
+  "dove_extra": "",
+  "cosa": "Un verme grasso che si muove in linea retta, ti carica quando sei allineato e genera piccoli Charger.",
+  "consiglio": "Mettile una bomba davanti: la mangia, resta ferma e subisce molti danni."
+ },
+ "Clog": {
+  "dove_extra": "",
+  "cosa": "Un tubo intasato in mezzo alla stanza allagata: sputa gocce di fango, crea file di peti che ti spingono e cacche, spara spirali di proiettili e fa girare l'acqua intorno a sé.",
+  "consiglio": "Elimina le gocce: senza almeno 2 gocce vive non può far girare l'acqua. Le bombe di cacca lo curano."
+ },
+ "Clutch": {
+  "dove_extra": "Ashpit (aggiornamenti recenti di Repentance)",
+  "cosa": "Uno spirito che possiede uno dei tre scheletri della stanza e lo fa sparare ossa; mentre è dentro è invulnerabile e gli altri due sono protetti da uno scudo.",
+  "consiglio": "Distruggi gli scheletri uno alla volta: quando cadono tutti, Clutch viene sbalzato fuori e stordito. È il momento di colpirlo."
+ },
+ "Colostomia": {
+  "dove_extra": "",
+  "cosa": "Una sacca di cacca che scivola verso di te sparando ai lati e lasciando nuvole di gas esplosivo, poi lancia bombe di cacca che fanno esplodere il gas a catena. A metà vita si attacca al pavimento e salta qua e là.",
+  "consiglio": "Stai lontano dalle nuvole quando lancia una bomba: esplodono tutte insieme."
+ },
+ "Conquest": {
+  "dove_extra": "",
+  "cosa": "Uno dei Cavalieri dell'Apocalisse, quello bianco: esce dallo schermo e torna insieme a 7-8 copie di sé che attraversano la stanza al galoppo; spara proiettili che ti inseguono e fa cadere raggi di luce dal cielo.",
+  "consiglio": "Durante la carica delle copie cerca un varco e restaci fermo. Le copie condividono la sua vita."
+ },
+ "Daddy Long Legs": {
+  "dove_extra": "",
+  "cosa": "Un ragno gigante: pesta il pavimento 4 volte (una zampa cade sempre su di te), poi sbatte la testa a terra sparando 8 proiettili. Sputa anche ragni.",
+  "consiglio": "Guarda l'ombra a terra e spostati. Puoi colpire anche le zampe quando pestano."
+ },
+ "Dangle": {
+  "dove_extra": "Basement e Burning Basement",
+  "cosa": "Una cacca marrone che spara tre proiettili, fischia per chiamare pannocchiette e scatta due volte verso di te lasciando una scia scivolosa.",
+  "consiglio": "Dopo gli scatti si ferma a riprendere fiato: colpiscilo lì. Le bombe di cacca lo curano."
+ },
+ "Dark One": {
+  "dove_extra": "",
+  "cosa": "Un demone nero che spara un anello di 12 proiettili, un raggio verso il basso se sei sotto di lui, carica due volte attraversando lo schermo e oscura la stanza.",
+  "consiglio": "Non metterti sotto di lui e non restare ai suoi lati, altrimenti carica più spesso."
+ },
+ "Death": {
+  "dove_extra": "Capitolo 4 (Womb, Utero, Scarred Womb)",
+  "cosa": "Uno dei Cavalieri dell'Apocalisse. Fa comparire falci sui muri allineate con te che poi ti piombano addosso, altre falci che ti inseguono, e ti rallenta come la clessidra. Nella seconda fase scende da cavallo: il cavallo attraversa la stanza su tre corsie e lui chiama dei cavalieri.",
+  "consiglio": "Quando appaiono le falci sui muri spostati di lato. Nella seconda fase colpisci Death, non il cavallo."
+ },
+ "Delirium": {
+  "dove_extra": "Fine di The Void",
+  "cosa": "Il boss più caotico: si teletrasporta per la stanza, riempie lo schermo di proiettili bianchi e si trasforma nei boss che hai già incontrato nella partita, tenendo la sua vita.",
+  "consiglio": "Arriva con oggetti forti. Guarda sempre in che boss si è trasformato e difenditi come con quel boss."
+ },
+ "Dingle": {
+  "dove_extra": "Basement e Burning Basement",
+  "cosa": "Una cacca che spara tre proiettili, fischia per chiamare piccole cacche (Dip) e scatta tre volte verso di te rimbalzando sui muri.",
+  "consiglio": "Dopo gli scatti si ferma stanco: colpiscilo lì. Le bombe di cacca lo curano."
+ },
+ "Dogma": {
+  "dove_extra": "Home (capitolo finale di Repentance)",
+  "cosa": "Un angelo legato a un televisore: si ferisce solo colpendo la TV. Spara raffiche di proiettili luminosi, raggi che si piegano verso di te e lascia scie elettriche. Nella seconda fase vola e carica con le ali.",
+  "consiglio": "All'inizio appare vicinissimo: spostati subito. Per la seconda fase serve buona velocità."
+ },
+ "Famine": {
+  "dove_extra": "",
+  "cosa": "Uno dei Cavalieri dell'Apocalisse, la Carestia: carica orizzontalmente quando sei alla sua altezza e genera mosche (Pooter). Quando perde il cavallo resta solo la testa che ti insegue sparando.",
+  "consiglio": "Non stare alla sua stessa altezza, così non può caricarti."
+ },
+ "Fistula": {
+  "dove_extra": "Cellar (in Repentance anche Caves e Flooded Caves)",
+  "cosa": "Una grossa sfera di carne che rimbalza per la stanza. Colpita si divide in 4 medie, poi in 8 piccole e veloci; le più piccole, morendo, liberano un verme.",
+  "consiglio": "Toccarla toglie un cuore intero: tieniti al centro di uno spazio libero e colpisci da lontano."
+ },
+ "Gabriel": {
+  "dove_extra": "Stanze dell'Angelo (bombardando la statua) e 11° sacrificio",
+  "cosa": "Uno dei due angeli: ti sta sopra e spara ventagli di proiettili e raggi di luce in diagonale. Ha anche attacchi con altre luci dal cielo.",
+  "consiglio": "La prima volta che lo batti in una partita lascia un pezzo della chiave per Mega Satana."
+ },
+ "Gemini": {
+  "dove_extra": "Basement e Burning Basement",
+  "cosa": "Due gemelli legati da un cordone: il grande (Contusion) ti insegue e scatta, il piccolo (Suture) ti spara. Se uccidi prima il grande, il piccolo si stacca e ti carica furioso.",
+  "consiglio": "Uccidi prima il piccolo: così il grande continua come prima, senza diventare più pericoloso."
+ },
+ "Gish": {
+  "dove_extra": "",
+  "cosa": "Una massa di catrame che saltella verso di te, lancia un grumo nero che lascia una pozza scura e salta due volte fuori dallo schermo per atterrarti addosso, chiamando grumi (Clot).",
+  "consiglio": "La pozza nera del primo salto resta fino alla fine: evita di farti chiudere lì vicino."
+ },
+ "Great Gideon": {
+  "dove_extra": "",
+  "cosa": "Una grande statua in una stanza alta: non ha vita, devi superare 6 ondate di nemici. Intanto risucchia tutto verso di sé, sputa proiettili e fiamme e dalla quarta ondata spacca il pavimento.",
+  "consiglio": "Quando risucchia, allontanati e non toccarlo. Con la carta Chaos Card lo distruggi subito e sotto trovi un Crawl Space speciale."
+ },
+ "Gurdy": {
+  "dove_extra": "",
+  "cosa": "Una grande massa ferma in alto: esce dal corpo per spararti cinque proiettili a ventaglio e genera mosche e bolle (Boil).",
+  "consiglio": "Se stai dietro di lei non può spararti. Elimina le mosche quando sono troppe."
+ },
+ "Gurdy Jr.": {
+  "dove_extra": "",
+  "cosa": "Una piccola Gurdy che genera mosche, salta sparando 8 proiettili e carica velocissima rimbalzando sui muri. Sotto metà vita carica di continuo.",
+  "consiglio": "La carica non ha preavviso: non starle vicino. Una bomba sulla sua strada la rallenta molto."
+ },
+ "Gurglings": {
+  "dove_extra": "Basement e Burning Basement",
+  "cosa": "Due bolle che vagano e ti caricano quando sei allineato, lasciando sangue a terra fino al muro, dove generano mosche.",
+  "consiglio": "Non stare in linea retta con loro; colpiscile quando sbattono contro il muro."
+ },
+ "Headless Horseman": {
+  "dove_extra": "Capitoli 1-4, al posto degli altri Cavalieri",
+  "cosa": "Il cavaliere senza testa: la testa spara tre proiettili e attraversa la stanza al galoppo, il corpo lancia grumi rossi che lasciano pozze di sangue.",
+  "consiglio": "Testa e corpo vanno battuti entrambi. Non restare alla stessa altezza della testa."
+ },
+ "Hornfel": {
+  "dove_extra": "",
+  "cosa": "Un minatore su un carrello che corre sui binari della stanza: lancia bombe e mine, manda dei manichini che esplodono e corre sempre più veloce. Alla fine scende e cerca di scappare da una porta.",
+  "consiglio": "Nella seconda fase non attacca: inseguilo e colpiscilo prima che esca, altrimenti torna più tardi."
+ },
+ "Hush": {
+  "dove_extra": "Fine del Blue Womb (???)",
+  "cosa": "Prima fase come ??? (Blue Baby). Poi si rivela in forma gigante in alto e riempie lo schermo di schemi di proiettili colorati, raggi e mosche; a volte sprofonda nel terreno ed è invulnerabile.",
+  "consiglio": "Uno dei boss più difficili: arrivaci con oggetti forti e tanta vita. Batterlo 3 volte apre il percorso alternativo."
+ },
+ "Isaac": {
+  "dove_extra": "Fine della Cathedral (capitolo 5)",
+  "cosa": "Isaac in versione boss: piange raffiche di lacrime e chiama mosche; poi mette le ali e manda raggi di luce dal cielo; nell'ultima fase spara lacrime che rimbalzano.",
+  "consiglio": "Ci arrivi salendo nel raggio di luce dopo Mom's Heart. Battuto 5 volte sblocca The Polaroid."
+ },
+ "It Lives!": {
+  "dove_extra": "Fine del Womb (capitolo 4), dopo 11 vittorie su Mom's Heart",
+  "cosa": "Prende per sempre il posto di Mom's Heart: stessi attacchi, ma chiama nemici e mini-boss diversi a ogni fase.",
+  "consiglio": "Come Mom e Mom's Heart, muore all'istante se usi The Bible o la carta XV - The Devil?."
+ },
+ "Krampus": {
+  "dove_extra": "Stanze del Diavolo (a volte, al posto dei patti)",
+  "cosa": "Un demone che si muove in linea retta e si ferma a sparare raggi Brimstone in 4 direzioni (dritti o in diagonale, a volte ruotano) e ventagli di proiettili.",
+  "consiglio": "Quando si ferma, mettiti fuori dalle linee dei raggi. Battuto lascia A Lump of Coal o Head of Krampus."
+ },
+ "Larry Jr.": {
+  "dove_extra": "",
+  "cosa": "Uno o più vermi a segmenti che girano per la stanza lasciando cacche. Colpendo un segmento centrale si divide in vermi più corti.",
+  "consiglio": "Le lacrime che trapassano i nemici colpiscono più segmenti alla volta."
+ },
+ "Lil Blub": {
+  "dove_extra": "",
+  "cosa": "Una creatura che fluttua in diagonale e sputa sanguisughe che ti bloccano le lacrime o ti inseguono, spara raffiche di proiettili e, quando è debole, salta verso di te più volte.",
+  "consiglio": "Quando muore esplode in una pioggia di proiettili: allontanati."
+ },
+ "Little Horn": {
+  "dove_extra": "",
+  "cosa": "Un diavoletto che scappa da te: apre buche nel pavimento, ci salta dentro e riappare altrove, lascia bombe che riemergono vicino a te e lancia palle nere.",
+  "consiglio": "Non cadere nelle buche che si muovono: ti teletrasportano. Le sue bombe lo feriscono poco."
+ },
+ "Loki": {
+  "dove_extra": "",
+  "cosa": "Un demone che si teletrasporta lontano da te e spara proiettili dritti e in diagonale o in tutte le direzioni, generando mosche esplosive.",
+  "consiglio": "Dopo il teletrasporto avvicinati e colpisci prima che spari di nuovo."
+ },
+ "Lokii": {
+  "dove_extra": "Womb e Utero",
+  "cosa": "Due Loki gemelli che si teletrasportano e attaccano ognuno per conto suo, con proiettili e mosche rosse esplosive.",
+  "consiglio": "Concentrati su uno alla volta e tieni d'occhio l'altro."
+ },
+ "Mama Gurdy": {
+  "dove_extra": "",
+  "cosa": "Un enorme volto nel muro in alto: fa spuntare punte dal pavimento, sputa grossi proiettili arancioni che lasciano una pozza che rallenta e spara raffiche verso di te.",
+  "consiglio": "Quando sparisce verso l'alto stanno per arrivare le punte: muoviti."
+ },
+ "Mask of Infamy": {
+  "dove_extra": "",
+  "cosa": "Una maschera e un cuore. La maschera ti carica quando sei allineato ed è invulnerabile; il cuore scappa e spara se ti avvicini. Morto il cuore, la maschera si crepa dietro.",
+  "consiglio": "Prima uccidi il cuore. Poi colpisci la maschera da dietro, sulla crepa."
+ },
+ "Mega Fatty": {
+  "dove_extra": "Caves (in Repentance anche Flooded Caves)",
+  "cosa": "Un ciccione che salta per atterrarti addosso lasciando sangue, ti risucchia e poi vomita in aria una pioggia di proiettili che ti segue, e fa peti che chiamano cacche o sparano proiettili.",
+  "consiglio": "Quando risucchia corri via; durante la pioggia di proiettili continua a muoverti."
+ },
+ "Mega Maw": {
+  "dove_extra": "",
+  "cosa": "Una grossa bocca ferma che spara raffiche rosse, anelli di fiamme che ruotano e sputa saltatori (Hopper). Sotto il 30% di vita attacca più spesso.",
+  "consiglio": "Se sei alla sua altezza o sopra di lui non può spararti proiettili: usa solo le fiamme."
+ },
+ "Mega Satan": {
+  "dove_extra": "Dietro la porta grande della Chest o della Dark Room",
+  "cosa": "Il Satana gigante, protetto da due mani enormi. Riempie lo schermo di schemi di proiettili e raggi; dopo la prima fase torna in una forma ancora più aggressiva. Non ha barra della vita.",
+  "consiglio": "Le mani si aprono quando ti avvicini: sfrutta il varco. Batterlo sblocca Apollyon."
+ },
+ "Min-Min": {
+  "dove_extra": "Downpour",
+  "cosa": "Uno spirito circondato da fiammelle (Willo) che ti spara addosso e che lei fa girare e attaccare. Nella seconda fase brucia il suo guscio e usa più fiammelle.",
+  "consiglio": "Elimina le fiammelle che le girano intorno: sono loro a fare quasi tutto il danno."
+ },
+ "Mom": {
+  "dove_extra": "Fine delle Depths (capitolo 3); versione più forte nel Mausoleum e Gehenna",
+  "cosa": "La mamma attacca dalle porte: ti pesta col piede (guarda l'ombra che cresce), allunga la mano se sei vicino a una porta, mostra un occhio e fa uscire mostri.",
+  "consiglio": "Resta lontano dalle porte e muoviti sempre quando vedi l'ombra. The Bible o XV - The Devil? la uccidono subito (e sbloccano The Halo)."
+ },
+ "Mom's Heart": {
+  "dove_extra": "Fine del Womb (capitolo 4); versione più forte dopo la porta di carne del Mausoleum",
+  "cosa": "Il cuore della mamma: sale e scende sparando linee e anelli di proiettili rossi e chiama ondate di nemici (occhi, grumi, ospiti di carne).",
+  "consiglio": "Ogni vittoria conta per gli sblocchi (fino a 11, che sblocca It Lives!). The Bible o XV - The Devil? lo uccidono all'istante."
+ },
+ "Monstro": {
+  "dove_extra": "",
+  "cosa": "Un grosso blob che saltella verso di te, tossisce una raffica di proiettili e salta fuori dallo schermo per atterrarti addosso.",
+  "consiglio": "È uno dei boss più semplici: quando sparisce, spostati e colpiscilo all'atterraggio."
+ },
+ "Monstro II": {
+  "dove_extra": "",
+  "cosa": "Un Monstro più forte: saltella, spara un raggio Brimstone orizzontale se sei ai suoi lati e salta due volte per atterrarti addosso, chiamando sanguisughe.",
+  "consiglio": "Non metterti alla sua sinistra o destra: è lì che arriva il raggio."
+ },
+ "Mother": {
+  "dove_extra": "Fine del Corpse (percorso alternativo di Repentance)",
+  "cosa": "Entri da un buco nel pavimento. Mother è attaccata in alto: le sue mani lanciano coltelli, sbattono a terra e sparano onde di proiettili, e ti tira addosso una palla di carne che rimbalza. Nella seconda fase scende e attacca in modo ancora più fitto. Non ha barra della vita.",
+  "consiglio": "Puoi colpire sia il volto sia le mani. Batterla sblocca Jacob & Esau e la Porta Strana verso la Bestia."
+ },
+ "Mr. Fred": {
+  "dove_extra": "Womb (in Repentance anche Scarred Womb)",
+  "cosa": "Una creatura ferma al centro di una stanza lunga: libera uno alla volta gli omuncoli incatenati, spara 4 grossi proiettili di sangue che lasciano pozze, sparisce sottoterra e riemerge sparando 8 proiettili.",
+  "consiglio": "Non restare sulle quattro linee dritte che partono da lui."
+ },
+ "Peep": {
+  "dove_extra": "",
+  "cosa": "Un ciccione che lascia pozze gialle, spara 8 proiettili e salta verso di te. A 2/3 e a 1/3 della vita gli saltano via gli occhi, che rimbalzano per la stanza, bloccano le lacrime e fanno male.",
+  "consiglio": "Evita gli occhi che rimbalzano: non si possono distruggere con le lacrime."
+ },
+ "Pestilence": {
+  "dove_extra": "",
+  "cosa": "Uno dei Cavalieri dell'Apocalisse, la Pestilenza: vola lasciando una scia verde velenosa, lancia grumi che lasciano pozze verdi e chiama nemici. Poi gli esplode la testa e spara più spesso.",
+  "consiglio": "Il pericolo maggiore sono le pozze verdi: tieniti su zone pulite. Volare aiuta molto."
+ },
+ "Pin": {
+  "dove_extra": "Cellar",
+  "cosa": "Un verme che scava sottoterra e salta fuori verso di te, sparando proiettili in diagonale, oppure spunta a metà per lanciarti un grumo rosso.",
+  "consiglio": "Dopo il grumo rosso riesce sempre dallo stesso buco: preparati a colpirlo lì."
+ },
+ "Polycephalus": {
+  "dove_extra": "",
+  "cosa": "Un mostro con più teste che si nasconde sottoterra (lì è invincibile) e ti segue; quando è vicino spunta e spara raffiche o 8 proiettili, o chiama un verme.",
+  "consiglio": "Dopo ogni attacco resta scoperto per un attimo: è il momento di colpirlo."
+ },
+ "Rag Man": {
+  "dove_extra": "",
+  "cosa": "Una mummia che lancia la sua testa (che diventa un piccolo Ragling), resuscita i Ragling morti curandosi e spara proiettili che ti inseguono.",
+  "consiglio": "Colpisci lui, non i Ragling: ogni volta che li resuscita si cura un po'."
+ },
+ "Rag Mega": {
+  "dove_extra": "",
+  "cosa": "Una mummia volante protetta da 3 sfere viola che bloccano le lacrime e poi ti inseguono. A volte si fascia e diventa invulnerabile, chiama Ragling e fa scendere raggi dal cielo che li resuscitano.",
+  "consiglio": "Tieniti lontano dalle sfere viola: non si distruggono."
+ },
+ "Reap Creep": {
+  "dove_extra": "Mines (e in Repentance anche Depths e Dank Depths)",
+  "cosa": "Un ragno gigante attaccato al muro in alto, con tre forme: spara una colonna di proiettili che ti segue, poi raffiche e ragni, infine si schianta ai lati facendo cadere sassi e spara grandi raggi Brimstone.",
+  "consiglio": "Le colonne e i raggi lasciano un piccolo spazio vicino ai muri laterali: usalo."
+ },
+ "Rotgut": {
+  "dove_extra": "Corpse",
+  "cosa": "Un enorme verme in tre fasi: prima la faccia che spara ondate di proiettili e vomita vermi; poi ti risucchia nella sua pancia, dove combatti un verme e infine il suo cuore.",
+  "consiglio": "Ogni fase è una stanza nuova: gli oggetti \"una volta per stanza\" si ricaricano."
+ },
+ "Satan": {
+  "dove_extra": "Fine dello Sheol (capitolo 5)",
+  "cosa": "Prima combatti The Fallen; poi la statua si anima: Satana spara ventagli di proiettili, raggi Brimstone dalle mani e dalla bocca. Infine vola via e pesta il pavimento con i piedi dove sei stato.",
+  "consiglio": "Non usare The Bible contro Satana: uccide te! Nella fase dei piedi muoviti sempre. Batterlo 5 volte sblocca The Negative."
+ },
+ "Scolex": {
+  "dove_extra": "Womb e Scarred Womb",
+  "cosa": "Un verme che scava e salta fuori verso di te, spara raffiche di proiettili e grumi rossi. Si può ferire solo nella coda, quella che lampeggia.",
+  "consiglio": "Le esplosioni lo deviano mentre è in aria. Mira alla coda."
+ },
+ "Singe": {
+  "dove_extra": "Ashpit",
+  "cosa": "Un piccolo bombarolo con 4 palle chiodate nella stanza: le sue esplosioni le lanciano a rimbalzare dappertutto. Fa peti esplosivi, corre esplodendo e due volte salta in aria per atterrarti addosso.",
+  "consiglio": "Tieni d'occhio le palle chiodate: sono loro il vero pericolo."
+ },
+ "Sisters Vis": {
+  "dove_extra": "",
+  "cosa": "Due sorelle che si arrotolano e rotolano per la stanza lasciando scie, poi sparano grandi raggi laser verso di te; a volte saltano ai tuoi lati e sparano raggi una contro l'altra.",
+  "consiglio": "Dividi i danni tra le due: se ne colpisci solo una, l'altra si arrabbia e diventa più veloce."
+ },
+ "Steven": {
+  "dove_extra": "Basement e Burning Basement",
+  "cosa": "Come Gemini: il grande Steven ti insegue e scatta, il piccolo spara. A metà vita si separano e il piccolo ti carica. Morendo sparano proiettili in tutte le direzioni.",
+  "consiglio": "Lascia Steven o Little Steven, due oggetti curiosi."
+ },
+ "Teratoma": {
+  "dove_extra": "Womb e Scarred Womb (in Repentance Utero)",
+  "cosa": "Una sfera di carne che rimbalza per la stanza e si divide in 3 pezzi medi, poi in 6 piccoli e velocissimi che, morendo, liberano ragni.",
+  "consiglio": "Tutti i pezzi tolgono un cuore intero se li tocchi: stai al centro e colpisci da lontano."
+ },
+ "The Adversary": {
+  "dove_extra": "",
+  "cosa": "Un demone che spara subito un raggio Brimstone (che si piega verso di te) se sei allineato con lui, vola in aria e piomba su di te creando onde di roccia, chiama ragni e oscura la stanza.",
+  "consiglio": "Stagli vicino e giragli intorno: da vicino il raggio è più facile da evitare."
+ },
+ "The Beast": {
+  "dove_extra": "Home, ultimo boss del gioco",
+  "cosa": "Dopo Dogma voli in un'arena di lava. Prima affronti i quattro Cavalieri Ultra (Famine, Pestilence, War, Death) uno alla volta, poi la Bestia: carica facendo scorrere lo schermo pieno di stalattiti, inspira anelli di fuoco con un solo varco e sputa fiamme.",
+  "consiglio": "Negli anelli di fuoco cerca subito il varco. Dogma ti regala uno scudo e un po' di vita prima della battaglia."
+ },
+ "The Bloat": {
+  "dove_extra": "Necropolis e Womb (in Repentance Utero)",
+  "cosa": "Un parente di Peep con gli occhi già staccati che rimbalzano per la stanza. Salta sparando proiettili, lascia pozze rosse e spara due raggi Brimstone dagli occhi senza preavviso, in basso o ai lati.",
+  "consiglio": "Non può sparare i raggi verso l'alto: stare sopra di lui è la posizione più sicura."
+ },
+ "The Cage": {
+  "dove_extra": "Depths (in Repentance anche Dank Depths)",
+  "cosa": "Un grosso blob che salta per atterrarti davanti creando onde di roccia, spara spirali di proiettili, si arrotola e rotola per la stanza e chiama un mostro che spara raggi.",
+  "consiglio": "Quando salta prevede dove vai: cambia direzione all'ultimo."
+ },
+ "The Duke of Flies": {
+  "dove_extra": "",
+  "cosa": "Una grossa mosca che fluttua in diagonale circondata da mosche che bloccano le lacrime; ogni tanto le manda tutte contro di te.",
+  "consiglio": "Tieni basso il numero di mosche: le sue si uccidono anche camminandoci sopra (ma fanno male)."
+ },
+ "The Fallen": {
+  "dove_extra": "Capitoli normali, dopo che sei entrato in una Stanza del Diavolo; è anche la prima fase di Satana",
+  "cosa": "Un angelo caduto che spara ventagli di proiettili, accelera verso di te e spara raggi Brimstone nelle 4 direzioni. A metà vita si divide in due copie più piccole.",
+  "consiglio": "Quando lo trovi come boss del piano lascia un oggetto della Stanza del Diavolo."
+ },
+ "The Forsaken": {
+  "dove_extra": "",
+  "cosa": "Uno spirito che chiama scheletri (Bony): finché ce n'è uno vivo è intoccabile. Quando li uccidi tutti torna al centro e spara 3 raggi Brimstone che ruotano.",
+  "consiglio": "Uccidi gli scheletri, poi allontanati dai raggi rotanti e colpiscilo quando resta scoperto."
+ },
+ "The Frail": {
+  "dove_extra": "",
+  "cosa": "Un verme come Pin. Quando gli finisce la prima vita diventa uno scheletro: salta fuori sparando proiettili che si dividono, spara raggi Brimstone e proiettili bianchi che rallentano.",
+  "consiglio": "Nella seconda fase, quando spunta di testa, spostati subito: arriva un raggio."
+ },
+ "The Gate": {
+  "dove_extra": "Depths (in Repentance anche Dank Depths)",
+  "cosa": "Una grande bocca ferma come Mega Maw: genera saltatori (Leaper), spara anelli di proiettili e, con 2-3 saltatori vivi, spara un raggio che passa attraverso tutti loro.",
+  "consiglio": "Se non ci sono saltatori vivi non può attaccare: eliminali in fretta."
+ },
+ "The Haunt": {
+  "dove_extra": "Cellar (in Repentance anche Burning Basement)",
+  "cosa": "Un fantasma con tre piccoli fantasmi intorno: prima ti inseguono i piccoli, uno alla volta. Poi The Haunt sale sul muro in alto e si muove a destra e sinistra sparando un raggio verso il basso e ventagli di proiettili.",
+  "consiglio": "Nella seconda fase non stare sotto di lui e non avvicinarti troppo al muro in alto."
+ },
+ "The Heretic": {
+  "dove_extra": "Mausoleum",
+  "cosa": "All'inizio 5 esorcisti lo evocano e finché i loro seguaci sono vivi è intoccabile. Poi lancia proiettili che diventano fiamme, si lancia su di te, accende i fuochi della stanza e li collega con un raggio viola, e ti morde arrivando invisibile.",
+  "consiglio": "Spegni i fuochi con una bomba: il raggio non arriva ai fuochi spenti. L'ordine in cui li accende è il percorso del raggio."
+ },
+ "The Hollow": {
+  "dove_extra": "Catacombs",
+  "cosa": "Uno o più vermi di ossa che volano in diagonale rimbalzando sui muri e lasciano cacche. Colpendo un segmento centrale si divide in vermi più corti.",
+  "consiglio": "Le lacrime che trapassano i nemici colpiscono più segmenti insieme."
+ },
+ "The Horny Boys": {
+  "dove_extra": "Gehenna",
+  "cosa": "Una coppia di diavoletti che fluttuano e alternano: mosche esplosive con bombe che girano intorno, giocoleria di bombe lanciate verso di te, lunghe raffiche di proiettili sempre più veloci e teletrasporti con bombe Brimstone.",
+  "consiglio": "Durante le raffiche muoviti piano tra i varchi; dopo, uno dei due vomita palle di fuoco: allontanati."
+ },
+ "The Husk": {
+  "dove_extra": "Catacombs",
+  "cosa": "Come The Duke of Flies ma più veloce: è circondato da mosche e ragni, spara spruzzi di proiettili e lancia le mosche contro di te in qualsiasi momento.",
+  "consiglio": "Quando muore libera altre mosche: tieniti pronto."
+ },
+ "The Lamb": {
+  "dove_extra": "Fine della Dark Room (capitolo 6)",
+  "cosa": "Ti viene incontro sparando anelli, linee rotanti e proiettili che ti inseguono. A metà vita la testa si stacca dal corpo: la testa carica e spara raggi nelle 4 direzioni, il corpo resta a terra e spara anche lui.",
+  "consiglio": "Ci arrivi battendo Satana mentre hai The Negative. Nella seconda fase devi uccidere sia la testa sia il corpo."
+ },
+ "The Matriarch": {
+  "dove_extra": "Womb e Scarred Womb",
+  "cosa": "Una grossa massa che saltella e, quando la colpisci abbastanza, libera piccole Fistula che rimbalzano. Genera anche palline (Fistuloid) che le girano intorno o ti inseguono.",
+  "consiglio": "Ogni volta che la ferisci molto rilascia nuove Fistula: non lasciare che la stanza se ne riempia."
+ },
+ "The Pile": {
+  "dove_extra": "Ashpit (in Repentance anche Necropolis)",
+  "cosa": "Un mucchio di ossa che scava e riemerge vicino a te sparando ossa, chiama scheletri, fa scorrere punte dai muri verso di sé e carica fino a sbattere contro un muro.",
+  "consiglio": "Quando riemerge cerca di tagliarti la strada: cambia direzione."
+ },
+ "The Rainmaker": {
+  "dove_extra": "Downpour",
+  "cosa": "Un mago della pioggia che fluttua verso di te creando linee e anelli di proiettili d'acqua che poi lancia verso di te, e una grande bolla che scoppia in tutte le direzioni.",
+  "consiglio": "I proiettili partono in ordine (dai lati verso il centro): spostati con il ritmo."
+ },
+ "The Scourge": {
+  "dove_extra": "Corpse",
+  "cosa": "Una creatura incappucciata che vola sopra di te, spara grossi grumi che esplodono sui muri lasciando vermi e veleno, e pianta i tentacoli nei muri chiudendoti in un triangolo mentre spara.",
+  "consiglio": "Quando ti chiude nel triangolo resta dentro: uscire è pericoloso."
+ },
+ "The Shell": {
+  "dove_extra": "Ashpit",
+  "cosa": "Due vermi corazzati che volano in diagonale: la corazza li rende invincibili. Le bombe la rompono, e allora i pezzi scoperti sparano e generano mosche bomba.",
+  "consiglio": "Usa le bombe che escono dalle statue nella stanza: senza esplosioni non puoi ferirli."
+ },
+ "The Siren": {
+  "dove_extra": "Mausoleum",
+  "cosa": "Canta per rubarti fino a 3 famigli e usarli contro di te; se non ne hai, chiama i suoi. Poi li lancia contro il muro, sprofonda nel terreno lasciando una scia nera e urla.",
+  "consiglio": "Dopo averla battuta fai esplodere il suo teschio con una bomba: sblocchi Forgotten Lullaby."
+ },
+ "The Stain": {
+  "dove_extra": "Caves e Flooded Caves",
+  "cosa": "Una macchia che si nasconde sottoterra (lì è invincibile) e spunta vicino a te sparando due raffiche di proiettili, allungando tentacoli che lasciano pozze rosse o chiamando Charger.",
+  "consiglio": "Colpiscila subito dopo un attacco, prima che si rinfili sottoterra."
+ },
+ "The Visage": {
+  "dove_extra": "Gehenna",
+  "cosa": "Una maschera e un cuore legati da una catena: la maschera ti carica e sbatte contro i muri lanciando sassi. Rotta la catena, maschera e cuore attaccano separati.",
+  "consiglio": "Prima distruggi la catena. Poi la maschera si ferisce solo da dietro o con esplosioni."
+ },
+ "The Wretched": {
+  "dove_extra": "Catacombs",
+  "cosa": "Un ragno come Widow: fa grandi salti verso di te e all'atterraggio lascia pozze bianche che rallentano, spara proiettili e sputa ragni.",
+  "consiglio": "Le pozze bianche ti rallentano: non restarci sopra."
+ },
+ "Triachnid": {
+  "dove_extra": "Utero e Scarred Womb",
+  "cosa": "Un ragno gigante come Daddy Long Legs: pesta il pavimento (una zampa cade su di te) lasciando pozze bianche che rallentano, sbatte la testa sparando proiettili e sputa piccoli ragni.",
+  "consiglio": "Guarda le ombre delle zampe ed evita le pozze bianche."
+ },
+ "Tuff Twins": {
+  "dove_extra": "Mines",
+  "cosa": "Due vermi corazzati di roccia che girano per la stanza: sono invincibili finché le bombe non rompono la corazza. Dopo, i pezzi sparano e le teste sputano nemici.",
+  "consiglio": "Prendi le bombe dalle statue della stanza e usale sulla corazza."
+ },
+ "Turdlet": {
+  "dove_extra": "Dross",
+  "cosa": "Un verme di cacca a 5 pezzi che ti insegue facendo curve larghe e lasciando una scia scivolosa; ogni tanto si raggomitola e si lancia girando su se stesso. Con poca vita si divide in due.",
+  "consiglio": "Quando si raggomitola sta per lanciarsi: allontanati."
+ },
+ "Turdlings": {
+  "dove_extra": "Basement e Burning Basement",
+  "cosa": "Due cacchine che ti caricano quando sei allineato, lasciando una scia marrone, e sbattendo nel muro lanciano pannocchiette.",
+  "consiglio": "Non stare in linea con loro e colpiscile quando si fermano al muro."
+ },
+ "Ultra Greed": {
+  "dove_extra": "Ultimo piano della modalità Greed",
+  "cosa": "Scende da una corda e poi: pesta il pavimento chiamando Keeper, ti carica, spara monete, gira su se stesso e fa la slot machine con gli occhi creando monete speciali. Se ci sono troppe cose in giro si mette in difesa. In modalità Greedier si trasforma in Ultra Greedier.",
+  "consiglio": "Elimina le monete speciali prima che si attivino. Dopo averlo battuto dona le monete alla macchina."
+ },
+ "Uriel": {
+  "dove_extra": "Stanze dell'Angelo (bombardando la statua) e 9° sacrificio",
+  "cosa": "Uno dei due angeli: ti sta sopra, spara un ventaglio di 5 proiettili e raggi di luce verso il basso o in diagonale.",
+  "consiglio": "La prima volta che lo batti in una partita lascia un pezzo della chiave per Mega Satana."
+ },
+ "War": {
+  "dove_extra": "",
+  "cosa": "Uno dei Cavalieri dell'Apocalisse, la Guerra: attraversa la stanza al galoppo tre volte, spara 8 proiettili e vola via facendo cadere bombe. A metà vita il cavallo esplode e lui ti insegue piangendo, sempre più veloce.",
+  "consiglio": "Non restare alla sua altezza; quando cadono le bombe allontanati."
+ },
+ "Widow": {
+  "dove_extra": "Cellar",
+  "cosa": "Un ragno che fa grandi salti verso di te e all'atterraggio lascia pozze bianche che rallentano, sacche di uova e ragni.",
+  "consiglio": "Lei stessa schiaccia i suoi ragni saltandoci sopra: concentrati su di lei."
+ },
+ "Wormwood": {
+  "dove_extra": "Downpour e Dross",
+  "cosa": "Un verme che esce dalle buche, salta verso di te sparando in 4 direzioni e ti insegue a zig-zag, oppure spunta a metà per spruzzarti proiettili. Con poca vita trafigge il pavimento creando nuove buche e carica dai muri.",
+  "consiglio": "Anche lui mangia le bombe che gli metti davanti, e così si ferisce."
+ }
+}

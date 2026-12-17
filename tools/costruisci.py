@@ -626,6 +626,8 @@ def main():
         print(f"{nome}: {c['tradotti']} tradotti su {c['totale_wiki']}")
     from trofei import main as trofei_main  # data/trofei.json (trofei PS5)
     trofei_main()
+    from boss import main as boss_main  # data/boss.json (boss)
+    boss_main()
     print("versione per l'uso offline (sw.js):", aggiorna_service_worker())
     if SPRITE_MANCANTI:
         print(f"  ATTENZIONE: {len(SPRITE_MANCANTI)} voci senza icona (esegui tools/scarica_sprite.py):",

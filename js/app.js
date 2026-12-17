@@ -198,7 +198,7 @@
     const codice = decodeURIComponent(parti[1] || "");
     // una scheda personaggio (#/voce/g1) accende la linguetta Personaggi, una sfida (s1) Sfide, le altre Oggetti
     const linguetta = sezione === "scansiona" ? "oggetti"
-      : ["guide", "info", "stanze", "percorso"].includes(sezione) ? "guide"
+      : ["guide", "info", "stanze", "percorso", "boss"].includes(sezione) ? "guide"
       : sezione !== "voce" ? sezione
       : codice.startsWith("g") ? "personaggi" : codice.startsWith("s") ? "sfide" : "oggetti";
     document.querySelectorAll(".schede a").forEach((a) => {
@@ -212,6 +212,7 @@
     if (sezione === "guide") return paginaGuide();
     if (sezione === "stanze") return paginaStanze();
     if (sezione === "percorso") return paginaPercorso();
+    if (sezione === "boss") return paginaBoss();
     if (sezione === "personaggi") return elencoPersonaggi();
     if (sezione === "sfide") return elencoSfide();
     if (sezione === "progressi") return paginaProgressi();
@@ -1434,6 +1435,8 @@
       <ul class="elenco-guide">
         <li><a href="#/percorso"><strong>Percorso consigliato</strong>
           <span>Le tappe del gioco in ordine, da Mom alla Bestia: come arrivarci, cosa sbloccano e quali hai già fatto.</span></a></li>
+        <li><a href="#/boss"><strong>Boss</strong>
+          <span>Tutti i boss: dove si trovano, come attaccano e come batterli.</span></a></li>
         <li><a href="#/stanze"><strong>Stanze speciali</strong>
           <span>Come si entra e cosa c'è in ogni stanza, con le tabelle della Stanza del Dado (1-6) e del Sacrificio.</span></a></li>
         <li><a href="#/progressi"><strong>Trofei PS5 e progressi</strong>
@@ -1498,6 +1501,44 @@
     carica("data/percorso.json")
       .then((d) => { percorso = d; if (location.hash.startsWith("#/percorso")) disegna(); })
       .catch(() => { vista.innerHTML = `<p class="vuoto">Non riesco a caricare il percorso. Riprova con internet.</p>`; });
+  }
+
+  let bossDati = null;
+  const statoBoss = { q: "" };
+  function paginaBoss() {
+    titolo.textContent = "Boss";
+    btnIndietro.hidden = false;
+    const scheda = (b) => `<details class="riquadro boss" id="boss-${b.k}">
+      <summary>${b.img ? `<img class="ritratto" src="${b.img}" alt="" loading="lazy" decoding="async">` : `<span class="ritratto vuoto" aria-hidden="true">?</span>`}
+        <span><strong>${esc(b.nome)}</strong>${b.dove ? `<span class="piccolo dove">${esc(b.dove)}</span>` : ""}</span></summary>
+      <p>${esc(b.cosa)}</p>
+      ${b.consiglio ? `<p class="consiglio"><strong>Consiglio.</strong> ${esc(b.consiglio)}</p>` : ""}
+    </details>`;
+    const disegna = () => {
+      vista.innerHTML = `
+        <div class="cerca"><input id="qb" type="search" placeholder="Cerca un boss (es. Monstro, Satan)"
+          value="${esc(statoBoss.q)}" autocomplete="off" autocorrect="off" spellcheck="false" enterkeyhint="search"></div>
+        <div id="lista-boss"></div>
+        <p class="piccolo">Fonte: <a href="${esc(bossDati.fonte)}" target="_blank" rel="noopener">wiki di Isaac</a> (CC BY-SA 4.0), riassunta e tradotta. Ritratti © Edmund McMillen / Nicalis.</p>`;
+      const lista = document.getElementById("lista-boss");
+      const filtra = () => {
+        const parole = norm(statoBoss.q).split(/\s+/).filter(Boolean);
+        const scelti = bossDati.boss.filter((b) => parole.every((p) => norm(b.nome + " " + b.dove + " " + b.cosa).includes(p)));
+        const gruppi = [...new Set(scelti.map((b) => b.gruppo))];
+        lista.innerHTML = scelti.length ? gruppi.map((g) => `<h2 class="titolo-gruppo">${esc(g)}</h2>
+          ${scelti.filter((b) => b.gruppo === g).map(scheda).join("")}`).join("")
+          : `<p class="vuoto">Nessun boss trovato.</p>`;
+      };
+      const q = document.getElementById("qb");
+      let attesa = 0;
+      q.addEventListener("input", () => { statoBoss.q = q.value; clearTimeout(attesa); attesa = setTimeout(filtra, 90); });
+      filtra();
+    };
+    if (bossDati) return disegna();
+    vista.innerHTML = `<p class="caricamento">Carico…</p>`;
+    carica("data/boss.json")
+      .then((d) => { bossDati = d; if (location.hash.startsWith("#/boss")) disegna(); })
+      .catch(() => { vista.innerHTML = `<p class="vuoto">Non riesco a caricare i boss. Riprova con internet.</p>`; });
   }
 
   let stanze = null;

@@ -360,3 +360,14 @@ a, button, select, input, label { touch-action: manipulation; }
 .tappa p { color: #d4d4dc; margin: 8px 0; }
 .tappa .consiglio { border-left: 3px solid var(--accento-2); padding-left: 8px; }
 .lista-segni { columns: 2; padding-left: 18px; margin: 8px 0; color: #d4d4dc; }
+
+/* ---------- boss */
+.boss summary { display: flex; align-items: center; gap: 12px; list-style: none; cursor: pointer; }
+.boss summary::-webkit-details-marker { display: none; }
+.boss .ritratto { width: 56px; height: 56px; flex: 0 0 56px; object-fit: contain; image-rendering: pixelated; }
+.boss .ritratto.vuoto { display: grid; place-items: center; background: var(--pannello-2); border-radius: 10px; color: var(--testo-2); font-weight: 800; }
+.boss summary strong { display: block; font-size: 16px; }
+.boss .dove { display: block; margin-top: 2px; }
+.boss p { color: #d4d4dc; margin: 10px 0 4px; }
+.boss .consiglio { border-left: 3px solid var(--accento-2); padding-left: 8px; }
+.elenco .voce, .boss { content-visibility: auto; contain-intrinsic-size: auto 80px; }
