@@ -198,6 +198,7 @@
     const codice = decodeURIComponent(parti[1] || "");
     // una scheda personaggio (#/voce/g1) accende la linguetta Personaggi, una sfida (s1) Sfide, le altre Oggetti
     const linguetta = sezione === "scansiona" ? "oggetti"
+      : sezione === "tainted" ? "personaggi"
       : ["guide", "info", "stanze", "percorso", "boss", "trasformazioni", "raccolte"].includes(sezione) ? "guide"
       : sezione !== "voce" ? sezione
       : codice.startsWith("g") ? "personaggi" : codice.startsWith("s") ? "sfide" : "oggetti";
@@ -212,6 +213,7 @@
     if (sezione === "guide") return paginaGuide();
     if (sezione === "stanze") return paginaStanze();
     if (sezione === "raccolte") return paginaRaccolte();
+    if (sezione === "tainted") return paginaTainted();
     if (sezione === "percorso") return paginaPercorso();
     if (sezione === "boss") return paginaBoss();
     if (sezione === "trasformazioni") return paginaTrasformazioni(codice);
@@ -491,7 +493,7 @@
     if (!e.target.closest(".voce a, .cella a")) return;
     if (location.hash.startsWith("#/personaggi")) statoPers.scroll = window.scrollY;
     else if (location.hash.startsWith("#/sfide")) statoSfide.scroll = window.scrollY;
-    else if (/^#\/(scansiona|trasformazioni)/.test(location.hash)) { /* pagine senza una posizione da ricordare */ }
+    else if (/^#\/(scansiona|trasformazioni|tainted)/.test(location.hash)) { /* pagine senza una posizione da ricordare */ }
     else stato.scroll = window.scrollY;
   });
 
@@ -701,6 +703,7 @@
           ${opzioni([["", "Tutti i personaggi"], ["normali", "Normali"], ["tainted", "Tainted"], ["bloccati", "Da sbloccare"]], statoPers.gruppo)}
         </select>
       </div>
+      <p class="piccolo link-tainted"><a href="#/tainted">Come si sbloccano i personaggi Tainted →</a></p>
       <div id="gruppi"></div>`;
     const disegna = () => {
       const lista = filtraPersonaggi();
@@ -1451,6 +1454,8 @@
           <span>Tutti i boss: dove si trovano, come attaccano e come batterli.</span></a></li>
         <li><a href="#/trasformazioni"><strong>Trasformazioni</strong>
           <span>Le forme che ottieni con 3 oggetti dello stesso tipo (Guppy, Beelzebub, Seraphim…): cosa fanno e quali oggetti contano.</span></a></li>
+        <li><a href="#/tainted"><strong>Personaggi Tainted</strong>
+          <span>Come si sbloccano le versioni Tainted nell'armadio di Home, e quali hai già.</span></a></li>
         <li><a href="#/stanze"><strong>Stanze speciali</strong>
           <span>Come si entra e cosa c'è in ogni stanza, con le tabelle della Stanza del Dado (1-6) e del Sacrificio.</span></a></li>
         <li><a href="#/raccolte"><strong>Mendicanti, macchine e forzieri</strong>
@@ -1578,6 +1583,46 @@
     carica("data/boss.json")
       .then((d) => { bossDati = d; if (location.hash.startsWith("#/boss")) disegna(); })
       .catch(() => { vista.innerHTML = `<p class="vuoto">Non riesco a caricare i boss. Riprova con internet.</p>`; });
+  }
+
+  // ------------------------------------------------------------ personaggi Tainted
+  function paginaTainted() {
+    titolo.textContent = "Personaggi Tainted";
+    btnIndietro.hidden = false;
+    const tainted = D.personaggi.filter((v) => v.tainted);
+    const fatti = tainted.filter(sbloccata).length;
+    vista.innerHTML = `
+      <section class="riquadro">
+        ${barra("Tainted sbloccati", fatti, tainted.length)}
+        <h3>Come si sbloccano</h3>
+        <ol class="passi">
+          <li>Arriva a <strong>Home</strong>, la casa di Isaac: è l'ultimo piano, sulla strada per la Bestia
+            (prima devi aver battuto Mother; vedi il <a href="#/percorso">Percorso consigliato</a>).</li>
+          <li>Nella camera della mamma apri il grande forziere: la prima volta contiene la <strong>Red Key</strong>.</li>
+          <li>Nel corridoio prima della camera della mamma, usa la Red Key sul muro di sinistra
+            (con la chiave in mano si vede un contorno rosso appena visibile): si apre un armadio nascosto.</li>
+          <li>Dentro c'è la versione Tainted del personaggio che stai usando, che piange per terra:
+            <strong>toccala</strong> e la sblocchi subito, anche se poi perdi contro Dogma o la Bestia.</li>
+        </ol>
+        <p class="consiglio"><strong>Nelle partite dopo.</strong> Il forziere della mamma non ridà quasi mai la Red Key.
+          Trucco: prima di prendere Dad's Note, <strong>lascia un trinket a terra</strong> nella Stanza del Tesoro o del Boss di un piano.
+          Durante l'Ascesa (quando risali i piani) quel trinket diventa una <strong>Cracked Key</strong>, che apre l'armadio come la Red Key.
+          Funziona anche la pietra Soul of Cain.</p>
+        <p class="piccolo">Ogni Tainted si sblocca giocando con il suo personaggio normale. Se usi un personaggio
+          di cui hai già il Tainted (o un Tainted), nell'armadio trovi invece l'oggetto Inner Child.</p>
+      </section>
+      <ul class="lista-tainted">${tainted.map((t) => {
+        const n = D.personaggi.find((x) => x.id === t.id - 17);
+        return `<li class="riquadro${sbloccata(t) ? " fatto" : ""}">
+          <a class="icona-link" href="#/voce/${t.k}" aria-label="${esc(nomeVisibile(t))}">${icona(t)}</a>
+          <div>
+            <a class="nome" href="#/voce/${t.k}">${esc(nomeVisibile(t))}</a>
+            ${n ? `<div class="piccolo">Giocando come <a href="#/voce/${n.k}">${esc(nomeVisibile(n))}</a>${sbloccata(n) ? "" : ` <span class="etichetta bloccato">🔒 prima sblocca ${esc(nomeVisibile(n))}</span>`}</div>` : ""}
+            <p>${esc(t.effetto)}</p>
+            ${t.sblocco ? spunta([t.sblocco.achievement_id], "Sbloccato", "Segna come sbloccato") : ""}
+          </div></li>`;
+      }).join("")}</ul>
+      <p class="piccolo">Fonte: <a href="https://bindingofisaacrebirth.wiki.gg/wiki/Tainted_Characters" target="_blank" rel="noopener">wiki di Isaac</a> (CC BY-SA 4.0), riassunta e tradotta.</p>`;
   }
 
   // pagine-guida a schede (stanze, mendicanti e forzieri...): stessi campi, file diversi
