@@ -513,9 +513,11 @@
   // nomi dei testi che non coincidono con una scheda ("Angel Shop" non è il Negozio normale)
   const ALIAS_SCHEDE = { "Angel Shop": "#/stanze/negozio-angelo", "Restock Machine": "#/raccolte/rifornimento" };
   let nomi = null, nomiCompleti = false, nomiMancanti = false;
+  let giaCollegati = new Map();  // testo già trasformato -> HTML (Progressi ridisegna centinaia di righe)
 
   function indiceNomi() {
     if (nomi) return nomi;
+    giaCollegati = new Map();
     const mappa = new Map(), pool = new Map();  // nome -> destinazioni in ordine di priorità
     const metti = (nome, href, tipo) => {
       if (!nome || nome === "'M" || (nome.length < 3 && !/^D\d+$/.test(nome))) return;
@@ -546,7 +548,8 @@
     if (guideCaricate.stanze) Object.entries(ALIAS_SCHEDE).forEach(([n, href]) => metti(n, href, "stanza"));
     Object.entries(NOMI_POOL).forEach(([p, n]) => pool.has(n) && pool.set(p, pool.get(n)));
     const elenco = [...mappa.keys()].sort((a, b) => b.length - a.length).map((n) => n.replace(/[.*+?^${}()|[\]\\]/g, "\\$&"));
-    nomi = { mappa, pool, re: new RegExp(`(^|[^\\p{L}\\p{N}])(${elenco.join("|")})(?![\\p{L}\\p{N}])`, "gu") };
+    // dopo il nome: niente lettere, e niente "'s" ("Mom's Hand" non è Mom; "Mom's Heart" è già un nome a sé)
+    nomi = { mappa, pool, re: new RegExp(`(^|[^\\p{L}\\p{N}])(${elenco.join("|")})(?![\\p{L}\\p{N}]|'s(?!\\p{L}))`, "gu") };
     return nomi;
   }
 
@@ -562,9 +565,12 @@
 
   // testo semplice -> HTML con i nomi collegati (escludi = la pagina in cui si è, per non collegarla a sé stessa)
   function collega(testo, escludi) {
-    const s = String(testo ?? "");
+    const s = String(testo ?? "").replace(/’/g, "'");  // un solo tipo di apostrofo, come nei nomi
     const { mappa, re } = indiceNomi();
     if (!nomiCompleti) nomiMancanti = true;
+    const chiave = (escludi || "") + "\u0001" + s;
+    const pronto = giaCollegati.get(chiave);
+    if (pronto !== undefined) return pronto;
     let html = "", da = 0;
     re.lastIndex = 0;
     for (let m; (m = re.exec(s));) {
@@ -574,7 +580,9 @@
       html += esc(s.slice(da, inizio)) + `<a class="collegato" href="${dest.href}">${esc(nome)}</a>`;
       da = inizio + nome.length;
     }
-    return html + esc(s.slice(da));
+    html += esc(s.slice(da));
+    if (nomiCompleti) giaCollegati.set(chiave, html);
+    return html;
   }
 
   // un pool ("Shop", "Devil Room"...) con il link alla sua scheda, se c'è
@@ -590,6 +598,7 @@
     if (!d) return;
     d.open = true;
     const porta = () => {
+      if (!d.isConnected) return;  // nel frattempo la pagina è cambiata
       let sopra = document.querySelector(".testata").getBoundingClientRect().bottom;
       ["#avvisi", "main .cerca"].forEach((s) => { const e = document.querySelector(s); if (e) sopra += e.offsetHeight; });
       window.scrollTo(0, Math.max(0, d.getBoundingClientRect().top + window.scrollY - sopra - 8));
@@ -1141,11 +1150,12 @@
     return l.join(", ") || `<span class="piccolo">${esc(premio || "—")}</span>`;
   }
 
-  function rigaObiettivo(a) {
+  // conLink: nomi collegati nel testo (non nella lista lunga di Progressi, che deve restare veloce)
+  function rigaObiettivo(a, conLink) {
     const voci = a.voci.map((k) => D.perCodice.get(k)).filter(Boolean);
     return `<li class="${fatto(a.id) ? "fatto" : ""}">
       ${spunta([a.id], "", "")}
-      <div><div class="req">${collega(a.req)}</div>
+      <div><div class="req">${conLink ? collega(a.req) : esc(a.req)}</div>
         <div class="premio">→ ${linkVoci(voci, a.premio)}</div>
         <div class="piccolo">n. ${a.id} «${esc(a.nome)}»</div></div></li>`;
   }
@@ -1320,7 +1330,7 @@
           })].join(" "));
           return parole.every((p) => a._cerca.includes(p));
         });
-        lista.innerHTML = sel.length ? sel.map(rigaObiettivo).join("") : `<li class="vuoto">Nessun achievement.</li>`;
+        lista.innerHTML = sel.length ? sel.map((a) => rigaObiettivo(a)).join("") : `<li class="vuoto">Nessun achievement.</li>`;
       };
       const q = document.getElementById("qa");
       q.addEventListener("input", () => { statoProg.q = q.value; disegna(); });
@@ -1625,7 +1635,7 @@
             ${t.trofeo ? `<p class="piccolo">Non c'è un achievement per la prima Boss Rush: si segna con il trofeo PS5.</p>
               <button class="spunta${ok ? " si" : ""}" data-trofeo="${esc(t.trofeo)}" aria-pressed="${ok}">
               <span class="casella" aria-hidden="true">${ok ? "✓" : ""}</span>${ok ? "Fatta" : "Segna come fatta"}</button>` : ""}
-            ${ach.length ? `<ul class="sblocchi obiettivi">${ach.map(rigaObiettivo).join("")}</ul>` : ""}
+            ${ach.length ? `<ul class="sblocchi obiettivi">${ach.map((a) => rigaObiettivo(a, true)).join("")}</ul>` : ""}
           </details>`;
         }).join("")}
         <section class="riquadro">
