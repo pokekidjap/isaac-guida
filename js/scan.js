@@ -291,5 +291,41 @@
     return confronta(pp, quanti);
   }
 
-  window.Scansione = { prepara, cerca, trova, cercaTrovato, pronta: () => !!icone };
+  // Riquadro disegnato a mano: sul telefono l'oggetto è piccolo e il riquadro viene quasi sempre largo
+  // (dentro finiscono anche il prezzo, il pavimento, un pezzo di Isaac). Dentro il riquadro si cerca
+  // l'oggetto: il pezzo grande più vicino al centro che non tocca i bordi; il riquadro si stringe su di lui.
+  // Restituisce { riq: riquadro stretto (o null se era già stretto), risultati }.
+  function cercaRiquadro(sorgente, sx, sy, sw, sh, quanti) {
+    const r = stringi(sorgente, sx, sy, sw, sh);
+    // riquadro già stretto: si guarda con un po' di pavimento intorno (anche se il dito ha tagliato i bordi dell'oggetto)
+    return { riq: r, risultati: cercaTrovato(sorgente, r || { x: sx, y: sy, w: sw, h: sh }, quanti) };
+  }
+  function stringi(sorgente, sx, sy, sw, sh) {
+    const f = leggi(sorgente, sx, sy, sw, sh, LATO_TOCCO);
+    const { w, h } = f;
+    const { gruppo, grand } = pezzi(f.d, w, h, sfondo(f.d, bordo(w, h)), true);
+    const n = grand.length;
+    const x0 = new Int32Array(n).fill(w), y0 = new Int32Array(n).fill(h), x1 = new Int32Array(n).fill(-1), y1 = new Int32Array(n).fill(-1);
+    const mx = new Float64Array(n), my = new Float64Array(n);
+    for (let y = 0; y < h; y++) for (let x = 0; x < w; x++) {
+      const id = gruppo[y * w + x];
+      if (id < 0) continue;
+      mx[id] += x; my[id] += y;
+      if (x < x0[id]) x0[id] = x; if (x > x1[id]) x1[id] = x; if (y < y0[id]) y0[id] = y; if (y > y1[id]) y1[id] = y;
+    }
+    let scelto = -1, meglio = 0;
+    for (let id = 0; id < n; id++) {
+      if (grand[id] < Math.max(6, w * h * 0.01)) continue;
+      const tocca = x0[id] === 0 || y0[id] === 0 || x1[id] === w - 1 || y1[id] === h - 1;
+      const dc = Math.hypot(mx[id] / grand[id] / (w / 2) - 1, my[id] / grand[id] / (h / 2) - 1) / Math.SQRT2;   // 0 al centro, 1 nell'angolo
+      const punti = grand[id] * (tocca ? 0.3 : 1) * (1 - 0.6 * dc);
+      if (punti > meglio) { meglio = punti; scelto = id; }
+    }
+    if (scelto < 0) return null;
+    const bw = x1[scelto] - x0[scelto] + 1, bh = y1[scelto] - y0[scelto] + 1;
+    if (bw > w * 0.8 && bh > h * 0.8) return null;   // il riquadro era già stretto sull'oggetto
+    return { x: sx + x0[scelto] / f.s, y: sy + y0[scelto] / f.s, w: bw / f.s, h: bh / f.s };
+  }
+
+  window.Scansione = { prepara, cerca, cercaRiquadro, trova, cercaTrovato, pronta: () => !!icone };
 })();

@@ -1433,7 +1433,7 @@
     btnIndietro.hidden = false;
     vista.innerHTML = `
       <div class="testo scansione">
-        <p class="scan-intro">Fotografa la TV, poi <strong>disegna con il dito un riquadro intorno all'oggetto</strong>: lo cerco io tra le icone del gioco.</p>
+        <p class="scan-intro">Fotografa la TV, poi <strong>disegna con il dito un riquadro intorno all'oggetto</strong>, anche largo: lo cerco io tra le icone del gioco.</p>
         <div class="scan-scelte">
           <label class="bottone scan-scegli">📷 Scatta foto
             <input type="file" accept="image/*" capture="environment" id="scan-foto" hidden></label>
@@ -1452,10 +1452,10 @@
         </div>
         <p class="scan-stato" id="scan-stato" aria-live="polite"></p>
         <div id="scan-risultati"></div>
-        <p class="piccolo scan-nota">Il riquadro deve essere stretto: solo l'oggetto, senza il prezzo e senza il piedistallo.
-          Se l'oggetto è piccolo, tocca <strong>Ingrandisci</strong> e ridisegnalo. Puoi anche solo toccare l'oggetto:
-          l'app prova a trovarlo da sola, ma sbaglia più spesso. Riconosce oggetti e trinket, non pillole, carte o personaggi.
-          Funziona tutto sul telefono, anche senza internet. È una prova: controlla sempre la scheda.</p>
+        <p class="piccolo scan-nota">Non serve essere precisi: se dentro il riquadro c'è anche il prezzo o un pezzo di Isaac,
+          lo stringo io sull'oggetto che sta al centro. Puoi anche solo toccare l'oggetto, ma così sbaglia più spesso.
+          Riconosce oggetti e trinket, non pillole, carte o personaggi. Funziona tutto sul telefono, anche senza internet.
+          È una prova: controlla sempre la scheda.</p>
       </div>`;
     const area = document.getElementById("scan-area");
     const tela = document.getElementById("scan-tela");
@@ -1561,7 +1561,7 @@
             <li style="--i:${i}"><a href="#/voce/${r.v.k}">${icona(r.v)}<span class="nome">${esc(nomeVisibile(r.v))}</span></a></li>`).join("")}
           </ul>` : ""}
           <p class="scan-dati">Dati per i controlli: foto ${scan.img.naturalWidth}×${scan.img.naturalHeight},
-            riquadro ${Math.round(scan.usato.w)}×${Math.round(scan.usato.h)}, ${scan.usato.tocco ? "trovato col tocco" : "disegnato a mano"}</p>
+            riquadro ${Math.round(scan.usato.w)}×${Math.round(scan.usato.h)} (${esc(scan.usato.come || "")})</p>
         </section>`;
       disegnaRitaglio(document.getElementById("scan-ritaglio"));
       if (scorri) lista.querySelector(".scan-primo").scrollIntoView({ block: "nearest", behavior: calma ? "auto" : "smooth" });
@@ -1571,20 +1571,34 @@
       const r = scan.riq;
       if (!r) return;
       if (!pronta) { statoEl.textContent = ATTESA; preparaIcone(); return; }
-      scan.risultati = scan.trovato ? window.Scansione.cercaTrovato(scan.img, r, 6)
-        : window.Scansione.cerca(scan.img, r.x, r.y, r.w, r.h, 6);
-      scan.usato = { ...r, tocco: scan.trovato };
-      // col tocco il riquadro lo sceglie l'app: si chiede di controllarlo
-      statoEl.textContent = scan.trovato ? "Trovato col tocco: controlla il riquadro giallo. Se prende anche il prezzo o altro, ridisegnalo stretto con il dito." : "";
-      mostraRisultati(scorri);
+      if (scan.trovato) {
+        // col tocco il riquadro lo sceglie l'app: si chiede di controllarlo
+        scan.risultati = window.Scansione.cercaTrovato(scan.img, r, 6);
+        scan.usato = { ...r, come: "trovato col tocco" };
+        statoEl.textContent = "Trovato col tocco: controlla il riquadro giallo. Se prende anche altro, ridisegnalo con il dito.";
+        mostraRisultati(scorri);
+        return;
+      }
+      // riquadro a mano: di solito è largo, l'app lo stringe sull'oggetto che sta al centro
+      const res = window.Scansione.cercaRiquadro(scan.img, r.x, r.y, r.w, r.h, 6);
+      scan.risultati = res.risultati;
+      const disegnato = `disegnato a mano ${Math.round(r.w)}×${Math.round(r.h)}`;
+      if (!res.riq) {
+        scan.usato = { ...r, come: disegnato };
+        statoEl.textContent = "";
+        mostraRisultati(scorri);
+        return;
+      }
+      scan.usato = { ...res.riq, come: disegnato + ", stretto dall'app" };
+      statoEl.textContent = "Ho stretto il riquadro sull'oggetto al centro. Se ha preso la cosa sbagliata, ridisegnalo.";
+      anima(r, res.riq, () => mostraRisultati(scorri));
     }
 
-    // il riquadro "si allarga" dal dito fino all'oggetto trovato, poi arriva il risultato
+    // il riquadro giallo si sposta da "da" (il dito o il riquadro disegnato) fino all'oggetto trovato, poi arriva il risultato
     let animazione = 0;
-    function anima(p, q, fatto) {
+    function anima(da, q, fatto) {
       const mio = ++animazione;
       if (calma) { scan.riq = q; disegna(); fatto(); return; }
-      const da = { x: p.x - q.w * 0.15, y: p.y - q.h * 0.15, w: q.w * 0.3, h: q.h * 0.3 };
       const t0 = performance.now(), durata = 260;
       const passo = (t) => {
         if (mio !== animazione || !tela.isConnected) return;
@@ -1605,12 +1619,12 @@
         animazione++;
         scan.riq = null; scan.risultati = [];
         disegna(); mostraRisultati();
-        statoEl.textContent = "Qui non vedo un oggetto. Disegna con il dito un riquadro stretto intorno all'oggetto.";
+        statoEl.textContent = "Qui non vedo un oggetto. Disegna con il dito un riquadro intorno all'oggetto.";
         return;
       }
       statoEl.textContent = "";
       scan.trovato = true;
-      anima(p, q, () => cercaOra(true));
+      anima({ x: p.x - q.w * 0.15, y: p.y - q.h * 0.15, w: q.w * 0.3, h: q.h * 0.3 }, q, () => cercaOra(true));
     }
 
     // stessi passi per la foto appena scattata e per quella presa dalla galleria
