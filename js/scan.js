@@ -7,6 +7,7 @@
   "use strict";
   const N = 12;                 // lato della griglia della firma
   const LATO_FOTO = 72;         // la parte di foto scelta si riduce a questo lato (pixel)
+  const LATO_TOCCO = 96;        // le finestre intorno al dito si riducono a questo lato
 
   // firma da un'immagine: pixel RGBA + funzione che dice se un pixel fa parte dell'oggetto
   function firma(px, w, h, dentro) {
@@ -56,37 +57,51 @@
       };
       img.onerror = () => { if (avanzamento) avanzamento(++fatte, voci.length); ok(null); };
       img.src = v.img;
-    }))).then((r) => (icone = r.filter(Boolean)));
+    }))).then((r) => {
+      const pronte = r.filter(Boolean);
+      if (!pronte.length) throw new Error("nessuna icona");   // senza icone (per esempio senza internet) si riprova la volta dopo
+      return (icone = pronte);
+    });
   }
 
   const dist = (d, i, r, g, b) => Math.hypot(d[i] - r, d[i + 1] - g, d[i + 2] - b);
 
-  // firma della parte di foto scelta: lo sfondo è il colore più comune sul bordo del riquadro,
-  // l'oggetto sono i pixel abbastanza diversi dallo sfondo
-  function firmaFoto(sorgente, sx, sy, sw, sh) {
-    const s = LATO_FOTO / Math.max(sw, sh);
+  // una parte della foto, ridotta perché il lato più lungo sia "lato" pixel
+  function leggi(sorgente, sx, sy, sw, sh, lato) {
+    const s = lato / Math.max(sw, sh);
     const w = Math.max(8, Math.round(sw * s)), h = Math.max(8, Math.round(sh * s));
     const tela = document.createElement("canvas");
     tela.width = w; tela.height = h;
     const ctx = tela.getContext("2d", { willReadFrequently: true });
     ctx.imageSmoothingQuality = "high";
     ctx.drawImage(sorgente, sx, sy, sw, sh, 0, 0, w, h);
-    const d = ctx.getImageData(0, 0, w, h).data;
-    const bordo = [];
-    for (let x = 0; x < w; x++) { bordo.push((0 * w + x) * 4, ((h - 1) * w + x) * 4, (1 * w + x) * 4, ((h - 2) * w + x) * 4); }
-    for (let y = 0; y < h; y++) { bordo.push((y * w) * 4, (y * w + w - 1) * 4, (y * w + 1) * 4, (y * w + w - 2) * 4); }
-    const med = (k) => bordo.map((i) => d[i + k]).sort((a, b) => a - b)[bordo.length >> 1];
-    const [r, g, b] = [med(0), med(1), med(2)];
-    const db = bordo.map((i) => dist(d, i, r, g, b)).sort((a, b) => a - b);
-    const soglia = Math.max(28, db[Math.floor(db.length * 0.8)] * 1.3);
-    const lumB = r + g + b + 1;
-    // si provano più modi di separare l'oggetto dallo sfondo; per ogni icona conta il più somigliante.
-    // L'ultimo tiene solo il pezzo più grande: così il prezzo del negozio dentro il riquadro non disturba
-    const varianti = [separa(true), separa(false), separa(true, true)].filter(Boolean);
-    if (!varianti.length) varianti.push(firma(d, w, h, () => true));
-    return varianti;
+    return { d: ctx.getImageData(0, 0, w, h).data, w, h, s };
+  }
 
-    function separa(ombra, soloGrande) {
+  // i pixel del bordo (due righe e due colonne per lato)
+  function bordo(w, h) {
+    const b = [];
+    for (let x = 0; x < w; x++) { b.push((0 * w + x) * 4, ((h - 1) * w + x) * 4, (1 * w + x) * 4, ((h - 2) * w + x) * 4); }
+    for (let y = 0; y < h; y++) { b.push((y * w) * 4, (y * w + w - 1) * 4, (y * w + 1) * 4, (y * w + w - 2) * 4); }
+    return b;
+  }
+
+  // sfondo = il colore più comune sul bordo; soglia = quanto un pixel deve esserne diverso per essere oggetto
+  function sfondo(d, b) {
+    const med = (k) => b.map((i) => d[i + k]).sort((x, y) => x - y)[b.length >> 1];
+    const [r, g, b0] = [med(0), med(1), med(2)];
+    const db = b.map((i) => dist(d, i, r, g, b0)).sort((x, y) => x - y);
+    return { r, g, b: b0, soglia: Math.max(28, db[Math.floor(db.length * 0.8)] * 1.3) };
+  }
+
+  // pixel dell'oggetto (diversi dallo sfondo, ombra esclusa se richiesto) raccolti in pezzi uniti:
+  // gruppo[pixel] = numero del pezzo (o -1), grand[pezzo] = quanti pixel ha
+  function pezzi(d, w, h, sf, ombra) {
+    return unisci(maschera(d, w, h, sf, ombra), w, h);
+  }
+  function maschera(d, w, h, sf, ombra) {
+    const { r, g, b, soglia } = sf;
+    const lumB = r + g + b + 1;
     const segna = new Uint8Array(w * h);
     for (let y = 0; y < h; y++) for (let x = 0; x < w; x++) {
       const i = (y * w + x) * 4;
@@ -99,7 +114,9 @@
       }
       segna[y * w + x] = 1;
     }
-    // si tengono solo i pezzi grandi: i puntini sparsi del pavimento non sono l'oggetto
+    return segna;
+  }
+  function unisci(segna, w, h) {
     const gruppo = new Int32Array(w * h).fill(-1), grand = [];
     for (let i0 = 0; i0 < w * h; i0++) {
       if (!segna[i0] || gruppo[i0] >= 0) continue;
@@ -114,14 +131,31 @@
       }
       grand.push(n);
     }
-    const max = Math.max(0, ...grand);
-    const piuGrande = grand.indexOf(max);
-    const dentro = soloGrande ? (x, y) => gruppo[y * w + x] === piuGrande
-      : (x, y) => { const id = gruppo[y * w + x]; return id >= 0 && grand[id] >= max * 0.15; };
-    const f = firma(d, w, h, dentro);
-    // separazione non riuscita (oggetto troppo piccolo): variante scartata
-    const pieno = f ? f.cov.reduce((a, c) => a + c, 0) / (N * N) : 0;
-    return pieno < 0.04 ? null : f;
+    return { gruppo, grand };
+  }
+
+  // firma della parte di foto scelta: lo sfondo è il colore più comune sul bordo del riquadro,
+  // l'oggetto sono i pixel abbastanza diversi dallo sfondo
+  function firmaFoto(sorgente, sx, sy, sw, sh) {
+    const { d, w, h } = leggi(sorgente, sx, sy, sw, sh, LATO_FOTO);
+    const sf = sfondo(d, bordo(w, h));
+    // si provano più modi di separare l'oggetto dallo sfondo; per ogni icona conta il più somigliante.
+    // L'ultimo tiene solo il pezzo più grande: così il prezzo del negozio dentro il riquadro non disturba
+    const varianti = [separa(true), separa(false), separa(true, true)].filter(Boolean);
+    if (!varianti.length) varianti.push(firma(d, w, h, () => true));
+    return varianti;
+
+    function separa(ombra, soloGrande) {
+      // si tengono solo i pezzi grandi: i puntini sparsi del pavimento non sono l'oggetto
+      const { gruppo, grand } = pezzi(d, w, h, sf, ombra);
+      const max = Math.max(0, ...grand);
+      const piuGrande = grand.indexOf(max);
+      const dentro = soloGrande ? (x, y) => gruppo[y * w + x] === piuGrande
+        : (x, y) => { const id = gruppo[y * w + x]; return id >= 0 && grand[id] >= max * 0.15; };
+      const f = firma(d, w, h, dentro);
+      // separazione non riuscita (oggetto troppo piccolo): variante scartata
+      const pieno = f ? f.cov.reduce((a, c) => a + c, 0) / (N * N) : 0;
+      return pieno < 0.04 ? null : f;
     }
   }
 
@@ -151,11 +185,91 @@
     return errCol + 0.8 * errCov + 0.25 * Math.abs(Math.log(p.asp / s.asp));
   }
 
-  function cerca(sorgente, sx, sy, sw, sh, quanti) {
-    const pp = firmaFoto(sorgente, sx, sy, sw, sh);
+  function confronta(pp, quanti) {
     return icone.map((x) => ({ v: x.v, d: Math.min(...pp.map((p) => distanza(p, x.f))) }))
       .sort((a, b) => a.d - b.d).slice(0, quanti || 6);
   }
 
-  window.Scansione = { prepara, cerca, pronta: () => !!icone };
+  function cerca(sorgente, sx, sy, sw, sh, quanti) {
+    return confronta(firmaFoto(sorgente, sx, sy, sw, sh), quanti);
+  }
+
+  // Oggetto toccato col dito: si guardano finestre quadrate sempre più grandi intorno al dito.
+  // Lo sfondo "vero" è il colore dei bordi delle finestre più grandi (il pavimento): una finestra
+  // piccola, tutta dentro l'oggetto, ha i bordi di un altro colore e si salta (altrimenti si
+  // troverebbe solo un dettaglio, per esempio la croce sulla copertina della Bibbia).
+  // Nella prima finestra buona si prende il pezzo sotto il dito; se non esce dalla finestra, è l'oggetto.
+  // Le finestre si misurano sulla foto intera (anche se è ingrandita sullo schermo).
+  // Restituisce il riquadro in pixel della foto, o null.
+  const FINESTRE = [0.05, 0.07, 0.1, 0.14, 0.2, 0.28, 0.4, 0.56, 0.8];
+  function trova(sorgente, px, py) {
+    const W = sorgente.naturalWidth || sorgente.width, H = sorgente.naturalHeight || sorgente.height;
+    const rif = Math.min(W, H);
+    const fin = FINESTRE.map((q) => {
+      const L = q * rif;
+      const sx = Math.max(0, px - L / 2), sy = Math.max(0, py - L / 2);
+      const ex = Math.min(W, px + L / 2), ey = Math.min(H, py + L / 2);
+      if (ex - sx < 8 || ey - sy < 8) return null;
+      const f = leggi(sorgente, sx, sy, ex - sx, ey - sy, LATO_TOCCO);
+      f.sx = sx; f.sy = sy;
+      f.libero = { l: sx > 0, t: sy > 0, r: ex < W, b: ey < H };   // lati dove la finestra non è tagliata dalla foto
+      f.b = bordo(f.w, f.h);
+      f.sf = sfondo(f.d, f.b);
+      return f;
+    }).filter(Boolean);
+    if (!fin.length) return null;
+    // colore del pavimento: dai bordi delle due finestre più grandi
+    const camp = [];
+    fin.slice(-2).forEach((f) => f.b.forEach((i) => camp.push(f.d[i], f.d[i + 1], f.d[i + 2])));
+    const med = (k) => camp.filter((_, j) => j % 3 === k).sort((x, y) => x - y)[(camp.length / 3) >> 1];
+    const pav = [med(0), med(1), med(2)];
+    for (const f of fin) {
+      const { w, h, sf } = f;
+      if (Math.hypot(sf.r - pav[0], sf.g - pav[1], sf.b - pav[2]) > 45) continue;   // finestra dentro l'oggetto
+      const r = pezzoToccato(pezzi(f.d, w, h, sf, true), w, h, (px - f.sx) * f.s, (py - f.sy) * f.s);
+      if (!r) continue;
+      // il pezzo esce dalla finestra: l'oggetto è più grande, si passa alla finestra dopo
+      if ((r.x0 === 0 && f.libero.l) || (r.y0 === 0 && f.libero.t) || (r.x1 === w - 1 && f.libero.r) || (r.y1 === h - 1 && f.libero.b)) continue;
+      return { x: f.sx + r.x0 / f.s, y: f.sy + r.y0 / f.s, w: (r.x1 - r.x0 + 1) / f.s, h: (r.y1 - r.y0 + 1) / f.s };
+    }
+    return null;
+  }
+
+  // il pezzo sotto il dito, come riquadro {x0, y0, x1, y1} in pixel della finestra (o null):
+  // il più grande toccato (o appena accanto al dito), oppure che racchiude il punto toccato
+  // (toccando una parte dell'oggetto del colore del pavimento si prende comunque l'oggetto intero)
+  function pezzoToccato({ gruppo, grand }, w, h, tx, ty) {
+    const n = grand.length;
+    const x0 = new Int32Array(n).fill(w), y0 = new Int32Array(n).fill(h), x1 = new Int32Array(n).fill(-1), y1 = new Int32Array(n).fill(-1);
+    for (let y = 0; y < h; y++) for (let x = 0; x < w; x++) {
+      const id = gruppo[y * w + x];
+      if (id < 0) continue;
+      if (x < x0[id]) x0[id] = x; if (x > x1[id]) x1[id] = x; if (y < y0[id]) y0[id] = y; if (y > y1[id]) y1[id] = y;
+    }
+    const rag = Math.max(2, Math.max(w, h) * 0.06);
+    let scelto = -1;
+    const prova = (id) => { if (id >= 0 && grand[id] >= 6 && (scelto < 0 || grand[id] > grand[scelto])) scelto = id; };
+    for (let y = Math.max(0, Math.floor(ty - rag)); y <= Math.min(h - 1, Math.ceil(ty + rag)); y++) {
+      for (let x = Math.max(0, Math.floor(tx - rag)); x <= Math.min(w - 1, Math.ceil(tx + rag)); x++) {
+        if ((x - tx) ** 2 + (y - ty) ** 2 <= rag * rag) prova(gruppo[y * w + x]);
+      }
+    }
+    for (let id = 0; id < n; id++) if (x0[id] <= tx && tx <= x1[id] && y0[id] <= ty && ty <= y1[id]) prova(id);
+    return scelto < 0 ? null : { x0: x0[scelto], y0: y0[scelto], x1: x1[scelto], y1: y1[scelto] };
+  }
+
+  // dopo il tocco: si confronta l'oggetto trovato con un po' di margine intorno (due margini diversi,
+  // per ogni icona conta il più somigliante)
+  function cercaTrovato(sorgente, r, quanti) {
+    const W = sorgente.naturalWidth || sorgente.width, H = sorgente.naturalHeight || sorgente.height;
+    const pp = [];
+    [0.12, 0.3].forEach((m) => {
+      const mx = r.w * m, my = r.h * m;
+      const x = Math.max(0, r.x - mx), y = Math.max(0, r.y - my);
+      pp.push(...firmaFoto(sorgente, x, y, Math.min(W, r.x + r.w + mx) - x, Math.min(H, r.y + r.h + my) - y));
+    });
+    return confronta(pp, quanti);
+  }
+
+  window.Scansione = { prepara, cerca, trova, cercaTrovato, pronta: () => !!icone };
 })();

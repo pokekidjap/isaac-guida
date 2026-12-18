@@ -1411,7 +1411,9 @@
 
   // ------------------------------------------------------------ riconoscimento da foto (prova)
   // Tutto sul telefono: js/scan.js confronta la parte di foto scelta con le icone salvate.
-  const scan = { img: null, url: "", vista: null, riq: null, risultati: [] };
+  // riq = riquadro sulla foto, usato = riquadro dell'ultimo risultato, trovato = riquadro trovato col tocco,
+  // attesa = tocco arrivato mentre le icone si stavano ancora preparando
+  const scan = { img: null, url: "", vista: null, riq: null, usato: null, trovato: false, attesa: null, risultati: [] };
   let scanCaricato = null;
   function caricaScan() {
     if (!scanCaricato) {
@@ -1431,10 +1433,7 @@
     btnIndietro.hidden = false;
     vista.innerHTML = `
       <div class="testo scansione">
-        <p class="piccolo">Fotografa la TV, poi <strong>con il dito disegna un riquadro stretto intorno all'oggetto</strong>
-          (solo l'oggetto, senza il piedistallo). Se l'oggetto è piccolo, disegna un riquadro largo e tocca
-          <strong>Ingrandisci</strong>, poi ridisegnalo. Funziona tutto sul telefono, anche senza internet.
-          È una prova: controlla sempre il risultato.</p>
+        <p class="scan-intro">Fotografa la TV, poi <strong>tocca l'oggetto</strong> sulla foto: lo cerco io tra le icone del gioco.</p>
         <div class="scan-scelte">
           <label class="bottone scan-scegli">📷 Scatta foto
             <input type="file" accept="image/*" capture="environment" id="scan-foto" hidden></label>
@@ -1442,42 +1441,66 @@
             <input type="file" accept="image/*" id="scan-file" hidden></label>
         </div>
         <div class="scan-area" id="scan-area" hidden>
-          <canvas id="scan-tela"></canvas>
+          <div class="scan-cornice">
+            <canvas id="scan-tela" role="img" aria-label="La tua foto: tocca l'oggetto da riconoscere"></canvas>
+            <span class="scan-guida" id="scan-guida" hidden>Tocca l'oggetto</span>
+          </div>
           <div class="scan-comandi">
             <button class="bottone" id="scan-zoom" disabled>🔍 Ingrandisci</button>
             <button class="bottone" id="scan-tutta" disabled>Foto intera</button>
           </div>
         </div>
-        <p class="piccolo" id="scan-stato" aria-live="polite"></p>
-        <ul class="elenco" id="scan-risultati"></ul>
+        <p class="scan-stato" id="scan-stato" aria-live="polite"></p>
+        <div id="scan-risultati"></div>
+        <p class="piccolo scan-nota">Riconosce oggetti e trinket, non pillole, carte o personaggi.
+          Funziona tutto sul telefono, anche senza internet. Se prende l'oggetto sbagliato, trascina il dito sulla foto
+          per disegnare un riquadro intorno all'oggetto. È una prova: controlla sempre la scheda.</p>
       </div>`;
     const area = document.getElementById("scan-area");
     const tela = document.getElementById("scan-tela");
     const ctx = tela.getContext("2d");
+    const guida = document.getElementById("scan-guida");
     const statoEl = document.getElementById("scan-stato");
     const bZoom = document.getElementById("scan-zoom");
     const bTutta = document.getElementById("scan-tutta");
     const lista = document.getElementById("scan-risultati");
     const voci = D.voci.filter((v) => (v.cat === "oggetto" || v.cat === "trinket") && v.img);
+    const calma = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    const ATTESA = "Un attimo, mi sto ancora preparando…";
 
-    let pronta = false;
-    caricaScan()
-      .then(() => window.Scansione.prepara(voci, (n, tot) => {
-        if (n % 50 === 0 || n === tot) statoEl.textContent = `Preparo le icone… ${n} di ${tot}`;
-      }))
-      .then(() => { pronta = true; statoEl.textContent = scan.img ? "" : "Pronto: scegli una foto."; if (scan.riq) cercaOra(); })
-      .catch(() => { statoEl.textContent = "Non riesco a preparare il riconoscimento. Riapri la pagina con internet."; });
+    // le icone si preparano subito, in silenzio: di solito sono pronte prima che la foto sia scattata.
+    // Se non ci riesce (per esempio senza internet) si riprova al tocco dopo.
+    let pronta = false, inCorso = null;
+    function preparaIcone() {
+      if (pronta || inCorso) return;
+      inCorso = caricaScan()
+        .then(() => window.Scansione.prepara(voci))
+        .then(() => {
+          pronta = true;
+          if (statoEl.textContent === ATTESA) statoEl.textContent = "";
+          if (scan.attesa) { const p = scan.attesa; scan.attesa = null; tocca(p); }
+          else if (scan.riq && !scan.risultati.length) cercaOra(true);
+        })
+        .catch(() => {
+          scan.attesa = null;
+          statoEl.textContent = "Non riesco a preparare il riconoscimento: le icone non si caricano. Riprova con internet.";
+        })
+        .finally(() => { inCorso = null; });
+    }
+    preparaIcone();
 
-    // la foto si disegna nella tela; "vista" è la parte di foto mostrata (per lo zoom)
+    // la foto si disegna nella tela (non più alta di metà schermo); "vista" è la parte di foto mostrata (per lo zoom)
     const scala = () => tela.width / scan.vista.w;
     function disegna() {
       const v = scan.vista;
       const larg = area.clientWidth || 340;
+      const alt = Math.max(220, Math.round(window.innerHeight * 0.55));
+      const cssW = Math.min(larg, Math.round(alt * v.w / v.h)), cssH = Math.round(cssW * v.h / v.w);
       const dpr = Math.min(2, window.devicePixelRatio || 1);
-      tela.style.width = larg + "px";
-      tela.style.height = Math.round(larg * v.h / v.w) + "px";
-      tela.width = Math.round(larg * dpr);
-      tela.height = Math.round(larg * dpr * v.h / v.w);
+      tela.style.width = cssW + "px";
+      tela.style.height = cssH + "px";
+      if (tela.width !== Math.round(cssW * dpr)) tela.width = Math.round(cssW * dpr);
+      if (tela.height !== Math.round(cssH * dpr)) tela.height = Math.round(cssH * dpr);
       ctx.imageSmoothingQuality = "high";
       ctx.drawImage(scan.img, v.x, v.y, v.w, v.h, 0, 0, tela.width, tela.height);
       const r = scan.riq;
@@ -1491,17 +1514,99 @@
       bZoom.disabled = !r;
       bTutta.disabled = v.w === scan.img.naturalWidth && v.h === scan.img.naturalHeight;
     }
-    function mostraRisultati() {
-      lista.innerHTML = scan.risultati.length
-        ? `<li class="piccolo scan-titolo">Gli oggetti più simili (il primo è il più probabile):</li>` + scan.risultati.map((r) => rigaVoce(r.v)).join("")
-        : "";
+
+    // il pezzo di foto riconosciuto, accanto all'icona del gioco: si vede subito se è lo stesso oggetto
+    function disegnaRitaglio(c) {
+      const r = scan.usato;
+      if (!c || !r) return;
+      const W = scan.img.naturalWidth, H = scan.img.naturalHeight;
+      const L = Math.max(r.w, r.h) * 1.24;
+      const cx = r.x + r.w / 2, cy = r.y + r.h / 2;
+      // parte di foto quadrata intorno all'oggetto, tenuta dentro la foto
+      const x0 = Math.max(0, cx - L / 2), y0 = Math.max(0, cy - L / 2);
+      const x1 = Math.min(W, cx + L / 2), y1 = Math.min(H, cy + L / 2);
+      const k = c.width / L;
+      const g = c.getContext("2d");
+      g.fillStyle = "#000"; g.fillRect(0, 0, c.width, c.height);
+      g.imageSmoothingQuality = "high";
+      g.drawImage(scan.img, x0, y0, x1 - x0, y1 - y0, (x0 - (cx - L / 2)) * k, (y0 - (cy - L / 2)) * k, (x1 - x0) * k, (y1 - y0) * k);
     }
-    function cercaOra() {
-      if (!pronta || !scan.riq) return;
+
+    function mostraRisultati(scorri) {
+      const ris = scan.risultati;
+      if (!ris.length) { lista.innerHTML = ""; return; }
+      const [primo, ...altri] = ris;
+      const v = primo.v;
+      lista.innerHTML = `
+        <section class="scan-esito" aria-label="Risultato">
+          <a class="scan-primo" href="#/voce/${v.k}">
+            <span class="scan-occhiello">Secondo me è</span>
+            <span class="scan-testa">
+              <span class="scan-coppia">
+                <span class="scan-fig"><canvas class="scan-ritaglio" id="scan-ritaglio" width="144" height="144" aria-hidden="true"></canvas><span>la tua foto</span></span>
+                <span class="scan-uguale" aria-hidden="true">≈</span>
+                <span class="scan-fig"><span class="tessera${v.cat === "oggetto" ? " tq" + (qual(v) ?? 0) : ""}">${icona(v, true)}</span><span>nel gioco</span></span>
+              </span>
+              <span class="scan-nomi">
+                <span class="nome">${esc(nomeVisibile(v))}</span>
+                ${haNomeIt(v) ? `<span class="nome-en">${esc(v.nome_en)}</span>` : ""}
+              </span>
+            </span>
+            <span class="riassunto">${esc(v.effetto)}</span>
+            <span class="scan-apri">Apri la scheda ›</span>
+          </a>
+          ${altri.length ? `<h3 class="scan-altri-titolo">Se non è questo, forse:</h3>
+          <ul class="scan-altri">${altri.map((r, i) => `
+            <li style="--i:${i}"><a href="#/voce/${r.v.k}">${icona(r.v)}<span class="nome">${esc(nomeVisibile(r.v))}</span></a></li>`).join("")}
+          </ul>` : ""}
+        </section>`;
+      disegnaRitaglio(document.getElementById("scan-ritaglio"));
+      if (scorri) lista.querySelector(".scan-primo").scrollIntoView({ block: "nearest", behavior: calma ? "auto" : "smooth" });
+    }
+
+    function cercaOra(scorri) {
       const r = scan.riq;
-      scan.risultati = window.Scansione.cerca(scan.img, r.x, r.y, r.w, r.h, 6);
-      mostraRisultati();
+      if (!r) return;
+      if (!pronta) { statoEl.textContent = ATTESA; preparaIcone(); return; }
+      scan.risultati = scan.trovato ? window.Scansione.cercaTrovato(scan.img, r, 6)
+        : window.Scansione.cerca(scan.img, r.x, r.y, r.w, r.h, 6);
+      scan.usato = { ...r };
       statoEl.textContent = "";
+      mostraRisultati(scorri);
+    }
+
+    // il riquadro "si allarga" dal dito fino all'oggetto trovato, poi arriva il risultato
+    let animazione = 0;
+    function anima(p, q, fatto) {
+      const mio = ++animazione;
+      if (calma) { scan.riq = q; disegna(); fatto(); return; }
+      const da = { x: p.x - q.w * 0.15, y: p.y - q.h * 0.15, w: q.w * 0.3, h: q.h * 0.3 };
+      const t0 = performance.now(), durata = 260;
+      const passo = (t) => {
+        if (mio !== animazione || !tela.isConnected) return;
+        const k = Math.min(1, (t - t0) / durata), e = 1 - (1 - k) ** 3;
+        scan.riq = { x: da.x + (q.x - da.x) * e, y: da.y + (q.y - da.y) * e, w: da.w + (q.w - da.w) * e, h: da.h + (q.h - da.h) * e };
+        disegna();
+        if (k < 1) requestAnimationFrame(passo); else { scan.riq = q; fatto(); }
+      };
+      requestAnimationFrame(passo);
+    }
+
+    // un tocco: l'app cerca da sola dove finisce l'oggetto
+    function tocca(p) {
+      guida.hidden = true;
+      if (!pronta) { scan.attesa = p; statoEl.textContent = ATTESA; preparaIcone(); return; }
+      const q = window.Scansione.trova(scan.img, p.x, p.y);
+      if (!q) {
+        animazione++;
+        scan.riq = null; scan.risultati = [];
+        disegna(); mostraRisultati();
+        statoEl.textContent = "Qui non vedo un oggetto. Tocca proprio sopra l'oggetto, oppure trascina il dito per disegnare un riquadro intorno.";
+        return;
+      }
+      statoEl.textContent = "";
+      scan.trovato = true;
+      anima(p, q, () => cercaOra(true));
     }
 
     // stessi passi per la foto appena scattata e per quella presa dalla galleria
@@ -1512,10 +1617,18 @@
       scan.url = URL.createObjectURL(f);
       const img = new Image();
       img.onload = () => {
-        Object.assign(scan, { img, vista: { x: 0, y: 0, w: img.naturalWidth, h: img.naturalHeight }, riq: null, risultati: [] });
+        animazione++;
+        Object.assign(scan, { img, vista: { x: 0, y: 0, w: img.naturalWidth, h: img.naturalHeight }, riq: null, usato: null, risultati: [], attesa: null });
         area.hidden = false;
+        guida.hidden = false;
+        statoEl.textContent = "";
         disegna(); mostraRisultati();
-        statoEl.textContent = pronta ? "Ora disegna un riquadro intorno all'oggetto." : statoEl.textContent;
+        area.scrollIntoView({ block: "nearest", behavior: calma ? "auto" : "smooth" });
+        // prova a vuoto mentre si guarda la foto: il telefono prepara la foto grande e il codice,
+        // così il primo tocco vero è veloce
+        setTimeout(() => {
+          if (scan.img === img && window.Scansione) window.Scansione.trova(img, img.naturalWidth / 2, img.naturalHeight / 2);
+        }, 400);
       };
       img.onerror = () => { statoEl.textContent = "Non riesco ad aprire questa foto."; };
       img.src = scan.url;
@@ -1526,8 +1639,8 @@
       file.addEventListener("change", () => usaFoto(file));
     });
 
-    // riquadro disegnato con il dito (o il mouse)
-    let inizio = null;
+    // dito sulla foto: un tocco cerca l'oggetto da solo, un trascinamento disegna il riquadro a mano
+    let inizio = null, daSchermo = null, trascina = false;
     const punto = (e) => {
       const b = tela.getBoundingClientRect(), v = scan.vista;
       return { x: v.x + (e.clientX - b.left) / b.width * v.w, y: v.y + (e.clientY - b.top) / b.height * v.h };
@@ -1536,21 +1649,28 @@
       if (!scan.img) return;
       tela.setPointerCapture(e.pointerId);
       inizio = punto(e);
-      scan.riq = null;
+      daSchermo = { x: e.clientX, y: e.clientY };
+      trascina = false;
     });
     tela.addEventListener("pointermove", (e) => {
       if (!inizio) return;
+      if (!trascina && Math.hypot(e.clientX - daSchermo.x, e.clientY - daSchermo.y) < 10) return;
+      if (!trascina) { trascina = true; animazione++; guida.hidden = true; scan.trovato = false; }
       const p = punto(e);
       scan.riq = { x: Math.min(inizio.x, p.x), y: Math.min(inizio.y, p.y), w: Math.abs(p.x - inizio.x), h: Math.abs(p.y - inizio.y) };
       disegna();
     });
-    const fine = () => {
+    const fine = (e) => {
       if (!inizio) return;
+      const p0 = inizio;
       inizio = null;
+      if (e.type !== "pointerup") { if (trascina) { scan.riq = null; disegna(); } return; }
+      // un dito che si muove appena (meno di 24 punti) è comunque un tocco, non un riquadro
+      if (!trascina || (Math.abs(e.clientX - daSchermo.x) < 24 && Math.abs(e.clientY - daSchermo.y) < 24)) { tocca(p0); return; }
       const r = scan.riq;
       if (!r || r.w * scala() < 12 || r.h * scala() < 12) { scan.riq = null; disegna(); return; }
       disegna();
-      if (pronta) cercaOra(); else statoEl.textContent = "Un attimo: sto ancora preparando le icone…";
+      cercaOra(true);
     };
     tela.addEventListener("pointerup", fine);
     tela.addEventListener("pointercancel", fine);
@@ -1558,14 +1678,17 @@
     bZoom.addEventListener("click", () => {
       const r = scan.riq;
       if (!r) return;
+      animazione++;
       const m = Math.max(r.w, r.h) * 0.15;  // un po' di margine intorno
       const x = Math.max(0, r.x - m), y = Math.max(0, r.y - m);
       scan.vista = { x, y, w: Math.min(scan.img.naturalWidth - x, r.w + 2 * m), h: Math.min(scan.img.naturalHeight - y, r.h + 2 * m) };
       scan.riq = null;
       disegna();
-      statoEl.textContent = "Ora disegna il riquadro stretto intorno all'oggetto.";
+      guida.hidden = false;
+      statoEl.textContent = "";
     });
     bTutta.addEventListener("click", () => {
+      animazione++;
       scan.vista = { x: 0, y: 0, w: scan.img.naturalWidth, h: scan.img.naturalHeight };
       disegna();
     });
