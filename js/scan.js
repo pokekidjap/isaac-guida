@@ -66,16 +66,36 @@
 
   const dist = (d, i, r, g, b) => Math.hypot(d[i] - r, d[i + 1] - g, d[i + 2] - b);
 
-  // una parte della foto, ridotta perché il lato più lungo sia "lato" pixel
+  // una parte della foto, ridotta perché il lato più lungo sia "lato" pixel.
+  // Si riduce al massimo a metà per volta: ogni browser (anche quello dell'iPhone) dà lo stesso
+  // risultato pulito; ridurre tutto in un colpo solo può fare "sfarfallare" le righe del pavimento.
   function leggi(sorgente, sx, sy, sw, sh, lato) {
     const s = lato / Math.max(sw, sh);
     const w = Math.max(8, Math.round(sw * s)), h = Math.max(8, Math.round(sh * s));
+    let src = sorgente, x = sx, y = sy, cw = sw, ch = sh;
+    while (cw > w * 2 || ch > h * 2) {
+      const nw = Math.max(w, Math.round(cw / 2)), nh = Math.max(h, Math.round(ch / 2));
+      const t = document.createElement("canvas");
+      t.width = nw; t.height = nh;
+      const g = t.getContext("2d");
+      g.imageSmoothingQuality = "high";
+      g.drawImage(src, x, y, cw, ch, 0, 0, nw, nh);
+      libera(src, sorgente);
+      src = t; x = 0; y = 0; cw = nw; ch = nh;
+    }
     const tela = document.createElement("canvas");
     tela.width = w; tela.height = h;
     const ctx = tela.getContext("2d", { willReadFrequently: true });
     ctx.imageSmoothingQuality = "high";
-    ctx.drawImage(sorgente, sx, sy, sw, sh, 0, 0, w, h);
-    return { d: ctx.getImageData(0, 0, w, h).data, w, h, s };
+    ctx.drawImage(src, x, y, cw, ch, 0, 0, w, h);
+    libera(src, sorgente);
+    const d = ctx.getImageData(0, 0, w, h).data;
+    libera(tela);
+    return { d, w, h, s };
+  }
+  // le tele di passaggio si svuotano subito: l'iPhone ha poca memoria per le tele e la libera tardi
+  function libera(tela, tranne) {
+    if (tela !== tranne && tela instanceof HTMLCanvasElement) { tela.width = 0; tela.height = 0; }
   }
 
   // i pixel del bordo (due righe e due colonne per lato)
