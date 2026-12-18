@@ -80,12 +80,13 @@
     const db = bordo.map((i) => dist(d, i, r, g, b)).sort((a, b) => a - b);
     const soglia = Math.max(28, db[Math.floor(db.length * 0.8)] * 1.3);
     const lumB = r + g + b + 1;
-    // si provano più modi di separare l'oggetto dallo sfondo; per ogni icona conta il più somigliante
-    const varianti = [separa(true), separa(false)].filter(Boolean);
+    // si provano più modi di separare l'oggetto dallo sfondo; per ogni icona conta il più somigliante.
+    // L'ultimo tiene solo il pezzo più grande: così il prezzo del negozio dentro il riquadro non disturba
+    const varianti = [separa(true), separa(false), separa(true, true)].filter(Boolean);
     if (!varianti.length) varianti.push(firma(d, w, h, () => true));
     return varianti;
 
-    function separa(ombra) {
+    function separa(ombra, soloGrande) {
     const segna = new Uint8Array(w * h);
     for (let y = 0; y < h; y++) for (let x = 0; x < w; x++) {
       const i = (y * w + x) * 4;
@@ -114,7 +115,9 @@
       grand.push(n);
     }
     const max = Math.max(0, ...grand);
-    const dentro = (x, y) => { const id = gruppo[y * w + x]; return id >= 0 && grand[id] >= max * 0.15; };
+    const piuGrande = grand.indexOf(max);
+    const dentro = soloGrande ? (x, y) => gruppo[y * w + x] === piuGrande
+      : (x, y) => { const id = gruppo[y * w + x]; return id >= 0 && grand[id] >= max * 0.15; };
     const f = firma(d, w, h, dentro);
     // separazione non riuscita (oggetto troppo piccolo): variante scartata
     const pieno = f ? f.cov.reduce((a, c) => a + c, 0) / (N * N) : 0;

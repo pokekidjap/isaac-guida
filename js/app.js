@@ -30,6 +30,7 @@
   function scegliVersione(val) {
     versione = val;
     svuotaListe();  // qualità e colori nelle righe dipendono dalla versione
+    nomi = null;    // e anche le trasformazioni da collegare nei testi
     try { localStorage.setItem(CHIAVE_VERSIONE, val); } catch (err) { /* niente */ }
     document.querySelectorAll(".barra-versione").forEach((d) => d.remove());
     vai();
@@ -211,12 +212,12 @@
     if (sezione === "info") return paginaInfo();
     if (sezione === "scansiona") return paginaScansione();
     if (sezione === "guide") return paginaGuide();
-    if (sezione === "stanze") return paginaStanze();
-    if (sezione === "raccolte") return paginaRaccolte();
+    if (sezione === "stanze") return paginaStanze(codice);
+    if (sezione === "raccolte") return paginaRaccolte(codice);
     if (sezione === "tainted") return paginaTainted();
     if (sezione === "glossario") return paginaGlossario();
     if (sezione === "percorso") return paginaPercorso();
-    if (sezione === "boss") return paginaBoss();
+    if (sezione === "boss") return paginaBoss(codice);
     if (sezione === "trasformazioni") return paginaTrasformazioni(codice);
     if (sezione === "personaggi") return elencoPersonaggi();
     if (sezione === "sfide") return elencoSfide();
@@ -498,6 +499,106 @@
     else stato.scroll = window.scrollY;
   });
 
+  // ------------------------------------------------------------ collegamenti nei testi
+  // Nei testi i nomi del gioco diventano link: boss, personaggi, oggetti, carte, pillole, sfide,
+  // trasformazioni, stanze, mendicanti e forzieri. Vince il nome più lungo ("Mom's Heart" prima di
+  // "Mom"). "Isaac" e "???" sono sia personaggi sia boss: si collegano solo se il contesto è chiaro
+  // ("Sconfiggi Isaac" = il boss, "giocando con Isaac" = il personaggio).
+  const ALIAS_BOSS = { "Satana": "satan", "Mega Satana": "mega-satan", "Bestia": "the-beast", "It Lives": "it-lives" };
+  const DOPPI = new Set(["Isaac", "???"]);
+  const PRIMA_BOSS = /(?:sconfiggi|sconfiggere|sconfitto|batti|battere|battuto|contro|uccidi|uccidere|affronti|affrontare)\s+$/i;
+  const PRIMA_PERSONAGGIO = /(?:^|[^\p{L}])(?:con|come)\s+$/iu;
+  const PRIMA_TRASF = /trasformazion[ei][^.]*$/i;
+  const NOMI_POOL = { "Boss": "Boss Room" };  // nomi dei pool diversi da quelli delle schede
+  // nomi dei testi che non coincidono con una scheda ("Angel Shop" non è il Negozio normale)
+  const ALIAS_SCHEDE = { "Angel Shop": "#/stanze/negozio-angelo", "Restock Machine": "#/raccolte/rifornimento" };
+  let nomi = null, nomiCompleti = false, nomiMancanti = false;
+
+  function indiceNomi() {
+    if (nomi) return nomi;
+    const mappa = new Map(), pool = new Map();  // nome -> destinazioni in ordine di priorità
+    const metti = (nome, href, tipo) => {
+      if (!nome || nome === "'M" || (nome.length < 3 && !/^D\d+$/.test(nome))) return;
+      if (!mappa.has(nome)) mappa.set(nome, []);
+      const l = mappa.get(nome);
+      if (!l.some((x) => x.tipo === tipo)) l.push({ href, tipo });
+    };
+    if (bossDati) {
+      bossDati.boss.forEach((b) => metti(b.nome, `#/boss/${b.k}`, "boss"));
+      Object.entries(ALIAS_BOSS).forEach(([n, k]) => metti(n, `#/boss/${k}`, "boss"));
+    }
+    D.perNomeEn.forEach((v, n) => metti(n, `#/voce/${v.k}`, v.cat === "personaggio" ? "personaggio" : "voce"));
+    D.trasformazioni.filter((t) => !(t.plus && suRep())).forEach((t) => metti(t.nome, `#/trasformazioni/${t.k}`, "trasformazione"));
+    [["stanze", "stanza"], ["raccolte", "raccolta"]].forEach(([file, tipo]) => {
+      const d = guideCaricate[file];
+      if (!d) return;
+      d.gruppi.forEach((g) => g.stanze.forEach((r) => {
+        const href = `#/${file}/${r.k}`;
+        metti(r.nome.replace(/\s*\(.*\)$/, ""), href, tipo);
+        // anche il nome inglese, e quello tra parentesi ("Locked Chest (Golden Chest)")
+        const en = r.en.match(/^(.*?)\s*(?:\((.*)\))?$/);
+        [en[1], en[2]].filter((n) => n && n !== "Chest").forEach((n) => {
+          if (n !== "Shop") metti(n, href, tipo);  // "Shop" da solo nei testi è spesso "Angel Shop"
+          if (!pool.has(n)) pool.set(n, href);
+        });
+      }));
+    });
+    if (guideCaricate.stanze) Object.entries(ALIAS_SCHEDE).forEach(([n, href]) => metti(n, href, "stanza"));
+    Object.entries(NOMI_POOL).forEach(([p, n]) => pool.has(n) && pool.set(p, pool.get(n)));
+    const elenco = [...mappa.keys()].sort((a, b) => b.length - a.length).map((n) => n.replace(/[.*+?^${}()|[\]\\]/g, "\\$&"));
+    nomi = { mappa, pool, re: new RegExp(`(^|[^\\p{L}\\p{N}])(${elenco.join("|")})(?![\\p{L}\\p{N}])`, "gu") };
+    return nomi;
+  }
+
+  function destinazione(nome, lista, prima) {
+    if (DOPPI.has(nome)) {
+      if (PRIMA_BOSS.test(prima)) return lista.find((x) => x.tipo === "boss");
+      if (PRIMA_PERSONAGGIO.test(prima)) return lista.find((x) => x.tipo === "personaggio");
+      return null;
+    }
+    if (lista.length > 1 && PRIMA_TRASF.test(prima)) return lista.find((x) => x.tipo === "trasformazione") || lista[0];
+    return lista[0];
+  }
+
+  // testo semplice -> HTML con i nomi collegati (escludi = la pagina in cui si è, per non collegarla a sé stessa)
+  function collega(testo, escludi) {
+    const s = String(testo ?? "");
+    const { mappa, re } = indiceNomi();
+    if (!nomiCompleti) nomiMancanti = true;
+    let html = "", da = 0;
+    re.lastIndex = 0;
+    for (let m; (m = re.exec(s));) {
+      const inizio = m.index + m[1].length, nome = m[2];
+      const dest = destinazione(nome, mappa.get(nome), s.slice(Math.max(0, inizio - 60), inizio));
+      if (!dest || dest.href === escludi) continue;
+      html += esc(s.slice(da, inizio)) + `<a class="collegato" href="${dest.href}">${esc(nome)}</a>`;
+      da = inizio + nome.length;
+    }
+    return html + esc(s.slice(da));
+  }
+
+  // un pool ("Shop", "Devil Room"...) con il link alla sua scheda, se c'è
+  function linkPool(p) {
+    const href = indiceNomi().pool.get(p);
+    return href ? `<a class="collegato" href="${href}">${esc(nomePool(p))}</a>` : esc(nomePool(p));
+  }
+
+  // apre una scheda (details) della pagina e la porta in vista, sotto le barre che restano ferme in alto
+  // (testata, avvisi, ricerca dei boss)
+  function apriScheda(id) {
+    const d = document.getElementById(id);
+    if (!d) return;
+    d.open = true;
+    const porta = () => {
+      let sopra = document.querySelector(".testata").getBoundingClientRect().bottom;
+      ["#avvisi", "main .cerca"].forEach((s) => { const e = document.querySelector(s); if (e) sopra += e.offsetHeight; });
+      window.scrollTo(0, Math.max(0, d.getBoundingClientRect().top + window.scrollY - sopra - 8));
+    };
+    // le schede dei boss si disegnano solo quando arrivano vicino allo schermo e cambiano un po' altezza:
+    // dopo il primo spostamento si ricontrolla un paio di volte
+    [0, 80, 250].forEach((ms) => setTimeout(() => requestAnimationFrame(porta), ms));
+  }
+
   // ------------------------------------------------------------ scheda
   function linkVoce(nomeEn) {
     const v = D.perNomeEn.get(nomeEn);
@@ -521,7 +622,8 @@
     const sfidaPremio = v.sblocco && D.sfide.find((x) => x.premio.achievement_id === v.sblocco.achievement_id);
     titolo.textContent = nomeVisibile(v);
     const q = qual(v) ?? 0;
-    const pool = (lista) => lista.length ? lista.map((p) => esc(nomePool(p))).join(", ") : "—";
+    const pool = (lista) => lista.length ? lista.map(linkPool).join(", ") : "—";
+    const qui = `#/voce/${v.k}`;
 
     // in ordine di importanza: qualità, tipo, sblocco, trasformazioni; DLC e numero in fondo, più discreti
     const etichette = [];
@@ -555,20 +657,20 @@
 
         <section class="riquadro">
           <h3>Effetto</h3>
-          <p>${esc(v.effetto)}</p>
-          ${v.dettagli.length ? `<ul>${v.dettagli.map((d) => `<li>${esc(d)}</li>`).join("")}</ul>` : ""}
+          <p>${collega(v.effetto, qui)}</p>
+          ${v.dettagli.length ? `<ul>${v.dettagli.map((d) => `<li>${collega(d, qui)}</li>`).join("")}</ul>` : ""}
         </section>
 
         ${v.cat === "pillola" && v.cavallo ? `
         <section class="riquadro">
           <h3>Pillola cavallo (Horse Pill)</h3>
-          <p>${esc(v.cavallo)}</p>
+          <p>${collega(v.cavallo, qui)}</p>
         </section>` : ""}
 
         ${v.sblocco ? `
         <section class="riquadro sblocco">
           <h3>Come si sblocca</h3>
-          <p>${esc(v.sblocco.testo)}</p>
+          <p>${collega(v.sblocco.testo, qui)}</p>
           ${sfidaPremio ? `<p>Vai alla sfida: <a href="#/voce/${sfidaPremio.k}">${esc(sfidaPremio.nome_en)} (n. ${sfidaPremio.id})</a></p>` : ""}
           ${spunta([v.sblocco.achievement_id], "Sbloccato", "Segna come sbloccato")}
           <p class="fonte-link">Achievement n. ${esc(v.sblocco.achievement_id)} «${esc(v.sblocco.achievement)}»</p>
@@ -587,7 +689,7 @@
           ${v.sinergie.map((x) => `
             <div class="sinergia">
               ${x.con.length ? `<div class="con">${x.con.map(chipVoce).join(`<span class="o">o</span>`)}</div>` : ""}
-              <div>${esc(x.testo)}</div>
+              <div>${collega(x.testo, qui)}</div>
             </div>`).join("")}
           <p class="fonte-link"><a href="${esc(v.fonte)}#Synergies" target="_blank" rel="noopener">Elenco completo sulla wiki (in inglese)</a></p>
         </section>` : ""}
@@ -668,7 +770,7 @@
     if (v) premio = `<a href="#/voce/${v.k}">${esc(s.premio_it || (haNomeIt(v) ? `${v.nome_it} (${v.nome_en})` : v.nome_en))}</a>`;
     else premio = esc(premio);
     const tipo = TIPI_PREMIO[s.tipo];
-    return `<li><div class="req">${esc(s.testo)}</div>
+    return `<li><div class="req">${collega(s.testo)}</div>
       <div class="premio">→ ${premio}${tipo ? ` <span class="etichetta">${tipo}</span>` : ""}</div>
       ${spunta([s.achievement_id], "Fatto", "Segna come fatto")}</li>`;
   }
@@ -737,6 +839,7 @@
     const segni = v.sblocchi.filter((s) => s.segno);
     const altri = v.sblocchi.filter((s) => !s.segno);
     const altroNome = v.tainted ? null : D.personaggi.find((x) => x.tainted && x.id === v.id + 17);
+    const qui = `#/voce/${v.k}`;
     const normale = v.tainted ? D.personaggi.find((x) => x.id === v.id - 17) : null;
     const forme = v.forme.map((f) => `
         <section class="riquadro">
@@ -766,8 +869,8 @@
 
         <section class="riquadro">
           <h3>In breve</h3>
-          <p>${esc(v.effetto)}</p>
-          ${v.dettagli.length ? `<ul>${v.dettagli.map((d) => `<li>${esc(d)}</li>`).join("")}</ul>` : ""}
+          <p>${collega(v.effetto, qui)}</p>
+          ${v.dettagli.length ? `<ul>${v.dettagli.map((d) => `<li>${collega(d, qui)}</li>`).join("")}</ul>` : ""}
         </section>
 
         <section class="riquadro">
@@ -786,13 +889,13 @@
         ${v.birthright ? `
         <section class="riquadro">
           <h3>Con ${linkVoce("Birthright")}</h3>
-          <p>${esc(v.birthright)}</p>
+          <p>${collega(v.birthright, qui)}</p>
         </section>` : ""}
 
         ${v.sblocco ? `
         <section class="riquadro sblocco">
           <h3>Come si sblocca</h3>
-          <p>${esc(v.sblocco.testo)}</p>
+          <p>${collega(v.sblocco.testo, qui)}</p>
           ${spunta([v.sblocco.achievement_id], "Sbloccato", "Segna come sbloccato")}
           <p class="fonte-link">Achievement «${esc(v.sblocco.achievement)}»</p>
         </section>` : ""}
@@ -905,6 +1008,7 @@
     titolo.textContent = nomeVisibile(v);
     const pers = v.personaggio.k && D.perCodice.get(v.personaggio.k);
     const dotazione = [...v.oggetti, ...v.trinket, ...v.raccoglibili];
+    const qui = `#/voce/${v.k}`;
     vista.innerHTML = `
       <article class="dettaglio">
         <div class="intestazione">
@@ -925,14 +1029,14 @@
 
         <section class="riquadro">
           <h3>Regole</h3>
-          <p>${esc(v.regole)}</p>
+          <p>${collega(v.regole, qui)}</p>
         </section>
 
         <section class="riquadro">
           <h3>In sintesi</h3>
           <table class="stat">
             <tr><th>Personaggio</th><td>${pers ? `<a href="#/voce/${pers.k}">${esc(nomeVisibile(pers))}</a>` : esc(v.personaggio.nome)}</td></tr>
-            <tr><th>Obiettivo</th><td>${esc(obiettivo(v))}</td></tr>
+            <tr><th>Obiettivo</th><td>${collega(obiettivo(v), qui)}</td></tr>
             <tr><th>Salute</th><td>${v.salute_testo ? esc(v.salute_testo) : `<span aria-hidden="true">${iconeCuori(v.salute)}</span> ${esc(testoCuori(v.salute))}`}${v.salute_nota ? ` <span class="piccolo">(${esc(v.salute_nota)})</span>` : ""}</td></tr>
             <tr><th>Stanze del Tesoro</th><td>${siNo(v.stanze_tesoro)}</td></tr>
             <tr><th>Negozi</th><td>${siNo(v.negozi)}</td></tr>
@@ -948,18 +1052,18 @@
         ${v.dettagli.length ? `
         <section class="riquadro">
           <h3>Cosa la rende difficile</h3>
-          <ul>${v.dettagli.map((d) => `<li>${esc(d)}</li>`).join("")}</ul>
+          <ul>${v.dettagli.map((d) => `<li>${collega(d, qui)}</li>`).join("")}</ul>
         </section>` : ""}
 
         ${v.consigli.length ? `
         <section class="riquadro">
           <h3>Consigli (dalla wiki)</h3>
-          <ul>${v.consigli.map((d) => `<li>${esc(d)}</li>`).join("")}</ul>
+          <ul>${v.consigli.map((d) => `<li>${collega(d, qui)}</li>`).join("")}</ul>
         </section>` : ""}
 
         <section class="riquadro sblocco">
           <h3>Come si sblocca</h3>
-          <p>${v.sblocco ? esc(v.sblocco.testo) : "È disponibile dall'inizio."}</p>
+          <p>${v.sblocco ? collega(v.sblocco.testo, qui) : "È disponibile dall'inizio."}</p>
           ${v.sblocco ? spunta([v.sblocco.achievement_id], "Sbloccata", "Segna come sbloccata") : ""}
           ${v.sblocco ? `<p class="fonte-link">Achievement n. ${esc(v.sblocco.achievement_id)} «${esc(v.sblocco.achievement)}»</p>` : ""}
         </section>
@@ -1041,7 +1145,7 @@
     const voci = a.voci.map((k) => D.perCodice.get(k)).filter(Boolean);
     return `<li class="${fatto(a.id) ? "fatto" : ""}">
       ${spunta([a.id], "", "")}
-      <div><div class="req">${esc(a.req)}</div>
+      <div><div class="req">${collega(a.req)}</div>
         <div class="premio">→ ${linkVoci(voci, a.premio)}</div>
         <div class="piccolo">n. ${a.id} «${esc(a.nome)}»</div></div></li>`;
   }
@@ -1321,8 +1425,12 @@
           (solo l'oggetto, senza il piedistallo). Se l'oggetto è piccolo, disegna un riquadro largo e tocca
           <strong>Ingrandisci</strong>, poi ridisegnalo. Funziona tutto sul telefono, anche senza internet.
           È una prova: controlla sempre il risultato.</p>
-        <label class="bottone scan-scegli">📷 Fai o scegli una foto
-          <input type="file" accept="image/*" id="scan-file" hidden></label>
+        <div class="scan-scelte">
+          <label class="bottone scan-scegli">📷 Scatta foto
+            <input type="file" accept="image/*" capture="environment" id="scan-foto" hidden></label>
+          <label class="bottone scan-scegli">🖼️ Dalla galleria
+            <input type="file" accept="image/*" id="scan-file" hidden></label>
+        </div>
         <div class="scan-area" id="scan-area" hidden>
           <canvas id="scan-tela"></canvas>
           <div class="scan-comandi">
@@ -1333,7 +1441,6 @@
         <p class="piccolo" id="scan-stato" aria-live="polite"></p>
         <ul class="elenco" id="scan-risultati"></ul>
       </div>`;
-    const file = document.getElementById("scan-file");
     const area = document.getElementById("scan-area");
     const tela = document.getElementById("scan-tela");
     const ctx = tela.getContext("2d");
@@ -1387,7 +1494,8 @@
       statoEl.textContent = "";
     }
 
-    file.addEventListener("change", () => {
+    // stessi passi per la foto appena scattata e per quella presa dalla galleria
+    const usaFoto = (file) => {
       const f = file.files && file.files[0];
       if (!f) return;
       if (scan.url) URL.revokeObjectURL(scan.url);
@@ -1402,6 +1510,10 @@
       img.onerror = () => { statoEl.textContent = "Non riesco ad aprire questa foto."; };
       img.src = scan.url;
       file.value = "";
+    };
+    ["scan-foto", "scan-file"].forEach((id) => {
+      const file = document.getElementById(id);
+      file.addEventListener("change", () => usaFoto(file));
     });
 
     // riquadro disegnato con il dito (o il mouse)
@@ -1506,10 +1618,10 @@
           const ach = t.sotto.map((id) => D.perAch.get(id)).filter(Boolean);
           return `<details class="riquadro tappa${ok ? " fatta" : ""}" id="tappa-${t.k}"${t === prossima ? " open" : ""}>
             <summary><span class="sommario"><h3><span class="numero">${i + 1}</span> ${esc(t.titolo)}</h3> ${stato}</span></summary>
-            <p><strong>Dove.</strong> ${esc(t.dove)}</p>
-            <p><strong>Come.</strong> ${esc(t.come)}</p>
-            ${t.consiglio ? `<p class="consiglio"><strong>Consiglio.</strong> ${esc(t.consiglio)}</p>` : ""}
-            <p><strong>Sblocca.</strong> ${esc(t.sblocca)}</p>
+            <p><strong>Dove.</strong> ${collega(t.dove)}</p>
+            <p><strong>Come.</strong> ${collega(t.come)}</p>
+            ${t.consiglio ? `<p class="consiglio"><strong>Consiglio.</strong> ${collega(t.consiglio)}</p>` : ""}
+            <p><strong>Sblocca.</strong> ${collega(t.sblocca)}</p>
             ${t.trofeo ? `<p class="piccolo">Non c'è un achievement per la prima Boss Rush: si segna con il trofeo PS5.</p>
               <button class="spunta${ok ? " si" : ""}" data-trofeo="${esc(t.trofeo)}" aria-pressed="${ok}">
               <span class="casella" aria-hidden="true">${ok ? "✓" : ""}</span>${ok ? "Fatta" : "Segna come fatta"}</button>` : ""}
@@ -1521,7 +1633,7 @@
           <p class="piccolo">Ogni personaggio ha la sua scheda di segni: battere un boss finale con quel personaggio
             gli dà il segno e sblocca qualcosa (lo vedi nella scheda del personaggio). In modalità Difficile il segno vale anche per la Normale.</p>
           <ul class="lista-segni">${Object.entries(segni).filter(([k]) => !["tutti_difficile", "armadio", "quartetto", "hush_bossrush", "cuore_mamma_difficile"].includes(k))
-            .map(([, v]) => `<li>${esc(v)}</li>`).join("")}</ul>
+            .map(([, v]) => `<li>${collega(v)}</li>`).join("")}</ul>
           <p class="piccolo">I segni si spuntano in <a href="#/progressi">Progressi</a>, nella sezione dei personaggi.</p>
         </section>
         <p class="piccolo">Fonte: <a href="${esc(percorso.fonte)}" target="_blank" rel="noopener">wiki di Isaac</a> (CC BY-SA 4.0), riassunta e tradotta.</p>`;
@@ -1550,30 +1662,30 @@
         const voci = [...t.voci, ...(suRep() ? [] : t.voci_plus || [])].map((c) => D.perCodice.get(c)).filter(Boolean);
         return `<details class="riquadro trasformazione" id="trasf-${t.k}"${t.k === aperta ? " open" : ""}>
           <summary><h3>${esc(t.nome)}</h3>${t.plus ? ` <span class="etichetta">solo Repentance+</span>` : ""}</summary>
-          <p><strong>Effetto.</strong> ${esc(t.effetto)}</p>
-          <p><strong>Come.</strong> ${esc(t.come)}</p>
+          <p><strong>Effetto.</strong> ${collega(t.effetto, `#/trasformazioni/${t.k}`)}</p>
+          <p><strong>Come.</strong> ${collega(t.come, `#/trasformazioni/${t.k}`)}</p>
           ${voci.length ? `<ul class="elenco griglia">${voci.map(cellaGriglia).join("")}</ul>` : ""}
         </details>`;
       }).join("")}
       <p class="piccolo">Fonte: <a href="https://bindingofisaacrebirth.wiki.gg/wiki/Transformations" target="_blank" rel="noopener">wiki di Isaac</a> (CC BY-SA 4.0), riassunta e tradotta.</p>`;
-    if (aperta) {
-      const d = document.getElementById("trasf-" + aperta);
-      if (d) requestAnimationFrame(() => d.scrollIntoView({ block: "start" }));
-    }
+    if (aperta) apriScheda("trasf-" + aperta);
   }
 
-  let bossDati = null;
+  let bossDati = null, bossInArrivo = null;
   const statoBoss = { q: "" };
-  function paginaBoss() {
+  const caricaBoss = () => (bossDati ? Promise.resolve(bossDati)
+    : bossInArrivo || (bossInArrivo = carica("data/boss.json").then((d) => (bossDati = d)).finally(() => { bossInArrivo = null; })));
+  function paginaBoss(apri) {
     titolo.textContent = "Boss";
     btnIndietro.hidden = false;
     const scheda = (b) => `<details class="riquadro boss" id="boss-${b.k}">
       <summary>${b.img ? `<img class="ritratto" src="${b.img}" alt="" loading="lazy" decoding="async">` : `<span class="ritratto vuoto" aria-hidden="true">?</span>`}
         <span><strong>${esc(b.nome)}</strong>${b.dove ? `<span class="piccolo dove">${esc(b.dove)}</span>` : ""}</span></summary>
-      <p>${esc(b.cosa)}</p>
-      ${b.consiglio ? `<p class="consiglio"><strong>Consiglio.</strong> ${esc(b.consiglio)}</p>` : ""}
+      <p>${collega(b.cosa, `#/boss/${b.k}`)}</p>
+      ${b.consiglio ? `<p class="consiglio"><strong>Consiglio.</strong> ${collega(b.consiglio, `#/boss/${b.k}`)}</p>` : ""}
     </details>`;
     const disegna = () => {
+      if (apri) statoBoss.q = "";  // arrivando da un link il boss deve essere in elenco
       vista.innerHTML = `
         <div class="cerca"><input id="qb" type="search" placeholder="Cerca un boss (es. Monstro, Satan)"
           value="${esc(statoBoss.q)}" autocomplete="off" autocorrect="off" spellcheck="false" enterkeyhint="search"></div>
@@ -1592,11 +1704,12 @@
       let attesa = 0;
       q.addEventListener("input", () => { statoBoss.q = q.value; clearTimeout(attesa); attesa = setTimeout(filtra, 90); });
       filtra();
+      if (apri) apriScheda("boss-" + apri);
     };
     if (bossDati) return disegna();
     vista.innerHTML = `<p class="caricamento">Carico…</p>`;
-    carica("data/boss.json")
-      .then((d) => { bossDati = d; if (location.hash.startsWith("#/boss")) disegna(); })
+    caricaBoss()
+      .then(() => { if (location.hash.startsWith("#/boss")) disegna(); })
       .catch(() => { vista.innerHTML = `<p class="vuoto">Non riesco a caricare i boss. Riprova con internet.</p>`; });
   }
 
@@ -1633,7 +1746,7 @@
           <div>
             <a class="nome" href="#/voce/${t.k}">${esc(nomeVisibile(t))}</a>
             ${n ? `<div class="piccolo">Giocando come <a href="#/voce/${n.k}">${esc(nomeVisibile(n))}</a>${sbloccata(n) ? "" : ` <span class="etichetta bloccato">🔒 prima sblocca ${esc(nomeVisibile(n))}</span>`}</div>` : ""}
-            <p>${esc(t.effetto)}</p>
+            <p>${collega(t.effetto, `#/voce/${t.k}`)}</p>
             ${t.sblocco ? spunta([t.sblocco.achievement_id], "Sbloccato", "Segna come sbloccato") : ""}
           </div></li>`;
       }).join("")}</ul>
@@ -1647,7 +1760,7 @@
     titolo.textContent = "Maledizioni e glossario";
     btnIndietro.hidden = false;
     const riga = (t, extra) => `<li><div class="termine"><strong>${esc(t.nome)}</strong>${t.en && t.en !== t.nome ? ` <span class="en">${esc(t.en)}</span>` : ""}</div>
-      <p>${esc(t.cosa)}</p>${extra || ""}</li>`;
+      <p>${collega(t.cosa)}</p>${extra || ""}</li>`;
     const disegna = () => {
       vista.innerHTML = `
         <div class="cerca"><input id="qg" type="search" placeholder="Cerca una parola (es. creep, fortuna, buio)"
@@ -1663,7 +1776,7 @@
           return scelti.length ? `<h2 class="titolo-gruppo">${titoloSez}</h2>
             ${intro && !parole.length ? `<p class="piccolo intro-gruppo">${esc(intro)}</p>` : ""}
             <ul class="glossario riquadro">${scelti.map((t) => riga(t, conConsiglio && t.consiglio
-              ? `<p class="consiglio"><strong>Consiglio.</strong> ${esc(t.consiglio)}</p>` : "")).join("")}</ul>` : "";
+              ? `<p class="consiglio"><strong>Consiglio.</strong> ${collega(t.consiglio)}</p>` : "")).join("")}</ul>` : "";
         };
         const html = sezione("Maledizioni", termini.maledizioni_intro, termini.maledizioni, true)
           + sezione("Statistiche", termini.statistiche_intro, termini.statistiche)
@@ -1683,8 +1796,11 @@
   }
 
   // pagine-guida a schede (stanze, mendicanti e forzieri...): stessi campi, file diversi
-  const guideCaricate = {};
-  function paginaSchede(file, nomePagina, hash) {
+  const guideCaricate = {}, guideInArrivo = {};
+  const caricaGuida = (file) => (guideCaricate[file] ? Promise.resolve(guideCaricate[file])
+    : guideInArrivo[file] || (guideInArrivo[file] = carica(`data/${file}.json`)
+      .then((d) => (guideCaricate[file] = d)).finally(() => { delete guideInArrivo[file]; })));
+  function paginaSchede(file, nomePagina, hash, apri) {
     titolo.textContent = nomePagina;
     btnIndietro.hidden = false;
     const disegna = (d) => {
@@ -1692,25 +1808,26 @@
       vista.innerHTML = `
         <div class="testo"><p class="piccolo">Tocca una voce per aprirla. I nomi inglesi sono quelli del gioco.</p></div>
         ${d.gruppi.map((g) => `<h2 class="titolo-gruppo">${esc(g.titolo)}</h2>
-          ${g.intro ? `<p class="piccolo intro-gruppo">${esc(g.intro)}</p>` : ""}
+          ${g.intro ? `<p class="piccolo intro-gruppo">${collega(g.intro)}</p>` : ""}
           ${g.stanze.map((r) => `<details class="riquadro stanza" id="scheda-${r.k}">
             <summary><h3>${esc(r.nome)}${r.nome !== r.en ? ` <span class="nome-en">(${esc(r.en)})</span>` : ""}</h3></summary>
-            <p><strong>${esc(et.entrare)}.</strong> ${esc(r.entrare)}</p>
-            <p><strong>${esc(et.cosa)}.</strong> ${esc(r.cosa)}</p>
-            ${r.consiglio ? `<p class="consiglio"><strong>Consiglio.</strong> ${esc(r.consiglio)}</p>` : ""}
+            <p><strong>${esc(et.entrare)}.</strong> ${collega(r.entrare, `${hash}/${r.k}`)}</p>
+            <p><strong>${esc(et.cosa)}.</strong> ${collega(r.cosa, `${hash}/${r.k}`)}</p>
+            ${r.consiglio ? `<p class="consiglio"><strong>Consiglio.</strong> ${collega(r.consiglio, `${hash}/${r.k}`)}</p>` : ""}
             ${r.tabella ? `<table class="tabella"><caption>${esc(r.tabella.titolo)}</caption>
-              ${r.tabella.righe.map(([x, y]) => `<tr><th scope="row">${esc(x)}</th><td>${esc(y)}</td></tr>`).join("")}</table>` : ""}
+              ${r.tabella.righe.map(([x, y]) => `<tr><th scope="row">${esc(x)}</th><td>${collega(y, `${hash}/${r.k}`)}</td></tr>`).join("")}</table>` : ""}
           </details>`).join("")}`).join("")}
         <p class="piccolo fonte-stanze">Fonte: <a href="${esc(d.fonte)}" target="_blank" rel="noopener">wiki di Isaac</a> (CC BY-SA 4.0), riassunta e tradotta.</p>`;
+      if (apri) apriScheda("scheda-" + apri);
     };
     if (guideCaricate[file]) return disegna(guideCaricate[file]);
     vista.innerHTML = `<p class="caricamento">Carico…</p>`;
-    carica(`data/${file}.json`)
-      .then((d) => { guideCaricate[file] = d; if (location.hash.startsWith(hash)) disegna(d); })
+    caricaGuida(file)
+      .then((d) => { if (location.hash.startsWith(hash)) disegna(d); })
       .catch(() => { vista.innerHTML = `<p class="vuoto">Non riesco a caricare questa guida. Riprova con internet.</p>`; });
   }
-  const paginaStanze = () => paginaSchede("stanze", "Stanze speciali", "#/stanze");
-  const paginaRaccolte = () => paginaSchede("raccolte", "Mendicanti, macchine e forzieri", "#/raccolte");
+  const paginaStanze = (k) => paginaSchede("stanze", "Stanze speciali", "#/stanze", k);
+  const paginaRaccolte = (k) => paginaSchede("raccolte", "Mendicanti, macchine e forzieri", "#/raccolte", k);
 
   function paginaInfo() {
     btnIndietro.hidden = false;
@@ -1954,6 +2071,11 @@
       window.addEventListener("hashchange", vai);
       vai();
       chiediVersione();
+      // i nomi di boss, stanze e mendicanti servono per i collegamenti nei testi: arrivano subito dopo
+      Promise.all([caricaBoss(), caricaGuida("stanze"), caricaGuida("raccolte")]).catch(() => {}).then(() => {
+        nomi = null; nomiCompleti = true;
+        if (nomiMancanti) { nomiMancanti = false; vai(); }  // la pagina aperta li aveva senza
+      });
     } catch (err) {
       vista.innerHTML = `<p class="vuoto">Impossibile caricare i dati.<br><small>${esc(err.message)}</small></p>`;
     }

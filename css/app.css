@@ -359,7 +359,8 @@ a, button, select, input, label { touch-action: manipulation; }
   flex: 0 0 auto; width: 46px; height: 46px; display: grid; place-items: center; font-size: 22px;
   border-radius: var(--raggio); border: 1px solid var(--bordo); background: var(--pannello); text-decoration: none;
 }
-.scansione .scan-scegli { display: block; text-align: center; padding: 12px; font-size: 16px; cursor: pointer; margin: 8px 0 12px; }
+.scan-scelte { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin: 8px 0 12px; }
+.scansione .scan-scegli { display: flex; align-items: center; justify-content: center; min-height: var(--tocco); text-align: center; padding: 10px; font-size: 16px; cursor: pointer; }
 .scan-area { margin: 0 0 8px; }
 .scan-area canvas { display: block; border-radius: 10px; touch-action: none; background: #000; }
 .scan-comandi { display: flex; gap: 8px; margin-top: 8px; }
@@ -454,3 +455,10 @@ a.etichetta.trasf { text-decoration: none; color: var(--accento-2); border: 1px 
   display: inline-block; margin: 6px 0 0; padding: 8px 16px; min-height: 40px; border: 0; border-radius: 999px;
   background: var(--accento); color: #fff; font-size: 15px; font-weight: 650; cursor: pointer;
 }
+
+/* ---------- nomi collegati nei testi (boss, personaggi, oggetti, stanze...) */
+a.collegato {
+  color: inherit; text-decoration: underline; text-decoration-color: rgba(242, 164, 58, .75);
+  text-decoration-thickness: 1.5px; text-underline-offset: 3px;
+}
+a.collegato:active { color: var(--accento-2); }
