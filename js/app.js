@@ -1433,7 +1433,7 @@
     btnIndietro.hidden = false;
     vista.innerHTML = `
       <div class="testo scansione">
-        <p class="scan-intro">Fotografa la TV, poi <strong>tocca l'oggetto</strong> sulla foto: lo cerco io tra le icone del gioco.</p>
+        <p class="scan-intro">Fotografa la TV, poi <strong>disegna con il dito un riquadro intorno all'oggetto</strong>: lo cerco io tra le icone del gioco.</p>
         <div class="scan-scelte">
           <label class="bottone scan-scegli">📷 Scatta foto
             <input type="file" accept="image/*" capture="environment" id="scan-foto" hidden></label>
@@ -1443,7 +1443,7 @@
         <div class="scan-area" id="scan-area" hidden>
           <div class="scan-cornice">
             <canvas id="scan-tela" role="img" aria-label="La tua foto: tocca l'oggetto da riconoscere"></canvas>
-            <span class="scan-guida" id="scan-guida" hidden>Tocca l'oggetto</span>
+            <span class="scan-guida" id="scan-guida" hidden>Disegna un riquadro intorno all'oggetto</span>
           </div>
           <div class="scan-comandi">
             <button class="bottone" id="scan-zoom" disabled>🔍 Ingrandisci</button>
@@ -1452,9 +1452,10 @@
         </div>
         <p class="scan-stato" id="scan-stato" aria-live="polite"></p>
         <div id="scan-risultati"></div>
-        <p class="piccolo scan-nota">Riconosce oggetti e trinket, non pillole, carte o personaggi.
-          Funziona tutto sul telefono, anche senza internet. Se prende l'oggetto sbagliato, trascina il dito sulla foto
-          per disegnare un riquadro intorno all'oggetto. È una prova: controlla sempre la scheda.</p>
+        <p class="piccolo scan-nota">Il riquadro deve essere stretto: solo l'oggetto, senza il prezzo e senza il piedistallo.
+          Se l'oggetto è piccolo, tocca <strong>Ingrandisci</strong> e ridisegnalo. Puoi anche solo toccare l'oggetto:
+          l'app prova a trovarlo da sola, ma sbaglia più spesso. Riconosce oggetti e trinket, non pillole, carte o personaggi.
+          Funziona tutto sul telefono, anche senza internet. È una prova: controlla sempre la scheda.</p>
       </div>`;
     const area = document.getElementById("scan-area");
     const tela = document.getElementById("scan-tela");
@@ -1559,6 +1560,8 @@
           <ul class="scan-altri">${altri.map((r, i) => `
             <li style="--i:${i}"><a href="#/voce/${r.v.k}">${icona(r.v)}<span class="nome">${esc(nomeVisibile(r.v))}</span></a></li>`).join("")}
           </ul>` : ""}
+          <p class="scan-dati">Dati per i controlli: foto ${scan.img.naturalWidth}×${scan.img.naturalHeight},
+            riquadro ${Math.round(scan.usato.w)}×${Math.round(scan.usato.h)}, ${scan.usato.tocco ? "trovato col tocco" : "disegnato a mano"}</p>
         </section>`;
       disegnaRitaglio(document.getElementById("scan-ritaglio"));
       if (scorri) lista.querySelector(".scan-primo").scrollIntoView({ block: "nearest", behavior: calma ? "auto" : "smooth" });
@@ -1570,8 +1573,9 @@
       if (!pronta) { statoEl.textContent = ATTESA; preparaIcone(); return; }
       scan.risultati = scan.trovato ? window.Scansione.cercaTrovato(scan.img, r, 6)
         : window.Scansione.cerca(scan.img, r.x, r.y, r.w, r.h, 6);
-      scan.usato = { ...r };
-      statoEl.textContent = "";
+      scan.usato = { ...r, tocco: scan.trovato };
+      // col tocco il riquadro lo sceglie l'app: si chiede di controllarlo
+      statoEl.textContent = scan.trovato ? "Trovato col tocco: controlla il riquadro giallo. Se prende anche il prezzo o altro, ridisegnalo stretto con il dito." : "";
       mostraRisultati(scorri);
     }
 
@@ -1601,7 +1605,7 @@
         animazione++;
         scan.riq = null; scan.risultati = [];
         disegna(); mostraRisultati();
-        statoEl.textContent = "Qui non vedo un oggetto. Tocca proprio sopra l'oggetto, oppure trascina il dito per disegnare un riquadro intorno.";
+        statoEl.textContent = "Qui non vedo un oggetto. Disegna con il dito un riquadro stretto intorno all'oggetto.";
         return;
       }
       statoEl.textContent = "";

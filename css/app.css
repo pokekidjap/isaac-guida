@@ -371,7 +371,7 @@ a, button, select, input, label { touch-action: manipulation; }
 .scan-area canvas { display: block; border-radius: 10px; touch-action: none; background: #000; }
 .scan-guida {
   position: absolute; left: 50%; bottom: 12px; transform: translateX(-50%); pointer-events: none;
-  padding: 7px 14px; border-radius: 999px; background: rgba(0, 0, 0, .72); color: #fff; font-size: 15px; font-weight: 650;
+  padding: 7px 14px; border-radius: 999px; background: rgba(0, 0, 0, .72); color: #fff; font-size: 14px; font-weight: 650;
   white-space: nowrap; box-shadow: 0 0 0 1px rgba(255, 207, 90, .55);
 }
 .scan-comandi { display: flex; justify-content: center; gap: 8px; margin-top: 8px; }
@@ -380,6 +380,7 @@ a, button, select, input, label { touch-action: manipulation; }
 .scan-stato { font-size: 14px; color: var(--testo-2); text-align: center; margin: 4px 0 8px; }
 .scan-stato:empty { display: none; }
 .scan-nota { margin-top: 18px; }
+.scan-dati { margin: 14px 2px 0; font-size: 11.5px; color: var(--testo-2); opacity: .8; }
 
 /* risultato: "Secondo me è…" con la foto accanto all'icona, poi le altre possibilità */
 .scan-primo {
