@@ -476,7 +476,7 @@ def costruisci_obiettivi(trad, usate):
     I progressi dell'app sono solo l'insieme degli id completati: tutto il resto si ricava da qui."""
     ach = sorted((a for a in leggi(BASE / "raw" / "achievement.json") if int(a["dlc"]) & 16),
                  key=lambda a: int(a["id"]))
-    voci, premi, segni, sfida_fatta = {}, {}, {}, {}
+    voci, premi, segni, segni_a_parte, sfida_fatta = {}, {}, {}, {}, {}
     req = {}  # id -> lista di (priorità, testo italiano)
 
     def aggiungi(i, prio, testo):
@@ -498,7 +498,7 @@ def costruisci_obiettivi(trad, usate):
         for x in v["sblocchi"]:
             i = x["achievement_id"]
             if x["segno"]:
-                segni[i] = {"k": v["k"], "s": x["segno"]}
+                (segni_a_parte if i in REQUISITO_COMPLETO else segni)[i] = {"k": v["k"], "s": x["segno"]}
                 aggiungi(i, 1, REQUISITO_COMPLETO.get(i) or f"{SEGNI_IT[x['segno']][1]} giocando come {nome}.")
             elif x["tr"]:
                 aggiungi(i, 3, x["testo"])
@@ -536,6 +536,8 @@ def costruisci_obiettivi(trad, usate):
             "req": testi[0][1] if testi else re.sub(r"\s+", " ", a["requirements"]),
             "tr": bool(testi), "voci": list(dict.fromkeys(voci.get(i, []))), "premio": premi.get(i),
             "segno": segni.get(i), "sfida": sfida_fatta.get(i),
+            # il segreto si ottiene anche senza il segno: nell'app hanno due spunte diverse
+            **({"segno_a_parte": segni_a_parte[i]} if i in segni_a_parte else {}),
             **({"solo_plus": 1} if int(a["dlc"]) == 16 else {}),  # esiste solo in Repentance+
         })
     scrivi(DATA / "obiettivi.json", uscita, compatto=True)

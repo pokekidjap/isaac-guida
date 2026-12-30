@@ -162,6 +162,13 @@
   const tuttiFatti = (ids) => ids.length > 0 && ids.every(fatto);
   const sbloccata = (v) => !v.sblocco || fatto(v.sblocco.achievement_id);
   const sfidaCompletata = (v) => fatto(v.premio.achievement_id);
+  // Un segreto che si ottiene anche senza il segno (The Left Hand: ??? con Judas, oppure Ultra Pride) ha due
+  // spunte: quella del segreto (il suo id) e quella del solo segno (SOLO_SEGNO + id). Chi ha il segno ha anche il segreto.
+  const SOLO_SEGNO = 100000;
+  function segna(i, si) {
+    if (si) { fatti.add(i); if (i > SOLO_SEGNO) fatti.add(i - SOLO_SEGNO); }
+    else { fatti.delete(i); fatti.delete(SOLO_SEGNO + i); }
+  }
   const idsSegno = (k, segno) => (D.segniPer.get(k) || {})[segno] || [];
 
   // pulsante di spunta: data-ach = uno o più id separati da virgola
@@ -183,7 +190,7 @@
     e.preventDefault();
     const ids = b.dataset.ach.split(",").map(Number).filter(Number.isInteger);
     const togli = tuttiFatti(ids);
-    ids.forEach((i) => (togli ? fatti.delete(i) : fatti.add(i)));
+    ids.forEach((i) => segna(i, !togli));
     salvaProgressi();
     ridisegna();
   });
@@ -1377,9 +1384,11 @@
       try { dati = JSON.parse(testo); } catch (e) { esito("Il testo non è un backup valido."); return; }
       if (!dati || dati.app !== "isaac-guida" || !Array.isArray(dati.fatti)) { esito("Questo non sembra un backup della guida."); return; }
       const ids = dati.fatti.filter((i) => Number.isInteger(i) && D.perAch.has(i));
-      if (!confirm(`Sostituire i progressi attuali (${fatti.size} achievement) con quelli del backup (${ids.length})?`)) return;
+      const soliSegni = dati.fatti.filter((i) => Number.isInteger(i) && (D.perAch.get(i - SOLO_SEGNO) || {}).segno_a_parte);
+      const attuali = [...fatti].filter((i) => i < SOLO_SEGNO).length;
+      if (!confirm(`Sostituire i progressi attuali (${attuali} achievement) con quelli del backup (${ids.length})?`)) return;
       fatti.clear();
-      ids.forEach((i) => fatti.add(i));
+      [...ids, ...soliSegni].forEach((i) => segna(i, true));
       trofeiAMano.clear();
       if (Array.isArray(dati.trofei)) dati.trofei.forEach((n) => typeof n === "string" && trofeiAMano.add(n));
       salvaProgressi();
@@ -2212,10 +2221,11 @@
         get: () => (suRep() ? obiettivi.filter((a) => !a.solo_plus) : obiettivi), configurable: true });
       obiettivi.forEach((a) => {
         D.perAch.set(a.id, a);
-        if (a.segno) {
-          const m = D.segniPer.get(a.segno.k) || {};
-          (m[a.segno.s] = m[a.segno.s] || []).push(a.id);
-          D.segniPer.set(a.segno.k, m);
+        const segno = a.segno || a.segno_a_parte;
+        if (segno) {
+          const m = D.segniPer.get(segno.k) || {};
+          (m[segno.s] = m[segno.s] || []).push(a.segno ? a.id : SOLO_SEGNO + a.id);
+          D.segniPer.set(segno.k, m);
         }
       });
       window.addEventListener("hashchange", vai);
