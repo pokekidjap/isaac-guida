@@ -78,6 +78,13 @@ BLUE_BABY = re.compile(r"(?<!pillole )(?<!pillola )\?\?\?(?!'s| \(|\))")
 NON_TOCCARE = {"nome_en", "nome_it", "con", "fonte", "pagina", "k", "img", "segno"}
 
 
+# achievement che valgono come segno di un personaggio ma si ottengono anche in un altro modo:
+# il testo del segno da solo sarebbe incompleto
+REQUISITO_COMPLETO = {
+    77: "Sconfiggi Ultra Pride con qualsiasi personaggio, oppure ??? giocando come Judas.",  # The Left Hand
+}
+
+
 def chiarisci(x, chiave=None):
     if isinstance(x, dict):
         if x.get("k") == "p31":  # la pillola "???"
@@ -315,7 +322,7 @@ def costruisci_personaggi(trad, indice, usate, nomi_it, scadute, numeri_sospetti
             if s["tipo_premio"] == "sfida":
                 k_premio = sfida_da_ach.get(s["achievement_id"])
             if s["segno"]:
-                testo, tr = SEGNI_IT[s["segno"]][1], True
+                testo, tr = REQUISITO_COMPLETO.get(s["achievement_id"], SEGNI_IT[s["segno"]][1]).rstrip("."), True
             else:
                 testo = extra_it.get(str(s["achievement_id"]))
                 tr = bool(testo)
@@ -492,7 +499,7 @@ def costruisci_obiettivi(trad, usate):
             i = x["achievement_id"]
             if x["segno"]:
                 segni[i] = {"k": v["k"], "s": x["segno"]}
-                aggiungi(i, 1, f"{SEGNI_IT[x['segno']][1]} giocando come {nome}.")
+                aggiungi(i, 1, REQUISITO_COMPLETO.get(i) or f"{SEGNI_IT[x['segno']][1]} giocando come {nome}.")
             elif x["tr"]:
                 aggiungi(i, 3, x["testo"])
             if x["premio_it"]:
