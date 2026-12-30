@@ -1411,9 +1411,9 @@
 
   // ------------------------------------------------------------ riconoscimento da foto (prova)
   // Tutto sul telefono: js/scan.js confronta la parte di foto scelta con le icone salvate.
-  // riq = riquadro sulla foto, usato = riquadro dell'ultimo risultato, trovato = riquadro trovato col tocco,
+  // riq = riquadro sulla foto, usato = riquadro dell'ultimo risultato, trovato = riquadro trovato col tocco, dito = punto toccato,
   // attesa = tocco arrivato mentre le icone si stavano ancora preparando
-  const scan = { img: null, url: "", vista: null, riq: null, usato: null, trovato: false, attesa: null, risultati: [] };
+  const scan = { img: null, url: "", vista: null, riq: null, usato: null, trovato: false, dito: null, attesa: null, risultati: [] };
   let scanCaricato = null;
   function caricaScan() {
     if (!scanCaricato) {
@@ -1433,7 +1433,7 @@
     btnIndietro.hidden = false;
     vista.innerHTML = `
       <div class="testo scansione">
-        <p class="scan-intro">Fotografa la TV, poi <strong>disegna con il dito un riquadro intorno all'oggetto</strong>, anche largo: lo cerco io tra le icone del gioco.</p>
+        <p class="scan-intro">Fotografa la TV, poi <strong>disegna con il dito un riquadro intorno all'oggetto</strong>, oppure toccalo: lo cerco io tra le icone del gioco.</p>
         <div class="scan-scelte">
           <label class="bottone scan-scegli">📷 Scatta foto
             <input type="file" accept="image/*" capture="environment" id="scan-foto" hidden></label>
@@ -1452,8 +1452,8 @@
         </div>
         <p class="scan-stato" id="scan-stato" aria-live="polite"></p>
         <div id="scan-risultati"></div>
-        <p class="piccolo scan-nota">Non serve essere precisi: se dentro il riquadro c'è anche il prezzo o un pezzo di Isaac,
-          lo stringo io sull'oggetto che sta al centro. Puoi anche solo toccare l'oggetto, ma così sbaglia più spesso.
+        <p class="piccolo scan-nota">Più il riquadro è vicino all'oggetto, meglio lo riconosco: lascia fuori il piedistallo e il prezzo,
+          se riesci. Puoi anche solo toccare l'oggetto.
           Riconosce oggetti e trinket, non pillole, carte o personaggi. Funziona tutto sul telefono, anche senza internet.
           È una prova: controlla sempre la scheda.</p>
       </div>`;
@@ -1571,27 +1571,27 @@
       const r = scan.riq;
       if (!r) return;
       if (!pronta) { statoEl.textContent = ATTESA; preparaIcone(); return; }
-      if (scan.trovato) {
-        // col tocco il riquadro lo sceglie l'app: si chiede di controllarlo
-        scan.risultati = window.Scansione.cercaTrovato(scan.img, r, 6);
-        scan.usato = { ...r, come: "trovato col tocco" };
-        statoEl.textContent = "Trovato col tocco: controlla il riquadro giallo. Se prende anche altro, ridisegnalo con il dito.";
-        mostraRisultati(scorri);
-        return;
-      }
-      // riquadro a mano: di solito è largo, l'app lo stringe sull'oggetto che sta al centro
-      const res = window.Scansione.cercaRiquadro(scan.img, r.x, r.y, r.w, r.h, 6);
-      scan.risultati = res.risultati;
-      const disegnato = `disegnato a mano ${Math.round(r.w)}×${Math.round(r.h)}`;
-      if (!res.riq) {
-        scan.usato = { ...r, come: disegnato };
-        statoEl.textContent = "";
-        mostraRisultati(scorri);
-        return;
-      }
-      scan.usato = { ...res.riq, come: disegnato + ", stretto dall'app" };
-      statoEl.textContent = "Ho stretto il riquadro sull'oggetto al centro. Se ha preso la cosa sbagliata, ridisegnalo.";
-      anima(r, res.riq, () => mostraRisultati(scorri));
+      // il calcolo dura circa un secondo: prima si fa comparire il messaggio, poi si parte
+      const mio = ++animazione, dito = scan.trovato ? scan.dito : null;
+      statoEl.textContent = "Sto cercando…";
+      scan.risultati = []; mostraRisultati();
+      setTimeout(() => {
+        if (mio !== animazione || !tela.isConnected) return;
+        const res = dito
+          ? window.Scansione.cercaTrovato(scan.img, r, dito.x, dito.y, 6)
+          : window.Scansione.cercaRiquadro(scan.img, r.x, r.y, r.w, r.h, 6);
+        if (!res.riq) {
+          statoEl.textContent = "Qui non riconosco niente. Prova a disegnare un riquadro intorno all'oggetto.";
+          return;
+        }
+        const come = dito ? "trovato col tocco" : `disegnato a mano ${Math.round(r.w)}×${Math.round(r.h)}`;
+        anima(r, res.riq, () => {
+          scan.risultati = res.risultati;
+          scan.usato = { ...res.riq, come };
+          statoEl.textContent = "Il riquadro giallo mostra cosa ho guardato. Se ha preso la cosa sbagliata, disegnane uno più stretto, senza piedistallo.";
+          mostraRisultati(scorri);
+        });
+      }, 40);
     }
 
     // il riquadro giallo si sposta da "da" (il dito o il riquadro disegnato) fino all'oggetto trovato, poi arriva il risultato
@@ -1623,7 +1623,7 @@
         return;
       }
       statoEl.textContent = "";
-      scan.trovato = true;
+      scan.trovato = true; scan.dito = p;
       anima({ x: p.x - q.w * 0.15, y: p.y - q.h * 0.15, w: q.w * 0.3, h: q.h * 0.3 }, q, () => cercaOra(true));
     }
 
@@ -1686,7 +1686,7 @@
       // un dito che si muove appena (meno di 24 punti) è comunque un tocco, non un riquadro
       if (!trascina || (Math.abs(e.clientX - daSchermo.x) < 24 && Math.abs(e.clientY - daSchermo.y) < 24)) { tocca(p0); return; }
       const r = scan.riq;
-      if (!r || r.w * scala() < 12 || r.h * scala() < 12) { scan.riq = null; disegna(); return; }
+      if (!r || r.w * scala() < 12 || r.h * scala() < 12) { scan.riq = null; statoEl.textContent = ""; disegna(); return; }
       disegna();
       cercaOra(true);
     };
@@ -1706,7 +1706,6 @@
       statoEl.textContent = "";
     });
     bTutta.addEventListener("click", () => {
-      animazione++;
       scan.vista = { x: 0, y: 0, w: scan.img.naturalWidth, h: scan.img.naturalHeight };
       disegna();
     });
